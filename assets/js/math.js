@@ -177,7 +177,25 @@
 
   function renderTheoryGame(lesson, api) {
     var mb = lesson.mathBlocks || {};
-    var puzzles = Array.isArray(mb.theory_puzzles) ? mb.theory_puzzles : [];
+    function shufflePuzzleOptions(pz) {
+      if (!pz || !Array.isArray(pz.options) || pz.options.length < 2) return pz;
+      var order = pz.options.map(function (_, idx) { return idx; });
+      for (var i = order.length - 1; i > 0; i -= 1) {
+        var j = Math.floor(Math.random() * (i + 1));
+        var tmp = order[i];
+        order[i] = order[j];
+        order[j] = tmp;
+      }
+      var newOpts = order.map(function (origIdx) { return pz.options[origIdx]; });
+      var newAnswerIndex = order.indexOf(pz.answer_index);
+      return Object.assign({}, pz, {
+        options: newOpts,
+        answer_index: newAnswerIndex >= 0 ? newAnswerIndex : 0
+      });
+    }
+
+    var rawPuzzles = Array.isArray(mb.theory_puzzles) ? mb.theory_puzzles : [];
+    var puzzles = rawPuzzles.map(shufflePuzzleOptions);
     if (!puzzles.length) {
       api.mountTo(api.tabsHtml("math-theory") + '<div class="card empty-state">' + api.icon("spark", "icon--lg") + '<h2 class="empty-state__title">Chưa có trò chơi lý thuyết</h2><p>Chương này chưa có câu đố lý thuyết. Con có thể xem ngay Ví dụ mẫu nhé.</p><a class="btn btn--primary" href="#/lesson/' + encodeURIComponent(lesson.id) + '/math-examples">Sang Ví dụ mẫu</a></div>');
       return;
@@ -218,6 +236,7 @@
         var replayBtn = document.querySelector("#mt-replay");
         if (replayBtn) {
           replayBtn.addEventListener("click", function () {
+            puzzles = rawPuzzles.map(shufflePuzzleOptions);
             theoryIndex = 0;
             solvedIds = {};
             streak = 0;

@@ -1083,12 +1083,12 @@
           "prompt_en": "Which bone protects the heart and lungs?",
           "prompt_vi": "Bộ phận xương nào bảo vệ TIM và PHỔI của chúng ta?",
           "options": [
-            "Khung xương sườn",
-            "Hộp sọ",
             "Xương hàm",
-            "Xương chân"
+            "Xương chân",
+            "Hộp sọ",
+            "Khung xương sườn"
           ],
-          "answer_index": 0,
+          "answer_index": 3,
           "hint_vi": "Nằm ở vùng lồng ngực.",
           "explanation_vi": "Khung xương sườn tạo thành lồng bảo vệ tim và phổi.",
           "audio_text": null,
@@ -1106,12 +1106,12 @@
           "prompt_en": "When muscle A pulls the forearm up, what is it doing?",
           "prompt_vi": "Trong mô hình cánh tay của An (Bài 1.3), cơ A kéo xương cẳng tay lên. Cơ A đang làm gì?",
           "options": [
-            "Co lại và rút ngắn đi",
-            "Giãn ra và duỗi dài",
             "Đẩy xương đi lên",
-            "Hoạt động độc lập"
+            "Hoạt động độc lập",
+            "Co lại và rút ngắn đi",
+            "Giãn ra và duỗi dài"
           ],
-          "answer_index": 0,
+          "answer_index": 2,
           "hint_vi": "Cơ chỉ có thể KÉO xương khi nó co lại.",
           "explanation_vi": "Cơ kéo xương bằng cách co lại (ngắn đi), không bao giờ đẩy.",
           "audio_text": null,
@@ -1130,9 +1130,9 @@
           "prompt_vi": "Biểu đồ xương của Leo (15 cm), Anna (20 cm), Mia (25 cm) và Bố (36 cm) minh họa chức năng nào của bộ xương?",
           "options": [
             "Tăng trưởng",
-            "Bảo vệ",
             "Chuyển động",
-            "Hô hấp"
+            "Hô hấp",
+            "Bảo vệ"
           ],
           "answer_index": 0,
           "hint_vi": "Xương dài ra khi ta lớn lên.",
@@ -1152,12 +1152,12 @@
           "prompt_en": "Is measuring bones with hand spans a good scientific method?",
           "prompt_vi": "Marcus và Arun đo chiều dài xương bằng GANG TAY. Đây có phải phương pháp tốt không?",
           "options": [
+            "Chỉ tốt khi đo cột sống",
             "Không, vì gang tay mỗi người khác nhau (không chuẩn)",
-            "Có, vì gang tay rất nhanh",
             "Có, vì ai cũng có bàn tay giống hệt nhau",
-            "Chỉ tốt khi đo cột sống"
+            "Có, vì gang tay rất nhanh"
           ],
-          "answer_index": 0,
+          "answer_index": 1,
           "hint_vi": "Đo chuẩn cần đơn vị giống nhau như cm, dm.",
           "explanation_vi": "Gang tay là đơn vị không chuẩn; cần dùng thước dây theo cm/dm.",
           "audio_text": null,
@@ -1175,12 +1175,12 @@
           "prompt_en": "Which statement about regular exercise is FALSE?",
           "prompt_vi": "Phát biểu nào KHÔNG ĐÚNG về lợi ích của vận động thường xuyên?",
           "options": [
-            "Làm cơ thể lúc nào cũng mệt mỏi và dễ bệnh hơn",
-            "Giúp tim và phổi hoạt động tốt hơn",
+            "Giúp tinh thần vui vẻ, tâm trạng tốt",
             "Giúp xương và cơ chắc khỏe hơn",
-            "Giúp tinh thần vui vẻ, tâm trạng tốt"
+            "Giúp tim và phổi hoạt động tốt hơn",
+            "Làm cơ thể lúc nào cũng mệt mỏi và dễ bệnh hơn"
           ],
-          "answer_index": 0,
+          "answer_index": 3,
           "hint_vi": "Vận động giúp khỏe mạnh hơn chứ không làm dễ mắc bệnh.",
           "explanation_vi": "Vận động thường xuyên giúp phòng bệnh, tốt cho tim phổi và tâm trạng.",
           "audio_text": null,
@@ -1199,9 +1199,9 @@
           "prompt_vi": "Chức năng nào mô tả đúng: “Hộp sọ giữ cho não bộ được an toàn”?",
           "options": [
             "Bảo vệ",
+            "Tăng trưởng",
             "Định hình",
-            "Chuyển động",
-            "Tăng trưởng"
+            "Chuyển động"
           ],
           "answer_index": 0,
           "hint_vi": "Giữ cơ quan nội tạng an toàn.",
@@ -1221,12 +1221,12 @@
           "prompt_en": "Reasonable upper-arm bone length for an adult father:",
           "prompt_vi": "Độ dài xương cánh tay trên hợp lý nhất cho người bố trưởng thành (so với Mia 14 tuổi = 25 cm) là:",
           "options": [
-            "36 cm",
             "8 cm",
             "12 cm",
+            "36 cm",
             "90 cm"
           ],
-          "answer_index": 0,
+          "answer_index": 2,
           "hint_vi": "Lớn hơn 25 cm nhưng không dài tới gần 1 mét.",
           "explanation_vi": "36 cm là số đo hợp lý theo đáp án phiếu tuần 2.",
           "audio_text": null,
@@ -1244,12 +1244,12 @@
           "prompt_en": "Which muscle pairs with the biceps in the upper arm?",
           "prompt_vi": "Trong cánh tay, phần nào nằm đối diện với cơ nhị đầu (cơ hai đầu)?",
           "options": [
-            "Cơ tam đầu (cơ ba đầu)",
             "Xương sườn",
+            "Cơ tam đầu (cơ ba đầu)",
             "Hộp sọ",
             "Xương hông"
           ],
-          "answer_index": 0,
+          "answer_index": 1,
           "hint_vi": "Biceps = 2 đầu; Triceps = 3 đầu.",
           "explanation_vi": "Cơ nhị đầu và cơ tam đầu tạo thành cặp cơ hoạt động ngược chiều.",
           "audio_text": null,
@@ -1267,12 +1267,12 @@
           "prompt_en": "Why couldn't humans stand upright without a skeleton?",
           "prompt_vi": "Vì sao con người không có bộ xương thì không thể đứng thẳng?",
           "options": [
-            "Vì bộ xương tạo khung nâng đỡ và định hình cơ thể",
             "Vì xương giúp tiêu hóa thức ăn",
+            "Vì xương chứa nước",
             "Vì xương tạo ra nhiệt",
-            "Vì xương chứa nước"
+            "Vì bộ xương tạo khung nâng đỡ và định hình cơ thể"
           ],
-          "answer_index": 0,
+          "answer_index": 3,
           "hint_vi": "Chức năng tạo khung đỡ các phần còn lại của cơ thể.",
           "explanation_vi": "Bộ xương làm khung nâng đỡ giúp cơ thể rắn chắc.",
           "audio_text": null,
@@ -1290,12 +1290,12 @@
           "prompt_en": "Which habit helps build strong bones?",
           "prompt_vi": "Thói quen nào giúp phát triển xương vững chắc?",
           "options": [
-            "Bổ sung canxi và tập thể thao",
             "Mang vác vật quá nặng",
+            "Bổ sung canxi và tập thể thao",
             "Ngồi gù lưng",
             "Bỏ bữa sáng"
           ],
-          "answer_index": 0,
+          "answer_index": 1,
           "hint_vi": "Canxi + vận động giúp tăng mật độ xương.",
           "explanation_vi": "Ăn đủ chất, bổ sung canxi, ngủ đúng giờ và tập thể dục.",
           "audio_text": null,
@@ -1313,12 +1313,12 @@
           "prompt_en": "Muscles can pull bones, they cannot ____.",
           "prompt_vi": "Cơ bắp chỉ có thể kéo xương chứ không thể ____.",
           "options": [
-            "đẩy",
-            "co",
+            "nối",
             "giãn",
-            "nối"
+            "đẩy",
+            "co"
           ],
-          "answer_index": 0,
+          "answer_index": 2,
           "hint_vi": "Trái nghĩa với kéo.",
           "explanation_vi": "Cơ bắp không thể đẩy; chúng chỉ kéo xương.",
           "audio_text": null,
@@ -1337,9 +1337,9 @@
           "prompt_vi": "Cơ bắp luôn làm việc theo ____: một cơ co thì cơ kia giãn.",
           "options": [
             "cặp",
+            "vòng tròn",
             "độc lập",
-            "nhóm ba",
-            "vòng tròn"
+            "nhóm ba"
           ],
           "answer_index": 0,
           "hint_vi": "Có 2 cơ đối diện nhau.",
@@ -1360,9 +1360,9 @@
           "prompt_vi": "Cần dùng đơn vị chuẩn như ____ hoặc dm trên thước dây khi đo xương.",
           "options": [
             "cm",
+            "kilôgam",
             "gang tay",
-            "bước chân",
-            "kilôgam"
+            "bước chân"
           ],
           "answer_index": 0,
           "hint_vi": "Đơn vị đo độ dài chuẩn nhỏ hơn mét.",
@@ -1382,12 +1382,12 @@
           "prompt_en": "The bone column down our back is the ____.",
           "prompt_vi": "Bộ phận nằm dọc giữa lưng nối từ cổ xuống hông là ____.",
           "options": [
+            "hộp sọ",
             "cột sống",
-            "xương hàm",
             "xương sườn",
-            "hộp sọ"
+            "xương hàm"
           ],
-          "answer_index": 0,
+          "answer_index": 1,
           "hint_vi": "Spine = cột sống.",
           "explanation_vi": "Cột sống chạy dọc sống lưng.",
           "audio_text": null,
@@ -1405,12 +1405,12 @@
           "prompt_en": "When the biceps ____, the arm bends.",
           "prompt_vi": "Khi cơ bắp trước cánh tay ____ lại thì cánh tay gập lên.",
           "options": [
-            "co",
+            "nghỉ",
             "giãn",
-            "đẩy",
-            "nghỉ"
+            "co",
+            "đẩy"
           ],
-          "answer_index": 0,
+          "answer_index": 2,
           "hint_vi": "Rút ngắn để kéo xương.",
           "explanation_vi": "Cơ nhị đầu co lại để gập cánh tay.",
           "audio_text": null,
@@ -2532,9 +2532,9 @@
           "prompt_vi": "Dựa vào đơn thuốc của Jun (Phiếu 7), thuốc nào giúp HẠ SỐT khi sốt ≥ 38,5°C?",
           "options": [
             "Paracetamol 250 mg",
-            "Amoxicillin 250 mg",
+            "Nước muối sinh lý",
             "Siro ho thảo dược",
-            "Nước muối sinh lý"
+            "Amoxicillin 250 mg"
           ],
           "answer_index": 0,
           "hint_vi": "Xem dòng 3 bảng đơn thuốc của Jun.",
@@ -2554,12 +2554,12 @@
           "prompt_en": "How should Jun take Amoxicillin?",
           "prompt_vi": "Jun nên dùng kháng sinh Amoxicillin 250 mg như thế nào cho hiệu quả?",
           "options": [
-            "Uống đủ 5 ngày liên tục, ngày 2 lần sáng và tối, mỗi lần 1 viên",
-            "Uống cả hai viên cùng lúc cho nhanh khỏi",
             "Thấy khỏe hơn thì ngưng uống ngay",
-            "Chỉ uống khi bị sốt cao"
+            "Uống đủ 5 ngày liên tục, ngày 2 lần sáng và tối, mỗi lần 1 viên",
+            "Chỉ uống khi bị sốt cao",
+            "Uống cả hai viên cùng lúc cho nhanh khỏi"
           ],
-          "answer_index": 0,
+          "answer_index": 1,
           "hint_vi": "Kháng sinh phải uống đủ liệu trình bác sĩ kê.",
           "explanation_vi": "Uống đủ 5 ngày, không bỏ giữa chừng.",
           "audio_text": null,
@@ -2577,12 +2577,12 @@
           "prompt_en": "How do earthworms help soil?",
           "prompt_vi": "Giun đất mang lại lợi ích gì cho đất trồng?",
           "options": [
-            "Làm đất tơi xốp và giàu dinh dưỡng",
-            "Làm đất cứng lại",
             "Làm ô nhiễm nguồn đất",
-            "Không ảnh hưởng gì"
+            "Làm đất cứng lại",
+            "Không ảnh hưởng gì",
+            "Làm đất tơi xốp và giàu dinh dưỡng"
           ],
-          "answer_index": 0,
+          "answer_index": 3,
           "hint_vi": "Giun đào hang và phân hủy chất hữu cơ.",
           "explanation_vi": "Giun đất giúp đất thoáng khí, tơi xốp và màu mỡ.",
           "audio_text": null,
@@ -2600,12 +2600,12 @@
           "prompt_en": "Why is Amira taking 3 random pills from a cabinet unsafe?",
           "prompt_vi": "Amira đau đầu rồi tự lấy 3 viên thuốc trong tủ gia đình uống. Điểm KHÔNG AN TOÀN là gì?",
           "options": [
-            "Tự uống không có chỉ định/người lớn, không rõ thuốc gì, sai liều và chưa xem hạn dùng",
             "Vì thuốc gia đình luôn hết hạn",
             "Vì uống bằng nước lọc",
+            "Tự uống không có chỉ định/người lớn, không rõ thuốc gì, sai liều và chưa xem hạn dùng",
             "Vì đau đầu không được uống thuốc"
           ],
-          "answer_index": 0,
+          "answer_index": 2,
           "hint_vi": "Đối chiếu 4 quy tắc an toàn khi dùng thuốc.",
           "explanation_vi": "Amira vi phạm: không đúng đơn của mình, không hỏi bác sĩ/người lớn, tự ý uống 3 viên.",
           "audio_text": null,
@@ -2623,12 +2623,12 @@
           "prompt_en": "Which animals have an exoskeleton?",
           "prompt_vi": "Trong các loài: đại bàng, ốc sên, cua, cá, giun đất, châu chấu, dê — nhóm ĐỘNG VẬT CÓ BỘ XƯƠNG NGOÀI là:",
           "options": [
-            "Cua, châu chấu",
             "Đại bàng, cá, dê",
+            "Cua, châu chấu",
             "Ốc sên, giun đất",
             "Cá, cua, dê"
           ],
-          "answer_index": 0,
+          "answer_index": 1,
           "hint_vi": "Vỏ cứng ngoài cơ thể khớp đốt (giáp xác, côn trùng).",
           "explanation_vi": "Cua và châu chấu có bộ xương ngoài cứng.",
           "audio_text": null,
@@ -2646,12 +2646,12 @@
           "prompt_en": "Which statement about infectious diseases is TRUE?",
           "prompt_vi": "Phát biểu nào ĐÚNG về bệnh truyền nhiễm?",
           "options": [
-            "Cả thực vật, động vật và con người đều có thể mắc bệnh truyền nhiễm",
             "Chỉ con người mới mắc bệnh truyền nhiễm",
             "Bệnh truyền nhiễm không bao giờ lây lan",
+            "Cả thực vật, động vật và con người đều có thể mắc bệnh truyền nhiễm",
             "Không thể phòng tránh bằng vắc-xin"
           ],
-          "answer_index": 0,
+          "answer_index": 2,
           "hint_vi": "Cây lúa bị đạo ôn, gà bị cúm gia cầm, người bị cúm A.",
           "explanation_vi": "Bệnh truyền nhiễm do vi trùng gây ra ở người, động vật và thực vật.",
           "audio_text": null,
@@ -2670,9 +2670,9 @@
           "prompt_vi": "Vì sao tiêm chủng vắc-xin lại quan trọng với cộng đồng?",
           "options": [
             "Giúp phòng ngừa các bệnh truyền nhiễm nguy hiểm",
+            "Giúp làm sạch nước biển",
             "Giúp tăng cân ngay lập tức",
-            "Thay thế hoàn toàn việc ăn uống",
-            "Giúp làm sạch nước biển"
+            "Thay thế hoàn toàn việc ăn uống"
           ],
           "answer_index": 0,
           "hint_vi": "Xem Câu 8 Đề ôn Chương 1.",
@@ -2692,12 +2692,12 @@
           "prompt_en": "In the key, what do Frog, Lion, and Bird share?",
           "prompt_vi": "Theo khóa phân loại ở Phiếu Tuần 5, Ếch, Sư tử và Chim có đặc điểm nào giống nhau?",
           "options": [
-            "Đều không có vảy",
-            "Đều biết bay",
+            "Đều là động vật không xương sống",
             "Đều có lông mao",
-            "Đều là động vật không xương sống"
+            "Đều biết bay",
+            "Đều không có vảy"
           ],
-          "answer_index": 0,
+          "answer_index": 3,
           "hint_vi": "Cả 3 đều đi qua nhánh 'Không có vảy'.",
           "explanation_vi": "Cả ếch, sư tử và chim đều không có vảy (và đều có xương sống).",
           "audio_text": null,
@@ -2715,12 +2715,12 @@
           "prompt_en": "How is saline solution used in Jun's prescription?",
           "prompt_vi": "Nước muối sinh lý trong đơn thuốc dùng để làm gì?",
           "options": [
-            "Nhỏ 2–3 giọt mỗi bên mũi, không được uống",
-            "Uống ngày 2 lần sáng tối",
             "Bôi lên vết bỏng",
-            "Uống để hạ sốt"
+            "Nhỏ 2–3 giọt mỗi bên mũi, không được uống",
+            "Uống để hạ sốt",
+            "Uống ngày 2 lần sáng tối"
           ],
-          "answer_index": 0,
+          "answer_index": 1,
           "hint_vi": "Ghi chú trong đơn: Nhỏ mũi, không uống.",
           "explanation_vi": "Nước muối sinh lý chỉ dùng để nhỏ mũi.",
           "audio_text": null,
@@ -2739,9 +2739,9 @@
           "prompt_vi": "Loài nào sau đây thuộc nhóm ĐỘNG VẬT KHÔNG XƯƠNG SỐNG?",
           "options": [
             "Con cuốn chiếu",
+            "Cá heo",
             "Con ếch",
-            "Chim sẻ",
-            "Cá heo"
+            "Chim sẻ"
           ],
           "answer_index": 0,
           "hint_vi": "Động vật không có cột sống.",
@@ -2761,12 +2761,12 @@
           "prompt_en": "Animals without a backbone are ____.",
           "prompt_vi": "Động vật không có xương cột sống được gọi là động vật ____.",
           "options": [
-            "không xương sống",
             "có xương sống",
+            "có vảy",
             "ăn thịt",
-            "có vảy"
+            "không xương sống"
           ],
-          "answer_index": 0,
+          "answer_index": 3,
           "hint_vi": "Invertebrate.",
           "explanation_vi": "Đó là động vật không xương sống.",
           "audio_text": null,
@@ -2784,12 +2784,12 @@
           "prompt_en": "The hard outer covering of crabs and insects is an ____.",
           "prompt_vi": "Lớp vỏ cứng bao bên ngoài cơ thể cua, tôm, côn trùng gọi là ____.",
           "options": [
-            "bộ xương ngoài",
-            "bộ xương trong",
             "cột sống",
+            "bộ xương trong",
+            "bộ xương ngoài",
             "khung sườn"
           ],
-          "answer_index": 0,
+          "answer_index": 2,
           "hint_vi": "Exoskeleton = bộ xương ngoài.",
           "explanation_vi": "Đó là bộ xương ngoài.",
           "audio_text": null,
@@ -2808,9 +2808,9 @@
           "prompt_vi": "Bệnh truyền nhiễm do các vật sống rất nhỏ gọi là ____ gây ra.",
           "options": [
             "vi trùng",
+            "hạt cát",
             "canxi",
-            "sáp dầu",
-            "hạt cát"
+            "sáp dầu"
           ],
           "answer_index": 0,
           "hint_vi": "Germs = vi trùng.",
@@ -2830,12 +2830,12 @@
           "prompt_en": "Blast disease commonly infects ____.",
           "prompt_vi": "Bệnh đạo ôn là bệnh truyền nhiễm phổ biến ở ____.",
           "options": [
+            "máy móc",
             "cây trồng",
-            "con người",
             "cá voi",
-            "máy móc"
+            "con người"
           ],
-          "answer_index": 0,
+          "answer_index": 1,
           "hint_vi": "Bệnh xuất hiện trên cây lúa.",
           "explanation_vi": "Đạo ôn là bệnh ở cây trồng.",
           "audio_text": null,
@@ -2853,12 +2853,12 @@
           "prompt_en": "Always check that medicine is within its ____ date.",
           "prompt_vi": "Trước khi uống thuốc, luôn kiểm tra để chắc chắn thuốc vẫn còn ____.",
           "options": [
-            "hạn sử dụng",
-            "màu đẹp",
+            "vỏ hộp mới",
             "mùi thơm",
-            "vỏ hộp mới"
+            "màu đẹp",
+            "hạn sử dụng"
           ],
-          "answer_index": 0,
+          "answer_index": 3,
           "hint_vi": "4 quy tắc an toàn thuốc.",
           "explanation_vi": "Thuốc phải còn hạn sử dụng.",
           "audio_text": null,
@@ -3978,12 +3978,12 @@
           "prompt_en": "What did Johnny measure in the bead-and-spoon experiment?",
           "prompt_vi": "Trong thí nghiệm Johnny đặt thìa gắn hạt cườm vào các cốc nước có nhiệt độ khác nhau, Johnny ĐO lường yếu tố nào?",
           "options": [
-            "Thời gian để hạt cườm rơi khỏi thìa",
-            "Nhiệt độ của nước",
             "Khối lượng chiếc thìa",
-            "Độ dài chiếc cốc"
+            "Độ dài chiếc cốc",
+            "Thời gian để hạt cườm rơi khỏi thìa",
+            "Nhiệt độ của nước"
           ],
-          "answer_index": 0,
+          "answer_index": 2,
           "hint_vi": "Đo xem mất bao lâu hạt cườm rơi.",
           "explanation_vi": "Nhiệt độ nước là yếu tố thay đổi; thời gian hạt cườm rơi là yếu tố đo lường.",
           "audio_text": null,
@@ -4001,12 +4001,12 @@
           "prompt_en": "With hotter water, how fast does the bead drop?",
           "prompt_vi": "Trong thí nghiệm của Johnny, khi nhiệt độ nước CÀNG CAO thì hạt cườm rơi như thế nào?",
           "options": [
-            "Càng nhanh (thời gian ngắn hơn)",
-            "Càng chậm (thời gian lâu hơn)",
             "Không bao giờ rơi",
-            "Giữ nguyên thời gian"
+            "Giữ nguyên thời gian",
+            "Càng chậm (thời gian lâu hơn)",
+            "Càng nhanh (thời gian ngắn hơn)"
           ],
-          "answer_index": 0,
+          "answer_index": 3,
           "hint_vi": "Nhiệt độ cao → truyền nhiệt nhanh → bơ tan nhanh.",
           "explanation_vi": "Nhiệt độ càng cao thì thời gian rơi càng ngắn (nhanh nhất).",
           "audio_text": null,
@@ -4025,9 +4025,9 @@
           "prompt_vi": "Chuỗi thức ăn nào sau đây được viết ĐÚNG thứ tự?",
           "options": [
             "Lá cây → Sâu bướm → Chim",
+            "Rắn → Thằn lằn → Hạt mầm",
             "Chim → Sâu bướm → Lá cây",
-            "Hổ → Cỏ → Nai",
-            "Rắn → Thằn lằn → Hạt mầm"
+            "Hổ → Cỏ → Nai"
           ],
           "answer_index": 0,
           "hint_vi": "Bắt đầu từ thực vật (sinh vật sản xuất) rồi đến động vật ăn thực vật.",
@@ -4047,12 +4047,12 @@
           "prompt_en": "When kicking a ball, which objects have energy?",
           "prompt_vi": "Khi đá bóng trên sân, vật nào có năng lượng?",
           "options": [
+            "Chỉ đôi giày",
             "Cả bạn nhỏ và quả bóng (chân truyền năng lượng cho bóng)",
             "Chỉ quả bóng",
-            "Chỉ đôi giày",
             "Chỉ mặt đất"
           ],
-          "answer_index": 0,
+          "answer_index": 1,
           "hint_vi": "Xem Câu 3 Phiếu Tuần 10.",
           "explanation_vi": "Bạn nhỏ có năng lượng từ thức ăn và truyền năng lượng làm quả bóng chuyển động.",
           "audio_text": null,
@@ -4072,8 +4072,8 @@
           "options": [
             "Động năng (tay bấm phím) → Âm năng",
             "Điện năng → Quang năng",
-            "Nhiệt năng → Năng lượng mặt trời",
-            "Quang năng → Điện năng"
+            "Quang năng → Điện năng",
+            "Nhiệt năng → Năng lượng mặt trời"
           ],
           "answer_index": 0,
           "hint_vi": "Đàn cơ không cắm điện, dùng lực ngón tay.",
@@ -4093,12 +4093,12 @@
           "prompt_en": "Which statement about energy is FALSE?",
           "prompt_vi": "Phát biểu nào SAI về năng lượng?",
           "options": [
+            "Năng lượng có thể chuyển đổi từ dạng này sang dạng khác",
             "Năng lượng có thể bị triệt tiêu hoàn toàn và biến mất",
             "Mọi vật (sống và không sống) đều có năng lượng",
-            "Năng lượng có thể truyền từ vật này sang vật khác",
-            "Năng lượng có thể chuyển đổi từ dạng này sang dạng khác"
+            "Năng lượng có thể truyền từ vật này sang vật khác"
           ],
-          "answer_index": 0,
+          "answer_index": 1,
           "hint_vi": "Quy luật bảo toàn năng lượng (Bài 2.3).",
           "explanation_vi": "Năng lượng không thể tạo ra hay bị triệt tiêu.",
           "audio_text": null,
@@ -4116,12 +4116,12 @@
           "prompt_en": "How many predators are in Plant → Grasshopper → Frog → Snake → Hawk?",
           "prompt_vi": "Trong chuỗi Cây → Châu chấu → Ếch → Rắn → Chim ưng, có bao nhiêu ĐỘNG VẬT SĂN MỒI?",
           "options": [
-            "3 (Ếch, Rắn, Chim ưng)",
-            "1 (Chỉ Chim ưng)",
             "4 (cả Châu chấu)",
+            "1 (Chỉ Chim ưng)",
+            "3 (Ếch, Rắn, Chim ưng)",
             "2 (Rắn và Chim ưng)"
           ],
-          "answer_index": 0,
+          "answer_index": 2,
           "hint_vi": "Loài nào đi ăn động vật khác là động vật săn mồi.",
           "explanation_vi": "Ếch ăn châu chấu, Rắn ăn ếch, Chim ưng ăn rắn → 3 loài.",
           "audio_text": null,
@@ -4139,12 +4139,12 @@
           "prompt_en": "Why does the person closest to the campfire feel warmest first?",
           "prompt_vi": "Vì sao bạn đứng gần đống lửa ấm nhất (Câu 6 Tuần 10)?",
           "options": [
-            "Vì nhiệt truyền đến người ở gần nhanh nhất",
-            "Vì ánh sáng không đi xa được",
             "Vì lửa hút khí lạnh",
-            "Do gió thổi ngược"
+            "Do gió thổi ngược",
+            "Vì ánh sáng không đi xa được",
+            "Vì nhiệt truyền đến người ở gần nhanh nhất"
           ],
-          "answer_index": 0,
+          "answer_index": 3,
           "hint_vi": "Khoảng cách ngắn hơn nhiệt truyền đến nhanh và ít thất thoát.",
           "explanation_vi": "Người đứng gần nhận được nhiều nhiệt năng nhất trước tiên.",
           "audio_text": null,
@@ -4162,12 +4162,12 @@
           "prompt_en": "Order energy transfer in a solar water heater:",
           "prompt_vi": "Hệ thống nước nóng năng lượng Mặt Trời truyền năng lượng theo chuỗi nào?",
           "options": [
-            "Mặt Trời → Tấm pin Mặt Trời → Nước",
-            "Nước → Mặt Trời → Tấm pin",
+            "Không khí → Nước → Đá lạnh",
             "Tấm pin → Mặt Trời → Nước",
-            "Không khí → Nước → Đá lạnh"
+            "Nước → Mặt Trời → Tấm pin",
+            "Mặt Trời → Tấm pin Mặt Trời → Nước"
           ],
-          "answer_index": 0,
+          "answer_index": 3,
           "hint_vi": "Nguồn đầu tiên là Mặt Trời.",
           "explanation_vi": "Mặt Trời truyền năng lượng đến tấm thu rồi làm nóng nước.",
           "audio_text": null,
@@ -4185,12 +4185,12 @@
           "prompt_en": "Boiling water on an electric stove converts electrical energy to:",
           "prompt_vi": "Khi đun nước bằng bếp điện, điện năng biến đổi thành những dạng nào?",
           "options": [
+            "Chất lỏng",
             "Nhiệt năng (làm nóng) và một ít âm năng/quang năng",
             "Chỉ quang năng",
-            "Gió năng",
-            "Chất lỏng"
+            "Gió năng"
           ],
-          "answer_index": 0,
+          "answer_index": 1,
           "hint_vi": "Bếp nóng lên và sôi sùng sục.",
           "explanation_vi": "Chủ yếu là nhiệt năng làm nước sôi.",
           "audio_text": null,
@@ -4208,12 +4208,12 @@
           "prompt_en": "Plants that make their own food using sunlight are ____.",
           "prompt_vi": "Thực vật tự tạo thức ăn từ ánh sáng Mặt Trời được gọi là ____.",
           "options": [
-            "sinh vật sản xuất",
             "sinh vật tiêu thụ",
-            "động vật ăn thịt",
-            "vi trùng"
+            "vi trùng",
+            "sinh vật sản xuất",
+            "động vật ăn thịt"
           ],
-          "answer_index": 0,
+          "answer_index": 2,
           "hint_vi": "Producers = sinh vật sản xuất.",
           "explanation_vi": "Thực vật là sinh vật sản xuất.",
           "audio_text": null,
@@ -4254,12 +4254,12 @@
           "prompt_en": "Every food chain has 1 producer and at least 1 ____.",
           "prompt_vi": "Mỗi chuỗi thức ăn luôn phải có 1 sinh vật sản xuất và ít nhất 1 ____.",
           "options": [
-            "sinh vật tiêu thụ",
-            "ngọn núi",
+            "túi nước",
             "chiếc thìa",
-            "túi nước"
+            "sinh vật tiêu thụ",
+            "ngọn núi"
           ],
-          "answer_index": 0,
+          "answer_index": 2,
           "hint_vi": "Consumer = sinh vật tiêu thụ.",
           "explanation_vi": "Động vật ăn thực vật hoặc động vật khác là sinh vật tiêu thụ.",
           "audio_text": null,
@@ -4278,9 +4278,9 @@
           "prompt_vi": "Các vật có chất liệu khác nhau (thìa nhựa vs thìa kim loại) có khả năng ____ khác nhau.",
           "options": [
             "dẫn nhiệt",
-            "nóng chảy",
+            "chiếu sáng",
             "hô hấp",
-            "chiếu sáng"
+            "nóng chảy"
           ],
           "answer_index": 0,
           "hint_vi": "Kim loại dẫn nhiệt tốt hơn nhựa.",
@@ -4300,12 +4300,12 @@
           "prompt_en": "When a paper plane hits the floor, movement energy turns into ____.",
           "prompt_vi": "Khi máy bay giấy rơi xuống sàn, động năng biến thành ____ và một phần truyền vào sàn.",
           "options": [
-            "âm năng",
             "điện năng",
             "quang năng",
-            "ánh sáng"
+            "ánh sáng",
+            "âm năng"
           ],
-          "answer_index": 0,
+          "answer_index": 3,
           "hint_vi": "Nghe thấy tiếng 'bịch' nhẹ.",
           "explanation_vi": "Động năng → âm năng.",
           "audio_text": null,
@@ -5402,9 +5402,9 @@
           "prompt_vi": "Trong 3 chất: Đá lạnh (54 giây), Bơ (1 phút 9 giây), Sô-cô-la (1 phút 55 giây), chất nào nóng chảy NHANH NHẤT?",
           "options": [
             "Đá lạnh (54 giây)",
-            "Bơ (69 giây)",
+            "Cả ba tan cùng lúc",
             "Sô-cô-la (115 giây)",
-            "Cả ba tan cùng lúc"
+            "Bơ (69 giây)"
           ],
           "answer_index": 0,
           "hint_vi": "54 giây < 69 giây < 115 giây.",
@@ -5424,12 +5424,12 @@
           "prompt_en": "Why can powders like sand and sugar pour like liquids?",
           "prompt_vi": "Vì sao cát, muối, đường và bột mì là CHẤT RẮN nhưng lại rót được như chất lỏng?",
           "options": [
-            "Vì chúng gồm rất nhiều hạt rời nhỏ có không khí ở giữa giúp trượt qua nhau",
-            "Vì chúng là chất lỏng đặc",
             "Vì chúng đã bị nóng chảy thành nước",
-            "Vì chúng không có hạt vật chất"
+            "Vì chúng không có hạt vật chất",
+            "Vì chúng gồm rất nhiều hạt rời nhỏ có không khí ở giữa giúp trượt qua nhau",
+            "Vì chúng là chất lỏng đặc"
           ],
-          "answer_index": 0,
+          "answer_index": 2,
           "hint_vi": "Xem Bài 3.2: Chất rắn dạng bột.",
           "explanation_vi": "Giữa các hạt bột rời có không khí nên chúng có không gian trượt qua nhau.",
           "audio_text": null,
@@ -5447,12 +5447,12 @@
           "prompt_en": "Why are melting and freezing physical processes?",
           "prompt_vi": "Sự nóng chảy và sự đông đặc được gọi là quá trình vật lí VÌ SAO?",
           "options": [
-            "Vì chất chỉ đổi trạng thái (rắn ↔ lỏng) chứ không biến thành chất khác",
+            "Vì không cần nhiệt độ",
             "Vì chất đổi màu mãi mãi",
             "Vì nó tạo ra chất mới hoàn toàn",
-            "Vì không cần nhiệt độ"
+            "Vì chất chỉ đổi trạng thái (rắn ↔ lỏng) chứ không biến thành chất khác"
           ],
-          "answer_index": 0,
+          "answer_index": 3,
           "hint_vi": "Nước đá tan vẫn là nước.",
           "explanation_vi": "Quá trình vật lí không tạo ra chất mới.",
           "audio_text": null,
@@ -5470,12 +5470,12 @@
           "prompt_en": "How are particles arranged in a solid?",
           "prompt_vi": "Mô tả đúng nhất về các hạt trong CHẤT RẮN (Solid) là:",
           "options": [
+            "Không chuyển động chút nào",
             "Xếp chồng khít theo quy luật và chỉ dao động tại chỗ",
             "Cách rất xa nhau và bay tự do",
-            "Trượt qua nhau khắp vật chứa",
-            "Không chuyển động chút nào"
+            "Trượt qua nhau khắp vật chứa"
           ],
-          "answer_index": 0,
+          "answer_index": 1,
           "hint_vi": "Chính vì xếp khít nên chất rắn có hình dạng cố định.",
           "explanation_vi": "Ở chất rắn, hạt xếp khít và dao động tại vị trí cố định.",
           "audio_text": null,
@@ -5516,12 +5516,12 @@
           "prompt_en": "Which describes a gas?",
           "prompt_vi": "Đặc điểm nào đúng với CHẤT KHÍ (Gas)?",
           "options": [
-            "Không nhìn thấy (thường vô hình), chỉ cảm nhận được",
-            "Cứng và giữ nguyên hình dạng",
+            "Hạt xếp khít theo hàng",
             "Chỉ mang hình dạng bình chứa ở đáy",
-            "Hạt xếp khít theo hàng"
+            "Cứng và giữ nguyên hình dạng",
+            "Không nhìn thấy (thường vô hình), chỉ cảm nhận được"
           ],
-          "answer_index": 0,
+          "answer_index": 3,
           "hint_vi": "Xem bảng 3 thể ở Bài 3.1.",
           "explanation_vi": "Chất khí thường không nhìn thấy và lan tỏa khắp không gian.",
           "audio_text": null,
@@ -5539,12 +5539,12 @@
           "prompt_en": "How does higher temperature affect melting?",
           "prompt_vi": "Khi nhiệt độ CÀNG CAO thì sự nóng chảy diễn ra thế nào?",
           "options": [
-            "Diễn ra càng nhanh",
             "Diễn ra càng chậm",
+            "Diễn ra càng nhanh",
             "Dừng hẳn lại",
             "Biến thành đông đặc"
           ],
-          "answer_index": 0,
+          "answer_index": 1,
           "hint_vi": "Nước càng nóng đá tan càng nhanh.",
           "explanation_vi": "Nhiệt độ càng cao, nóng chảy càng nhanh.",
           "audio_text": null,
@@ -5562,12 +5562,12 @@
           "prompt_en": "Which liquid substance is named in Lesson 3.1?",
           "prompt_vi": "Ví dụ nào là CHẤT NGUYÊN CHẤT ở thể lỏng trong Bài 3.1?",
           "options": [
-            "Nước",
+            "Bánh quy",
             "Muối ăn",
-            "Khí Ô-xy",
-            "Bánh quy"
+            "Nước",
+            "Khí Ô-xy"
           ],
-          "answer_index": 0,
+          "answer_index": 2,
           "hint_vi": "Muối (rắn), Nước (lỏng), Oxy (khí).",
           "explanation_vi": "Nước là chất lỏng; muối là chất rắn; oxy là chất khí.",
           "audio_text": null,
@@ -5585,12 +5585,12 @@
           "prompt_en": "1 minute 55 seconds equals how many seconds?",
           "prompt_vi": "1 phút 55 giây (thời gian tan chảy của sô-cô-la) bằng bao nhiêu giây?",
           "options": [
-            "115 giây",
-            "95 giây",
             "155 giây",
-            "75 giây"
+            "75 giây",
+            "115 giây",
+            "95 giây"
           ],
-          "answer_index": 0,
+          "answer_index": 2,
           "hint_vi": "1 phút = 60 giây; 60 + 55 = ?",
           "explanation_vi": "60 + 55 = 115 giây.",
           "audio_text": null,
@@ -5608,12 +5608,12 @@
           "prompt_en": "Liquid turning to solid when cooled is called:",
           "prompt_vi": "Quá trình chuyển từ thể LỎNG sang thể RẮN khi làm lạnh gọi là gì?",
           "options": [
-            "Sự đông đặc",
             "Sự nóng chảy",
+            "Sự đông đặc",
             "Sự dẫn nhiệt",
             "Sự hô hấp"
           ],
-          "answer_index": 0,
+          "answer_index": 1,
           "hint_vi": "Nước vào tủ lạnh → đá.",
           "explanation_vi": "Làm lạnh lỏng → rắn gọi là sự đông đặc.",
           "audio_text": null,
@@ -5633,8 +5633,8 @@
           "options": [
             "hạt",
             "tế bào xương",
-            "vi trùng",
-            "kí hiệu"
+            "kí hiệu",
+            "vi trùng"
           ],
           "answer_index": 0,
           "hint_vi": "Particle = hạt.",
@@ -5654,12 +5654,12 @@
           "prompt_en": "In a liquid, particles can ____ past each other.",
           "prompt_vi": "Ở chất lỏng, các hạt gần nhau nhưng có thể ____ qua nhau.",
           "options": [
-            "trượt",
             "đứng yên",
             "bay mất",
-            "đóng băng"
+            "đóng băng",
+            "trượt"
           ],
-          "answer_index": 0,
+          "answer_index": 3,
           "hint_vi": "Nước chảy được vì các hạt trượt qua nhau.",
           "explanation_vi": "Các hạt chất lỏng trượt qua và chuyển động quanh nhau.",
           "audio_text": null,
@@ -5700,12 +5700,12 @@
           "prompt_en": "Melting and freezing are ____ processes.",
           "prompt_vi": "Sự nóng chảy và sự đông đặc là hai quá trình ____ nhau.",
           "options": [
-            "ngược",
             "giống hệt",
-            "tách rời",
-            "vĩnh viễn"
+            "vĩnh viễn",
+            "ngược",
+            "tách rời"
           ],
-          "answer_index": 0,
+          "answer_index": 2,
           "hint_vi": "Rắn→Lỏng ngược với Lỏng→Rắn.",
           "explanation_vi": "Hai quá trình nóng chảy và đông đặc ngược nhau.",
           "audio_text": null,
@@ -5723,12 +5723,12 @@
           "prompt_en": "A liquid's shape depends on its ____.",
           "prompt_vi": "Chất rắn có hình dạng cố định còn chất lỏng có hình dạng phụ thuộc vào ____.",
           "options": [
+            "gió thổi",
             "vật chứa nó",
             "màu sắc",
-            "gió thổi",
             "ánh sáng"
           ],
-          "answer_index": 0,
+          "answer_index": 1,
           "hint_vi": "Rót vào cốc tròn có hình cốc tròn, bình vuông có hình bình vuông.",
           "explanation_vi": "Chất lỏng mang hình dạng của vật chứa nó.",
           "audio_text": null,

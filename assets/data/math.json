@@ -519,12 +519,12 @@
             "prompt_vi": "Đúng hay Sai: -6 lớn hơn -2 vì 6 lớn hơn 2?",
             "prompt_en": "True or False: -6 is greater than -2 because 6 > 2?",
             "options": [
-              "Sai, -6 nằm bên trái -2 nên -6 < -2",
-              "Đúng, vì bỏ dấu trừ thì 6 > 2",
+              "Chỉ đúng khi đo nhiệt độ",
               "Hai số bằng nhau",
-              "Chỉ đúng khi đo nhiệt độ"
+              "Đúng, vì bỏ dấu trừ thì 6 > 2",
+              "Sai, -6 nằm bên trái -2 nên -6 < -2"
             ],
-            "answer_index": 0,
+            "answer_index": 3,
             "hints": [
               "Nhiệt độ -6°C lạnh hơn hay ấm hơn -2°C?",
               "Số càng xa 0 về phía âm thì giá trị càng bé."
@@ -540,12 +540,12 @@
             "prompt_vi": "Khi nhân một số tự nhiên với 100, tất cả các chữ số dịch chuyển sang ____ mấy hàng?",
             "prompt_en": "When multiplying a whole number by 100, digits shift ____.",
             "options": [
-              "sang trái 2 hàng",
-              "sang phải 2 hàng",
+              "không đổi vị trí",
               "sang trái 1 hàng",
-              "không đổi vị trí"
+              "sang trái 2 hàng",
+              "sang phải 2 hàng"
             ],
-            "answer_index": 0,
+            "answer_index": 2,
             "hints": [
               "Thử với 50 × 100 = 5 000.",
               "Chữ số 5 từ hàng chục nhảy lên hàng nghìn (2 bước sang trái)."
@@ -562,8 +562,8 @@
             "prompt_en": "Why is 25 called a square number?",
             "options": [
               "Vì 25 = 5 × 5 (một số nhân chính nó)",
-              "Vì 25 = 20 + 5",
               "Vì 25 là số lẻ",
+              "Vì 25 = 20 + 5",
               "Vì 25 chia hết cho 5"
             ],
             "answer_index": 0,
@@ -582,12 +582,12 @@
             "prompt_vi": "Phát biểu nào đúng về dãy số 1, 4, 9, 16, 25?",
             "prompt_en": "Which is true about 1, 4, 9, 16, 25?",
             "options": [
-              "Là dãy phi tuyến tính vì hiệu (+3, +5, +7, +9) thay đổi",
-              "Là dãy tuyến tính vì luôn tăng",
               "Có quy luật cộng 3 mỗi bước",
-              "Không có quy luật nào"
+              "Là dãy phi tuyến tính vì hiệu (+3, +5, +7, +9) thay đổi",
+              "Không có quy luật nào",
+              "Là dãy tuyến tính vì luôn tăng"
             ],
-            "answer_index": 0,
+            "answer_index": 1,
             "hints": [
               "Tính hiệu hai số liên tiếp: 4-1=3, 9-4=5.",
               "Khoảng cách giữa các số hạng có bằng nhau không?"
@@ -603,12 +603,12 @@
             "prompt_vi": "Khi chia 5 000 cho 100, tất cả các chữ số dịch chuyển sang ____ 2 hàng.",
             "prompt_en": "Dividing 5,000 by 100 shifts digits 2 places ____.",
             "options": [
-              "phải (kết quả 50)",
               "trái (kết quả 500 000)",
-              "phải 1 hàng (kết quả 500)",
-              "giữ nguyên"
+              "giữ nguyên",
+              "phải (kết quả 50)",
+              "phải 1 hàng (kết quả 500)"
             ],
-            "answer_index": 0,
+            "answer_index": 2,
             "hints": [
               "5 000 : 100 = 50.",
               "Số nhỏ đi 100 lần nên chữ số dịch về bên phải."
@@ -625,9 +625,9 @@
             "prompt_en": "How do we find the difference between -5°C and +7°C?",
             "options": [
               "Lấy khoảng cách đến 0 cộng lại: 5 + 7 = 12°C",
-              "Lấy 7 - 5 = 2°C",
+              "Nhân 5 × 7 = 35°C",
               "Lấy 5 - 7 = -2°C",
-              "Nhân 5 × 7 = 35°C"
+              "Lấy 7 - 5 = 2°C"
             ],
             "answer_index": 0,
             "hints": [
@@ -645,12 +645,12 @@
             "prompt_vi": "Cách viết nào dưới đây VẪN BẰNG 573 421 (chỉ là nhóm lại khác đi)?",
             "prompt_en": "Which regrouping still equals 573,421?",
             "options": [
-              "500 000 + 70 000 + 3 000 + 300 + 100 + 20 + 1",
-              "500 000 + 70 000 + 3 000 + 300 + 20 + 1",
+              "500 000 + 7 000 + 300 + 400 + 21",
               "50 000 + 70 000 + 3 000 + 400 + 20 + 1",
-              "500 000 + 7 000 + 300 + 400 + 21"
+              "500 000 + 70 000 + 3 000 + 300 + 20 + 1",
+              "500 000 + 70 000 + 3 000 + 300 + 100 + 20 + 1"
             ],
-            "answer_index": 0,
+            "answer_index": 3,
             "hints": [
               "Kiểm tra 300 + 100 có bằng 400 không.",
               "Đổi cách viết nhưng tổng giá trị phải giữ nguyên."
@@ -666,12 +666,12 @@
             "prompt_vi": "Đếm xuôi cộng 4 bắt đầu từ -6: -6, -2, ____, 6.",
             "prompt_en": "Count on in 4s from -6: -6, -2, ____, 6.",
             "options": [
+              "4",
               "2",
               "0",
-              "-4",
-              "4"
+              "-4"
             ],
-            "answer_index": 0,
+            "answer_index": 1,
             "hints": [
               "Từ -2 tiến thêm 2 bước tới 0, thêm 2 bước nữa là mấy?",
               "-2 + 4 = ?"
@@ -687,12 +687,12 @@
             "prompt_vi": "Số 'Tám trăm ba mươi tư nghìn chín trăm linh năm' viết đúng là:",
             "prompt_en": "Write 'eight hundred thirty-four thousand, nine hundred and five':",
             "options": [
+              "803 495",
               "834 905",
               "834 950",
-              "803 495",
               "834 095"
             ],
-            "answer_index": 0,
+            "answer_index": 1,
             "hints": [
               "Lớp nghìn là 834; lớp đơn vị có 9 trăm, 0 chục, 5 đơn vị.",
               "Chữ 'linh năm' tức là hàng chục bằng 0."
@@ -708,12 +708,12 @@
             "prompt_vi": "Đếm lùi 5 bắt đầu từ 65 (65, 60, 55...). Dãy này có bao giờ rơi vào số 1 không?",
             "prompt_en": "Counting back in 5s from 65: will it ever reach 1?",
             "options": [
-              "Không, vì mọi số đều tận cùng 0 hoặc 5",
-              "Có, ở bước thứ 13",
+              "Chỉ rơi vào 1 nếu đếm thêm nữa",
               "Có, sau số 5 sẽ đến 1",
-              "Chỉ rơi vào 1 nếu đếm thêm nữa"
+              "Không, vì mọi số đều tận cùng 0 hoặc 5",
+              "Có, ở bước thứ 13"
             ],
-            "answer_index": 0,
+            "answer_index": 2,
             "hints": [
               "65 chia hết cho 5, trừ 5 nhiều lần tận cùng vẫn là 0 hoặc 5.",
               "Từ 5 trừ 5 sẽ về đúng 0 rồi xuống -5."
@@ -731,12 +731,12 @@
           "prompt_en": "What is the value of digit 7 in 374,625?",
           "prompt_vi": "Trong số 374 625, chữ số 7 có giá trị là bao nhiêu?",
           "options": [
-            "70 000",
-            "7 000",
             "700",
-            "700 000"
+            "70 000",
+            "700 000",
+            "7 000"
           ],
-          "answer_index": 0,
+          "answer_index": 1,
           "hint_vi": "Đếm từ phải sang: đơn vị(5), chục(2), trăm(6), nghìn(4), chục nghìn(7).",
           "explanation_vi": "Chữ số 7 ở hàng chục nghìn nên có giá trị 70 000.",
           "audio_text": null,
@@ -754,12 +754,12 @@
           "prompt_en": "What is the rule for -40, -35, -30, ...?",
           "prompt_vi": "Quy luật của dãy số -40, -35, -30, ... là gì?",
           "options": [
-            "Cộng 5",
             "Trừ 5",
+            "Trừ 10",
             "Cộng 10",
-            "Trừ 10"
+            "Cộng 5"
           ],
-          "answer_index": 0,
+          "answer_index": 3,
           "hint_vi": "Từ -40 lên -35 là tiến về phía số 0.",
           "explanation_vi": "Vì -40 + 5 = -35 nên quy luật là cộng 5.",
           "audio_text": null,
@@ -777,12 +777,12 @@
           "prompt_en": "Which number is NOT in 25, 50, 75, 100,...?",
           "prompt_vi": "Số nào KHÔNG thuộc dãy 25, 50, 75, 100, 125,... (cộng 25)?",
           "options": [
-            "220",
             "200",
             "225",
+            "220",
             "375"
           ],
-          "answer_index": 0,
+          "answer_index": 2,
           "hint_vi": "Các số trong dãy luôn tận cùng bằng 00, 25, 50 hoặc 75.",
           "explanation_vi": "220 không chia hết cho 25 nên không thuộc dãy.",
           "audio_text": null,
@@ -801,8 +801,8 @@
           "prompt_vi": "Số chính phương đứng ngay sau 9 trong dãy 1, 4, 9, ... là số nào?",
           "options": [
             "16",
-            "12",
             "15",
+            "12",
             "25"
           ],
           "answer_index": 0,
@@ -824,8 +824,8 @@
           "prompt_vi": "Chọn phép tính sai khi tách số 73 482:",
           "options": [
             "70 000 + 300 + 3 000 + 80 + 2",
-            "70 000 + 3 000 + 400 + 80 + 2",
             "2 + 400 + 70 000 + 80 + 3 000",
+            "70 000 + 3 000 + 400 + 80 + 2",
             "400 + 3 000 + 2 + 80 + 70 000"
           ],
           "answer_index": 0,
@@ -846,12 +846,12 @@
           "prompt_en": "What is 638 × 100?",
           "prompt_vi": "Kết quả của 638 × 100 là bao nhiêu?",
           "options": [
-            "63 800",
             "6 380",
             "638 000",
+            "63 800",
             "63,8"
           ],
-          "answer_index": 0,
+          "answer_index": 2,
           "hint_vi": "Nhân với 100 dịch chuyển các chữ số sang trái 2 hàng.",
           "explanation_vi": "638 × 100 = 63 800.",
           "audio_text": null,
@@ -869,12 +869,12 @@
           "prompt_en": "What is 72,500 ÷ 100?",
           "prompt_vi": "Kết quả của 72 500 : 100 là bao nhiêu?",
           "options": [
+            "72 500",
             "725",
-            "7 250",
             "72",
-            "72 500"
+            "7 250"
           ],
-          "answer_index": 0,
+          "answer_index": 1,
           "hint_vi": "Chia cho 100 bỏ bớt 2 chữ số 0 ở tận cùng.",
           "explanation_vi": "72 500 : 100 = 725.",
           "audio_text": null,
@@ -892,12 +892,12 @@
           "prompt_en": "Which sequence is NON-LINEAR?",
           "prompt_vi": "Dãy số nào sau đây là dãy số PHI TUYẾN TÍNH?",
           "options": [
-            "3, 6, 12, 24",
-            "13, 16, 19, 22",
             "0, 3, 6, 9",
-            "9, 12, 15, 18"
+            "9, 12, 15, 18",
+            "13, 16, 19, 22",
+            "3, 6, 12, 24"
           ],
-          "answer_index": 0,
+          "answer_index": 3,
           "hint_vi": "Dãy phi tuyến tính không tăng/giảm cùng một khoảng cộng trừ.",
           "explanation_vi": "3, 6, 12, 24 nhân đôi mỗi bước (khoảng cách +3, +6, +12).",
           "audio_text": null,
@@ -915,12 +915,12 @@
           "prompt_en": "Temperature drops from 3°C to -5°C. How many degrees did it drop?",
           "prompt_vi": "Nhiệt độ giảm từ 3°C xuống -5°C tức là đã giảm đi bao nhiêu độ?",
           "options": [
-            "8°C",
-            "2°C",
             "5°C",
-            "3°C"
+            "3°C",
+            "2°C",
+            "8°C"
           ],
-          "answer_index": 0,
+          "answer_index": 3,
           "hint_vi": "Từ 3 xuống 0 là 3 độ, từ 0 xuống -5 là 5 độ nữa.",
           "explanation_vi": "3 + 5 = 8°C.",
           "audio_text": null,
@@ -938,12 +938,12 @@
           "prompt_en": "How do you read 514,455?",
           "prompt_vi": "514 455 đọc là gì?",
           "options": [
-            "Năm trăm mười bốn nghìn bốn trăm năm mươi lăm",
             "Năm mươi tư nghìn bốn trăm năm mươi lăm",
-            "Năm trăm linh bốn nghìn bốn trăm năm mươi lăm",
-            "Năm triệu mười bốn nghìn bốn trăm năm lăm"
+            "Năm trăm mười bốn nghìn bốn trăm năm mươi lăm",
+            "Năm triệu mười bốn nghìn bốn trăm năm lăm",
+            "Năm trăm linh bốn nghìn bốn trăm năm mươi lăm"
           ],
-          "answer_index": 0,
+          "answer_index": 1,
           "hint_vi": "Đọc lớp nghìn trước: 514 nghìn.",
           "explanation_vi": "Năm trăm mười bốn nghìn bốn trăm năm mươi lăm.",
           "audio_text": null,
@@ -961,12 +961,12 @@
           "prompt_en": "The largest 3-digit number is ____ less than 1,000.",
           "prompt_vi": "Số lớn nhất có 3 chữ số nhỏ hơn số một nghìn ____ đơn vị.",
           "options": [
-            "1",
             "10",
-            "100",
-            "9"
+            "9",
+            "1",
+            "100"
           ],
-          "answer_index": 0,
+          "answer_index": 2,
           "hint_vi": "Số lớn nhất có 3 chữ số là 999.",
           "explanation_vi": "1 000 - 999 = 1 đơn vị.",
           "audio_text": null,
@@ -985,8 +985,8 @@
           "prompt_vi": "Trong dãy 37, 47, 57, 67, 78, 87 (quy luật +10), số bị viết sai là ____.",
           "options": [
             "78",
-            "57",
             "67",
+            "57",
             "87"
           ],
           "answer_index": 0,
@@ -1030,12 +1030,12 @@
           "prompt_en": "Partition: 503,247 = 500,000 + 3,000 + ____ + 40 + 7.",
           "prompt_vi": "503 247 = 500 000 + 3 000 + ____ + 40 + 7.",
           "options": [
-            "200",
             "20",
-            "2 000",
-            "2"
+            "2",
+            "200",
+            "2 000"
           ],
-          "answer_index": 0,
+          "answer_index": 2,
           "hint_vi": "Chữ số 2 đứng ở hàng trăm.",
           "explanation_vi": "2 ở hàng trăm nên có giá trị 200.",
           "audio_text": null,
@@ -1053,12 +1053,12 @@
           "prompt_en": "Deepest ocean depth is ____ m.",
           "prompt_vi": "Số đại dương sâu nhất trong bảng (10 924 m; 8 378 m; 7 432 m; 5 551 m) là ____ m.",
           "options": [
-            "10 924",
-            "8 378",
             "7 432",
-            "5 551"
+            "8 378",
+            "5 551",
+            "10 924"
           ],
-          "answer_index": 0,
+          "answer_index": 3,
           "hint_vi": "Số có nhiều chữ số nhất là lớn nhất.",
           "explanation_vi": "10 924 m (Thái Bình Dương) là sâu nhất.",
           "audio_text": null,
@@ -1601,12 +1601,12 @@
             "prompt_vi": "Tổng của hai số LẺ bất kỳ luôn là số gì?",
             "prompt_en": "The sum of any two ODD numbers is always:",
             "options": [
-              "Số chẵn",
               "Số lẻ",
-              "Số nguyên âm",
-              "Số có hàng đơn vị là 5"
+              "Số chẵn",
+              "Số có hàng đơn vị là 5",
+              "Số nguyên âm"
             ],
-            "answer_index": 0,
+            "answer_index": 1,
             "hints": [
               "Thử cộng 1 + 3 hoặc 5 + 7.",
               "Hai phần dư 1 ghép lại thành một đôi hoàn chỉnh."
@@ -1622,12 +1622,12 @@
             "prompt_vi": "Sam nói: “Tớ cộng 3 số lẻ với nhau được 48.” Sam đúng hay sai?",
             "prompt_en": "Sam says 3 odd numbers add up to 48. True or false?",
             "options": [
-              "Sai, tổng 3 số lẻ luôn là số lẻ (mà 48 là số chẵn)",
+              "Tùy cách chọn số",
               "Đúng, ví dụ 15 + 15 + 18",
               "Đúng, vì 3 × 16 = 48",
-              "Tùy cách chọn số"
+              "Sai, tổng 3 số lẻ luôn là số lẻ (mà 48 là số chẵn)"
             ],
-            "answer_index": 0,
+            "answer_index": 3,
             "hints": [
               "Lẻ + Lẻ = Chẵn; rồi Chẵn + Lẻ = ?",
               "48 là số chẵn hay số lẻ?"
@@ -1663,12 +1663,12 @@
             "prompt_vi": "Để ước lượng nhanh phép tính 256 + 189 (làm tròn đến hàng trăm), ta tính:",
             "prompt_en": "Best hundreds estimate for 256 + 189:",
             "options": [
-              "300 + 200 = 500",
-              "200 + 100 = 300",
+              "300 + 100 = 400",
               "250 + 180 = 430",
-              "300 + 100 = 400"
+              "300 + 200 = 500",
+              "200 + 100 = 300"
             ],
-            "answer_index": 0,
+            "answer_index": 2,
             "hints": [
               "256 có hàng chục là 5 (làm tròn lên 300).",
               "189 có hàng chục là 8 (làm tròn lên 200)."
@@ -1685,8 +1685,8 @@
             "prompt_en": "Which regrouping of 542 works for subtracting 154?",
             "options": [
               "400 + 130 + 12",
-              "400 + 140 + 12",
               "500 + 30 + 12",
+              "400 + 140 + 12",
               "400 + 130 + 2"
             ],
             "answer_index": 0,
@@ -1705,12 +1705,12 @@
             "prompt_vi": "Biết 97 - ★ = 76. Phép tính đúng để tìm ★ là gì?",
             "prompt_en": "Given 97 - ★ = 76, how do you find ★?",
             "options": [
+              "97 : 76",
               "97 - 76 = 21",
-              "97 + 76 = 173",
               "76 - 97",
-              "97 : 76"
+              "97 + 76 = 173"
             ],
-            "answer_index": 0,
+            "answer_index": 1,
             "hints": [
               "Số bị trừ - Số trừ = Hiệu → Số trừ = Số bị trừ - Hiệu."
             ],
@@ -1725,12 +1725,12 @@
             "prompt_vi": "Trên cân thăng bằng, nếu tổng bên trái BẰNG tổng bên phải và bên phải có 2 túi giống nhau cân nặng 30 kg, thì mỗi túi nặng ____ kg.",
             "prompt_en": "Two equal bags on the right balance 30 kg on the left. Each bag weighs ____ kg.",
             "options": [
-              "15",
+              "10",
               "30",
               "60",
-              "10"
+              "15"
             ],
-            "answer_index": 0,
+            "answer_index": 3,
             "hints": [
               "2 túi bằng nhau tổng 30 kg.",
               "30 : 2 = ?"
@@ -1746,12 +1746,12 @@
             "prompt_vi": "Chữ số tận cùng của (6 428 - 1 355) chắc chắn là số chẵn hay số lẻ?",
             "prompt_en": "Is (6,428 - 1,355) even or odd?",
             "options": [
-              "Số lẻ (vì Chẵn - Lẻ = Lẻ)",
-              "Số chẵn (vì có nhiều chữ số chẵn)",
               "Chắc chắn bằng 0",
-              "Không thể biết nếu chưa trừ"
+              "Không thể biết nếu chưa trừ",
+              "Số lẻ (vì Chẵn - Lẻ = Lẻ)",
+              "Số chẵn (vì có nhiều chữ số chẵn)"
             ],
-            "answer_index": 0,
+            "answer_index": 2,
             "hints": [
               "Chỉ cần nhìn chữ số tận cùng: 8 (chẵn) và 5 (lẻ).",
               "8 - 5 = 3 là số lẻ."
@@ -1768,8 +1768,8 @@
             "prompt_en": "Why is 3,054 = 3,000 + 500 + 4 wrong?",
             "options": [
               "Chữ số 5 ở hàng chục (giá trị 50), hàng trăm là 0",
-              "Chữ số 4 phải là 40",
               "Chữ số 3 phải là 300",
+              "Chữ số 4 phải là 40",
               "John viết đúng rồi"
             ],
             "answer_index": 0,
@@ -1787,12 +1787,12 @@
             "prompt_vi": "Nếu 3 số trên 1 cạnh tam giác có tổng bằng 70, biết 2 góc là 10 và 35, thì số ở giữa cạnh là ____.",
             "prompt_en": "Three numbers on a side sum to 70; two are 10 and 35. The middle one is ____.",
             "options": [
-              "25",
-              "35",
+              "45",
               "15",
-              "45"
+              "35",
+              "25"
             ],
-            "answer_index": 0,
+            "answer_index": 3,
             "hints": [
               "10 + 35 = 45.",
               "70 - 45 = ?"
@@ -1810,12 +1810,12 @@
           "prompt_en": "Even + Odd equals:",
           "prompt_vi": "Số chẵn + số lẻ cho kết quả là loại số nào?",
           "options": [
-            "Số lẻ",
-            "Số chẵn",
             "Luôn bằng 0",
-            "Không xác định"
+            "Số lẻ",
+            "Không xác định",
+            "Số chẵn"
           ],
-          "answer_index": 0,
+          "answer_index": 1,
           "hint_vi": "Thử ví dụ: 2 + 3 = 5.",
           "explanation_vi": "Số chẵn + số lẻ luôn ra số lẻ (ví dụ 2 + 3 = 5).",
           "audio_text": null,
@@ -1835,8 +1835,8 @@
           "options": [
             "Số lẻ + số lẻ + số lẻ = số chẵn",
             "Số lẻ - số lẻ = số chẵn",
-            "Số chẵn + số chẵn = số chẵn",
-            "Số chẵn - số lẻ = số lẻ"
+            "Số chẵn - số lẻ = số lẻ",
+            "Số chẵn + số chẵn = số chẵn"
           ],
           "answer_index": 0,
           "hint_vi": "Thử cộng 1 + 3 + 5 = 9.",
@@ -1856,12 +1856,12 @@
           "prompt_en": "Sam adds two odds and one even and gets 43. Right or wrong?",
           "prompt_vi": "Sam nói: “Tớ cộng hai số lẻ và một số chẵn được 43.” Sam đúng hay sai?",
           "options": [
-            "Sai (Lẻ+Lẻ+Chẵn = Chẵn)",
-            "Đúng (vì có 2 số lẻ)",
             "Đúng (vì 43 là số lẻ)",
-            "Không đủ dữ kiện"
+            "Đúng (vì có 2 số lẻ)",
+            "Không đủ dữ kiện",
+            "Sai (Lẻ+Lẻ+Chẵn = Chẵn)"
           ],
-          "answer_index": 0,
+          "answer_index": 3,
           "hint_vi": "Lẻ + Lẻ = Chẵn; Chẵn + Chẵn = Chẵn.",
           "explanation_vi": "Hai số lẻ cộng một số chẵn luôn ra số chẵn, mà 43 là số lẻ.",
           "audio_text": null,
@@ -1879,12 +1879,12 @@
           "prompt_en": "Best rounding estimate to the nearest hundred for 875 - 647:",
           "prompt_vi": "Cách ước lượng hợp lý nhất cho 875 - 647 (làm tròn đến hàng trăm) là gì?",
           "options": [
-            "900 - 600 = 300",
             "800 - 700 = 100",
-            "900 - 700 = 200",
-            "800 - 600 = 200"
+            "800 - 600 = 200",
+            "900 - 600 = 300",
+            "900 - 700 = 200"
           ],
-          "answer_index": 0,
+          "answer_index": 2,
           "hint_vi": "875 làm tròn trăm lên 900; 647 làm tròn xuống 600.",
           "explanation_vi": "875 gần 900, 647 gần 600 → 900 - 600 = 300.",
           "audio_text": null,
@@ -1902,12 +1902,12 @@
           "prompt_en": "Which partitioning of 2,978 is WRONG?",
           "prompt_vi": "Tìm cách tách số SAI cho 2 978:",
           "options": [
-            "2000 + 900 + 80 + 7",
-            "2000 + 970 + 8",
             "2000 + 900 + 70 + 8",
-            "2900 + 78"
+            "2900 + 78",
+            "2000 + 970 + 8",
+            "2000 + 900 + 80 + 7"
           ],
-          "answer_index": 0,
+          "answer_index": 3,
           "hint_vi": "Chữ số 7 ở hàng chục (70), chữ số 8 ở hàng đơn vị (8).",
           "explanation_vi": "2000 + 900 + 80 + 7 = 2987 (đảo ngược 7 và 8).",
           "audio_text": null,
@@ -1926,8 +1926,8 @@
           "prompt_vi": "Kết quả của 443 - 254 là bao nhiêu?",
           "options": [
             "189",
-            "199",
             "211",
+            "199",
             "179"
           ],
           "answer_index": 0,
@@ -1948,12 +1948,12 @@
           "prompt_en": "Use digits 3, 4, 5, 7 to make sum = 100:",
           "prompt_vi": "Dùng các thẻ 3, 4, 5, 7 ghép thành phép cộng có tổng bằng 100:",
           "options": [
-            "35 + 65 (sai thẻ) → chọn: 43 + 57",
             "34 + 75",
+            "35 + 65 (sai thẻ) → chọn: 43 + 57",
             "45 + 37",
             "54 + 37"
           ],
-          "answer_index": 0,
+          "answer_index": 1,
           "hint_vi": "Tìm hai chữ số đơn vị cộng lại tận cùng bằng 0: 3 + 7 = 10.",
           "explanation_vi": "43 + 57 = 100 (dùng đúng 4 thẻ 3, 4, 5, 7).",
           "audio_text": null,
@@ -1971,12 +1971,12 @@
           "prompt_en": "Is 84 - 31 even or odd?",
           "prompt_vi": "Không cần tính, xác định kết quả của 84 - 31 là chẵn hay lẻ:",
           "options": [
-            "Số lẻ (Chẵn - Lẻ)",
-            "Số chẵn (Chẵn - Lẻ)",
             "Số chẵn",
-            "Bằng 54"
+            "Bằng 54",
+            "Số lẻ (Chẵn - Lẻ)",
+            "Số chẵn (Chẵn - Lẻ)"
           ],
-          "answer_index": 0,
+          "answer_index": 2,
           "hint_vi": "84 chẵn, 31 lẻ.",
           "explanation_vi": "Chẵn - Lẻ = Lẻ (84 - 31 = 53).",
           "audio_text": null,
@@ -1995,9 +1995,9 @@
           "prompt_vi": "John viết: 3 054 = 3 000 + 500 + 4. Lỗi sai của John ở đâu?",
           "options": [
             "5 ở hàng chục (50), không phải 500",
-            "3 phải là 300",
             "4 phải là 40",
-            "John không sai"
+            "John không sai",
+            "3 phải là 300"
           ],
           "answer_index": 0,
           "hint_vi": "Số 3 054 có chữ số 0 ở hàng trăm, 5 ở hàng chục.",
@@ -2017,12 +2017,12 @@
           "prompt_en": "Which mountain is the lowest?",
           "prompt_vi": "Đỉnh núi nào thấp nhất: Altun Shan 5672 m, Nupila 5878 m, Antisana 5753 m, El Misti 5822 m?",
           "options": [
-            "Altun Shan (5 672 m)",
             "Nupila (5 878 m)",
+            "El Misti (5 822 m)",
             "Antisana (5 753 m)",
-            "El Misti (5 822 m)"
+            "Altun Shan (5 672 m)"
           ],
-          "answer_index": 0,
+          "answer_index": 3,
           "hint_vi": "Cùng có 5 nghìn, so sánh chữ số hàng trăm.",
           "explanation_vi": "5 672 < 5 753 < 5 822 < 5 878.",
           "audio_text": null,
@@ -2040,12 +2040,12 @@
           "prompt_en": "Odd - Odd = ____.",
           "prompt_vi": "Số lẻ - số lẻ = ____.",
           "options": [
-            "số chẵn",
-            "số lẻ",
+            "không xác định",
             "số 1",
-            "không xác định"
+            "số chẵn",
+            "số lẻ"
           ],
-          "answer_index": 0,
+          "answer_index": 2,
           "hint_vi": "Thử ví dụ: 5 - 3 = 2.",
           "explanation_vi": "Hiệu hai số lẻ luôn là số chẵn.",
           "audio_text": null,
@@ -2063,12 +2063,12 @@
           "prompt_en": "In 32_ + 14_ = 475, if the first number is 328, the second is ____.",
           "prompt_vi": "Trong 32_ + 14_ = 475, nếu số thứ nhất là 328 thì số thứ hai là ____.",
           "options": [
-            "147",
             "145",
+            "147",
             "148",
             "143"
           ],
-          "answer_index": 0,
+          "answer_index": 1,
           "hint_vi": "475 - 328 = ?",
           "explanation_vi": "328 + 147 = 475.",
           "audio_text": null,
@@ -2088,8 +2088,8 @@
           "options": [
             "700",
             "70",
-            "7 000",
-            "7"
+            "7",
+            "7 000"
           ],
           "answer_index": 0,
           "hint_vi": "Chữ số 7 ở hàng trăm.",
@@ -2109,12 +2109,12 @@
           "prompt_en": "Even numbers end in 0, 2, 4, 6, or ____.",
           "prompt_vi": "Số chẵn có chữ số hàng đơn vị là 0, 2, 4, 6 hoặc ____.",
           "options": [
-            "8",
-            "9",
             "5",
+            "9",
+            "8",
             "7"
           ],
-          "answer_index": 0,
+          "answer_index": 2,
           "hint_vi": "Các chữ số chẵn một chữ số.",
           "explanation_vi": "0, 2, 4, 6, 8 là các chữ số chẵn.",
           "audio_text": null,
@@ -2132,12 +2132,12 @@
           "prompt_en": "Heldi says the difference of two odd numbers is 15. Heldi is ____.",
           "prompt_vi": "Khi tìm hiệu hai số lẻ, Heldi nói đáp án là 15. Heldi nói ____ vì hiệu hai số lẻ phải chẵn.",
           "options": [
-            "sai",
             "đúng",
-            "có thể đúng",
-            "hợp lý"
+            "sai",
+            "hợp lý",
+            "có thể đúng"
           ],
-          "answer_index": 0,
+          "answer_index": 1,
           "hint_vi": "15 là số lẻ, không thể là hiệu 2 số lẻ.",
           "explanation_vi": "Hiệu hai số lẻ luôn chẵn, nên 15 là sai.",
           "audio_text": null,
@@ -2677,12 +2677,12 @@
             "prompt_vi": "Từ phép nhân 4 × 5 = 20, khẳng định nào ĐÚNG?",
             "prompt_en": "From 4 × 5 = 20, which is TRUE?",
             "options": [
-              "4 và 5 là ước của 20; 20 là bội của 4 và 5",
-              "20 là ước của 4 và 5",
+              "5 không chia hết 20",
               "4 là bội của 20",
-              "5 không chia hết 20"
+              "20 là ước của 4 và 5",
+              "4 và 5 là ước của 20; 20 là bội của 4 và 5"
             ],
-            "answer_index": 0,
+            "answer_index": 3,
             "hints": [
               "Ước luôn nhỏ hơn hoặc bằng số gốc; bội lớn hơn hoặc bằng."
             ],
@@ -2697,12 +2697,12 @@
             "prompt_vi": "Quy tắc nào trong Bài 3.1 là ĐÚNG về số 1 và số 0?",
             "prompt_en": "Which rule from Lesson 3.1 is TRUE?",
             "options": [
+              "Ước của 12 có thể lớn hơn 12",
               "Mọi số bất kỳ luôn có ước là 1 và chính nó",
-              "Số 0 là ước của mọi số",
               "Bội của 5 luôn nhỏ hơn 5",
-              "Ước của 12 có thể lớn hơn 12"
+              "Số 0 là ước của mọi số"
             ],
-            "answer_index": 0,
+            "answer_index": 1,
             "hints": [
               "Không thể chia cho 0 nên 0 KHÔNG phải là ước.",
               "12 : 1 = 12 và 12 : 12 = 1."
@@ -2719,9 +2719,9 @@
             "prompt_en": "Every multiple of 10 ends in 0, so it is ____ a multiple of 2.",
             "options": [
               "luôn luôn",
-              "thỉnh thoảng",
+              "chỉ khi nhỏ hơn 100",
               "không bao giờ",
-              "chỉ khi nhỏ hơn 100"
+              "thỉnh thoảng"
             ],
             "answer_index": 0,
             "hints": [
@@ -2738,12 +2738,12 @@
             "prompt_vi": "Noah viết: 9 × 2 × 5 = (9 + 2) × 5 = 55. Lỗi sai của Noah ở đâu?",
             "prompt_en": "Where is Noah's mistake in 9×2×5 = (9+2)×5?",
             "options": [
-              "Biến phép nhân thành phép cộng; đúng phải là 9 × (2 × 5) = 90",
+              "Noah làm đúng",
               "Phải tính 9 × 2 × 5 = 11 × 2",
-              "Đúng phải là (9 × 5) + 2 = 47",
-              "Noah làm đúng"
+              "Biến phép nhân thành phép cộng; đúng phải là 9 × (2 × 5) = 90",
+              "Đúng phải là (9 × 5) + 2 = 47"
             ],
-            "answer_index": 0,
+            "answer_index": 2,
             "hints": [
               "Tính chất kết hợp chỉ đổi ngoặc giữa các PHÉP NHÂN."
             ],
@@ -2758,12 +2758,12 @@
             "prompt_vi": "Trước khi tính 445 × 6, bạn Nami làm tròn 445 đến hàng trăm để ước lượng. Cách nào đúng?",
             "prompt_en": "Best hundreds estimate for 445 × 6?",
             "options": [
-              "400 × 6 = 2 400",
-              "500 × 6 = 3 000",
               "440 × 10 = 4 400",
+              "500 × 6 = 3 000",
+              "400 × 6 = 2 400",
               "400 × 5 = 2 000"
             ],
-            "answer_index": 0,
+            "answer_index": 2,
             "hints": [
               "Chữ số hàng chục là 4 (< 5) nên làm tròn xuống."
             ],
@@ -2778,12 +2778,12 @@
             "prompt_vi": "Khi đổi chỗ các thừa số trong một phép nhân (6 × 4 = 4 × 6), ____ của chúng không thay đổi.",
             "prompt_en": "Swapping factors in multiplication keeps the ____ unchanged.",
             "options": [
+              "thương",
               "tích",
               "hiệu",
-              "thương",
               "số dư"
             ],
-            "answer_index": 0,
+            "answer_index": 1,
             "hints": [
               "Kết quả của phép nhân gọi là gì?"
             ],
@@ -2798,12 +2798,12 @@
             "prompt_vi": "Khi tính 253 × 3 theo phương pháp mở rộng, ta tính tổng nào sau đây?",
             "prompt_en": "In expanded form for 253 × 3, which sum do we add?",
             "options": [
-              "(200 × 3) + (50 × 3) + (3 × 3) = 600 + 150 + 9",
               "(2 × 3) + (5 × 3) + (3 × 3)",
               "(250 × 3) + 3",
-              "200 + 50 + 3 + 3"
+              "200 + 50 + 3 + 3",
+              "(200 × 3) + (50 × 3) + (3 × 3) = 600 + 150 + 9"
             ],
-            "answer_index": 0,
+            "answer_index": 3,
             "hints": [
               "Tách 253 = 200 + 50 + 3 rồi nhân từng phần với 3."
             ],
@@ -2819,9 +2819,9 @@
             "prompt_en": "True or False: 32 has only 4 factors total.",
             "options": [
               "Sai, 32 có 6 ước (1, 2, 4, 8, 16, 32)",
+              "Đúng vì 32 là số chẵn",
               "Đúng (1, 2, 16, 32)",
-              "Sai, 32 chỉ có 2 ước",
-              "Đúng vì 32 là số chẵn"
+              "Sai, 32 chỉ có 2 ước"
             ],
             "answer_index": 0,
             "hints": [
@@ -2839,9 +2839,9 @@
             "prompt_en": "5 × 6 × 9 = ____ × 9 = 270.",
             "options": [
               "30",
+              "11",
               "45",
-              "54",
-              "11"
+              "54"
             ],
             "answer_index": 0,
             "hints": [
@@ -2858,12 +2858,12 @@
             "prompt_vi": "Trong các số 1, 3, 5, 8, 10, 15, 20, những số nào nằm ở PHẦN GIAO (vừa là ước của 15, vừa là bội của 5)?",
             "prompt_en": "Which numbers are BOTH factors of 15 and multiples of 5?",
             "options": [
-              "5 và 15",
-              "1 và 3",
               "10 và 20",
-              "Chỉ có 5"
+              "1 và 3",
+              "Chỉ có 5",
+              "5 và 15"
             ],
-            "answer_index": 0,
+            "answer_index": 3,
             "hints": [
               "Ước của 15 là 1, 3, 5, 15. Số nào chia hết cho 5?"
             ],
@@ -2880,12 +2880,12 @@
           "prompt_en": "Which of these is a MULTIPLE of 7?",
           "prompt_vi": "Số nào sau đây là BỘI SỐ của 7?",
           "options": [
-            "63",
             "50",
+            "63",
             "24",
             "32"
           ],
-          "answer_index": 0,
+          "answer_index": 1,
           "hint_vi": "Nhẩm bảng nhân 7: 7 × 9 = ?",
           "explanation_vi": "63 = 7 × 9 nên 63 là bội của 7.",
           "audio_text": null,
@@ -2904,8 +2904,8 @@
           "prompt_vi": "Số nào KHÔNG PHẢI là ước số của 24?",
           "options": [
             "7",
-            "3",
             "8",
+            "3",
             "12"
           ],
           "answer_index": 0,
@@ -2926,12 +2926,12 @@
           "prompt_en": "Which statement is FALSE?",
           "prompt_vi": "Phát biểu nào sau đây SAI?",
           "options": [
-            "6 là ước chung của 12 và 20",
-            "Số 3 chỉ có 2 ước số là 1 và 3",
             "Mọi số chẵn đều có ước là 2",
+            "Số 3 chỉ có 2 ước số là 1 và 3",
+            "6 là ước chung của 12 và 20",
             "Mọi số luôn có ước là 1 và chính nó"
           ],
-          "answer_index": 0,
+          "answer_index": 2,
           "hint_vi": "Kiểm tra 20 có chia hết cho 6 không.",
           "explanation_vi": "20 không chia hết cho 6 nên 6 không phải ước của 20.",
           "audio_text": null,
@@ -2949,12 +2949,12 @@
           "prompt_en": "Best hundreds estimate for 445 × 6?",
           "prompt_vi": "Ước lượng nào ĐÚNG NHẤT cho 445 × 6 (làm tròn đến hàng trăm)?",
           "options": [
-            "400 × 6 = 2 400",
-            "500 × 6 = 3 000",
             "400 × 5 = 2 000",
-            "450 × 10 = 4 500"
+            "450 × 10 = 4 500",
+            "500 × 6 = 3 000",
+            "400 × 6 = 2 400"
           ],
-          "answer_index": 0,
+          "answer_index": 3,
           "hint_vi": "445 có chữ số hàng chục là 4 (< 5) nên làm tròn xuống 400.",
           "explanation_vi": "445 làm tròn xuống 400 → 400 × 6 = 2 400.",
           "audio_text": null,
@@ -2972,12 +2972,12 @@
           "prompt_en": "Saza says: Every multiple of 10 is also a multiple of 2. This is:",
           "prompt_vi": "Saza nói: “Mọi số là bội của 10 thì cũng là bội của 2.” Phát biểu này:",
           "options": [
-            "Luôn luôn đúng",
             "Thỉnh thoảng đúng",
+            "Chỉ đúng với số nhỏ",
             "Không bao giờ đúng",
-            "Chỉ đúng với số nhỏ"
+            "Luôn luôn đúng"
           ],
-          "answer_index": 0,
+          "answer_index": 3,
           "hint_vi": "Số chia hết cho 10 tận cùng là 0 → luôn là số chẵn.",
           "explanation_vi": "Vì 10 = 2 × 5 nên mọi bội của 10 đều chia hết cho 2.",
           "audio_text": null,
@@ -2995,12 +2995,12 @@
           "prompt_en": "What is 342 × 4?",
           "prompt_vi": "Kết quả của 342 × 4 là:",
           "options": [
-            "1 368",
+            "1 468",
             "1 268",
-            "1 348",
-            "1 468"
+            "1 368",
+            "1 348"
           ],
-          "answer_index": 0,
+          "answer_index": 2,
           "hint_vi": "300×4 = 1200; 40×4 = 160; 2×4 = 8.",
           "explanation_vi": "1 200 + 160 + 8 = 1 368.",
           "audio_text": null,
@@ -3019,9 +3019,9 @@
           "prompt_vi": "Bội chung của cả 3 và 5 nằm trong danh sách (1, 8, 10, 15, 20) là:",
           "options": [
             "15",
-            "10",
             "20",
-            "8"
+            "8",
+            "10"
           ],
           "answer_index": 0,
           "hint_vi": "Vừa chia hết cho 3, vừa chia hết cho 5.",
@@ -3041,12 +3041,12 @@
           "prompt_en": "Fastest correct way for 18 × 2 × 5:",
           "prompt_vi": "Chọn cách tính đúng và nhanh nhất cho 18 × 2 × 5:",
           "options": [
-            "18 × (2 × 5) = 18 × 10 = 180",
             "(18 + 2) × 5 = 100",
+            "18 × (2 × 5) = 18 × 10 = 180",
             "18 × 2 + 5 = 41",
             "20 × 2 × 5 = 200"
           ],
-          "answer_index": 0,
+          "answer_index": 1,
           "hint_vi": "Nhóm 2 × 5 = 10 rồi nhân 18.",
           "explanation_vi": "18 × 10 = 180.",
           "audio_text": null,
@@ -3065,9 +3065,9 @@
           "prompt_vi": "Bác Emma hái 56 kg nho. 56 là bội của số nào dưới đây?",
           "options": [
             "8",
-            "6",
             "9",
-            "10"
+            "10",
+            "6"
           ],
           "answer_index": 0,
           "hint_vi": "7 × 8 = ?",
@@ -3087,12 +3087,12 @@
           "prompt_en": "Which dates in a month are multiples of 8?",
           "prompt_vi": "Những ngày nào trong tháng là bội của 8?",
           "options": [
-            "8, 16, 24",
+            "1, 2, 4, 8",
             "4, 8, 12, 16",
             "8, 18, 28",
-            "1, 2, 4, 8"
+            "8, 16, 24"
           ],
-          "answer_index": 0,
+          "answer_index": 3,
           "hint_vi": "Đếm cách đều 8 bắt đầu từ 8 (≤ 31).",
           "explanation_vi": "8×1=8, 8×2=16, 8×3=24 (8×4=32 vượt 31 ngày).",
           "audio_text": null,
@@ -3110,12 +3110,12 @@
           "prompt_en": "Non-zero multiples are always ____ or equal to the number.",
           "prompt_vi": "Bội khác 0 của một số luôn ____ hoặc bằng chính số đó.",
           "options": [
-            "lớn hơn",
             "bé hơn",
-            "khác",
-            "nhỏ hơn"
+            "nhỏ hơn",
+            "lớn hơn",
+            "khác"
           ],
-          "answer_index": 0,
+          "answer_index": 2,
           "hint_vi": "Ví dụ bội của 5 là 5, 10, 15...",
           "explanation_vi": "Bội khác 0 luôn ≥ chính nó.",
           "audio_text": null,
@@ -3133,12 +3133,12 @@
           "prompt_en": "Factors of a number are always ____ or equal to the number.",
           "prompt_vi": "Ước của một số luôn ____ hoặc bằng chính số đó.",
           "options": [
+            "bằng 0",
             "bé hơn",
             "lớn hơn",
-            "gấp đôi",
-            "bằng 0"
+            "gấp đôi"
           ],
-          "answer_index": 0,
+          "answer_index": 1,
           "hint_vi": "Ví dụ ước của 12 là 1, 2, 3, 4, 6, 12.",
           "explanation_vi": "Ước luôn ≤ chính nó.",
           "audio_text": null,
@@ -3156,12 +3156,12 @@
           "prompt_en": "By commutativity, 6 × 4 = 4 × ____.",
           "prompt_vi": "Theo tính chất giao hoán, 6 × 4 = 4 × ____.",
           "options": [
-            "6",
+            "10",
             "4",
-            "24",
-            "10"
+            "6",
+            "24"
           ],
-          "answer_index": 0,
+          "answer_index": 2,
           "hint_vi": "Đổi chỗ các thừa số tích không đổi.",
           "explanation_vi": "6 × 4 = 4 × 6 = 24.",
           "audio_text": null,
@@ -3179,12 +3179,12 @@
           "prompt_en": "If 105 × 8 = 840 then 840 ÷ 8 = ____.",
           "prompt_vi": "Nếu 105 × 8 = 840 thì 840 : 8 = ____.",
           "options": [
-            "105",
+            "85",
             "80",
             "150",
-            "85"
+            "105"
           ],
-          "answer_index": 0,
+          "answer_index": 3,
           "hint_vi": "Phép nhân và phép chia là hai phép toán ngược.",
           "explanation_vi": "840 : 8 = 105.",
           "audio_text": null,
@@ -3202,12 +3202,12 @@
           "prompt_en": "Factors of 28 under 10 are 1, 2, 4, and ____.",
           "prompt_vi": "Các ước của 28 (nhỏ hơn 10) gồm: 1, 2, 4 và ____.",
           "options": [
+            "9",
             "7",
             "6",
-            "8",
-            "9"
+            "8"
           ],
-          "answer_index": 0,
+          "answer_index": 1,
           "hint_vi": "28 chia hết cho số nào trong 6, 7, 8, 9?",
           "explanation_vi": "28 : 7 = 4 nên 7 là ước của 28.",
           "audio_text": null,
@@ -3759,12 +3759,12 @@
             "prompt_vi": "Trong các phân số có cùng tử số, phân số nào có MẪU SỐ LỚN HƠN thì phân số đó ____.",
             "prompt_en": "When numerators match, a larger denominator means a ____ fraction.",
             "options": [
-              "bé hơn",
-              "lớn hơn",
+              "không so sánh được",
               "bằng 1",
-              "không so sánh được"
+              "lớn hơn",
+              "bé hơn"
             ],
-            "answer_index": 0,
+            "answer_index": 3,
             "hints": [
               "Nghĩ về chiếc bánh: chia cho 8 người hay 2 người thì phần nào nhỏ hơn?"
             ],
@@ -3781,8 +3781,8 @@
             "options": [
               "Sai, bốn phần bắt buộc phải BẰNG NHAU",
               "Đúng, cứ đủ 4 mảnh là được",
-              "Đúng với hình vuông",
-              "Sai với hình tròn"
+              "Sai với hình tròn",
+              "Đúng với hình vuông"
             ],
             "answer_index": 0,
             "hints": [
@@ -3799,12 +3799,12 @@
             "prompt_vi": "Tám người chia đều 1 chiếc bánh. Phép chia biểu diễn phần bánh mỗi người là:",
             "prompt_en": "8 people share 1 cake equally. Which fraction represents one share?",
             "options": [
-              "1 ÷ 8 = 1/8",
               "8 ÷ 1 = 8/1",
+              "1 ÷ 8 = 1/8",
               "1 ÷ 4 = 1/4",
               "2 ÷ 8 = 2/8"
             ],
-            "answer_index": 0,
+            "answer_index": 1,
             "hints": [
               "Lấy tổng số bánh (1) chia cho số người (8)."
             ],
@@ -3819,12 +3819,12 @@
             "prompt_vi": "Để tìm 3/4 của 16: Bước 1 lấy 16 : 4 = 4 (tìm 1/4); Bước 2 lấy 4 × ____ = 12.",
             "prompt_en": "To find 3/4 of 16: first 16 ÷ 4 = 4, then 4 × ____ = 12.",
             "options": [
-              "3",
               "4",
               "16",
+              "3",
               "12"
             ],
-            "answer_index": 0,
+            "answer_index": 2,
             "hints": [
               "Cần lấy 3 phần (tử số = 3)."
             ],
@@ -3839,12 +3839,12 @@
             "prompt_vi": "Mina hái 48 quả táo, Ali hái 54 quả. Đúng hay Sai: 1/6 số táo của Mina bằng 1/6 số táo của Ali?",
             "prompt_en": "Is 1/6 of 48 equal to 1/6 of 54?",
             "options": [
-              "Sai, vì 8 quả ≠ 9 quả (tổng ban đầu khác nhau)",
-              "Đúng, vì đều là phân số 1/6",
               "Đúng nếu cùng màu táo",
-              "Mina nhiều hơn Ali"
+              "Sai, vì 8 quả ≠ 9 quả (tổng ban đầu khác nhau)",
+              "Mina nhiều hơn Ali",
+              "Đúng, vì đều là phân số 1/6"
             ],
-            "answer_index": 0,
+            "answer_index": 1,
             "hints": [
               "Tính riêng: 48 : 6 = 8 và 54 : 6 = 9."
             ],
@@ -3879,12 +3879,12 @@
             "prompt_vi": "Anna dùng hết 3/4 lít sữa trong hộp 1 lít. Lượng sữa còn lại trong hộp là ____ lít.",
             "prompt_en": "3/4 L used out of 1 L leaves ____ L.",
             "options": [
-              "1/4",
+              "4/4",
               "3/4",
-              "2/4",
-              "4/4"
+              "1/4",
+              "2/4"
             ],
-            "answer_index": 0,
+            "answer_index": 2,
             "hints": [
               "1 lít = 4/4 lít; 4/4 - 3/4 = ?"
             ],
@@ -3899,12 +3899,12 @@
             "prompt_vi": "Phân số nào NHỎ HƠN 1/7?",
             "prompt_en": "Which fraction is LESS than 1/7?",
             "options": [
-              "1/8 và 1/10",
               "1/3 và 1/5",
               "1/2 và 1/4",
-              "1/6"
+              "1/6",
+              "1/8 và 1/10"
             ],
-            "answer_index": 0,
+            "answer_index": 3,
             "hints": [
               "Muốn nhỏ hơn 1/7 thì mẫu số phải LỚN HƠN 7."
             ],
@@ -3919,12 +3919,12 @@
             "prompt_vi": "Phân số nào sau đây LỚN HƠN một nửa (1/2)?",
             "prompt_en": "Which fraction is GREATER than 1/2?",
             "options": [
-              "5/7",
               "3/8",
-              "1/3",
-              "2/6"
+              "2/6",
+              "5/7",
+              "1/3"
             ],
-            "answer_index": 0,
+            "answer_index": 2,
             "hints": [
               "Một nửa của 7 là 3,5. Số 5 > 3,5!"
             ],
@@ -3939,12 +3939,12 @@
             "prompt_vi": "Trên mặt đồng hồ 60 phút, 1/4 giờ ứng với ____ phút.",
             "prompt_en": "On a clock, 1/4 of an hour equals ____ minutes.",
             "options": [
-              "15",
-              "20",
               "30",
-              "45"
+              "45",
+              "20",
+              "15"
             ],
-            "answer_index": 0,
+            "answer_index": 3,
             "hints": [
               "60 ÷ 4 = ?"
             ],
@@ -3961,12 +3961,12 @@
           "prompt_en": "Which fraction is between 1/7 and 1/3?",
           "prompt_vi": "Phân số nào lớn hơn 1/7 và nhỏ hơn 1/3?",
           "options": [
-            "1/5",
-            "1/10",
+            "1/2",
             "1/8",
-            "1/2"
+            "1/10",
+            "1/5"
           ],
-          "answer_index": 0,
+          "answer_index": 3,
           "hint_vi": "Cùng tử số 1, mẫu số phải nằm giữa 3 và 7.",
           "explanation_vi": "Vì 3 < 5 < 7 nên 1/7 < 1/5 < 1/3.",
           "audio_text": null,
@@ -3985,9 +3985,9 @@
           "prompt_vi": "Jane nên nhận 1/3 của $30 hay 1/5 của $40 để được nhiều tiền hơn?",
           "options": [
             "1/3 của $30 ($10 > $8)",
-            "1/5 của $40 ($8 > $10)",
             "Hai số tiền bằng nhau",
-            "Không so sánh được"
+            "Không so sánh được",
+            "1/5 của $40 ($8 > $10)"
           ],
           "answer_index": 0,
           "hint_vi": "30 ÷ 3 = 10; 40 ÷ 5 = 8.",
@@ -4007,12 +4007,12 @@
           "prompt_en": "Who ate the MOST cake: An 1/4, Binh 1/3, Chi 1/8, Dung 1/6?",
           "prompt_vi": "Bốn bạn ăn cùng một chiếc bánh: An 1/4, Bình 1/3, Chi 1/8, Dũng 1/6. Ai ăn NHIỀU nhất?",
           "options": [
+            "Chi (1/8)",
             "Bình (1/3)",
             "An (1/4)",
-            "Dũng (1/6)",
-            "Chi (1/8)"
+            "Dũng (1/6)"
           ],
-          "answer_index": 0,
+          "answer_index": 1,
           "hint_vi": "Cùng tử số 1, mẫu nhỏ nhất là lớn nhất.",
           "explanation_vi": "1/3 > 1/4 > 1/6 > 1/8 nên Bình ăn nhiều nhất.",
           "audio_text": null,
@@ -4030,12 +4030,12 @@
           "prompt_en": "Jenny says splitting into any 4 parts makes quarters. True or false?",
           "prompt_vi": "Jenny nói: “Cứ chia một hình thành 4 phần là chia thành các phần tư.” Đúng hay sai?",
           "options": [
-            "Sai, 4 phần phải BẰNG NHAU",
-            "Đúng, cứ có 4 phần là phần tư",
+            "Chỉ sai với hình vuông",
             "Chỉ đúng với hình tròn",
-            "Chỉ sai với hình vuông"
+            "Sai, 4 phần phải BẰNG NHAU",
+            "Đúng, cứ có 4 phần là phần tư"
           ],
-          "answer_index": 0,
+          "answer_index": 2,
           "hint_vi": "Phần tư đòi hỏi 4 phần có kích thước bằng nhau.",
           "explanation_vi": "Các phần không bằng nhau thì không tạo thành phân số phần tư.",
           "audio_text": null,
@@ -4053,12 +4053,12 @@
           "prompt_en": "Next value in 1/4 of 4, 1/4 of 8, 1/4 of 12 is:",
           "prompt_vi": "Cho dãy quy luật: 1/4 của 4 → 1/4 của 8 → 1/4 của 12 → ... Số tiếp theo của dãy giá trị (1, 2, 3, ?) là:",
           "options": [
-            "4 (1/4 của 16)",
             "5 (1/4 của 20)",
+            "16",
             "3",
-            "16"
+            "4 (1/4 của 16)"
           ],
-          "answer_index": 0,
+          "answer_index": 3,
           "hint_vi": "4, 8, 12 tăng thêm 4 → tiếp theo là 1/4 của 16.",
           "explanation_vi": "1/4 của 16 = 4.",
           "audio_text": null,
@@ -4076,12 +4076,12 @@
           "prompt_en": "Order ascending: 1/2, 1/12, 1/3, 1/5, 1/29",
           "prompt_vi": "Sắp xếp phân số 1/29, 1/12, 1/5, 1/3, 1/2 theo thứ tự TĂNG DẦN:",
           "options": [
-            "1/29 < 1/12 < 1/5 < 1/3 < 1/2",
-            "1/2 < 1/3 < 1/5 < 1/12 < 1/29",
             "1/29 < 1/5 < 1/12 < 1/3 < 1/2",
-            "1/12 < 1/29 < 1/5 < 1/3 < 1/2"
+            "1/29 < 1/12 < 1/5 < 1/3 < 1/2",
+            "1/12 < 1/29 < 1/5 < 1/3 < 1/2",
+            "1/2 < 1/3 < 1/5 < 1/12 < 1/29"
           ],
-          "answer_index": 0,
+          "answer_index": 1,
           "hint_vi": "Mẫu lớn nhất đứng đầu.",
           "explanation_vi": "Mẫu số giảm dần 29 > 12 > 5 > 3 > 2 → phân số tăng dần.",
           "audio_text": null,
@@ -4100,9 +4100,9 @@
           "prompt_vi": "1/4 của 36 bằng bao nhiêu?",
           "options": [
             "9",
-            "8",
+            "6",
             "12",
-            "6"
+            "8"
           ],
           "answer_index": 0,
           "hint_vi": "36 chia 4.",
@@ -4122,12 +4122,12 @@
           "prompt_en": "Which fraction is GREATEST?",
           "prompt_vi": "Phân số nào lớn nhất trong các phân số 3/8, 3/6, 3/5, 3/4, 3/2?",
           "options": [
-            "3/2",
-            "3/4",
             "3/5",
-            "3/8"
+            "3/8",
+            "3/2",
+            "3/4"
           ],
-          "answer_index": 0,
+          "answer_index": 2,
           "hint_vi": "Cùng tử số 3, mẫu số 2 là bé nhất.",
           "explanation_vi": "3/2 > 1 nên lớn nhất.",
           "audio_text": null,
@@ -4145,12 +4145,12 @@
           "prompt_en": "Missing fraction between 1/5 and 3/5:",
           "prompt_vi": "Số nào thích hợp để điền vào trục số giữa 1/5 và 4/5: 1/5, __, 3/5, 4/5?",
           "options": [
-            "2/5",
-            "1/2",
             "2/4",
+            "1/2",
+            "2/5",
             "5/5"
           ],
-          "answer_index": 0,
+          "answer_index": 2,
           "hint_vi": "Đếm trên trục chia 5 phần bằng nhau.",
           "explanation_vi": "1/5, 2/5, 3/5, 4/5.",
           "audio_text": null,
@@ -4168,12 +4168,12 @@
           "prompt_en": "What is 1/3 of $12?",
           "prompt_vi": "1/3 của $12 bằng bao nhiêu?",
           "options": [
-            "$4",
             "$3",
+            "$9",
             "$6",
-            "$9"
+            "$4"
           ],
-          "answer_index": 0,
+          "answer_index": 3,
           "hint_vi": "12 : 3 = ?",
           "explanation_vi": "$12 ÷ 3 = $4.",
           "audio_text": null,
@@ -4192,9 +4192,9 @@
           "prompt_vi": "Trong các phân số cùng tử số, phân số nào có mẫu số lớn hơn thì phân số đó ____.",
           "options": [
             "bé hơn",
-            "lớn hơn",
             "bằng nhau",
-            "gấp đôi"
+            "gấp đôi",
+            "lớn hơn"
           ],
           "answer_index": 0,
           "hint_vi": "Chia thành nhiều phần hơn → mỗi phần nhỏ hơn.",
@@ -4214,12 +4214,12 @@
           "prompt_en": "On the fraction wall, 4/6 equals ____.",
           "prompt_vi": "Trên bức tường phân số, 4/6 bằng với ____.",
           "options": [
+            "1/3",
             "2/3",
             "1/2",
-            "3/4",
-            "1/3"
+            "3/4"
           ],
-          "answer_index": 0,
+          "answer_index": 1,
           "hint_vi": "Chia cả tử và mẫu cho 2.",
           "explanation_vi": "4/6 = 2/3.",
           "audio_text": null,
@@ -4260,12 +4260,12 @@
           "prompt_en": "Halfway between 0 and 1 is ____.",
           "prompt_vi": "Trên trục số từ 0 đến 1, phân số ở chính giữa (một nửa) là ____.",
           "options": [
-            "1/2",
-            "1/3",
             "1/4",
-            "2/5"
+            "2/5",
+            "1/2",
+            "1/3"
           ],
-          "answer_index": 0,
+          "answer_index": 2,
           "hint_vi": "Một nửa = 1 phần trên 2 phần.",
           "explanation_vi": "1/2 nằm chính giữa 0 và 1.",
           "audio_text": null,
@@ -4283,12 +4283,12 @@
           "prompt_en": "If 1/5 of the apples is 6, total apples = ____.",
           "prompt_vi": "Nếu 1/5 số táo là 6 quả thì cả rổ táo có ____ quả.",
           "options": [
+            "11",
             "30",
             "25",
-            "35",
-            "11"
+            "35"
           ],
-          "answer_index": 0,
+          "answer_index": 1,
           "hint_vi": "5 phần bằng nhau, mỗi phần 6 quả.",
           "explanation_vi": "6 × 5 = 30 quả.",
           "audio_text": null,
@@ -4832,12 +4832,12 @@
             "prompt_vi": "Khi làm tròn số, nếu chữ số ngay bên phải hàng cần làm tròn từ 5 trở lên (5, 6, 7, 8, 9) thì ta ____.",
             "prompt_en": "If the digit to the right is 5 or more, we round ____.",
             "options": [
-              "làm tròn lên",
-              "làm tròn xuống",
               "giữ nguyên toàn bộ số",
-              "nhân với 10"
+              "làm tròn xuống",
+              "nhân với 10",
+              "làm tròn lên"
             ],
-            "answer_index": 0,
+            "answer_index": 3,
             "hints": [
               "Ví dụ làm tròn 469 543 đến hàng nghìn: hàng trăm là 5 → thành 470 000."
             ],
@@ -4872,12 +4872,12 @@
             "prompt_vi": "Kate nướng 67 bánh, mỗi hộp đựng 8 chiếc. Để xếp HẾT toàn bộ số bánh vào hộp, ta chọn 8 hộp hay 9 hộp?",
             "prompt_en": "67 cakes, 8 per box. How many boxes to pack ALL cakes?",
             "options": [
-              "9 hộp (vì 3 bánh dư vẫn cần 1 hộp nữa)",
               "8 hộp (vì 67 : 8 = 8)",
               "7 hộp",
+              "9 hộp (vì 3 bánh dư vẫn cần 1 hộp nữa)",
               "8,3 hộp"
             ],
-            "answer_index": 0,
+            "answer_index": 2,
             "hints": [
               "8 hộp chứa 64 bánh, 3 bánh còn dư đặt ở đâu?"
             ],
@@ -4892,12 +4892,12 @@
             "prompt_vi": "Amy có 85 cent, mỗi cái kẹo giá 4 cent (85 : 4 = 21 dư 1). Amy mua được tối đa 21 hay 22 cái kẹo?",
             "prompt_en": "85 cents, 4 cents per candy (21 R 1). Max candies Amy can buy?",
             "options": [
-              "21 cái kẹo (1 cent dư không đủ mua thêm)",
               "22 cái kẹo",
-              "20 cái kẹo",
-              "25 cái kẹo"
+              "21 cái kẹo (1 cent dư không đủ mua thêm)",
+              "25 cái kẹo",
+              "20 cái kẹo"
             ],
-            "answer_index": 0,
+            "answer_index": 1,
             "hints": [
               "1 cent có đủ trả 4 cent cho cái kẹo thứ 22 không?"
             ],
@@ -4912,12 +4912,12 @@
             "prompt_vi": "Để ước lượng 72 ÷ 4, ta kẹp giữa hai số tròn chục chia hết cho 4 là 40 ÷ 4 = 10 và ____ ÷ 4 = 20.",
             "prompt_en": "Estimate 72 ÷ 4 between 40÷4=10 and ____÷4=20.",
             "options": [
-              "80",
-              "60",
               "100",
+              "60",
+              "80",
               "44"
             ],
-            "answer_index": 0,
+            "answer_index": 2,
             "hints": [
               "4 × 20 = ?"
             ],
@@ -4952,12 +4952,12 @@
             "prompt_vi": "Bạn Nam viết 100 145 < 10 145. Nam sai ở điểm nào?",
             "prompt_en": "Why is 100,145 < 10,145 wrong?",
             "options": [
-              "100 145 có 6 chữ số (hàng trăm nghìn) nên lớn hơn số có 5 chữ số",
               "Hai số bằng nhau",
-              "Chữ số 4 ở 10 145 lớn hơn",
-              "Đúng vì có nhiều số 0"
+              "100 145 có 6 chữ số (hàng trăm nghìn) nên lớn hơn số có 5 chữ số",
+              "Đúng vì có nhiều số 0",
+              "Chữ số 4 ở 10 145 lớn hơn"
             ],
-            "answer_index": 0,
+            "answer_index": 1,
             "hints": [
               "Đếm số lượng chữ số của hai số trước khi so sánh."
             ],
@@ -4972,12 +4972,12 @@
             "prompt_vi": "Trong phép chia cho 8, số dư LỚN NHẤT có thể nhận được là ____.",
             "prompt_en": "When dividing by 8, the LARGEST possible remainder is ____.",
             "options": [
-              "7",
+              "1",
               "8",
               "9",
-              "1"
+              "7"
             ],
-            "answer_index": 0,
+            "answer_index": 3,
             "hints": [
               "Số dư luôn phải BÉ HƠN số chia (8)."
             ],
@@ -4992,12 +4992,12 @@
             "prompt_vi": "Số 469 543 làm tròn đến hàng TRĂM NGHÌN bằng bao nhiêu?",
             "prompt_en": "Round 469,543 to the nearest 100,000:",
             "options": [
-              "500 000",
-              "400 000",
               "470 000",
-              "469 000"
+              "500 000",
+              "469 000",
+              "400 000"
             ],
-            "answer_index": 0,
+            "answer_index": 1,
             "hints": [
               "Nhìn chữ số hàng chục nghìn là 6 (≥ 5)."
             ],
@@ -5012,12 +5012,12 @@
             "prompt_vi": "Nếu 48 : 12 = 4 thì 12 : 3 cũng bằng ____.",
             "prompt_en": "If 48 ÷ 12 = 4 then 12 ÷ 3 equals ____.",
             "options": [
-              "4",
-              "3",
+              "12",
               "6",
-              "12"
+              "4",
+              "3"
             ],
-            "answer_index": 0,
+            "answer_index": 2,
             "hints": [
               "Chia cả 48 và 12 cho 4."
             ],
@@ -5034,12 +5034,12 @@
           "prompt_en": "Marcus rounded 3,746 to 3,700. To which place?",
           "prompt_vi": "Marcus làm tròn 3 746 thành 3 700. Marcus đã làm tròn đến hàng nào?",
           "options": [
-            "Hàng trăm",
             "Hàng chục",
+            "Hàng trăm",
             "Hàng nghìn",
             "Hàng đơn vị"
           ],
-          "answer_index": 0,
+          "answer_index": 1,
           "hint_vi": "Hai chữ số cuối biến thành 00, hàng trăm giữ nguyên 7.",
           "explanation_vi": "Vì chữ số hàng chục là 4 (< 5) nên làm tròn trăm thành 3 700.",
           "audio_text": null,
@@ -5057,12 +5057,12 @@
           "prompt_en": "Which numbers leave remainder 1 when divided by 8: 65, 74, 89, 72?",
           "prompt_vi": "Trong 4 số: 65, 74, 89, 72, những số nào chia 8 có SỐ DƯ LÀ 1?",
           "options": [
-            "65 và 89",
-            "74 và 72",
+            "65 và 74",
             "Chỉ 65",
-            "65 và 74"
+            "65 và 89",
+            "74 và 72"
           ],
-          "answer_index": 0,
+          "answer_index": 2,
           "hint_vi": "8 × 8 = 64; 8 × 11 = 88.",
           "explanation_vi": "65 = 8×8+1; 89 = 8×11+1.",
           "audio_text": null,
@@ -5080,12 +5080,12 @@
           "prompt_en": "What is 59 ÷ 7?",
           "prompt_vi": "Phép chia 59 ÷ 7 có thương và số dư là bao nhiêu?",
           "options": [
-            "8 dư 3",
             "7 dư 10",
             "9 dư 4",
-            "8 dư 4"
+            "8 dư 4",
+            "8 dư 3"
           ],
-          "answer_index": 0,
+          "answer_index": 3,
           "hint_vi": "7 × 8 = 56.",
           "explanation_vi": "59 = 7 × 8 + 3 → thương 8, dư 3.",
           "audio_text": null,
@@ -5127,9 +5127,9 @@
           "prompt_vi": "Số chai nhựa 4 điểm thu gom là 11 268 (A), 13 625 (B), 31 258 (C), 13 286 (D). Thứ tự GIẢM DẦN là:",
           "options": [
             "C > B > D > A",
-            "C > D > B > A",
+            "A > D > B > C",
             "B > C > D > A",
-            "A > D > B > C"
+            "C > D > B > A"
           ],
           "answer_index": 0,
           "hint_vi": "31 258 lớn nhất; so 13 625 và 13 286.",
@@ -5149,12 +5149,12 @@
           "prompt_en": "What is 95 ÷ 4?",
           "prompt_vi": "Kết quả của 95 ÷ 4 là:",
           "options": [
-            "23 dư 3",
             "24 dư 1",
+            "23 dư 3",
             "22 dư 7",
             "23 dư 2"
           ],
-          "answer_index": 0,
+          "answer_index": 1,
           "hint_vi": "4 × 20 = 80; còn 15 : 4 = 3 dư 3.",
           "explanation_vi": "95 = 4 × 23 + 3.",
           "audio_text": null,
@@ -5172,12 +5172,12 @@
           "prompt_en": "Which two multiples of 10 bracket 86 ÷ 7?",
           "prompt_vi": "Thương của phép chia 86 ÷ 7 nằm giữa hai số tròn chục nào?",
           "options": [
-            "10 và 20",
-            "20 và 30",
+            "30 và 40",
             "0 và 10",
-            "30 và 40"
+            "10 và 20",
+            "20 và 30"
           ],
-          "answer_index": 0,
+          "answer_index": 2,
           "hint_vi": "7 × 10 = 70; 7 × 20 = 140.",
           "explanation_vi": "Vì 70 < 86 < 140 nên thương nằm giữa 10 và 20.",
           "audio_text": null,
@@ -5195,12 +5195,12 @@
           "prompt_en": "Multiples of 5 strictly between 7,350 and 7,380?",
           "prompt_vi": "Những bội số nào của 5 nằm giữa 7 350 < □ < 7 380?",
           "options": [
-            "7355, 7360, 7365, 7370, 7375",
             "7350, 7360, 7370, 7380",
+            "7355, 7365, 7375, 7385",
             "7352, 7365, 7375",
-            "7355, 7365, 7375, 7385"
+            "7355, 7360, 7365, 7370, 7375"
           ],
-          "answer_index": 0,
+          "answer_index": 3,
           "hint_vi": "Bội của 5 tận cùng là 0 hoặc 5, và nằm GIỮA 7350 và 7380.",
           "explanation_vi": "7355, 7360, 7365, 7370, 7375.",
           "audio_text": null,
@@ -5218,12 +5218,12 @@
           "prompt_en": "Round 345,289 to the nearest 10,000:",
           "prompt_vi": "Làm tròn 345 289 đến hàng chục nghìn được:",
           "options": [
-            "350 000",
             "340 000",
             "345 000",
+            "350 000",
             "300 000"
           ],
-          "answer_index": 0,
+          "answer_index": 2,
           "hint_vi": "Chữ số hàng nghìn là 5 → làm tròn lên.",
           "explanation_vi": "345 289 làm tròn chục nghìn lên 350 000.",
           "audio_text": null,
@@ -5243,8 +5243,8 @@
           "options": [
             "100 145 < 10 145",
             "524 310 = 524 310",
-            "8 051 > 8 015",
-            "9 999 < 10 000"
+            "9 999 < 10 000",
+            "8 051 > 8 015"
           ],
           "answer_index": 0,
           "hint_vi": "100 145 có 6 chữ số, còn 10 145 có 5 chữ số.",
@@ -5264,12 +5264,12 @@
           "prompt_en": "Multiples of 5 always end in 0 or ____.",
           "prompt_vi": "Bội số của 5 luôn có chữ số tận cùng là 0 hoặc ____.",
           "options": [
+            "8",
             "5",
             "2",
-            "1",
-            "8"
+            "1"
           ],
-          "answer_index": 0,
+          "answer_index": 1,
           "hint_vi": "Nhẩm bảng nhân 5.",
           "explanation_vi": "5, 10, 15, 20... tận cùng bằng 0 hoặc 5.",
           "audio_text": null,
@@ -5287,12 +5287,12 @@
           "prompt_en": "In Lesson 5.2, 50 ÷ 4 = 12 remainder ____.",
           "prompt_vi": "Theo Bài 5.2, 50 ÷ 4 = 12 dư ____.",
           "options": [
-            "2",
             "1",
+            "0",
             "3",
-            "0"
+            "2"
           ],
-          "answer_index": 0,
+          "answer_index": 3,
           "hint_vi": "4 × 12 = 48.",
           "explanation_vi": "50 - 48 = 2.",
           "audio_text": null,
@@ -5310,12 +5310,12 @@
           "prompt_en": "Rounding 225,666 to the nearest 100,000 gives ____.",
           "prompt_vi": "Khi làm tròn 225 666 đến hàng trăm nghìn, ta được ____.",
           "options": [
-            "200 000",
+            "226 000",
             "300 000",
             "230 000",
-            "226 000"
+            "200 000"
           ],
-          "answer_index": 0,
+          "answer_index": 3,
           "hint_vi": "Chữ số hàng chục nghìn là 2 (< 5).",
           "explanation_vi": "Làm tròn xuống thành 200 000.",
           "audio_text": null,
@@ -5333,12 +5333,12 @@
           "prompt_en": "There are 7 days in a week; 63 days equal ____ weeks.",
           "prompt_vi": "Một tuần có 7 ngày; 63 ngày bằng đúng ____ tuần.",
           "options": [
+            "10",
             "9",
             "8",
-            "7",
-            "10"
+            "7"
           ],
-          "answer_index": 0,
+          "answer_index": 1,
           "hint_vi": "63 ÷ 7 = ?",
           "explanation_vi": "63 : 7 = 9 tuần.",
           "audio_text": null,
@@ -5356,12 +5356,12 @@
           "prompt_en": "17 cans of 5 L are needed for ____ L of oil.",
           "prompt_vi": "Cần ít nhất 17 can 5 lít để chứa hết ____ lít dầu (chọn đáp án hợp lý).",
           "options": [
-            "84",
-            "80",
+            "75",
             "90",
-            "75"
+            "84",
+            "80"
           ],
-          "answer_index": 0,
+          "answer_index": 2,
           "hint_vi": "16 can = 80 lít; 17 can chứa từ 81 đến 85 lít.",
           "explanation_vi": "84 ÷ 5 = 16 dư 4 → cần 17 can.",
           "audio_text": null,
@@ -5900,12 +5900,12 @@
             "prompt_vi": "Trong Bài 6.1, hai hình nào sau đây KHÔNG lát kín được mặt phẳng (luôn hở khe)?",
             "prompt_en": "Which two shapes do NOT tessellate?",
             "options": [
-              "Hình ngũ giác đều và Hình tròn",
+              "Hình chữ nhật và Hình thoi",
               "Hình tam giác và Hình vuông",
-              "Hình tứ giác và Hình lục giác đều",
-              "Hình chữ nhật và Hình thoi"
+              "Hình ngũ giác đều và Hình tròn",
+              "Hình tứ giác và Hình lục giác đều"
             ],
-            "answer_index": 0,
+            "answer_index": 2,
             "hints": [
               "Hình tròn cong lồi; góc ngũ giác đều là 108° (3×108=324° < 360°)."
             ],
@@ -5920,12 +5920,12 @@
             "prompt_vi": "Phát biểu trong Đề ôn Chương 6–7: Trong một hình đa giác ĐỀU, số cạnh bằng ____.",
             "prompt_en": "In a regular polygon, number of sides equals ____.",
             "options": [
-              "số trục đối xứng",
-              "số đường chéo cộng 1",
               "luôn bằng 4",
-              "gấp đôi số góc"
+              "số đường chéo cộng 1",
+              "gấp đôi số góc",
+              "số trục đối xứng"
             ],
-            "answer_index": 0,
+            "answer_index": 3,
             "hints": [
               "Tam giác đều 3 cạnh → 3 trục; Hình vuông 4 cạnh → 4 trục; Lục giác đều 6 cạnh → 6 trục."
             ],
@@ -5940,12 +5940,12 @@
             "prompt_vi": "Đúng hay Sai: Đường chéo của một hình chữ nhật (dài 6 cm, rộng 4 cm) là trục đối xứng của nó.",
             "prompt_en": "True or False: The diagonal of a 6×4 rectangle is a line of symmetry.",
             "options": [
+              "Chỉ đúng nếu gấp chéo từ trái sang phải",
               "Sai, khi gấp theo đường chéo hai nửa bị lệch nhau",
               "Đúng, hình chữ nhật có 4 trục giống hình vuông",
-              "Chỉ đúng nếu gấp chéo từ trái sang phải",
               "Đúng vì chia đôi diện tích"
             ],
-            "answer_index": 0,
+            "answer_index": 1,
             "hints": [
               "Thử gấp chéo một tờ giấy A4 xem hai góc nhọn có khớp nhau không!"
             ],
@@ -5961,8 +5961,8 @@
             "prompt_en": "Match 5, 6, 7, 8 sides:",
             "options": [
               "Ngũ giác, Lục giác, Thất giác, Bát giác",
-              "Tứ giác, Ngũ giác, Lục giác, Thất giác",
               "Ngũ giác, Thất giác, Lục giác, Bát giác",
+              "Tứ giác, Ngũ giác, Lục giác, Thất giác",
               "Bát giác, Thất giác, Lục giác, Ngũ giác"
             ],
             "answer_index": 0,
@@ -6000,12 +6000,12 @@
             "prompt_vi": "Hình đa giác là hình phẳng khép kín chỉ gồm toàn các cạnh ____ (không có đường cong).",
             "prompt_en": "A polygon is a closed flat shape made of ____ sides only.",
             "options": [
-              "thẳng",
               "cong",
               "tròn",
-              "chấm đứt"
+              "chấm đứt",
+              "thẳng"
             ],
-            "answer_index": 0,
+            "answer_index": 3,
             "hints": [
               "Hình tròn không phải là đa giác."
             ],
@@ -6020,12 +6020,12 @@
             "prompt_vi": "Đúng hay Sai: Mọi hình tứ giác đều có bốn góc vuông.",
             "prompt_en": "True or False: Every quadrilateral has four right angles.",
             "options": [
+              "Đúng nếu 4 cạnh bằng nhau",
               "Sai, hình thoi, hình bình hành, hình thang, hình diều cũng là tứ giác",
-              "Đúng, mọi hình 4 cạnh đều vuông góc",
               "Chỉ sai với hình tam giác",
-              "Đúng nếu 4 cạnh bằng nhau"
+              "Đúng, mọi hình 4 cạnh đều vuông góc"
             ],
-            "answer_index": 0,
+            "answer_index": 1,
             "hints": [
               "Hình bình hành hay hình diều có 4 cạnh nhưng các góc không vuông."
             ],
@@ -6040,12 +6040,12 @@
             "prompt_vi": "Khi ghép 2 hình ngũ giác đều giống hệt nhau sao cho tạo thành vỏ bao ngoài như Bài 6.1, hoặc ghép 4 hình tam giác đều, hình mới là:",
             "prompt_en": "From Lesson 6.1: joining 4 triangles or 2 pentagons forms:",
             "options": [
-              "Hình vuông / tứ giác / lục giác",
-              "Hình tròn",
               "Hình trụ",
+              "Hình tròn",
+              "Hình vuông / tứ giác / lục giác",
               "Đoạn thẳng"
             ],
-            "answer_index": 0,
+            "answer_index": 2,
             "hints": [
               "Xem mục Hình lát mặt phẳng trong Bài 6.1."
             ],
@@ -6060,12 +6060,12 @@
             "prompt_vi": "Hình bình hành thông thường (các cạnh liền kề không bằng nhau, góc không vuông) có ____ trục đối xứng.",
             "prompt_en": "A general parallelogram has ____ lines of symmetry.",
             "options": [
-              "0",
               "1",
+              "4",
               "2",
-              "4"
+              "0"
             ],
-            "answer_index": 0,
+            "answer_index": 3,
             "hints": [
               "Thử gấp đôi hình bình hành: hai cạnh xiên không chồng khít lên nhau."
             ],
@@ -6081,9 +6081,9 @@
             "prompt_en": "Which shape has 1 line of symmetry?",
             "options": [
               "Hình diều (Kite)",
-              "Hình vuông",
               "Hình tròn",
-              "Hình bình hành nghiêng"
+              "Hình bình hành nghiêng",
+              "Hình vuông"
             ],
             "answer_index": 0,
             "hints": [
@@ -6102,12 +6102,12 @@
           "prompt_en": "Which shape does NOT tessellate?",
           "prompt_vi": "Hình nào KHÔNG lát được mặt phẳng (tạo ra kẽ hở khi xếp)?",
           "options": [
-            "Hình ngũ giác đều",
-            "Hình tam giác",
+            "Hình lục giác đều",
             "Hình tứ giác bất kì",
-            "Hình lục giác đều"
+            "Hình tam giác",
+            "Hình ngũ giác đều"
           ],
-          "answer_index": 0,
+          "answer_index": 3,
           "hint_vi": "Trong Bài 6.1, chỉ ngũ giác đều và hình tròn tạo kẽ hở.",
           "explanation_vi": "Hình ngũ giác đều và hình tròn không lát được mặt phẳng.",
           "audio_text": null,
@@ -6125,12 +6125,12 @@
           "prompt_en": "Which statement is TRUE?",
           "prompt_vi": "Phát biểu nào sau đây ĐÚNG?",
           "options": [
-            "Trong đa giác đều, số cạnh bằng số trục đối xứng",
-            "Hình đa giác có cả cạnh thẳng và cạnh cong",
             "Mọi hình tứ giác đều có 4 góc vuông",
+            "Hình đa giác có cả cạnh thẳng và cạnh cong",
+            "Trong đa giác đều, số cạnh bằng số trục đối xứng",
             "Mọi hình tam giác luôn có 3 trục đối xứng"
           ],
-          "answer_index": 0,
+          "answer_index": 2,
           "hint_vi": "Chỉ tam giác ĐỀU mới có 3 trục; hình chữ nhật có 4 góc vuông nhưng không phải tứ giác nào cũng vậy.",
           "explanation_vi": "Đa giác chỉ có cạnh thẳng; đa giác đều có số trục đối xứng bằng số cạnh.",
           "audio_text": null,
@@ -6148,12 +6148,12 @@
           "prompt_en": "Marcus says one straight cut through a triangle always makes 2 triangles. This is:",
           "prompt_vi": "Marcus nói: “Cắt một hình tam giác bằng một đường thẳng luôn được hai hình tam giác.” Nhận định này:",
           "options": [
+            "Ra 2 hình vuông",
             "Sai (có thể ra 1 tam giác + 1 tứ giác)",
-            "Luôn đúng",
             "Chỉ đúng với tam giác đều",
-            "Ra 2 hình vuông"
+            "Luôn đúng"
           ],
-          "answer_index": 0,
+          "answer_index": 1,
           "hint_vi": "Thử cắt ngang qua hai cạnh (không đi qua đỉnh).",
           "explanation_vi": "Cắt qua hai cạnh của tam giác sẽ tạo ra 1 tam giác nhỏ và 1 hình thang (tứ giác).",
           "audio_text": null,
@@ -6172,9 +6172,9 @@
           "prompt_vi": "Hình nào sau đây có VÔ SỐ trục đối xứng?",
           "options": [
             "Hình tròn",
-            "Hình vuông",
             "Hình lục giác đều",
-            "Hình thoi"
+            "Hình thoi",
+            "Hình vuông"
           ],
           "answer_index": 0,
           "hint_vi": "Mọi đường kính đi qua tâm đều chia đôi đối xứng.",
@@ -6194,12 +6194,12 @@
           "prompt_en": "A 7-sided polygon is called:",
           "prompt_vi": "Hình có 7 cạnh và 7 góc gọi là hình gì?",
           "options": [
-            "Hình thất giác",
-            "Hình lục giác",
             "Hình bát giác",
-            "Hình ngũ giác"
+            "Hình lục giác",
+            "Hình ngũ giác",
+            "Hình thất giác"
           ],
-          "answer_index": 0,
+          "answer_index": 3,
           "hint_vi": "Ngũ=5, Lục=6, Thất=7, Bát=8.",
           "explanation_vi": "Hình 7 cạnh gọi là hình thất giác (heptagon).",
           "audio_text": null,
@@ -6219,8 +6219,8 @@
           "options": [
             "1 trục đối xứng",
             "2 trục đối xứng",
-            "4 trục đối xứng",
-            "0 trục đối xứng"
+            "0 trục đối xứng",
+            "4 trục đối xứng"
           ],
           "answer_index": 0,
           "hint_vi": "Gấp theo đường nối đỉnh trên và đỉnh dưới.",
@@ -6240,12 +6240,12 @@
           "prompt_en": "How many lines of symmetry does a general parallelogram have?",
           "prompt_vi": "Hình bình hành (không phải hình thoi hay chữ nhật) có bao nhiêu trục đối xứng?",
           "options": [
-            "0 trục đối xứng",
-            "2 trục đối xứng",
+            "4 trục đối xứng",
             "1 trục đối xứng",
-            "4 trục đối xứng"
+            "0 trục đối xứng",
+            "2 trục đối xứng"
           ],
-          "answer_index": 0,
+          "answer_index": 2,
           "hint_vi": "Khi gấp đôi, các góc nhọn và góc tù bị lệch nhau.",
           "explanation_vi": "Hình bình hành thông thường không có trục đối xứng nào.",
           "audio_text": null,
@@ -6263,12 +6263,12 @@
           "prompt_en": "Joining 4 triangles can form:",
           "prompt_vi": "Khi ghép 4 hình tam giác đều thành 1 hình lớn như Bài 6.1, ta có thể tạo được hình gì?",
           "options": [
-            "Hình vuông hoặc hình tứ giác",
             "Hình tròn",
+            "Hình vuông hoặc hình tứ giác",
             "Hình bát giác",
             "Hình thập giác"
           ],
-          "answer_index": 0,
+          "answer_index": 1,
           "hint_vi": "Xem mục Hình lát mặt phẳng trong Bài 6.1.",
           "explanation_vi": "Bốn hình tam giác có thể ghép thành hình vuông hoặc tứ giác.",
           "audio_text": null,
@@ -6286,12 +6286,12 @@
           "prompt_en": "Total lines of symmetry of a rectangle:",
           "prompt_vi": "Tổng số trục đối xứng của hình chữ nhật (1 dọc, 1 ngang) là:",
           "options": [
-            "2",
-            "4",
+            "0",
             "1",
-            "0"
+            "4",
+            "2"
           ],
-          "answer_index": 0,
+          "answer_index": 3,
           "hint_vi": "1 dọc + 1 ngang.",
           "explanation_vi": "Hình chữ nhật có 2 trục đối xứng.",
           "audio_text": null,
@@ -6309,12 +6309,12 @@
           "prompt_en": "Which shape is NOT a polygon?",
           "prompt_vi": "Hình nào KHÔNG phải đa giác (polygon)?",
           "options": [
-            "Hình tròn",
-            "Hình ngũ giác",
             "Hình diều",
+            "Hình ngũ giác",
+            "Hình tròn",
             "Hình thoi"
           ],
-          "answer_index": 0,
+          "answer_index": 2,
           "hint_vi": "Đa giác được tạo bởi các đoạn thẳng khép kín.",
           "explanation_vi": "Hình tròn có đường cong nên không phải đa giác.",
           "audio_text": null,
@@ -6332,12 +6332,12 @@
           "prompt_en": "A hexagon has 6 angles and ____ sides.",
           "prompt_vi": "Hình lục giác có 6 góc và ____ cạnh.",
           "options": [
-            "6",
-            "5",
             "7",
-            "8"
+            "6",
+            "8",
+            "5"
           ],
-          "answer_index": 0,
+          "answer_index": 1,
           "hint_vi": "Lục = 6.",
           "explanation_vi": "Hình lục giác có 6 cạnh, 6 góc.",
           "audio_text": null,
@@ -6357,8 +6357,8 @@
           "options": [
             "4",
             "3",
-            "5",
-            "6"
+            "6",
+            "5"
           ],
           "answer_index": 0,
           "hint_vi": "Tứ = 4.",
@@ -6379,8 +6379,8 @@
           "prompt_vi": "Hình lát mặt phẳng là các hình 2D xếp ____ với nhau theo quy luật lặp lại.",
           "options": [
             "khít",
-            "chồng lên",
             "rời xa",
+            "chồng lên",
             "ngẫu nhiên"
           ],
           "answer_index": 0,
@@ -6401,12 +6401,12 @@
           "prompt_en": "A rhombus has ____ lines of symmetry along its diagonals.",
           "prompt_vi": "Hình thoi có ____ trục đối xứng theo hai đường chéo của nó.",
           "options": [
-            "2",
-            "4",
             "1",
-            "0"
+            "0",
+            "2",
+            "4"
           ],
-          "answer_index": 0,
+          "answer_index": 2,
           "hint_vi": "Hai đường chéo vuông góc chia đôi hình thoi.",
           "explanation_vi": "Hình thoi có 2 trục đối xứng.",
           "audio_text": null,
@@ -6424,12 +6424,12 @@
           "prompt_en": "A regular ____ has 8 equal sides.",
           "prompt_vi": "Biển báo giao thông hình ____ giác có 8 cạnh bằng nhau.",
           "options": [
-            "bát",
-            "thất",
+            "ngũ",
             "lục",
-            "ngũ"
+            "thất",
+            "bát"
           ],
-          "answer_index": 0,
+          "answer_index": 3,
           "hint_vi": "Bát = 8.",
           "explanation_vi": "Hình bát giác có 8 cạnh.",
           "audio_text": null,
@@ -6959,12 +6959,12 @@
             "prompt_vi": "Sarah nói: “Góc A lớn hơn góc B vì hai cạnh vẽ của góc A dài hơn.” Đúng hay Sai?",
             "prompt_en": "Sarah thinks longer lines make a bigger angle. True or false?",
             "options": [
-              "Sai, độ lớn góc chỉ phụ thuộc độ mở giữa 2 cạnh",
-              "Đúng, cạnh dài thì góc lớn hơn",
               "Đúng nếu dùng thước đo cm",
-              "Chỉ đúng với góc tù"
+              "Chỉ đúng với góc tù",
+              "Sai, độ lớn góc chỉ phụ thuộc độ mở giữa 2 cạnh",
+              "Đúng, cạnh dài thì góc lớn hơn"
             ],
-            "answer_index": 0,
+            "answer_index": 2,
             "hints": [
               "Độ lớn góc đo bằng độ (°), không đo bằng độ dài cm của cạnh."
             ],
@@ -6979,12 +6979,12 @@
             "prompt_vi": "Góc nhọn là góc có số đo ____ 90° (nhỏ hơn một góc vuông).",
             "prompt_en": "An acute angle measures ____ 90°.",
             "options": [
-              "nhỏ hơn",
+              "từ 90° đến 180°",
               "lớn hơn",
               "đúng bằng",
-              "từ 90° đến 180°"
+              "nhỏ hơn"
             ],
-            "answer_index": 0,
+            "answer_index": 3,
             "hints": [
               "Góc vuông là mốc 90°."
             ],
@@ -7000,9 +7000,9 @@
             "prompt_en": "An obtuse angle is > 90° and < ____.",
             "options": [
               "180°",
-              "90°",
+              "100°",
               "360°",
-              "100°"
+              "90°"
             ],
             "answer_index": 0,
             "hints": [
@@ -7019,12 +7019,12 @@
             "prompt_vi": "Câu nào ĐÚNG trong Đề ôn Chương 6–7?",
             "prompt_en": "Which statement is TRUE?",
             "options": [
-              "Góc 88° là góc nhọn và góc 92° là góc tù",
-              "Góc 88° là góc vuông",
               "Góc 92° là góc nhọn",
-              "Cả hai đều là góc vuông"
+              "Góc 88° là góc nhọn và góc 92° là góc tù",
+              "Cả hai đều là góc vuông",
+              "Góc 88° là góc vuông"
             ],
-            "answer_index": 0,
+            "answer_index": 1,
             "hints": [
               "90° mới là góc vuông chuẩn; 88 < 90 và 92 > 90."
             ],
@@ -7039,12 +7039,12 @@
             "prompt_vi": "Để so sánh hai góc A và B bằng giấy can (Bài 7.1), ta cần làm bước gì?",
             "prompt_en": "How to compare angles with tracing paper?",
             "options": [
-              "Vẽ lại góc A lên giấy can rồi đặt chồng đỉnh và 1 cạnh lên góc B",
-              "Cắt đôi tờ giấy can",
               "Đo độ dài hai cạnh bằng thước kẻ",
-              "Cộng hai góc lại"
+              "Cộng hai góc lại",
+              "Cắt đôi tờ giấy can",
+              "Vẽ lại góc A lên giấy can rồi đặt chồng đỉnh và 1 cạnh lên góc B"
             ],
-            "answer_index": 0,
+            "answer_index": 3,
             "hints": [
               "Xem Bước 1 & Bước 2 của Bài 7.1."
             ],
@@ -7059,12 +7059,12 @@
             "prompt_vi": "Vào lúc 3 giờ đúng (hoặc 9 giờ đúng), kim giờ và kim phút tạo thành góc gì?",
             "prompt_en": "At 3:00 or 9:00, what angle do clock hands make?",
             "options": [
-              "Góc vuông (90°)",
               "Góc nhọn",
-              "Góc tù",
-              "Góc 180°"
+              "Góc 180°",
+              "Góc vuông (90°)",
+              "Góc tù"
             ],
-            "answer_index": 0,
+            "answer_index": 2,
             "hints": [
               "Kim phút chỉ số 12 (thẳng đứng), kim giờ chỉ số 3 (nằm ngang)."
             ],
@@ -7080,9 +7080,9 @@
             "prompt_en": "Halfway between 90° and 180° is ____ degrees.",
             "options": [
               "135",
+              "150",
               "45",
-              "120",
-              "150"
+              "120"
             ],
             "answer_index": 0,
             "hints": [
@@ -7099,12 +7099,12 @@
             "prompt_vi": "Nếu 1 góc tù đã lớn hơn 90° (ví dụ 100°), liệu 2 góc tù có đóng kín thành 1 hình tam giác (tổng 3 góc = 180°) được không?",
             "prompt_en": "Can a triangle have two obtuse angles?",
             "options": [
-              "Không, vì tổng 2 góc tù đã > 180° nên hai cạnh không thể khép lại",
-              "Có, tam giác nào cũng có 2 góc tù",
               "Có, nếu cạnh rất dài",
-              "Tùy màu tam giác"
+              "Không, vì tổng 2 góc tù đã > 180° nên hai cạnh không thể khép lại",
+              "Tùy màu tam giác",
+              "Có, tam giác nào cũng có 2 góc tù"
             ],
-            "answer_index": 0,
+            "answer_index": 1,
             "hints": [
               "100° + 100° = 200° > 180°."
             ],
@@ -7119,12 +7119,12 @@
             "prompt_vi": "Trong ba số đo 25°, 50°, 80°, số đo nào hợp với một góc NHỌN hơi hẹp hơn góc vuông một chút?",
             "prompt_en": "Which measurement matches an acute angle just under a right angle?",
             "options": [
-              "80°",
               "25°",
               "50°",
+              "80°",
               "110°"
             ],
-            "answer_index": 0,
+            "answer_index": 2,
             "hints": [
               "Số nào sát với 90° nhất mà vẫn nhỏ hơn 90°?"
             ],
@@ -7140,9 +7140,9 @@
             "prompt_en": "A full turn of 4 right angles is ____ degrees.",
             "options": [
               "360",
-              "180",
               "270",
-              "90"
+              "90",
+              "180"
             ],
             "answer_index": 0,
             "hints": [
@@ -7161,12 +7161,12 @@
           "prompt_en": "Which statement is TRUE?",
           "prompt_vi": "Phát biểu nào sau đây ĐÚNG?",
           "options": [
-            "Góc tù là góc lớn hơn 90° và nhỏ hơn 180°",
             "Góc 88° là góc vuông",
-            "Góc 92° là góc nhọn",
-            "Góc tù nhỏ hơn 90°"
+            "Góc tù là góc lớn hơn 90° và nhỏ hơn 180°",
+            "Góc tù nhỏ hơn 90°",
+            "Góc 92° là góc nhọn"
           ],
-          "answer_index": 0,
+          "answer_index": 1,
           "hint_vi": "Nhọn < 90°, Vuông = 90°, Tù từ 91° đến 179°.",
           "explanation_vi": "Góc tù lớn hơn góc vuông (90°) và nhỏ hơn 2 góc vuông (180°).",
           "audio_text": null,
@@ -7184,12 +7184,12 @@
           "prompt_en": "Sarah says Angle A > Angle B because its sides are longer. Right or wrong?",
           "prompt_vi": "Sarah nói: “Góc A lớn hơn góc B vì cạnh của góc A dài hơn.” Sarah đúng hay sai?",
           "options": [
-            "Sai, độ lớn góc phụ thuộc độ mở 2 cạnh",
-            "Đúng, cạnh dài thì góc lớn",
             "Đúng nếu là góc tù",
-            "Không đo được"
+            "Không đo được",
+            "Đúng, cạnh dài thì góc lớn",
+            "Sai, độ lớn góc phụ thuộc độ mở 2 cạnh"
           ],
-          "answer_index": 0,
+          "answer_index": 3,
           "hint_vi": "Kéo dài cạnh không làm thay đổi số đo độ của góc.",
           "explanation_vi": "Độ dài cạnh không ảnh hưởng đến độ lớn của góc.",
           "audio_text": null,
@@ -7209,8 +7209,8 @@
           "options": [
             "175° > 150° > 125° > 90° > 25°",
             "25° > 90° > 125° > 150° > 175°",
-            "175° > 125° > 150° > 90° > 25°",
-            "150° > 175° > 125° > 90° > 25°"
+            "150° > 175° > 125° > 90° > 25°",
+            "175° > 125° > 150° > 90° > 25°"
           ],
           "answer_index": 0,
           "hint_vi": "Góc lớn nhất đứng đầu.",
@@ -7230,12 +7230,12 @@
           "prompt_en": "A 180° straight angle equals:",
           "prompt_vi": "Nếu hai cạnh mở đúng một góc 180° (tạo thành đường thẳng), góc đó bằng:",
           "options": [
-            "Hai góc vuông",
-            "Một góc vuông",
+            "Bốn góc vuông",
             "Một góc nhọn",
-            "Bốn góc vuông"
+            "Hai góc vuông",
+            "Một góc vuông"
           ],
-          "answer_index": 0,
+          "answer_index": 2,
           "hint_vi": "180 : 90 = ?",
           "explanation_vi": "90° + 90° = 180° (hai góc vuông).",
           "audio_text": null,
@@ -7254,9 +7254,9 @@
           "prompt_vi": "Lúc 2 giờ đúng, kim giờ và kim phút tạo thành loại góc gì (khoảng 60°)?",
           "options": [
             "Góc nhọn",
-            "Góc vuông",
+            "Góc 180°",
             "Góc tù",
-            "Góc 180°"
+            "Góc vuông"
           ],
           "answer_index": 0,
           "hint_vi": "60° < 90°.",
@@ -7276,12 +7276,12 @@
           "prompt_en": "What type of angle is 92°?",
           "prompt_vi": "Góc 92° là loại góc nào?",
           "options": [
+            "Góc nhọn",
             "Góc tù",
             "Góc vuông",
-            "Góc nhọn",
             "Góc bẹt"
           ],
-          "answer_index": 0,
+          "answer_index": 1,
           "hint_vi": "92° > 90°.",
           "explanation_vi": "Vì 90° < 92° < 180° nên 92° là góc tù.",
           "audio_text": null,
@@ -7299,12 +7299,12 @@
           "prompt_en": "What type of angle is 89°?",
           "prompt_vi": "Góc 89° là loại góc nào?",
           "options": [
-            "Góc nhọn",
+            "Hai góc vuông",
             "Góc vuông",
-            "Góc tù",
-            "Hai góc vuông"
+            "Góc nhọn",
+            "Góc tù"
           ],
-          "answer_index": 0,
+          "answer_index": 2,
           "hint_vi": "89° < 90°.",
           "explanation_vi": "Dù rất gần 90° nhưng nhỏ hơn 90° vẫn là góc nhọn.",
           "audio_text": null,
@@ -7322,12 +7322,12 @@
           "prompt_en": "Step 1 when comparing angles with tracing paper:",
           "prompt_vi": "Bước 1 khi dùng giấy can so sánh hai góc là gì?",
           "options": [
-            "Vẽ lại một trong hai góc lên giấy can",
-            "Cắt đôi góc lớn hơn",
             "Đo chiều dài cạnh bằng thước",
-            "Cộng hai cạnh lại"
+            "Cộng hai cạnh lại",
+            "Cắt đôi góc lớn hơn",
+            "Vẽ lại một trong hai góc lên giấy can"
           ],
-          "answer_index": 0,
+          "answer_index": 3,
           "hint_vi": "Xem Bài 7.1: Dùng giấy can và thước kẻ.",
           "explanation_vi": "Vẽ lại 1 góc lên giấy can rồi đặt chồng lên góc kia.",
           "audio_text": null,
@@ -7345,12 +7345,12 @@
           "prompt_en": "How many right angles are inside a rectangle?",
           "prompt_vi": "Trong hình chữ nhật có tất cả bao nhiêu góc vuông?",
           "options": [
-            "4 góc vuông",
             "2 góc vuông",
+            "4 góc vuông",
             "1 góc vuông",
             "0 góc vuông"
           ],
-          "answer_index": 0,
+          "answer_index": 1,
           "hint_vi": "Mỗi đỉnh hình chữ nhật là một góc 90°.",
           "explanation_vi": "Hình chữ nhật có 4 góc vuông (4 × 90°).",
           "audio_text": null,
@@ -7368,12 +7368,12 @@
           "prompt_en": "Which is largest: acute 45°, right 90°, obtuse 135°?",
           "prompt_vi": "Góc nào lớn nhất trong dãy: Góc nhọn (45°), Góc vuông (90°), Góc tù (135°)?",
           "options": [
-            "Góc tù (135°)",
+            "Bằng nhau",
             "Góc vuông (90°)",
-            "Góc nhọn (45°)",
-            "Bằng nhau"
+            "Góc tù (135°)",
+            "Góc nhọn (45°)"
           ],
-          "answer_index": 0,
+          "answer_index": 2,
           "hint_vi": "135° > 90° > 45°.",
           "explanation_vi": "Góc tù luôn lớn hơn góc vuông và góc nhọn.",
           "audio_text": null,
@@ -7392,9 +7392,9 @@
           "prompt_vi": "Góc ____ có số đo nhỏ hơn 90 độ (nhỏ hơn góc vuông).",
           "options": [
             "nhọn",
-            "vuông",
             "tù",
-            "bẹt"
+            "bẹt",
+            "vuông"
           ],
           "answer_index": 0,
           "hint_vi": "Acute angle = góc nhọn.",
@@ -7414,12 +7414,12 @@
           "prompt_en": "A ____ angle measures exactly 90 degrees.",
           "prompt_vi": "Góc ____ có số đo đúng bằng 90 độ.",
           "options": [
-            "vuông",
-            "nhọn",
+            "bẹt",
             "tù",
-            "bẹt"
+            "nhọn",
+            "vuông"
           ],
-          "answer_index": 0,
+          "answer_index": 3,
           "hint_vi": "Right angle = góc vuông.",
           "explanation_vi": "Góc vuông = 90°.",
           "audio_text": null,
@@ -7437,12 +7437,12 @@
           "prompt_en": "An obtuse angle is > 90° and < ____ degrees.",
           "prompt_vi": "Góc tù luôn lớn hơn 90° và nhỏ hơn ____ độ.",
           "options": [
+            "360",
             "180",
-            "90",
             "100",
-            "360"
+            "90"
           ],
-          "answer_index": 0,
+          "answer_index": 1,
           "hint_vi": "Nhỏ hơn hai góc vuông.",
           "explanation_vi": "Hai góc vuông = 180°.",
           "audio_text": null,
@@ -7460,12 +7460,12 @@
           "prompt_en": "Drawing the arms longer makes the angle size ____.",
           "prompt_vi": "Cạnh của góc vẽ càng dài thì số đo góc vẫn ____.",
           "options": [
-            "không đổi",
-            "tăng gấp đôi",
+            "bằng 90°",
             "giảm một nửa",
-            "bằng 90°"
+            "tăng gấp đôi",
+            "không đổi"
           ],
-          "answer_index": 0,
+          "answer_index": 3,
           "hint_vi": "Độ lớn góc chỉ phụ thuộc độ mở.",
           "explanation_vi": "Kéo dài cạnh không làm thay đổi góc.",
           "audio_text": null,
@@ -7484,8 +7484,8 @@
           "prompt_vi": "Một hình tam giác đều có 3 góc bằng nhau, mỗi góc đều là góc ____ (60°).",
           "options": [
             "nhọn",
-            "vuông",
             "tù",
+            "vuông",
             "180°"
           ],
           "answer_index": 0,

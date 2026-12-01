@@ -347,6 +347,23 @@
     return out;
   }
 
+  function shuffleQuestionOptions(item) {
+    if (!item || !Array.isArray(item.options) || item.options.length < 2) return item;
+    var order = item.options.map(function (_, idx) { return idx; });
+    for (var i = order.length - 1; i > 0; i -= 1) {
+      var j = Math.floor(Math.random() * (i + 1));
+      var tmp = order[i];
+      order[i] = order[j];
+      order[j] = tmp;
+    }
+    var newOpts = order.map(function (origIdx) { return item.options[origIdx]; });
+    var newAnswerIndex = order.indexOf(item.answer_index);
+    return Object.assign({}, item, {
+      options: newOpts,
+      answer_index: newAnswerIndex >= 0 ? newAnswerIndex : 0
+    });
+  }
+
   function markSectionProgress(lessonId, sectionKey, itemId, totalCount) {
     if (!lessonId || !sectionKey) return;
     if (!progress.sections || typeof progress.sections !== "object") progress.sections = {};
@@ -1512,7 +1529,7 @@
         announce("Đã ôn xong " + items.length + " mục.");
         return;
       }
-      var item = items[index];
+      var item = shuffleQuestionOptions(items[index]);
       var options = (item.options || []).map(function (option, optionIndex) {
         return '<button class="answer" type="button" data-review-option="' + optionIndex + '">' +
           '<span class="answer__key">' + "ABCD".charAt(optionIndex) + "</span>" +
@@ -1844,7 +1861,7 @@
     var dialogue = readings[ui.readIndex];
     var hasDedicatedReading = (lesson.quiz || []).some(function (q) { return q && q.skill === "reading"; });
     var isFallback = !hasDedicatedReading || autoPassage;
-    var questions = getComprehensionQuestions(lesson);
+    var questions = getComprehensionQuestions(lesson).map(shuffleQuestionOptions);
     var showVi = false;
     var solvedCount = 0;
 
@@ -2121,7 +2138,7 @@
         renderDone(card);
         return;
       }
-      var item = pool[ui.quizIndex];
+      var item = shuffleQuestionOptions(pool[ui.quizIndex]);
       var promptHtml = esc(item.prompt_en || "").replace(/_{2,}/g, '<span class="cloze-blank" aria-hidden="true">____</span>');
       var options = (item.options || []).map(function (option, index) {
         return '<button class="answer" type="button" data-index="' + index + '">' +

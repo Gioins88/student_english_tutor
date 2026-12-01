@@ -287,8 +287,8 @@
           "prompt_vi": "Môn thể thao nào chơi với bóng và rổ?",
           "options": [
             "basketball",
-            "football",
-            "karate"
+            "karate",
+            "football"
           ],
           "answer_index": 0,
           "hint_vi": "Đây là môn thể thao dùng tay ném bóng vào rổ.",
@@ -308,11 +308,11 @@
           "prompt_en": "Listen and tap the correct word.",
           "prompt_vi": "Nghe và chọn từ đúng.",
           "options": [
-            "karate",
             "rugby",
-            "running"
+            "running",
+            "karate"
           ],
-          "answer_index": 0,
+          "answer_index": 2,
           "hint_vi": "Đây là một môn võ thuật của Nhật Bản.",
           "explanation_vi": null,
           "audio_text": "karate",
@@ -330,11 +330,11 @@
           "prompt_en": "Match the word with the activity: 'Riding waves on a surfboard'.",
           "prompt_vi": "Ghép từ với hoạt động: 'Cưỡi sóng trên ván lướt sóng'.",
           "options": [
+            "skateboarding",
             "surfing",
-            "snowboarding",
-            "skateboarding"
+            "snowboarding"
           ],
-          "answer_index": 0,
+          "answer_index": 1,
           "hint_vi": "Hoạt động này thường diễn ra ở biển.",
           "explanation_vi": null,
           "audio_text": null,
@@ -352,11 +352,11 @@
           "prompt_en": "Fill in the blank: 'Football is a popular ______ sport played with a ball.'",
           "prompt_vi": "Điền từ còn thiếu: 'Bóng đá là một môn thể thao ______ phổ biến chơi với bóng.'",
           "options": [
-            "team",
             "individual",
-            "water"
+            "water",
+            "team"
           ],
-          "answer_index": 0,
+          "answer_index": 2,
           "hint_vi": "Nhiều người chơi cùng nhau trong một đội.",
           "explanation_vi": null,
           "audio_text": null,
@@ -375,8 +375,8 @@
           "prompt_vi": "Hoàn thành câu: 'Di chuyển nhanh bằng chân được gọi là ______.'",
           "options": [
             "running",
-            "walking",
-            "jumping"
+            "jumping",
+            "walking"
           ],
           "answer_index": 0,
           "hint_vi": "Đây là một hoạt động thể dục phổ biến.",
@@ -396,11 +396,11 @@
           "prompt_en": "Choose the correct verb form to complete the sentence: 'My brother wants ______ (have) a new computer.'",
           "prompt_vi": "Chọn dạng động từ đúng để hoàn thành câu: 'Anh trai tôi muốn ______ (có) một máy tính mới.'",
           "options": [
+            "had",
             "to have",
-            "having",
-            "had"
+            "having"
           ],
-          "answer_index": 0,
+          "answer_index": 1,
           "hint_vi": "Động từ 'want' thường đi với 'to-infinitive'.",
           "explanation_vi": null,
           "audio_text": null,
@@ -418,11 +418,11 @@
           "prompt_en": "Choose the correct verb form to complete the sentence: 'They enjoy ______ (read) books in their free time.'",
           "prompt_vi": "Chọn dạng động từ đúng để hoàn thành câu: 'Họ thích ______ (đọc) sách vào thời gian rảnh.'",
           "options": [
-            "reading",
             "to read",
-            "read"
+            "read",
+            "reading"
           ],
-          "answer_index": 0,
+          "answer_index": 2,
           "hint_vi": "Động từ 'enjoy' thường đi với V-ing.",
           "explanation_vi": null,
           "audio_text": null,
@@ -441,8 +441,8 @@
           "prompt_vi": "Sắp xếp lại các từ để tạo thành câu đúng: 'Daniel / cần / một ít bánh mì / để mua'.",
           "options": [
             "Daniel needs to buy some bread.",
-            "Daniel to buy needs some bread.",
-            "To buy Daniel needs some bread."
+            "To buy Daniel needs some bread.",
+            "Daniel to buy needs some bread."
           ],
           "answer_index": 0,
           "hint_vi": "Động từ 'need' thường đi với 'to-infinitive'.",
@@ -462,11 +462,11 @@
           "prompt_en": "Choose the correct verb form: 'I hope ______ (pass) all my exams next year.'",
           "prompt_vi": "Chọn dạng động từ đúng: 'Tôi hy vọng ______ (đậu) tất cả các kỳ thi của mình vào năm tới.'",
           "options": [
+            "pass",
             "to pass",
-            "passing",
-            "pass"
+            "passing"
           ],
-          "answer_index": 0,
+          "answer_index": 1,
           "hint_vi": "Động từ 'hope' thường đi với 'to-infinitive'.",
           "explanation_vi": null,
           "audio_text": null,
@@ -484,11 +484,11 @@
           "prompt_en": "Reorder the words to form a correct sentence: 'I / always / enjoy / my grandfather / talking to'.",
           "prompt_vi": "Sắp xếp lại các từ để tạo thành câu đúng: 'Tôi / luôn / thích / ông của tôi / nói chuyện với'.",
           "options": [
-            "I always enjoy talking to my grandfather.",
             "I enjoy always talking to my grandfather.",
+            "I always enjoy talking to my grandfather.",
             "Always I enjoy talking to my grandfather."
           ],
-          "answer_index": 0,
+          "answer_index": 1,
           "hint_vi": "Động từ 'enjoy' thường đi với V-ing.",
           "explanation_vi": null,
           "audio_text": null,
@@ -506,11 +506,11 @@
           "prompt_en": "What is the main idea of the text?",
           "prompt_vi": "Ý chính của đoạn văn là gì?",
           "options": [
-            "Lionel Messi’s childhood and football career.",
+            "Lionel Messi’s life in Barcelona.",
             "The history of football in Argentina.",
-            "Lionel Messi’s life in Barcelona."
+            "Lionel Messi’s childhood and football career."
           ],
-          "answer_index": 0,
+          "answer_index": 2,
           "hint_vi": "Đoạn văn kể về cuộc đời và sự nghiệp của Lionel Messi.",
           "explanation_vi": null,
           "audio_text": null,
@@ -529,8 +529,8 @@
           "prompt_vi": "Lionel Messi sinh ra ở đâu?",
           "options": [
             "Argentina",
-            "Spain",
-            "Brazil"
+            "Brazil",
+            "Spain"
           ],
           "answer_index": 0,
           "hint_vi": "Thông tin này có ở đầu đoạn văn.",
@@ -572,11 +572,11 @@
           "prompt_en": "Why did Lionel gain many fans?",
           "prompt_vi": "Tại sao Lionel có nhiều người hâm mộ?",
           "options": [
-            "Because of his pace and football skills.",
             "Because he was very tall.",
-            "Because he was the youngest player."
+            "Because he was the youngest player.",
+            "Because of his pace and football skills."
           ],
-          "answer_index": 0,
+          "answer_index": 2,
           "hint_vi": "Đoạn văn nói về kỹ năng chơi bóng của anh ấy.",
           "explanation_vi": null,
           "audio_text": null,
@@ -594,11 +594,11 @@
           "prompt_en": "What did Argentina achieve at the Beijing 2008 Olympic Games?",
           "prompt_vi": "Argentina đã đạt được gì tại Thế vận hội Olympic Bắc Kinh 2008?",
           "options": [
-            "They won the gold medal.",
             "They won a football tournament in South America.",
+            "They won the gold medal.",
             "They made Lionel the youngest goal scorer."
           ],
-          "answer_index": 0,
+          "answer_index": 1,
           "hint_vi": "Tìm thông tin về Olympic 2008.",
           "explanation_vi": null,
           "audio_text": null,
@@ -4007,12 +4007,12 @@
           "prompt_en": "What is a dangerous natural event?",
           "prompt_vi": "Hiện tượng tự nhiên nguy hiểm là gì?",
           "options": [
-            "A violent storm",
-            "A beautiful flower",
             "A quiet lake",
+            "A beautiful flower",
+            "A violent storm",
             "A sunny day"
           ],
-          "answer_index": 0,
+          "answer_index": 2,
           "hint_vi": "Tìm từ khóa 'dangerous' và 'natural event' trong câu ví dụ.",
           "explanation_vi": null,
           "audio_text": null,
@@ -4051,12 +4051,12 @@
           "prompt_en": "Listen and tap the correct word.",
           "prompt_vi": "Nghe và chạm vào từ đúng.",
           "options": [
-            "lightning",
-            "light",
             "night",
-            "shining"
+            "lightning",
+            "shining",
+            "light"
           ],
-          "answer_index": 0,
+          "answer_index": 1,
           "hint_vi": "Từ này chỉ ánh sáng lóe lên trong cơn bão.",
           "explanation_vi": null,
           "audio_text": "lightning",
@@ -4074,12 +4074,12 @@
           "prompt_en": "Green _______ are dancing like waves in the dark.",
           "prompt_vi": "_______ màu xanh lá cây đang nhảy múa như những con sóng trong bóng tối.",
           "options": [
-            "Northern lights",
-            "Southern lights",
             "Eastern lights",
-            "Western lights"
+            "Southern lights",
+            "Western lights",
+            "Northern lights"
           ],
-          "answer_index": 0,
+          "answer_index": 3,
           "hint_vi": "Đây là hiện tượng ánh sáng ở vùng cực Bắc.",
           "explanation_vi": null,
           "audio_text": null,
@@ -4097,12 +4097,12 @@
           "prompt_en": "What is a group of stars called?",
           "prompt_vi": "Một nhóm các ngôi sao được gọi là gì?",
           "options": [
-            "constellation",
-            "planet",
             "galaxy",
-            "moon"
+            "moon",
+            "constellation",
+            "planet"
           ],
-          "answer_index": 0,
+          "answer_index": 2,
           "hint_vi": "Từ này bắt đầu bằng 'c'.",
           "explanation_vi": null,
           "audio_text": null,
@@ -4143,12 +4143,12 @@
           "prompt_en": "My younger brother _______ on the green grass right now.",
           "prompt_vi": "Em trai tôi _______ trên bãi cỏ xanh ngay bây giờ.",
           "options": [
+            "will run",
             "is running",
             "runs",
-            "ran",
-            "will run"
+            "ran"
           ],
-          "answer_index": 0,
+          "answer_index": 1,
           "hint_vi": "Từ 'right now' cho biết hành động đang diễn ra.",
           "explanation_vi": "Thì Hiện tại tiếp diễn (is/am/are + V-ing) dùng để diễn tả hành động đang xảy ra tại thời điểm nói.",
           "audio_text": null,
@@ -4166,12 +4166,12 @@
           "prompt_en": "Choose the correct sentence.",
           "prompt_vi": "Chọn câu đúng.",
           "options": [
-            "A dog is faster than a cat.",
-            "A dog is more fast than a cat.",
+            "A dog is fastest than a cat.",
             "A dog is fast than a cat.",
-            "A dog is fastest than a cat."
+            "A dog is more fast than a cat.",
+            "A dog is faster than a cat."
           ],
-          "answer_index": 0,
+          "answer_index": 3,
           "hint_vi": "Tính từ 'fast' là tính từ ngắn, dùng 'faster' cho so sánh hơn.",
           "explanation_vi": "Với tính từ ngắn như 'fast', chúng ta thêm '-er' để tạo thành dạng so sánh hơn: 'faster'.",
           "audio_text": null,
@@ -4189,12 +4189,12 @@
           "prompt_en": "The elephant is _______ animal in the zoo.",
           "prompt_vi": "Con voi là con vật _______ nhất trong sở thú.",
           "options": [
-            "the biggest",
             "the most big",
+            "big",
             "bigger",
-            "big"
+            "the biggest"
           ],
-          "answer_index": 0,
+          "answer_index": 3,
           "hint_vi": "Tính từ 'big' là tính từ ngắn, dùng 'the biggest' cho so sánh nhất.",
           "explanation_vi": "Với tính từ ngắn như 'big', chúng ta thêm 'the -est' để tạo thành dạng so sánh nhất: 'the biggest'.",
           "audio_text": null,
@@ -4212,12 +4212,12 @@
           "prompt_en": "What colors do the Northern lights glow in?",
           "prompt_vi": "Bắc Cực quang phát sáng màu gì?",
           "options": [
-            "green, pink, and purple",
-            "red, orange, and yellow",
             "blue, white, and black",
+            "red, orange, and yellow",
+            "green, pink, and purple",
             "all colors"
           ],
-          "answer_index": 0,
+          "answer_index": 2,
           "hint_vi": "Đọc đoạn văn về Northern lights để tìm câu trả lời.",
           "explanation_vi": "Theo đoạn văn, 'In the Arctic, the Northern lights glow in green, pink, and purple.'",
           "audio_text": null,
@@ -4235,12 +4235,12 @@
           "prompt_en": "Rainbows appear after _______.",
           "prompt_vi": "Cầu vồng xuất hiện sau _______.",
           "options": [
-            "rain",
             "snow",
-            "wind",
-            "sunshine"
+            "rain",
+            "sunshine",
+            "wind"
           ],
-          "answer_index": 0,
+          "answer_index": 1,
           "hint_vi": "Đọc phần về cầu vồng trong đoạn văn.",
           "explanation_vi": "Đoạn văn nói rõ: 'After rain, rainbows appear.'",
           "audio_text": null,
@@ -4259,9 +4259,9 @@
           "prompt_vi": "Sao băng là gì?",
           "options": [
             "small space rocks that burn when they enter the Earth’s air",
-            "large stars that fall from the sky",
             "lights from airplanes",
-            "reflections of the moon"
+            "reflections of the moon",
+            "large stars that fall from the sky"
           ],
           "answer_index": 0,
           "hint_vi": "Tìm định nghĩa của 'shooting stars' trong đoạn văn.",
@@ -4281,12 +4281,12 @@
           "prompt_en": "Look at the sky! The sun _______ brightly above the park.",
           "prompt_vi": "Nhìn bầu trời kìa! Mặt trời _______ rực rỡ trên công viên.",
           "options": [
-            "is shining",
-            "shines",
             "shone",
+            "shines",
+            "is shining",
             "will shine"
           ],
-          "answer_index": 0,
+          "answer_index": 2,
           "hint_vi": "Cụm từ 'Look at the sky!' chỉ một hành động đang diễn ra.",
           "explanation_vi": "Đây là thì Hiện tại tiếp diễn, diễn tả hành động đang xảy ra tại thời điểm nói.",
           "audio_text": null,
@@ -4305,9 +4305,9 @@
           "prompt_vi": "Hôm nay là ngày _______ nhất trong kỳ nghỉ hè của chúng ta!",
           "options": [
             "the happiest",
-            "happier",
+            "most happy",
             "happy",
-            "most happy"
+            "happier"
           ],
           "answer_index": 0,
           "hint_vi": "Đây là dạng so sánh nhất của tính từ 'happy'.",
@@ -4348,10 +4348,10 @@
           "prompt_en": "True or False: Sunlight and raindrops make only red and purple.",
           "prompt_vi": "Đúng hay Sai: Ánh sáng mặt trời và hạt mưa chỉ tạo ra màu đỏ và tím.",
           "options": [
-            "False",
-            "True"
+            "True",
+            "False"
           ],
-          "answer_index": 0,
+          "answer_index": 1,
           "hint_vi": "Kiểm tra các màu sắc của cầu vồng được liệt kê trong đoạn văn.",
           "explanation_vi": "Đoạn văn liệt kê nhiều màu sắc hơn: 'red, orange, yellow, green, blue, and purple'.",
           "audio_text": null,
@@ -5603,8 +5603,8 @@
           "options": [
             "rubbish tip",
             "water tank",
-            "solar panel",
-            "bungalow"
+            "bungalow",
+            "solar panel"
           ],
           "answer_index": 0,
           "hint_vi": "Nơi chứa rác thải.",
@@ -5624,12 +5624,12 @@
           "prompt_en": "Match the word with its meaning: solar panels",
           "prompt_vi": "Ghép từ với nghĩa của nó: solar panels",
           "options": [
-            "tấm pin năng lượng mặt trời",
-            "bồn chứa nước",
             "vật liệu tái chế",
-            "bùn"
+            "bùn",
+            "bồn chứa nước",
+            "tấm pin năng lượng mặt trời"
           ],
-          "answer_index": 0,
+          "answer_index": 3,
           "hint_vi": "Dùng để hấp thụ ánh nắng mặt trời.",
           "explanation_vi": null,
           "audio_text": null,
@@ -5647,12 +5647,12 @@
           "prompt_en": "Choose the correct meaning for \"mud\".",
           "prompt_vi": "Chọn nghĩa đúng cho từ \"mud\".",
           "options": [
-            "bùn",
             "đá",
+            "bùn",
             "gỗ",
             "cát"
           ],
-          "answer_index": 0,
+          "answer_index": 1,
           "hint_vi": "Vật liệu mềm làm từ đất và nước.",
           "explanation_vi": null,
           "audio_text": null,
@@ -5670,12 +5670,12 @@
           "prompt_en": "Listen and tap the word you hear.",
           "prompt_vi": "Nghe và chạm vào từ bạn nghe được.",
           "options": [
-            "apartment",
-            "bungalow",
             "villa",
-            "yurt"
+            "yurt",
+            "apartment",
+            "bungalow"
           ],
-          "answer_index": 0,
+          "answer_index": 2,
           "hint_vi": "Một loại nhà ở trong tòa nhà cao tầng.",
           "explanation_vi": null,
           "audio_text": "apartment",
@@ -5693,12 +5693,12 @@
           "prompt_en": "My grandparents live in a small house with one floor. It is a ______.",
           "prompt_vi": "Ông bà tôi sống trong một ngôi nhà nhỏ một tầng. Đó là một ______.",
           "options": [
-            "bungalow",
-            "apartment",
             "stilt house",
-            "villa"
+            "villa",
+            "bungalow",
+            "apartment"
           ],
-          "answer_index": 0,
+          "answer_index": 2,
           "hint_vi": "Nhà trệt.",
           "explanation_vi": null,
           "audio_text": null,
@@ -5716,12 +5716,12 @@
           "prompt_en": "Complete the sentence: People use water tanks ______ water.",
           "prompt_vi": "Hoàn thành câu: Mọi người dùng bồn nước ______ nước.",
           "options": [
+            "collected",
             "to collect",
             "collecting",
-            "collect",
-            "collected"
+            "collect"
           ],
-          "answer_index": 0,
+          "answer_index": 1,
           "hint_vi": "Dùng \"to + động từ nguyên mẫu\" để chỉ mục đích.",
           "explanation_vi": null,
           "audio_text": null,
@@ -5739,12 +5739,12 @@
           "prompt_en": "Choose the correct command: ______ the lights when you leave a room.",
           "prompt_vi": "Chọn câu lệnh đúng: ______ đèn khi bạn rời khỏi phòng.",
           "options": [
-            "Turn off",
             "Turns off",
             "Turning off",
-            "To turn off"
+            "To turn off",
+            "Turn off"
           ],
-          "answer_index": 0,
+          "answer_index": 3,
           "hint_vi": "Bắt đầu câu lệnh bằng động từ nguyên mẫu.",
           "explanation_vi": null,
           "audio_text": null,
@@ -5785,12 +5785,12 @@
           "prompt_en": "Match the action with its purpose: unplug chargers",
           "prompt_vi": "Ghép hành động với mục đích của nó: rút sạc",
           "options": [
-            "to save energy",
-            "to waste energy",
             "to charge phones",
-            "to make noise"
+            "to make noise",
+            "to waste energy",
+            "to save energy"
           ],
-          "answer_index": 0,
+          "answer_index": 3,
           "hint_vi": "Rút sạc để làm gì?",
           "explanation_vi": null,
           "audio_text": null,
@@ -5808,12 +5808,12 @@
           "prompt_en": "What is the main idea of the passage \"SAVE ENERGY AT HOME\"?",
           "prompt_vi": "Ý chính của đoạn văn \"SAVE ENERGY AT HOME\" là gì?",
           "options": [
+            "How to build a new house",
             "Simple ways to save energy at home",
             "Different kinds of electrical appliances",
-            "How to build a new house",
             "The importance of solar panels"
           ],
-          "answer_index": 0,
+          "answer_index": 1,
           "hint_vi": "Đoạn văn nói về những cách đơn giản để làm gì?",
           "explanation_vi": null,
           "audio_text": null,
@@ -5831,12 +5831,12 @@
           "prompt_en": "What should we do when we are not using lights, fans or other electrical things?",
           "prompt_vi": "Chúng ta nên làm gì khi không sử dụng đèn, quạt hoặc các thiết bị điện khác?",
           "options": [
-            "Turn them off.",
-            "Buy new appliances.",
+            "Clean them.",
             "Leave them on.",
-            "Clean them."
+            "Turn them off.",
+            "Buy new appliances."
           ],
-          "answer_index": 0,
+          "answer_index": 2,
           "hint_vi": "Tìm trong đoạn văn lời khuyên về thiết bị điện không dùng.",
           "explanation_vi": null,
           "audio_text": null,
@@ -5855,9 +5855,9 @@
           "prompt_vi": "Từ \"provide\" GẦN NGHĨA NHẤT với:",
           "options": [
             "give",
-            "waste",
             "change",
-            "take"
+            "take",
+            "waste"
           ],
           "answer_index": 0,
           "hint_vi": "\"Provide\" có nghĩa là cung cấp, cho.",
@@ -5877,12 +5877,12 @@
           "prompt_en": "It is daytime. Lan’s room is dark and cold. Which two things can she do to use less electricity?",
           "prompt_vi": "Trời đang ban ngày. Phòng của Lan tối và lạnh. Hai điều cô ấy có thể làm để dùng ít điện hơn là gì?",
           "options": [
-            "Open the curtains and wear warm clothes.",
             "Open the curtains and turn on the heater.",
-            "Keep the curtains closed and wear warm clothes.",
-            "Turn on the lights and heater."
+            "Turn on the lights and heater.",
+            "Open the curtains and wear warm clothes.",
+            "Keep the curtains closed and wear warm clothes."
           ],
-          "answer_index": 0,
+          "answer_index": 2,
           "hint_vi": "Để dùng ít điện, hãy tận dụng ánh sáng tự nhiên và giữ ấm cơ thể.",
           "explanation_vi": null,
           "audio_text": null,
@@ -5900,10 +5900,10 @@
           "prompt_en": "Listen to the statement. Is it TRUE or FALSE according to the passage? \"We should leave lights on when we leave a room.\"",
           "prompt_vi": "Nghe câu nói. Theo đoạn văn, câu này ĐÚNG hay SAI? \"Chúng ta nên để đèn sáng khi rời khỏi phòng.\"",
           "options": [
-            "FALSE",
-            "TRUE"
+            "TRUE",
+            "FALSE"
           ],
-          "answer_index": 0,
+          "answer_index": 1,
           "hint_vi": "Đoạn văn khuyên chúng ta nên tắt đèn khi không sử dụng.",
           "explanation_vi": null,
           "audio_text": "We should leave lights on when we leave a room.",
@@ -5921,12 +5921,12 @@
           "prompt_en": "What are materials made from old bottles and paper called?",
           "prompt_vi": "Vật liệu làm từ chai cũ và giấy được gọi là gì?",
           "options": [
-            "recycled materials",
-            "new materials",
             "natural materials",
-            "plastic materials"
+            "new materials",
+            "plastic materials",
+            "recycled materials"
           ],
-          "answer_index": 0,
+          "answer_index": 3,
           "hint_vi": "Chúng được tái sử dụng.",
           "explanation_vi": null,
           "audio_text": null,
@@ -5945,9 +5945,9 @@
           "prompt_vi": "Chọn hướng dẫn đúng: ______ ít nước nóng hơn khi bạn tắm.",
           "options": [
             "Use",
-            "Uses",
             "Using",
-            "To use"
+            "To use",
+            "Uses"
           ],
           "answer_index": 0,
           "hint_vi": "Bắt đầu câu lệnh bằng động từ nguyên mẫu.",
@@ -5967,12 +5967,12 @@
           "prompt_en": "Listen to the dialogue. What do Nam's family use solar panels for?",
           "prompt_vi": "Nghe đoạn hội thoại. Gia đình Nam dùng tấm pin năng lượng mặt trời để làm gì?",
           "options": [
-            "To save energy.",
-            "To collect rainwater.",
             "To make furniture.",
-            "To grow plants."
+            "To grow plants.",
+            "To save energy.",
+            "To collect rainwater."
           ],
-          "answer_index": 0,
+          "answer_index": 2,
           "hint_vi": "Nam nói về mục đích của tấm pin mặt trời.",
           "explanation_vi": null,
           "audio_text": "Yes, Mai! We have solar panels on the roof to save energy.",
@@ -5990,12 +5990,12 @@
           "prompt_en": "My neighbor puts a big ______ in his garden to store rainwater.",
           "prompt_vi": "Hàng xóm của tôi đặt một cái ______ lớn trong vườn để chứa nước mưa.",
           "options": [
-            "tank",
-            "stone",
             "rubbish",
-            "mud"
+            "stone",
+            "mud",
+            "tank"
           ],
-          "answer_index": 0,
+          "answer_index": 3,
           "hint_vi": "Vật dụng dùng để chứa chất lỏng.",
           "explanation_vi": null,
           "audio_text": null,
@@ -6329,12 +6329,12 @@
           "prompt_en": "Listen and tap the word to complete the sentence: \"Grandma worked at a ____.\"",
           "prompt_vi": "Nghe và chạm vào từ để hoàn thành câu: \"Bà làm việc ở một ____.\"",
           "options": [
-            "hospital",
             "school",
             "market",
+            "hospital",
             "office"
           ],
-          "answer_index": 0,
+          "answer_index": 2,
           "hint_vi": "Bà làm việc ở đâu?",
           "explanation_vi": null,
           "audio_text": "Grandma worked at a hospital.",
@@ -6353,9 +6353,9 @@
           "prompt_vi": "Nghe và chạm vào từ để hoàn thành câu: \"Bà phải lau ____ vào buổi sáng.\"",
           "options": [
             "floor",
-            "dishes",
+            "windows",
             "clothes",
-            "windows"
+            "dishes"
           ],
           "answer_index": 0,
           "hint_vi": "Bà phải lau gì?",
@@ -6375,12 +6375,12 @@
           "prompt_en": "Listen and tap the number to complete the sentence: \"Number of work days every week: ____.\"",
           "prompt_vi": "Nghe và chạm vào số để hoàn thành câu: \"Số ngày làm việc mỗi tuần: ____.\"",
           "options": [
-            "four",
-            "five",
             "three",
-            "six"
+            "five",
+            "six",
+            "four"
           ],
-          "answer_index": 0,
+          "answer_index": 3,
           "hint_vi": "Bà làm việc bao nhiêu ngày một tuần?",
           "explanation_vi": null,
           "audio_text": "Number of work days every week: four.",
@@ -6398,12 +6398,12 @@
           "prompt_en": "Listen and tap the word to complete the sentence: \"Wore blue ____.\"",
           "prompt_vi": "Nghe và chạm vào từ để hoàn thành câu: \"Mặc ____ màu xanh.\"",
           "options": [
-            "dress",
             "shirt",
-            "pants",
-            "skirt"
+            "dress",
+            "skirt",
+            "pants"
           ],
-          "answer_index": 0,
+          "answer_index": 1,
           "hint_vi": "Bà mặc gì màu xanh?",
           "explanation_vi": null,
           "audio_text": "Wore blue dress.",
@@ -6421,12 +6421,12 @@
           "prompt_en": "Listen and tap the word to complete the sentence: \"At work, she had lots of ____.\"",
           "prompt_vi": "Nghe và chạm vào từ để hoàn thành câu: \"Ở nơi làm việc, bà có rất nhiều ____.\"",
           "options": [
-            "friends",
-            "books",
             "toys",
-            "pets"
+            "pets",
+            "books",
+            "friends"
           ],
-          "answer_index": 0,
+          "answer_index": 3,
           "hint_vi": "Bà có nhiều gì ở nơi làm việc?",
           "explanation_vi": null,
           "audio_text": "At work, she had lots of friends.",
@@ -6445,9 +6445,9 @@
           "prompt_vi": "Chọn từ đúng để hoàn thành câu: \"Ngôi nhà ở trung tâm thành phố. Có rất nhiều tòa nhà cao tầng xung quanh ngôi nhà, vì vậy nó ____ ở nông thôn.\"",
           "options": [
             "can't",
-            "must",
+            "could",
             "might",
-            "could"
+            "must"
           ],
           "answer_index": 0,
           "hint_vi": "Nếu ở trung tâm thành phố với nhiều tòa nhà cao tầng, thì không thể ở nông thôn được.",
@@ -6467,11 +6467,11 @@
           "prompt_en": "Choose the correct word: \"Gina isn’t answering the phone. I am not sure where she is now. She ____ be in town or at her yoga club.\"",
           "prompt_vi": "Chọn từ đúng: \"Gina không nghe điện thoại. Tôi không chắc cô ấy đang ở đâu. Cô ấy ____ ở trong thị trấn hoặc ở câu lạc bộ yoga của cô ấy.\"",
           "options": [
-            "might",
+            "can't",
             "must",
-            "can't"
+            "might"
           ],
-          "answer_index": 0,
+          "answer_index": 2,
           "hint_vi": "Khi bạn không chắc chắn, bạn dùng từ nào?",
           "explanation_vi": "Chúng ta dùng 'might' khi không chắc chắn về một điều gì đó, chỉ là một khả năng.",
           "audio_text": null,
@@ -6490,9 +6490,9 @@
           "prompt_vi": "Chọn từ đúng để hoàn thành câu: \"Jenny ____ ở trong nhà – Tôi có thể thấy cô ấy ở bên ngoài, đang nói chuyện với bạn của cô ấy!\"",
           "options": [
             "can't",
+            "could",
             "must",
-            "might",
-            "could"
+            "might"
           ],
           "answer_index": 0,
           "hint_vi": "Nếu bạn thấy cô ấy bên ngoài, cô ấy có thể ở trong nhà không?",
@@ -6512,11 +6512,11 @@
           "prompt_en": "Choose the correct form of the verb: \"They used recycled materials ____ the house.\"",
           "prompt_vi": "Chọn dạng đúng của động từ: \"Họ đã sử dụng vật liệu tái chế ____ ngôi nhà.\"",
           "options": [
+            "builds",
             "to build",
-            "building",
-            "builds"
+            "building"
           ],
-          "answer_index": 0,
+          "answer_index": 1,
           "hint_vi": "Để diễn tả mục đích, chúng ta dùng cấu trúc nào?",
           "explanation_vi": "Chúng ta dùng 'to build' (infinitive of purpose) để diễn tả mục đích của việc sử dụng vật liệu tái chế.",
           "audio_text": null,
@@ -6535,8 +6535,8 @@
           "prompt_vi": "Chọn từ đúng để hoàn thành câu: \"Tại sao ngôi nhà sinh thái có cỏ trên mái nhà? ____ nó ấm.\"",
           "options": [
             "To keep",
-            "Keeping",
             "Kept",
+            "Keeping",
             "Keep"
           ],
           "answer_index": 0,
@@ -6557,12 +6557,12 @@
           "prompt_en": "What is the main idea of the text?",
           "prompt_vi": "Ý chính của đoạn văn là gì?",
           "options": [
+            "How to build an ice hotel",
             "A special hotel made of ice and snow",
             "Winter activities in Quebec",
-            "How to build an ice hotel",
             "The history of hotels in Canada"
           ],
-          "answer_index": 0,
+          "answer_index": 1,
           "hint_vi": "Đoạn văn chủ yếu nói về điều gì?",
           "explanation_vi": "Đoạn văn mô tả chi tiết về Khách sạn Băng, một khách sạn đặc biệt được làm hoàn toàn từ băng và tuyết.",
           "audio_text": null,
@@ -6580,12 +6580,12 @@
           "prompt_en": "When can you check in to the Ice Hotel?",
           "prompt_vi": "Bạn có thể nhận phòng ở Khách sạn Băng vào khi nào?",
           "options": [
+            "in spring and autumn",
             "only in winter",
-            "only in summer",
             "all year round",
-            "in spring and autumn"
+            "only in summer"
           ],
-          "answer_index": 0,
+          "answer_index": 1,
           "hint_vi": "Khách sạn này được làm từ băng và tuyết.",
           "explanation_vi": "Đoạn văn nói rằng bạn chỉ có thể nhận phòng vào mùa đông vì khách sạn được làm hoàn toàn bằng băng và tuyết.",
           "audio_text": null,
@@ -6603,12 +6603,12 @@
           "prompt_en": "What can you find at the Ice Hotel?",
           "prompt_vi": "Bạn có thể tìm thấy gì ở Khách sạn Băng?",
           "options": [
-            "a movie theater",
-            "a school",
             "a swimming pool",
-            "a shopping mall"
+            "a movie theater",
+            "a shopping mall",
+            "a school"
           ],
-          "answer_index": 0,
+          "answer_index": 1,
           "hint_vi": "Đoạn văn liệt kê các tiện ích của khách sạn.",
           "explanation_vi": "Đoạn văn nói rằng khách sạn có rạp chiếu phim, phòng trưng bày nghệ thuật và nhà thờ.",
           "audio_text": null,
@@ -6628,8 +6628,8 @@
           "options": [
             "bệnh viện",
             "trường học",
-            "công viên",
-            "nhà hàng"
+            "nhà hàng",
+            "công viên"
           ],
           "answer_index": 0,
           "hint_vi": "Nơi mọi người đến khám bệnh.",
@@ -6649,12 +6649,12 @@
           "prompt_en": "Choose the correct word to complete the sentence: \"This building is made entirely of ____ and snow.\"",
           "prompt_vi": "Chọn từ đúng để hoàn thành câu: \"Tòa nhà này được làm hoàn toàn bằng ____ và tuyết.\"",
           "options": [
-            "ice",
+            "glass",
             "wood",
-            "stone",
-            "glass"
+            "ice",
+            "stone"
           ],
-          "answer_index": 0,
+          "answer_index": 2,
           "hint_vi": "Khách sạn Băng được làm từ gì?",
           "explanation_vi": "Khách sạn Băng được làm hoàn toàn bằng băng và tuyết.",
           "audio_text": null,
@@ -11672,12 +11672,12 @@
           "prompt_en": "What is 'chocolate' in Vietnamese?",
           "prompt_vi": "Từ 'chocolate' trong tiếng Việt là gì?",
           "options": [
-            "sô cô la",
             "kẹo",
-            "bánh mì",
-            "nước"
+            "nước",
+            "sô cô la",
+            "bánh mì"
           ],
-          "answer_index": 0,
+          "answer_index": 2,
           "hint_vi": "Đây là một món ăn ngọt rất được yêu thích.",
           "explanation_vi": null,
           "audio_text": null,
@@ -11696,8 +11696,8 @@
           "prompt_vi": "Ghép từ 'harvest' với nghĩa của nó.",
           "options": [
             "thu hoạch",
-            "rang",
             "nghiền nát",
+            "rang",
             "rửa sạch"
           ],
           "answer_index": 0,
@@ -11718,12 +11718,12 @@
           "prompt_en": "Fill in the blank: 'Cacao trees grow in a ______ climate.'",
           "prompt_vi": "Điền vào chỗ trống: 'Cây ca cao mọc ở vùng khí hậu ______.'",
           "options": [
-            "tropical",
             "salty",
+            "muddy",
             "soft",
-            "muddy"
+            "tropical"
           ],
-          "answer_index": 0,
+          "answer_index": 3,
           "hint_vi": "Khí hậu nóng ẩm, gần xích đạo.",
           "explanation_vi": null,
           "audio_text": null,
@@ -11741,12 +11741,12 @@
           "prompt_en": "Listen and tap the word: 'juicy'",
           "prompt_vi": "Nghe và chạm vào từ: 'juicy'",
           "options": [
+            "sticky",
             "juicy",
             "spicy",
-            "sticky",
             "chewy"
           ],
-          "answer_index": 0,
+          "answer_index": 1,
           "hint_vi": "Nghĩa là 'mọng nước'.",
           "explanation_vi": null,
           "audio_text": "juicy",
@@ -11765,9 +11765,9 @@
           "prompt_vi": "Chọn câu đúng để miêu tả quả cam.",
           "options": [
             "It is juicy.",
+            "Is it juicy.",
             "It are juicy.",
-            "It juicy is.",
-            "Is it juicy."
+            "It juicy is."
           ],
           "answer_index": 0,
           "hint_vi": "Sử dụng 'is' với 'it' để miêu tả.",
@@ -11787,12 +11787,12 @@
           "prompt_en": "What is 'vỏ quả' in English?",
           "prompt_vi": "Từ 'vỏ quả' trong tiếng Anh là gì?",
           "options": [
-            "pod",
             "paste",
             "soil",
-            "bush"
+            "bush",
+            "pod"
           ],
-          "answer_index": 0,
+          "answer_index": 3,
           "hint_vi": "Phần bên ngoài của một số loại quả như ca cao.",
           "explanation_vi": null,
           "audio_text": null,
@@ -11810,12 +11810,12 @@
           "prompt_en": "From the dialogue, what kind of climate do cacao trees grow in?",
           "prompt_vi": "Theo đoạn hội thoại, cây ca cao mọc ở vùng khí hậu nào?",
           "options": [
-            "tropical",
+            "windy",
             "cold",
-            "dry",
-            "windy"
+            "tropical",
+            "dry"
           ],
-          "answer_index": 0,
+          "answer_index": 2,
           "hint_vi": "Mai đã nói về điều này ở đầu đoạn hội thoại.",
           "explanation_vi": null,
           "audio_text": null,
@@ -11833,12 +11833,12 @@
           "prompt_en": "Match 'đất' with its English word.",
           "prompt_vi": "Ghép từ 'đất' với từ tiếng Anh của nó.",
           "options": [
+            "cane",
             "soil",
             "cress",
-            "cane",
             "cliff"
           ],
-          "answer_index": 0,
+          "answer_index": 1,
           "hint_vi": "Nơi cây cối mọc.",
           "explanation_vi": null,
           "audio_text": null,
@@ -11857,9 +11857,9 @@
           "prompt_vi": "Chọn câu hỏi đúng để hỏi về vị của một loại trái cây.",
           "options": [
             "Is it salty?",
+            "Is salty it?",
             "It is salty?",
-            "Salty is it?",
-            "Is salty it?"
+            "Salty is it?"
           ],
           "answer_index": 0,
           "hint_vi": "Bắt đầu câu hỏi với 'Is'.",
@@ -11879,12 +11879,12 @@
           "prompt_en": "Listen and tap the word: 'waterfall'",
           "prompt_vi": "Nghe và chạm vào từ: 'waterfall'",
           "options": [
-            "waterfall",
-            "whirlpool",
             "valley",
-            "cliff"
+            "cliff",
+            "waterfall",
+            "whirlpool"
           ],
-          "answer_index": 0,
+          "answer_index": 2,
           "hint_vi": "Nghĩa là 'thác nước'.",
           "explanation_vi": null,
           "audio_text": "waterfall",
@@ -11902,12 +11902,12 @@
           "prompt_en": "Which word means 'giòn rụm'?",
           "prompt_vi": "Từ nào có nghĩa là 'giòn rụm'?",
           "options": [
-            "crunchy",
-            "crispy",
+            "soft",
             "chewy",
-            "soft"
+            "crispy",
+            "crunchy"
           ],
-          "answer_index": 0,
+          "answer_index": 3,
           "hint_vi": "Âm thanh khi bạn cắn vào khoai tây chiên.",
           "explanation_vi": null,
           "audio_text": null,
@@ -11925,12 +11925,12 @@
           "prompt_en": "'We ______ the beans to make a paste.'",
           "prompt_vi": "'Chúng tôi ______ hạt để làm bột nhão.'",
           "options": [
-            "crush",
             "rinse",
+            "crush",
             "fold",
             "cut off"
           ],
-          "answer_index": 0,
+          "answer_index": 1,
           "hint_vi": "Hành động làm cho hạt vỡ ra thành mảnh nhỏ.",
           "explanation_vi": null,
           "audio_text": null,
@@ -11948,12 +11948,12 @@
           "prompt_en": "What do farmers use to harvest cacao pods?",
           "prompt_vi": "Nông dân dùng gì để thu hoạch vỏ ca cao?",
           "options": [
-            "a machete",
-            "a knife",
             "a spoon",
-            "their hands"
+            "their hands",
+            "a knife",
+            "a machete"
           ],
-          "answer_index": 0,
+          "answer_index": 3,
           "hint_vi": "Mai đã nhắc đến một dụng cụ sắc bén.",
           "explanation_vi": null,
           "audio_text": null,
@@ -11971,12 +11971,12 @@
           "prompt_en": "Match 'bơ ca cao' with its English word.",
           "prompt_vi": "Ghép 'bơ ca cao' với từ tiếng Anh của nó.",
           "options": [
-            "cocoa butter",
             "margarine",
-            "buttercup",
-            "paste"
+            "paste",
+            "cocoa butter",
+            "buttercup"
           ],
-          "answer_index": 0,
+          "answer_index": 2,
           "hint_vi": "Một thành phần quan trọng để làm sô cô la mịn.",
           "explanation_vi": null,
           "audio_text": null,
@@ -11996,8 +11996,8 @@
           "options": [
             "roast",
             "roasts",
-            "roasting",
-            "to roast"
+            "to roast",
+            "roasting"
           ],
           "answer_index": 0,
           "hint_vi": "Sử dụng thì hiện tại đơn cho hành động thường xuyên.",
@@ -12017,12 +12017,12 @@
           "prompt_en": "Listen and tap the word: 'sticky'",
           "prompt_vi": "Nghe và chạm vào từ: 'sticky'",
           "options": [
-            "sticky",
             "spiky",
+            "sticky",
             "spicy",
             "salty"
           ],
-          "answer_index": 0,
+          "answer_index": 1,
           "hint_vi": "Nghĩa là 'dính'.",
           "explanation_vi": null,
           "audio_text": "sticky",
