@@ -1,7 +1,7 @@
 /* Space Explorer · offline app shell
-   Network-first for HTML & JSON so updates appear right away;
-   Cache-first for static CSS/JS/icons with offline fallback. */
-const CACHE = "set-v2.3.0";
+   Network-first for HTML, JS, CSS & JSON so updates never skew across versions;
+   Cache-first for icons, manifest & vendor assets with offline fallback. */
+const CACHE = "set-v2.3.1";
 const SHELL = [
   "./",
   "index.html",
@@ -78,7 +78,7 @@ self.addEventListener("fetch", (event) => {
     return;
   }
 
-  if (url.pathname.endsWith(".json")) {
+  if (/\.(json|js|css)$/i.test(url.pathname)) {
     event.respondWith(
       fetch(request)
         .then((response) => {
@@ -88,7 +88,7 @@ self.addEventListener("fetch", (event) => {
           }
           return response;
         })
-        .catch(() => caches.match(request))
+        .catch(() => caches.match(request, { ignoreSearch: true }))
     );
     return;
   }
