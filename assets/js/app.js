@@ -97,6 +97,7 @@
       pet: { fed: 0, level: 1 },
       shields: 0,
       shieldGrantedFor: 0,
+      examHistory: [],
       lastLesson: null,
       activeSubject: "english",
       bilingual: false
@@ -117,6 +118,7 @@
       ["remembered", "review", "answered", "voice", "lego", "mistakes", "games", "stickers", "sections"].forEach(function (key) {
         if (!base[key] || typeof base[key] !== "object") base[key] = {};
       });
+      if (!Array.isArray(base.examHistory)) base.examHistory = [];
       return base;
     } catch (err) {
       return defaultProgress();
@@ -202,6 +204,8 @@
     lessons: [],
     bySubject: { english: [], science: [], math: [] },
     loaded: { english: false, science: false, math: false },
+    exams: [],
+    examsLoaded: false,
     idbLessons: [],
     source: "loading"
   };
@@ -315,6 +319,32 @@
     return Promise.all(tasks).then(function () {
       rebuildLessonsPool();
     });
+  }
+
+  function loadExamsData() {
+    if (MODEL.examsLoaded) return Promise.resolve(MODEL.exams);
+    if (!/^https?:$/.test(window.location.protocol)) {
+      MODEL.examsLoaded = true;
+      return Promise.resolve(MODEL.exams);
+    }
+    return fetch("assets/data/exams.json", { cache: "no-cache" })
+      .then(function (res) {
+        if (!res.ok) throw new Error("HTTP " + res.status);
+        return res.json();
+      })
+      .then(function (payload) {
+        MODEL.exams = Array.isArray(payload && payload.exams) ? payload.exams : [];
+        MODEL.examsLoaded = true;
+        return MODEL.exams;
+      })
+      .catch(function () {
+        MODEL.examsLoaded = true;
+        return MODEL.exams;
+      });
+  }
+
+  function examById(id) {
+    return MODEL.exams.filter(function (ex) { return ex && ex.exam_id === id; })[0] || null;
   }
 
   function lessonById(id) {
@@ -2517,6 +2547,95 @@
       renderDesign();
       return;
     }
+    if (path === "exams") {
+      updateNav("exams");
+      setTitle("Kiểm tra tổng hợp");
+      if (!MODEL.examsLoaded) {
+        setView('<div class="loading"><span class="loading__dot"></span>Đang tải kho đề kiểm tra…</div>');
+        loadExamsData().then(function () {
+          currentRoute = null;
+          route();
+        });
+        return;
+      }
+      if (window.SET_EXAM) {
+        window.SET_EXAM.renderHub(MODEL.exams, progress, {
+          esc: esc,
+          icon: icon,
+          subjectMeta: SUBJECT_META,
+          setView: function (html) { setView(html); return view; }
+        });
+      } else {
+        notFound("Module Kiểm tra chưa tải.");
+      }
+      return;
+    }
+    if (path === "exam") {
+      updateNav("exams");
+      if (!MODEL.examsLoaded) {
+        setView('<div class="loading"><span class="loading__dot"></span>Đang tải bài kiểm tra…</div>');
+        loadExamsData().then(function () {
+          currentRoute = null;
+          route();
+        });
+        return;
+      }
+      var examObj = examById(parts[1]);
+      if (!examObj) return notFound("Không tìm thấy bài kiểm tra này.");
+      setTitle("Kiểm tra · " + examObj.title);
+      if (window.SET_EXAM) {
+        window.SET_EXAM.renderRunner(examObj, progress, {
+          esc: esc,
+          icon: icon,
+          toast: toast,
+          confetti: burstConfetti,
+          award: award,
+          onCleanup: onCleanup,
+          subjectMeta: SUBJECT_META,
+          tts: TTS,
+          stt: STT,
+          mathHelpers: window.SET_MATH || null,
+          setView: function (html) { setView(html); return view; },
+          saveExamResult: function (record) {
+            if (!Array.isArray(progress.examHistory)) progress.examHistory = [];
+            progress.examHistory.push(record);
+            if (progress.examHistory.length > 50) progress.examHistory = progress.examHistory.slice(-50);
+            saveProgress();
+          },
+          recordMistakeByLesson: function (lid, item) {
+            var targetLesson = lessonById(lid) || { id: lid || examObj.covered_lessons[0], subject: examObj.subject };
+            recordMistake(targetLesson, item);
+          }
+        });
+      } else {
+        notFound("Module Kiểm tra chưa tải.");
+      }
+      return;
+    }
+    if (path === "assessment") {
+      updateNav("assessment");
+      setTitle("Đánh giá năng lực");
+      if (!MODEL.loaded.science || !MODEL.loaded.math || !MODEL.examsLoaded) {
+        setView('<div class="loading"><span class="loading__dot"></span>Đang tổng hợp dữ liệu đánh giá 3 môn…</div>');
+        Promise.all([loadSubjectData("science"), loadSubjectData("math"), loadExamsData()]).then(function () {
+          currentRoute = null;
+          route();
+        });
+        return;
+      }
+      if (window.SET_ASSESSMENT) {
+        window.SET_ASSESSMENT.render(MODEL.lessons, MODEL.exams, progress, {
+          esc: esc,
+          icon: icon,
+          toast: toast,
+          subjectMeta: SUBJECT_META,
+          setView: function (html) { setView(html); return view; }
+        });
+      } else {
+        notFound("Module Đánh giá chưa tải.");
+      }
+      return;
+    }
     if (path === "rewards") {
       updateNav("rewards");
       renderRewards();
@@ -2684,7 +2803,12 @@
       '<div class="qnav__head"><div><div style="font-size:12px;color:#38bdf8;font-weight:800;text-transform:uppercase">Truy cập nhanh</div><div class="qnav__title">Môn học · Chương · Phần</div></div>' +
       '<button class="btn btn--ghost btn--icon" type="button" id="qnav-close" aria-label="Đóng mục lục">' + icon("x") + "</button></div>" +
       '<div class="qnav__subjects" role="tablist">' + subjBtns + "</div>" +
-      '<div class="qnav__list">' + unitsHtml + "</div></div>";
+      '<div class="qnav__list">' +
+      '<div style="display:flex;gap:8px;margin-bottom:10px;flex:0 0 auto">' +
+      '<a class="btn btn--outline btn--sm" style="flex:1" href="#/exams" data-qnav-go>' + icon("clipboard") + "Kiểm tra</a>" +
+      '<a class="btn btn--outline btn--sm" style="flex:1" href="#/assessment" data-qnav-go>' + icon("chart") + "Đánh giá</a>" +
+      "</div>" +
+      unitsHtml + "</div></div>";
 
     var closeBtn = qnavEl.querySelector("#qnav-close");
     if (closeBtn) closeBtn.addEventListener("click", closeQuickNav);

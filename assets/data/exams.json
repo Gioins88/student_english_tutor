@@ -1,0 +1,688 @@
+{
+  "version": "1.0",
+  "exams": [
+    {
+      "exam_id": "exam_eng_midterm_01",
+      "subject": "english",
+      "title": "Kiểm tra Tổng hợp English (Unit 1 – Unit 4)",
+      "subtitle": "Đánh giá toàn diện 6 kỹ năng: Từ vựng, Ngữ pháp, Đọc hiểu, Nghe, Viết & Nói",
+      "term": "Tổng hợp Kỳ 1",
+      "duration_minutes": 20,
+      "pass_score_pct": 70,
+      "covered_lessons": [
+        "grade4_u1_week01_community",
+        "grade4_u1_week02_community",
+        "grade4_u2_week04_earth",
+        "grade4_u2_week05_earth",
+        "grade4_u3_week08_homes",
+        "grade4_unit03_homes",
+        "grade4_unit04_food",
+        "grade4_grammar_some_any",
+        "grade4_grammar_infinitives_purpose"
+      ],
+      "created_at": "2026-12-13",
+      "questions": [
+        {
+          "id": "eng_q01",
+          "type": "mcq",
+          "skill": "vocabulary",
+          "lesson_id": "grade4_u1_week02_community",
+          "difficulty": "easy",
+          "prompt_en": "Who looks after the books and helps students borrow them at school?",
+          "prompt_vi": "Ai là người trông coi thư viện và giúp học sinh mượn sách ở trường?",
+          "options": ["The librarian", "The caretaker", "The cook", "The PE teacher"],
+          "answer_index": 0,
+          "explanation_vi": "Librarian là thủ thư (người quản lý thư viện)."
+        },
+        {
+          "id": "eng_q02",
+          "type": "mcq",
+          "skill": "vocabulary",
+          "lesson_id": "grade4_u2_week05_earth",
+          "difficulty": "medium",
+          "prompt_en": "Astronomers use a ____ to look closely at stars and distant planets.",
+          "prompt_vi": "Các nhà thiên văn dùng dụng cụ nào để quan sát các ngôi sao và hành tinh ở xa?",
+          "options": ["constellation", "telescope", "rainforest", "bungalow"],
+          "answer_index": 1,
+          "explanation_vi": "Telescope là kính thiên văn dùng để quan sát vật thể ở rất xa."
+        },
+        {
+          "id": "eng_q03",
+          "type": "mcq",
+          "skill": "vocabulary",
+          "lesson_id": "grade4_unit03_homes",
+          "difficulty": "medium",
+          "prompt_en": "Which type of house uses solar panels and recycled materials to protect nature?",
+          "prompt_vi": "Loại nhà nào dùng pin mặt trời và vật liệu tái chế để bảo vệ môi trường?",
+          "options": ["A yurt", "A stilt house", "An eco-house", "A detached garage"],
+          "answer_index": 2,
+          "explanation_vi": "Eco-house là ngôi nhà sinh thái thân thiện với thiên nhiên."
+        },
+        {
+          "id": "eng_q04",
+          "type": "mcq",
+          "skill": "grammar",
+          "lesson_id": "grade4_grammar_some_any",
+          "difficulty": "easy",
+          "prompt_en": "Are there ____ strawberries left in the fridge for our fruit salad?",
+          "prompt_vi": "Chọn từ đúng điền vào chỗ trống trong câu hỏi:",
+          "options": ["a", "an", "some", "any"],
+          "answer_index": 3,
+          "explanation_vi": "Trong câu hỏi và câu phủ định với danh từ đếm được số nhiều (strawberries), ta dùng 'any'."
+        },
+        {
+          "id": "eng_q05",
+          "type": "mcq",
+          "skill": "grammar",
+          "lesson_id": "grade4_grammar_infinitives_purpose",
+          "difficulty": "medium",
+          "prompt_en": "Minh wakes up early every morning ____ football with his friends in the park.",
+          "prompt_vi": "Chọn dạng động từ chỉ mục đích (Infinitive of purpose):",
+          "options": ["play", "to play", "playing", "played"],
+          "answer_index": 1,
+          "explanation_vi": "Dùng 'to + V nguyên thể' (to play) để diễn tả mục đích làm gì."
+        },
+        {
+          "id": "eng_q06",
+          "type": "mcq",
+          "skill": "grammar",
+          "lesson_id": "grade4_u1_week02_community",
+          "difficulty": "medium",
+          "prompt_en": "Our caretaker is very busy, so he ____ checks the school gates before 7 a.m.",
+          "prompt_vi": "Chọn trạng từ tần suất hợp lý nhất về nghĩa (100% các ngày đi học):",
+          "options": ["never", "hardly ever", "always", "seldom"],
+          "answer_index": 2,
+          "explanation_vi": "'Always' (luôn luôn) phù hợp với thói quen kiểm tra cổng trường mỗi sáng."
+        },
+        {
+          "id": "eng_q07",
+          "type": "mcq",
+          "skill": "reading",
+          "lesson_id": "grade4_unit04_food",
+          "difficulty": "easy",
+          "passage": {
+            "title": "From Cacao Beans to Chocolate",
+            "text_en": "Chocolate begins as seeds inside colourful pods growing on cacao trees in warm rainforests. Farmers cut open the pods, dry the cacao beans in the sun, and roast them until they smell sweet. Next, factories grind the beans into a smooth paste and mix in cocoa butter, milk, and sugar to make chocolate bars.",
+            "text_vi": "Sô-cô-la bắt đầu từ những hạt bên trong quả ca-cao mọc trên cây ở rừng nhiệt đới ấm áp. Nông dân bổ quả, phơi khô hạt ca-cao dưới nắng rồi rang lên cho dậy mùi thơm. Sau đó, nhà máy nghiền hạt thành bột nhão mịn và trộn thêm bơ ca-cao, sữa, đường để tạo thành thanh sô-cô-la."
+          },
+          "prompt_en": "Where do cacao trees grow?",
+          "prompt_vi": "Theo đoạn văn, cây ca-cao mọc ở đâu?",
+          "options": ["In warm rainforests", "In freezing deserts", "Under the ocean", "On snowy mountains"],
+          "answer_index": 0,
+          "explanation_vi": "Đoạn văn nêu rõ: 'growing on cacao trees in warm rainforests'."
+        },
+        {
+          "id": "eng_q08",
+          "type": "mcq",
+          "skill": "reading",
+          "lesson_id": "grade4_unit04_food",
+          "difficulty": "medium",
+          "passage": {
+            "title": "From Cacao Beans to Chocolate",
+            "text_en": "Chocolate begins as seeds inside colourful pods growing on cacao trees in warm rainforests. Farmers cut open the pods, dry the cacao beans in the sun, and roast them until they smell sweet. Next, factories grind the beans into a smooth paste and mix in cocoa butter, milk, and sugar to make chocolate bars.",
+            "text_vi": "Sô-cô-la bắt đầu từ những hạt bên trong quả ca-cao mọc trên cây ở rừng nhiệt đới ấm áp. Nông dân bổ quả, phơi khô hạt ca-cao dưới nắng rồi rang lên cho dậy mùi thơm. Sau đó, nhà máy nghiền hạt thành bột nhão mịn và trộn thêm bơ ca-cao, sữa, đường để tạo thành thanh sô-cô-la."
+          },
+          "prompt_en": "What do farmers do right after drying the cacao beans in the sun?",
+          "prompt_vi": "Sau khi phơi khô hạt ca-cao dưới nắng, nông dân làm gì?",
+          "options": ["Put them in the freezer", "Plant them underwater", "Add salt and pepper", "Roast them until they smell sweet"],
+          "answer_index": 3,
+          "explanation_vi": "Câu văn: 'dry the cacao beans in the sun, and roast them until they smell sweet'."
+        },
+        {
+          "id": "eng_q09",
+          "type": "mcq",
+          "skill": "reading",
+          "lesson_id": "grade4_unit04_food",
+          "difficulty": "medium",
+          "passage": {
+            "title": "From Cacao Beans to Chocolate",
+            "text_en": "Chocolate begins as seeds inside colourful pods growing on cacao trees in warm rainforests. Farmers cut open the pods, dry the cacao beans in the sun, and roast them until they smell sweet. Next, factories grind the beans into a smooth paste and mix in cocoa butter, milk, and sugar to make chocolate bars.",
+            "text_vi": "Sô-cô-la bắt đầu từ những hạt bên trong quả ca-cao mọc trên cây ở rừng nhiệt đới ấm áp. Nông dân bổ quả, phơi khô hạt ca-cao dưới nắng rồi rang lên cho dậy mùi thơm. Sau đó, nhà máy nghiền hạt thành bột nhão mịn và trộn thêm bơ ca-cao, sữa, đường để tạo thành thanh sô-cô-la."
+          },
+          "prompt_en": "Which ingredients are mixed with the smooth cacao paste to make chocolate bars?",
+          "prompt_vi": "Những nguyên liệu nào được trộn với bột ca-cao nhão để làm thành thanh sô-cô-la?",
+          "options": ["Lemon juice and honey", "Cocoa butter, milk, and sugar", "Rice and beans", "Water and mud"],
+          "answer_index": 1,
+          "explanation_vi": "Nhà máy trộn bột nhão với 'cocoa butter, milk, and sugar'."
+        },
+        {
+          "id": "eng_q10",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "lesson_id": "grade4_u1_week01_community",
+          "difficulty": "easy",
+          "audio_text": "On Saturdays, Leo goes skateboarding in the park, and his sister practises karate at the sports centre.",
+          "prompt_en": "Listen and choose what Leo's sister practises on Saturdays.",
+          "prompt_vi": "Nghe đoạn audio và chọn môn mà em gái của Leo tập vào thứ Bảy:",
+          "options": ["Snowboarding", "Basketball", "Karate", "Surfing"],
+          "answer_index": 2,
+          "explanation_vi": "Câu audio: '...and his sister practises karate at the sports centre.'"
+        },
+        {
+          "id": "eng_q11",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "lesson_id": "grade4_u2_week04_earth",
+          "difficulty": "medium",
+          "audio_text": "Venus is the hottest planet in our Solar System because its thick clouds trap heat, even though Mercury is closer to the Sun.",
+          "prompt_en": "Listen carefully: Why is Venus the hottest planet?",
+          "prompt_vi": "Nghe kỹ: Vì sao Sao Kim (Venus) là hành tinh nóng nhất Hệ Mặt Trời?",
+          "options": [
+            "Because it has huge oceans",
+            "Because its thick clouds trap heat",
+            "Because it spins the fastest",
+            "Because it is the largest planet"
+          ],
+          "answer_index": 1,
+          "explanation_vi": "Trong câu đọc có giải thích: 'because its thick clouds trap heat'."
+        },
+        {
+          "id": "eng_q12",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "lesson_id": "grade4_u3_week08_homes",
+          "difficulty": "medium",
+          "audio_text": "Our eco-house sits near the countryside and uses solar panels on the roof to heat water.",
+          "prompt_en": "Listen and pick the feature on the roof of the eco-house.",
+          "prompt_vi": "Nghe và chọn thiết bị đặt trên mái của ngôi nhà sinh thái:",
+          "options": ["Recycled bottles", "A water tank", "A telescope", "Solar panels"],
+          "answer_index": 3,
+          "explanation_vi": "Câu đọc nêu: 'uses solar panels on the roof to heat water'."
+        },
+        {
+          "id": "eng_q13",
+          "type": "typing",
+          "skill": "writing",
+          "lesson_id": "grade4_u2_week05_earth",
+          "difficulty": "medium",
+          "prompt_en": "Type the English word for a spacecraft or vehicle sent to explore Mars (starts with 'r', 5 letters): _ _ _ _ _",
+          "prompt_vi": "Viết từ tiếng Anh chỉ xe tự hành thám hiểm hành tinh (5 chữ cái, bắt đầu bằng 'r'):",
+          "accepted_answers": ["rover", "a rover"],
+          "placeholder": "Nhập 1 từ tiếng Anh...",
+          "explanation_vi": "Đáp án đúng là 'rover' (xe tự hành thám hiểm bề mặt hành tinh)."
+        },
+        {
+          "id": "eng_q14",
+          "type": "typing",
+          "skill": "writing",
+          "lesson_id": "grade4_u4_week12_food",
+          "difficulty": "medium",
+          "prompt_en": "Complete the sentence with ONE word ('some' or 'any'): We have ____ fresh milk in the bottle.",
+          "prompt_vi": "Điền ĐÚNG 1 từ ('some' hoặc 'any') để hoàn thành câu khẳng định:",
+          "accepted_answers": ["some"],
+          "placeholder": "some hoặc any",
+          "explanation_vi": "Đây là câu khẳng định nên ta dùng 'some' trước danh từ không đếm được 'milk'."
+        },
+        {
+          "id": "eng_q15",
+          "type": "speaking",
+          "skill": "speaking",
+          "lesson_id": "grade4_u1_week01_community",
+          "difficulty": "easy",
+          "target_text": "I usually play basketball after school to keep fit.",
+          "min_similarity": 0.65,
+          "skippable": true,
+          "prompt_en": "Read this sentence aloud clearly: \"I usually play basketball after school to keep fit.\"",
+          "prompt_vi": "Đọc to rõ ràng câu tiếng Anh bên dưới (có thể bấm Bỏ qua nếu thiết bị không hỗ trợ micro):",
+          "explanation_vi": "Luyện phát âm cụm 'usually', 'basketball' và cấu trúc chỉ mục đích 'to keep fit'."
+        },
+        {
+          "id": "eng_q16",
+          "type": "speaking",
+          "skill": "speaking",
+          "lesson_id": "grade4_u2_week04_earth",
+          "difficulty": "medium",
+          "target_text": "Eight planets orbit the Sun in our Solar System.",
+          "min_similarity": 0.65,
+          "skippable": true,
+          "prompt_en": "Read this sentence aloud clearly: \"Eight planets orbit the Sun in our Solar System.\"",
+          "prompt_vi": "Đọc to rõ ràng câu tiếng Anh về Hệ Mặt Trời (có thể bấm Bỏ qua nếu thiết bị không có micro):",
+          "explanation_vi": "Chú ý phát âm âm cuối /ts/ của 'planets' và từ 'orbit' / 'Solar System'."
+        }
+      ]
+    },
+    {
+      "exam_id": "exam_sci_midterm_01",
+      "subject": "science",
+      "title": "Kiểm tra Tổng hợp Khoa học (Unit 1 – Unit 3)",
+      "subtitle": "Đánh giá đủ 4 kỹ năng: Khái niệm, Phân loại, Trình tự quy trình & Suy luận thí nghiệm",
+      "term": "Tổng hợp Kỳ 1",
+      "duration_minutes": 15,
+      "pass_score_pct": 70,
+      "covered_lessons": [
+        "grade3_sci_u1a_skeleton_muscles",
+        "grade3_sci_u1b_animals_medicine",
+        "grade3_sci_u2_energy",
+        "grade3_sci_u3_matter_states"
+      ],
+      "created_at": "2026-12-13",
+      "questions": [
+        {
+          "id": "sci_q01",
+          "type": "mcq",
+          "skill": "concept",
+          "lesson_id": "grade3_sci_u1a_skeleton_muscles",
+          "difficulty": "easy",
+          "prompt_en": "How do muscles work in pairs to move a bone at a joint?",
+          "prompt_vi": "Các cặp cơ bắp hoạt động như thế nào để làm xương cử động tại khớp?",
+          "options": [
+            "Both muscles push the bone away at the same time",
+            "When one muscle contracts (shortens), the partner muscle relaxes",
+            "Muscles turn into hard bone before moving",
+            "Only one muscle pushes while the bone disappears"
+          ],
+          "answer_index": 1,
+          "explanation_vi": "Cơ chỉ có thể KÉO chứ không đẩy: khi một cơ co lại (ngắn và dày lên) để kéo xương, cơ đối diện sẽ giãn ra."
+        },
+        {
+          "id": "sci_q02",
+          "type": "mcq",
+          "skill": "concept",
+          "lesson_id": "grade3_sci_u1b_animals_medicine",
+          "difficulty": "easy",
+          "prompt_en": "Which statement is TRUE about medicine safety?",
+          "prompt_vi": "Phát biểu nào ĐÚNG về an toàn khi sử dụng thuốc?",
+          "options": [
+            "You can share your prescription medicine with classmates",
+            "If you feel better faster, double the dose yourself",
+            "Always follow the doctor's or adult's instructions on dose and schedule",
+            "Medicine tastes like candy so children can take it alone"
+          ],
+          "answer_index": 2,
+          "explanation_vi": "Tuyệt đối không tự ý dùng thuốc của người khác hay tăng liều; luôn tuân theo chỉ dẫn của bác sĩ và người lớn."
+        },
+        {
+          "id": "sci_q03",
+          "type": "mcq",
+          "skill": "concept",
+          "lesson_id": "grade3_sci_u2_energy",
+          "difficulty": "medium",
+          "prompt_en": "What happens to energy when you clap your hands hard?",
+          "prompt_vi": "Điều gì xảy ra với năng lượng khi con vỗ hai tay thật mạnh?",
+          "options": [
+            "Movement energy is destroyed completely",
+            "Movement energy changes into sound energy and a little heat energy",
+            "Heat energy changes into light only",
+            "New energy is created out of nothing"
+          ],
+          "answer_index": 1,
+          "explanation_vi": "Năng lượng không tự sinh ra hay mất đi: năng lượng chuyển động của bàn tay biến đổi thành năng lượng âm thanh và một ít nhiệt."
+        },
+        {
+          "id": "sci_q04",
+          "type": "mcq",
+          "skill": "concept",
+          "lesson_id": "grade3_sci_u3_matter_states",
+          "difficulty": "medium",
+          "prompt_en": "Why can fine sand be poured like a liquid even though it is a solid?",
+          "prompt_vi": "Vì sao cát mịn có thể rót chảy gần giống chất lỏng dù cát là chất rắn?",
+          "options": [
+            "Because sand particles are liquid inside",
+            "Because sand melts at room temperature",
+            "Because sand evaporates quickly",
+            "Because it is made of thousands of tiny solid grains that slide past each other"
+          ],
+          "answer_index": 3,
+          "explanation_vi": "Cát là chất rắn dạng bột (powder): từng hạt cát riêng lẻ vẫn có hình dạng cố định của chất rắn, nhưng nhiều hạt nhỏ trượt lên nhau nên rót được."
+        },
+        {
+          "id": "sci_q05",
+          "type": "sort",
+          "skill": "classification",
+          "lesson_id": "grade3_sci_u1b_animals_medicine",
+          "difficulty": "medium",
+          "prompt_en": "Classify each animal into Vertebrate or Invertebrate.",
+          "prompt_vi": "Phân loại các sinh vật sau vào đúng nhóm Có xương sống hoặc Không xương sống:",
+          "categories": [
+            { "id": "vertebrate", "label_vi": "Có xương sống (Vertebrate)", "label_en": "Vertebrate" },
+            { "id": "invertebrate", "label_vi": "Không xương sống (Invertebrate)", "label_en": "Invertebrate" }
+          ],
+          "items": [
+            { "id": "s1_frog", "label_vi": "Ếch xanh (Frog)", "label_en": "Frog", "category_id": "vertebrate" },
+            { "id": "s1_crab", "label_vi": "Cua biển (Crab - vỏ cứng ngoài)", "label_en": "Crab", "category_id": "invertebrate" },
+            { "id": "s1_eagle", "label_vi": "Chim đại bàng (Eagle)", "label_en": "Eagle", "category_id": "vertebrate" },
+            { "id": "s1_worm", "label_vi": "Giun đất (Earthworm)", "label_en": "Earthworm", "category_id": "invertebrate" },
+            { "id": "s1_fish", "label_vi": "Cá chép (Carp)", "label_en": "Carp", "category_id": "vertebrate" },
+            { "id": "s1_spider", "label_vi": "Nhện (Spider)", "label_en": "Spider", "category_id": "invertebrate" }
+          ],
+          "explanation_vi": "Ếch, đại bàng, cá chép đều có xương sống bên trong; cua, nhện (có bộ xương ngoài) và giun đất thuộc nhóm không xương sống."
+        },
+        {
+          "id": "sci_q06",
+          "type": "sort",
+          "skill": "classification",
+          "lesson_id": "grade3_sci_u3_matter_states",
+          "difficulty": "easy",
+          "prompt_en": "Sort each substance by its state of matter at room temperature.",
+          "prompt_vi": "Phân loại các vật chất sau theo thể Rắn, Lỏng hoặc Khí ở nhiệt độ phòng:",
+          "categories": [
+            { "id": "solid", "label_vi": "Thể Rắn (Solid)", "label_en": "Solid" },
+            { "id": "liquid", "label_vi": "Thể Lỏng (Liquid)", "label_en": "Liquid" },
+            { "id": "gas", "label_vi": "Thể Khí (Gas)", "label_en": "Gas" }
+          ],
+          "items": [
+            { "id": "s2_icecube", "label_vi": "Thước kẻ gỗ", "label_en": "Wooden ruler", "category_id": "solid" },
+            { "id": "s2_juice", "label_vi": "Nước cam ép", "label_en": "Orange juice", "category_id": "liquid" },
+            { "id": "s2_oxygen", "label_vi": "Khí Ô-xy trong bình", "label_en": "Oxygen gas", "category_id": "gas" },
+            { "id": "s2_flour", "label_vi": "Bột mì khô", "label_en": "Dry flour", "category_id": "solid" },
+            { "id": "s2_milk", "label_vi": "Sữa tươi", "label_en": "Milk", "category_id": "liquid" },
+            { "id": "s2_steam", "label_vi": "Khí Các-bô-níc (CO2)", "label_en": "Carbon dioxide", "category_id": "gas" }
+          ],
+          "explanation_vi": "Thước gỗ và bột mì giữ thể rắn (hạt xếp khít); nước cam và sữa là thể lỏng; Ô-xy và CO2 là thể khí."
+        },
+        {
+          "id": "sci_q07",
+          "type": "sequence",
+          "skill": "sequencing",
+          "lesson_id": "grade3_sci_u2_energy",
+          "difficulty": "medium",
+          "prompt_en": "Order the food chain by energy flow from the primary source to the top predator.",
+          "prompt_vi": "Sắp xếp chuỗi thức ăn theo đúng chiều truyền năng lượng từ nguồn đầu tiên đến sinh vật cuối:",
+          "steps": [
+            { "id": "fc_1", "label_vi": "Ánh sáng Mặt Trời chiếu xuống đồng cỏ", "label_en": "Sunlight" },
+            { "id": "fc_2", "label_vi": "Cỏ xanh quang hợp tạo năng lượng dự trữ", "label_en": "Grass (Producer)" },
+            { "id": "fc_3", "label_vi": "Châu chấu ăn cỏ để lấy năng lượng", "label_en": "Grasshopper (Consumer)" },
+            { "id": "fc_4", "label_vi": "Chim sáo ăn châu chấu", "label_en": "Bird (Predator)" }
+          ],
+          "explanation_vi": "Chuỗi thức ăn bắt đầu từ năng lượng Mặt Trời -> Sinh vật sản xuất (cỏ) -> Sinh vật tiêu thụ bậc 1 (châu chấu) -> Bậc 2 (chim)."
+        },
+        {
+          "id": "sci_q08",
+          "type": "sequence",
+          "skill": "sequencing",
+          "lesson_id": "grade3_sci_u3_matter_states",
+          "difficulty": "medium",
+          "prompt_en": "Arrange the steps showing what happens when ice cubes are heated continuously until boiling.",
+          "prompt_vi": "Sắp xếp theo đúng trình tự quá trình đun nóng liên tục một cốc nước đá:",
+          "steps": [
+            { "id": "ms_1", "label_vi": "Đá ở thể rắn, các hạt rung nhẹ tại chỗ", "label_en": "Solid ice" },
+            { "id": "ms_2", "label_vi": "Đá nhận nhiệt và tan chảy (melting) thành nước lỏng", "label_en": "Melting to liquid" },
+            { "id": "ms_3", "label_vi": "Nước lỏng nóng dần, các hạt trượt nhanh hơn", "label_en": "Heating liquid water" },
+            { "id": "ms_4", "label_vi": "Nước sôi bốc hơi mạnh chuyển thành thể khí", "label_en": "Boiling into gas" }
+          ],
+          "explanation_vi": "Khi nhận thêm nhiệt, hạt chuyển động nhanh hơn: Rắn -> Tan chảy thành Lỏng -> Sôi/Bay hơi thành Khí."
+        },
+        {
+          "id": "sci_q09",
+          "type": "mcq",
+          "skill": "reasoning",
+          "lesson_id": "grade3_sci_u2_energy",
+          "difficulty": "hard",
+          "passage": {
+            "title": "Thí nghiệm Cốc nước nóng & 3 chiếc thìa",
+            "text_en": "Lan puts three spoons of the same size into a cup of hot water (70°C): one metal spoon, one wooden spoon, and one plastic spoon. She places a small bead of butter on the top handle of each spoon.",
+            "text_vi": "Lan cắm 3 chiếc thìa cùng kích thước vào một cốc nước nóng 70°C: thìa kim loại, thìa gỗ và thìa nhựa. Trên đầu cán mỗi thìa đặt một mẩu bơ nhỏ bằng nhau."
+          },
+          "prompt_en": "On which spoon will the butter melt FIRST, and why?",
+          "prompt_vi": "Mẩu bơ trên chiếc thìa nào sẽ tan chảy ĐẦU TIÊN và vì sao?",
+          "options": [
+            "Metal spoon, because metal conducts heat fastest",
+            "Wooden spoon, because wood absorbs water",
+            "Plastic spoon, because plastic is lightest",
+            "All three melt at the exact same second"
+          ],
+          "answer_index": 0,
+          "explanation_vi": "Kim loại dẫn nhiệt (thermal conductor) tốt nhất nên truyền nhiệt từ nước nóng lên mẩu bơ nhanh nhất."
+        },
+        {
+          "id": "sci_q10",
+          "type": "mcq",
+          "skill": "reasoning",
+          "lesson_id": "grade3_sci_u2_energy",
+          "difficulty": "medium",
+          "passage": {
+            "title": "Thí nghiệm Công bằng (Fair Test)",
+            "text_en": "Nam wants to test whether hotter water melts sugar faster. He uses 100 ml of water at 20°C with 1 spoon of sugar, and 200 ml of water at 60°C with 2 spoons of sugar.",
+            "text_vi": "Nam muốn kiểm tra xem nước nóng hơn có làm tan đường nhanh hơn không. Bạn dùng 100 ml nước 20°C với 1 thìa đường, và 200 ml nước 60°C với 2 thìa đường."
+          },
+          "prompt_en": "Why is Nam's experiment NOT a fair test?",
+          "prompt_vi": "Vì sao thí nghiệm của Nam CHƯA phải là một Thí nghiệm Công bằng (Fair Test)?",
+          "options": [
+            "Because sugar cannot dissolve in water",
+            "Because he should use salt instead of sugar",
+            "Because he changed water volume and sugar amount at the same time as temperature",
+            "Because 60°C water is too cold"
+          ],
+          "answer_index": 2,
+          "explanation_vi": "Trong Fair Test chỉ được thay đổi ĐÚNG 1 biến kiểm tra (nhiệt độ), còn thể tích nước và lượng đường phải giữ giống hệt nhau."
+        },
+        {
+          "id": "sci_q11",
+          "type": "mcq",
+          "skill": "reasoning",
+          "lesson_id": "grade3_sci_u1a_skeleton_muscles",
+          "difficulty": "medium",
+          "prompt_en": "If a person broke a rib bone slightly, which vital organs need extra protection during recovery?",
+          "prompt_vi": "Nếu một người bị rạn xương sườn, các cơ quan quan trọng nào cần được bảo vệ cẩn thận nhất khi hồi phục?",
+          "options": ["Brain and eyes", "Heart and lungs", "Stomach and ankles", "Teeth and jaw"],
+          "answer_index": 1,
+          "explanation_vi": "Khung xương sườn (rib cage) bao bọc và bảo vệ trực tiếp cho tim và phổi."
+        },
+        {
+          "id": "sci_q12",
+          "type": "mcq",
+          "skill": "reasoning",
+          "lesson_id": "grade3_sci_u3_matter_states",
+          "difficulty": "medium",
+          "prompt_en": "You press a sealed syringe filled with air and it compresses easily. You try the same with water and it barely moves. Why?",
+          "prompt_vi": "Khi bịt đầu xi-lanh chứa không khí rồi ấn pit-tông thì nén vào được dễ dàng, nhưng với nước thì hầu như không nén được. Vì sao?",
+          "options": [
+            "Gas particles have big gaps between them, while liquid particles are already packed close together",
+            "Water is heavier than air",
+            "Air particles disappear when pressed",
+            "Liquid particles do not move at all"
+          ],
+          "answer_index": 0,
+          "explanation_vi": "Trong chất khí các hạt ở rất xa nhau nên nén ép lại được; chất lỏng các hạt đã sát nhau nên rất khó nén."
+        }
+      ]
+    },
+    {
+      "exam_id": "exam_math_midterm_01",
+      "subject": "math",
+      "title": "Kiểm tra Tổng hợp Toán học (Chương 1 – Chương 7)",
+      "subtitle": "Đánh giá đủ 4 kỹ năng: Lý thuyết, Tính toán, Hình học & Toán có lời văn",
+      "term": "Tổng hợp Kỳ 1",
+      "duration_minutes": 20,
+      "pass_score_pct": 70,
+      "covered_lessons": [
+        "grade3_math_u1_numbers_sequences",
+        "grade3_math_u2_add_sub_symbols",
+        "grade3_math_u3_mult_factors",
+        "grade3_math_u4_fractions",
+        "grade3_math_u5_rounding_division",
+        "grade3_math_u6_2d_symmetry",
+        "grade3_math_u7_angles"
+      ],
+      "created_at": "2026-12-13",
+      "questions": [
+        {
+          "id": "math_q01",
+          "type": "mcq",
+          "skill": "theory",
+          "lesson_id": "grade3_math_u1_numbers_sequences",
+          "difficulty": "easy",
+          "prompt_en": "Which temperature is COLDER: -8°C or -3°C?",
+          "prompt_vi": "Nhiệt độ nào LẠNH HƠN (bé hơn): -8°C hay -3°C?",
+          "options": ["-3°C vì 3 < 8", "Hai nhiệt độ bằng nhau", "-8°C vì nằm bên trái -3 trên trục số", "Không so sánh được số âm"],
+          "answer_index": 2,
+          "explanation_vi": "Trên trục số, -8 nằm bên trái -3 nên -8 < -3 (lạnh hơn)."
+        },
+        {
+          "id": "math_q02",
+          "type": "mcq",
+          "skill": "theory",
+          "lesson_id": "grade3_math_u5_rounding_division",
+          "difficulty": "medium",
+          "prompt_en": "Round 48,520 to the nearest THOUSAND.",
+          "prompt_vi": "Khi làm tròn số 48 520 đến hàng NGHÌN, ta được kết quả nào?",
+          "options": ["48 000", "49 000", "48 500", "50 000"],
+          "answer_index": 1,
+          "explanation_vi": "Chữ số hàng trăm là 5 (>= 5) nên ta làm tròn lên từ 48 000 thành 49 000."
+        },
+        {
+          "id": "math_q03",
+          "type": "mcq",
+          "skill": "theory",
+          "lesson_id": "grade3_math_u2_add_sub_symbols",
+          "difficulty": "medium",
+          "prompt_en": "An even number plus an odd number always equals...",
+          "prompt_vi": "Tổng của một số CHẴN và một số LẺ luôn là...",
+          "options": ["Một số lẻ", "Một số chẵn", "Số 0", "Lúc chẵn lúc lẻ"],
+          "answer_index": 0,
+          "explanation_vi": "Ví dụ: 4 + 3 = 7, 10 + 5 = 15. Chẵn + Lẻ luôn bằng Lẻ."
+        },
+        {
+          "id": "math_q04",
+          "type": "mcq",
+          "skill": "theory",
+          "lesson_id": "grade3_math_u3_mult_factors",
+          "difficulty": "medium",
+          "prompt_en": "Which statement about factors and multiples of 12 is TRUE?",
+          "prompt_vi": "Nhận định nào ĐÚNG về ước số (factors) và bội số (multiples) của 12?",
+          "options": [
+            "5 là ước số của 12",
+            "24 là ước số của 12",
+            "12 không chia hết cho 1",
+            "4 là ước số của 12 và 36 là bội số của 12"
+          ],
+          "answer_index": 3,
+          "explanation_vi": "12 chia hết cho 4 nên 4 là ước của 12; 12 x 3 = 36 nên 36 là bội của 12."
+        },
+        {
+          "id": "math_q05",
+          "type": "math_input",
+          "skill": "computation",
+          "lesson_id": "grade3_math_u1_numbers_sequences",
+          "difficulty": "easy",
+          "input_mode": "number",
+          "answer_num": 27,
+          "tolerance": 0,
+          "prompt_en": "Find the missing term in the sequence: -5; 3; 11; 19; ?",
+          "prompt_vi": "Tìm số tiếp theo trong dãy số quy luật cộng đều: -5; 3; 11; 19; ?",
+          "unit_vi": "",
+          "explanation_vi": "Mỗi số hạng tăng thêm 8 đơn vị (-5 + 8 = 3; ...; 19 + 8 = 27)."
+        },
+        {
+          "id": "math_q06",
+          "type": "math_input",
+          "skill": "computation",
+          "lesson_id": "grade3_math_u2_add_sub_symbols",
+          "difficulty": "medium",
+          "input_mode": "number",
+          "answer_num": 28,
+          "tolerance": 0,
+          "prompt_en": "Find the missing number □: 84 - □ = 31 + 25",
+          "prompt_vi": "Tìm giá trị của ô trống □ biết: 84 - □ = 31 + 25",
+          "unit_vi": "",
+          "explanation_vi": "Vế phải: 31 + 25 = 56. Vậy □ = 84 - 56 = 28."
+        },
+        {
+          "id": "math_q07",
+          "type": "math_input",
+          "skill": "computation",
+          "lesson_id": "grade3_math_u3_mult_factors",
+          "difficulty": "medium",
+          "input_mode": "number",
+          "answer_num": 432,
+          "tolerance": 0,
+          "prompt_en": "Calculate: 54 × 8",
+          "prompt_vi": "Đặt tính rồi tính (có thể dùng bảng nháp bên cạnh): 54 × 8 = ?",
+          "unit_vi": "",
+          "explanation_vi": "50 × 8 = 400; 4 × 8 = 32; tổng là 432."
+        },
+        {
+          "id": "math_q08",
+          "type": "math_input",
+          "skill": "computation",
+          "lesson_id": "grade3_math_u4_fractions",
+          "difficulty": "medium",
+          "input_mode": "fraction",
+          "answer_fraction": { "num": 3, "den": 5 },
+          "prompt_en": "Three identical pizzas are shared equally among 5 students. What fraction of a pizza does each student get?",
+          "prompt_vi": "Chia đều 3 chiếc bánh pizza cho 5 bạn. Mỗi bạn nhận được phân số nào của một chiếc bánh?",
+          "unit_vi": "chiếc bánh",
+          "explanation_vi": "Phép chia 3 : 5 viết dưới dạng phân số là 3/5."
+        },
+        {
+          "id": "math_q09",
+          "type": "mcq",
+          "skill": "geometry",
+          "lesson_id": "grade3_math_u6_2d_symmetry",
+          "difficulty": "easy",
+          "prompt_en": "How many lines of symmetry does a non-square rectangle have?",
+          "prompt_vi": "Một hình chữ nhật (không phải hình vuông) có bao nhiêu trục đối xứng?",
+          "options": ["1 trục", "2 trục", "4 trục", "0 trục"],
+          "answer_index": 1,
+          "explanation_vi": "Hình chữ nhật có 2 trục đối xứng đi qua trung điểm hai cặp cạnh đối diện (đường chéo không phải trục đối xứng)."
+        },
+        {
+          "id": "math_q10",
+          "type": "mcq",
+          "skill": "geometry",
+          "lesson_id": "grade3_math_u7_angles",
+          "difficulty": "easy",
+          "prompt_en": "An angle measures 115°. What type of angle is it?",
+          "prompt_vi": "Một góc có số đo 115° là loại góc gì?",
+          "options": ["Góc nhọn (Acute angle)", "Góc vuông (Right angle)", "Góc bẹt (Straight angle)", "Góc tù (Obtuse angle)"],
+          "answer_index": 3,
+          "explanation_vi": "Vì 90° < 115° < 180° nên góc 115° là góc tù (obtuse angle)."
+        },
+        {
+          "id": "math_q11",
+          "type": "mcq",
+          "skill": "geometry",
+          "lesson_id": "grade3_math_u6_2d_symmetry",
+          "difficulty": "medium",
+          "prompt_en": "Which 2D shape has 6 equal sides and 6 lines of symmetry?",
+          "prompt_vi": "Hình đa giác đều nào có 6 cạnh bằng nhau và 6 trục đối xứng?",
+          "options": ["Regular hexagon (Lục giác đều)", "Pentagon (Ngũ giác)", "Isosceles triangle (Tam giác cân)", "Trapezium (Hình thang)"],
+          "answer_index": 0,
+          "explanation_vi": "Hình lục giác đều (regular hexagon) có 6 cạnh và 6 trục đối xứng."
+        },
+        {
+          "id": "math_q12",
+          "type": "math_input",
+          "skill": "word_problem",
+          "lesson_id": "grade3_math_u5_rounding_division",
+          "difficulty": "medium",
+          "input_mode": "number",
+          "answer_num": 13,
+          "tolerance": 0,
+          "prompt_en": "A baker packs 96 cupcakes into boxes of 8 cupcakes, plus buys 1 extra gift box. How many boxes are there in total?",
+          "prompt_vi": "Cô thợ bánh xếp 96 chiếc bánh vào các hộp, mỗi hộp 8 chiếc, rồi chuẩn bị thêm 1 hộp quà riêng. Hỏi có tất cả bao nhiêu hộp?",
+          "unit_vi": "hộp",
+          "explanation_vi": "Số hộp xếp 96 bánh: 96 : 8 = 12 hộp. Cộng thêm 1 hộp quà riêng được 13 hộp."
+        },
+        {
+          "id": "math_q13",
+          "type": "math_input",
+          "skill": "word_problem",
+          "lesson_id": "grade3_math_u4_fractions",
+          "difficulty": "hard",
+          "input_mode": "number",
+          "answer_num": 18,
+          "tolerance": 0,
+          "prompt_en": "There are 45 students in a club. 2/5 of them wear glasses. How many students wear glasses?",
+          "prompt_vi": "Một câu lạc bộ có 45 học sinh. Biết 2/5 số học sinh đó đeo kính. Hỏi có bao nhiêu bạn đeo kính?",
+          "unit_vi": "bạn",
+          "explanation_vi": "1/5 của 45 là 45 : 5 = 9 bạn. Vậy 2/5 số học sinh là 9 × 2 = 18 bạn."
+        },
+        {
+          "id": "math_q14",
+          "type": "math_input",
+          "skill": "word_problem",
+          "lesson_id": "grade3_math_u3_mult_factors",
+          "difficulty": "medium",
+          "input_mode": "number",
+          "answer_num": 144,
+          "tolerance": 0,
+          "prompt_en": "A library has 6 bookshelves, and each shelf holds 24 books. How many books are there altogether?",
+          "prompt_vi": "Thư viện có 6 kệ sách, mỗi kệ xếp 24 quyển sách. Hỏi có tất cả bao nhiêu quyển sách?",
+          "unit_vi": "quyển",
+          "explanation_vi": "Tổng số sách là 24 × 6 = 144 quyển."
+        }
+      ]
+    }
+  ]
+}
