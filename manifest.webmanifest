@@ -1,7 +1,7 @@
 {
   "name": "Vũ trụ Khám phá · Space Explorer",
   "short_name": "Space Explorer",
-  "description": "Ứng dụng học tiếng Anh offline-first cho học sinh lớp 3–5: flashcard, nghe đọc và thử thách từ vựng.",
+  "description": "Ứng dụng học tập đa môn học offline-first (Tiếng Anh, Khoa học và Toán học) dành cho học sinh lớp 3–5.",
   "lang": "vi",
   "dir": "ltr",
   "start_url": "./",

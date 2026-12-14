@@ -1214,10 +1214,10 @@
     }
 
     var heroCopy = activeSubject === "science"
-      ? { title: "Khám phá Khoa học cùng Vũ trụ", sub: "Thẻ khái niệm, đọc hiểu hiện tượng, trò chơi phân loại và xếp chu trình tự nhiên." }
+      ? { title: "Khám phá Tri thức cùng Vũ trụ", sub: "Hành tinh Khoa học · Thẻ khái niệm, đọc hiểu hiện tượng, phân loại và xếp chu trình." }
       : activeSubject === "math"
-        ? { title: "Chinh phục Toán học cùng Vũ trụ", sub: "Ví dụ từng bước, bảng nháp cảm ứng trên iPad, bàn phím số & phân số trực quan." }
-        : { title: "Học tiếng Anh cùng Vũ trụ Khám phá", sub: "Chạm để lật thẻ, nghe phát âm và chơi thử thám tử từ vựng. Mọi thao tác đều bằng chạm." };
+        ? { title: "Khám phá Tri thức cùng Vũ trụ", sub: "Hành tinh Toán học · Giải đố lý thuyết, ví dụ từng bước, bảng nháp cảm ứng & toán có lời văn." }
+        : { title: "Khám phá Tri thức cùng Vũ trụ", sub: "Hành tinh Tiếng Anh · Chạm để lật thẻ, nghe phát âm, đọc hiểu và chơi mini-game." };
 
     setView(
       '<section class="hero">' +
