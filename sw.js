@@ -1,7 +1,7 @@
 /* Space Explorer · offline app shell
    Network-first for HTML, JS, CSS & JSON so updates never skew across versions;
    Cache-first for icons, manifest & vendor assets with offline fallback. */
-const CACHE = "set-v2.3.1";
+const CACHE = "set-v2.4.0";
 const SHELL = [
   "./",
   "index.html",
@@ -22,6 +22,7 @@ const SHELL = [
   "assets/js/math.js",
   "assets/js/exam.js",
   "assets/js/assessment.js",
+  "assets/js/sync.js",
   "assets/js/parent.js",
   "assets/js/data.js",
   "assets/js/app.js",

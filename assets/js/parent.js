@@ -159,6 +159,7 @@
     var data = totals();
     var tabs = [
       { key: "overview", label: "Tổng quan" },
+      { key: "sync", label: "Đồng bộ Drive" },
       { key: "import", label: "Nạp bài mới" },
       { key: "backup", label: "Sao lưu & In" }
     ];
@@ -207,7 +208,7 @@
         </div>
 
         <section id="parent-panel" class="parent-panel" role="tabpanel">
-          ${state.tab === "overview" ? overviewHtml(data, lessonCards) : state.tab === "import" ? importHtml() : backupHtml()}
+          ${state.tab === "overview" ? overviewHtml(data, lessonCards) : state.tab === "sync" ? syncHtml() : state.tab === "import" ? importHtml() : backupHtml()}
         </section>
       </div>`;
   }
@@ -274,6 +275,183 @@
       <div class="hint-card">${icon("info")}<div><strong>Giới hạn M4:</strong> PDF scan/ảnh chụp chưa có OCR; nên dùng PDF có lớp chữ (text-based). Bố mẹ có thể xem trước JSON trước khi cho con học.</div></div>`;
   }
 
+  function formatSyncTime(iso) {
+    if (!iso) return "Chưa đồng bộ lần nào";
+    try {
+      var d = new Date(iso);
+      return d.toLocaleString("vi-VN");
+    } catch (err) {
+      return String(iso);
+    }
+  }
+
+  function maskToken(tok) {
+    var s = String(tok || "");
+    if (!s) return "—";
+    if (s.length <= 6) return "••••••";
+    return s.slice(0, 3) + "••••" + s.slice(-3);
+  }
+
+  function syncHtml() {
+    var syncLib = window.SET_SYNC;
+    var cfg = syncLib ? syncLib.loadConfig() : { enabled: false, endpointUrl: "", familyToken: "", lastSyncedAt: null, lastStatus: "idle", lastError: "" };
+    var statusBadge = !cfg.enabled
+      ? '<span class="chip">Chưa kết nối</span>'
+      : cfg.lastStatus === "error"
+        ? '<span class="chip" style="background:rgba(239,68,68,0.16);color:#b91c1c">Lỗi đồng bộ</span>'
+        : '<span class="chip chip--cyan">Đang bật tự động</span>';
+
+    return `
+      <div class="parent-grid">
+        <section class="card parent-card">
+          <div class="eyebrow">Google Drive Auto-Sync · Phương án 3a</div>
+          <h2 class="parent-card__title">Trạng thái đồng bộ đám mây ${statusBadge}</h2>
+          <p class="parent-card__sub">Tự động gộp XP, bài đã học, Kho báu SRS và điểm Kiểm tra giữa PC, Tablet và Điện thoại về tệp <code>student_progress.json</code> trên Google Drive.</p>
+          <div class="dev-note" style="margin-bottom:12px">
+            <div><strong>Lần đồng bộ cuối:</strong> <span id="sync-last-time">${esc(formatSyncTime(cfg.lastSyncedAt))}</span></div>
+            <div><strong>Mã gia đình:</strong> <code>${esc(maskToken(cfg.familyToken))}</code></div>
+            ${cfg.lastError ? `<div style="color:#b91c1c;margin-top:4px"><strong>Chi tiết:</strong> ${esc(cfg.lastError)}</div>` : ""}
+          </div>
+          <div class="cta-row">
+            <button class="btn btn--primary" type="button" id="sync-now-btn" ${cfg.enabled ? "" : "disabled"}>${icon("refresh")}Đồng bộ ngay</button>
+            <button class="btn btn--outline" type="button" id="sync-qr-btn" ${cfg.enabled ? "" : "disabled"}>${icon("star")}QR ghép đôi máy khác</button>
+          </div>
+          <p class="dev-note" id="sync-action-status" role="status" aria-live="polite" style="margin-top:8px"></p>
+        </section>
+
+        <section class="card parent-card">
+          <div class="eyebrow">Cấu hình 1 lần</div>
+          <h2 class="parent-card__title">Kết nối Google Apps Script</h2>
+          <p class="parent-card__sub">Dán URL Web App từ <code>script.google.com</code> và Mã bí mật gia đình (<code>FAMILY_TOKEN</code>). Xem hướng dẫn chi tiết ở <code>HDSD_Cloud_Sync_Google_Drive.md</code>.</p>
+          <label class="field"><span>Web App URL</span><input id="sync-url-input" type="url" value="${esc(cfg.endpointUrl || "")}" placeholder="https://script.google.com/macros/s/.../exec"></label>
+          <label class="field"><span>Mã bí mật gia đình (FAMILY_TOKEN)</span><input id="sync-token-input" type="password" value="${esc(cfg.familyToken || "")}" placeholder="Ví dụ: bongcorn-2026-space"></label>
+          <div class="cta-row" style="margin-top:10px">
+            <button class="btn btn--primary" type="button" id="sync-save-btn">${icon("check")}Kiểm tra & Lưu</button>
+            <button class="btn btn--outline btn--sm" type="button" id="sync-gen-token">Gợi ý mã</button>
+            ${cfg.enabled ? `<button class="btn btn--outline btn--sm" type="button" id="sync-disconnect-btn">Ngắt kết nối</button>` : ""}
+          </div>
+          <p class="dev-note" id="sync-config-status" role="status" aria-live="polite"></p>
+        </section>
+      </div>
+      <div class="hint-card">${icon("lock")}<div><strong>Ghép đôi nhanh Tablet / Điện thoại:</strong> Sau khi lưu trên PC, bấm <strong>QR ghép đôi máy khác</strong> rồi dùng camera iPad/điện thoại quét 1 lần. Từ đó về sau mọi máy tự đồng bộ ngầm và gộp thông minh không ghi đè bài đã học.</div></div>`;
+  }
+
+  function showPairingQr(url) {
+    var overlay = document.createElement("div");
+    overlay.className = "share-modal";
+    overlay.innerHTML = `<div class="share-card" role="dialog" aria-modal="true" aria-labelledby="pair-title">
+      <button class="btn btn--ghost btn--icon share-close" type="button" aria-label="Đóng">${icon("x")}</button>
+      <div class="eyebrow">Ghép đôi thiết bị</div>
+      <h2 class="share-title" id="pair-title">Quét mã QR trên Tablet / Điện thoại</h2>
+      <div class="share-qr" id="pair-qr"></div>
+      <p class="dev-note">Mở link ghép đôi bằng trình duyệt trên iPad/điện thoại để tự động bật đồng bộ Google Drive.</p>
+      <div class="btn-row"><button class="btn btn--primary" type="button" data-pair-copy>${icon("globe")}Sao chép link ghép đôi</button></div>
+    </div>`;
+    document.body.appendChild(overlay);
+    try {
+      var qr = window.qrcode(0, "M");
+      qr.addData(url);
+      qr.make();
+      overlay.querySelector("#pair-qr").innerHTML = qr.createSvgTag({ cellSize: 5, margin: 2 });
+    } catch (err) {
+      overlay.querySelector("#pair-qr").innerHTML = '<p class="dev-note">Link quá dài để tạo QR — hãy bấm Sao chép link ghép đôi.</p>';
+    }
+    function close() { overlay.remove(); }
+    overlay.querySelector(".share-close").addEventListener("click", close);
+    overlay.addEventListener("click", function (ev) { if (ev.target === overlay) close(); });
+    overlay.querySelector("[data-pair-copy]").addEventListener("click", function () {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(url).then(function () { toast("Đã sao chép link ghép đôi."); });
+      }
+    });
+  }
+
+  function bindSync() {
+    var syncLib = window.SET_SYNC;
+    if (!syncLib) return;
+
+    var urlInput = rootEl.querySelector("#sync-url-input");
+    var tokenInput = rootEl.querySelector("#sync-token-input");
+    var cfgStatus = rootEl.querySelector("#sync-config-status");
+    var actStatus = rootEl.querySelector("#sync-action-status");
+
+    var genBtn = rootEl.querySelector("#sync-gen-token");
+    if (genBtn && tokenInput) {
+      genBtn.addEventListener("click", function () {
+        var rand = Math.random().toString(36).slice(2, 8) + Math.random().toString(36).slice(2, 6);
+        tokenInput.type = "text";
+        tokenInput.value = "space-" + rand;
+        if (cfgStatus) cfgStatus.textContent = "Đã tạo mã gợi ý — nhớ đặt đúng mã này vào Script Properties (FAMILY_TOKEN).";
+      });
+    }
+
+    var saveBtn = rootEl.querySelector("#sync-save-btn");
+    if (saveBtn) {
+      saveBtn.addEventListener("click", function () {
+        var endpointUrl = (urlInput && urlInput.value || "").trim();
+        var familyToken = (tokenInput && tokenInput.value || "").trim();
+        if (!syncLib.isValidEndpoint(endpointUrl) || !familyToken) {
+          if (cfgStatus) cfgStatus.textContent = "Cần nhập Web App URL (https://...) và FAMILY_TOKEN.";
+          return;
+        }
+        saveBtn.disabled = true;
+        if (cfgStatus) cfgStatus.textContent = "Đang kiểm tra kết nối tới Google Apps Script…";
+        syncLib.testConnection(endpointUrl, familyToken).then(function (pingRes) {
+          syncLib.saveConfig({ endpointUrl: endpointUrl, familyToken: familyToken, lastStatus: "ok", lastError: "" });
+          if (cfgStatus) cfgStatus.textContent = "Kết nối thành công tới thư mục \"" + (pingRes.folder_name || "Drive") + "\". Đang đồng bộ lần đầu…";
+          return api.syncNow ? api.syncNow(true) : Promise.resolve({ ok: true });
+        }).then(function (syncRes) {
+          saveBtn.disabled = false;
+          toast(syncRes && syncRes.ok === false ? "Đã lưu cấu hình nhưng đồng bộ lỗi." : "Đã kết nối & đồng bộ Google Drive thành công!");
+          render();
+        }).catch(function (err) {
+          saveBtn.disabled = false;
+          if (cfgStatus) cfgStatus.textContent = err && err.message ? err.message : "Kết nối thất bại.";
+        });
+      });
+    }
+
+    var nowBtn = rootEl.querySelector("#sync-now-btn");
+    if (nowBtn) {
+      nowBtn.addEventListener("click", function () {
+        nowBtn.disabled = true;
+        if (actStatus) actStatus.textContent = "Đang đồng bộ hai chiều với Google Drive…";
+        (api.syncNow ? api.syncNow(true) : Promise.resolve({ ok: false })).then(function (res) {
+          nowBtn.disabled = false;
+          if (res && res.ok) {
+            toast("Đồng bộ hoàn tất!");
+            render();
+          } else if (actStatus) {
+            actStatus.textContent = (res && res.error) || "Đồng bộ chưa thành công.";
+          }
+        });
+      });
+    }
+
+    var qrBtn = rootEl.querySelector("#sync-qr-btn");
+    if (qrBtn) {
+      qrBtn.addEventListener("click", function () {
+        var cfg = syncLib.loadConfig();
+        try {
+          var pairUrl = syncLib.buildPairingUrl(window.location.href, cfg.endpointUrl, cfg.familyToken);
+          showPairingQr(pairUrl);
+        } catch (err) {
+          toast(err && err.message ? err.message : "Không tạo được mã QR ghép đôi.");
+        }
+      });
+    }
+
+    var discBtn = rootEl.querySelector("#sync-disconnect-btn");
+    if (discBtn) {
+      discBtn.addEventListener("click", function () {
+        if (!window.confirm("Ngắt đồng bộ Google Drive trên thiết bị này? (Dữ liệu đã học vẫn được giữ nguyên.)")) return;
+        syncLib.clearConfig();
+        toast("Đã ngắt đồng bộ trên thiết bị này.");
+        render();
+      });
+    }
+  }
+
   function backupHtml() {
     return `
       <div class="parent-grid">
@@ -327,6 +505,7 @@
     var printButton = rootEl.querySelector("#print-sheet");
     if (printButton) printButton.addEventListener("click", printSheet);
     bindBackupImport();
+    if (state.tab === "sync") bindSync();
     if (state.tab === "import") bindImport();
   }
 

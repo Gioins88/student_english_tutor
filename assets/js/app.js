@@ -127,11 +127,69 @@
 
   var progress = loadProgress();
 
-  function saveProgress() {
+  function writeProgressRaw() {
     try {
       window.localStorage.setItem(STORE_KEY, JSON.stringify(progress));
     } catch (err) {
       toast("Không lưu được tiến độ trên thiết bị này.");
+    }
+  }
+
+  function updateSyncFooter(st) {
+    var el = document.getElementById("sync-footer-status");
+    if (!el) return;
+    if (!window.SET_SYNC) { el.textContent = ""; return; }
+    var cfg = window.SET_SYNC.loadConfig();
+    if (!cfg.enabled) { el.textContent = ""; return; }
+    if (st && st.status === "syncing") {
+      el.textContent = " · Drive: đang đồng bộ…";
+    } else if (cfg.lastStatus === "error") {
+      el.textContent = " · Drive: lỗi đồng bộ";
+    } else if (cfg.lastSyncedAt) {
+      el.textContent = " · Drive: đã đồng bộ";
+    } else {
+      el.textContent = " · Drive: sẵn sàng";
+    }
+  }
+
+  function runCloudSync(force) {
+    if (!window.SET_SYNC) return Promise.resolve({ skipped: true });
+    return window.SET_SYNC.syncNow({
+      force: Boolean(force),
+      getLocal: function () { return progress; },
+      applyMerged: applySyncedProgress,
+      onStatus: updateSyncFooter
+    });
+  }
+
+  function applySyncedProgress(merged) {
+    if (!merged || typeof merged !== "object") return;
+    var base = defaultProgress();
+    Object.keys(base).forEach(function (key) {
+      if (merged[key] !== undefined) base[key] = merged[key];
+    });
+    ["remembered", "review", "answered", "voice", "lego", "mistakes", "games", "stickers", "sections"].forEach(function (key) {
+      if (!base[key] || typeof base[key] !== "object" || Array.isArray(base[key])) base[key] = {};
+    });
+    if (!Array.isArray(base.examHistory)) base.examHistory = [];
+    progress = base;
+    writeProgressRaw();
+    var parts = parseHash();
+    var path = parts[0] || "home";
+    if (path === "home" || path === "rewards" || path === "exams" || path === "assessment") {
+      currentRoute = null;
+      route();
+    }
+  }
+
+  function saveProgress() {
+    writeProgressRaw();
+    if (window.SET_SYNC) {
+      window.SET_SYNC.scheduleSync({
+        getLocal: function () { return progress; },
+        applyMerged: applySyncedProgress,
+        onStatus: updateSyncFooter
+      }, 4000);
     }
   }
 
@@ -854,9 +912,10 @@
     Object.keys(base).forEach(function (key) {
       if (payload.progress[key] !== undefined) base[key] = payload.progress[key];
     });
-    ["remembered", "review", "answered", "voice", "lego", "mistakes", "games", "stickers"].forEach(function (key) {
+    ["remembered", "review", "answered", "voice", "lego", "mistakes", "games", "stickers", "sections"].forEach(function (key) {
       if (!base[key] || typeof base[key] !== "object" || Array.isArray(base[key])) base[key] = {};
     });
+    if (!Array.isArray(base.examHistory)) base.examHistory = [];
     progress = base;
     saveProgress();
     if (Array.isArray(payload.custom_lessons)) {
@@ -883,6 +942,7 @@
       exportBackup: exportBackup,
       restoreBackup: restoreBackup,
       saveProgress: saveProgress,
+      syncNow: runCloudSync,
       readCustomLessons: function () { return readCustomLessons().concat(MODEL.idbLessons || []); }
     };
     Object.defineProperty(parentApi, "lessons", { get: function () { return MODEL.lessons; } });
@@ -912,6 +972,54 @@
       window.location.replace("#/lesson/" + encodeURIComponent(lesson.id));
     } catch (err) {
       setView('<div class="card empty-state">' + icon("globe", "icon--lg") + '<h2 class="empty-state__title">Không nhập được bài chia sẻ</h2><p>' + esc(err.message || "Dữ liệu bài học bị lỗi.") + '</p><a class="btn btn--primary" href="#/home">Về trang chủ</a></div>');
+    }
+  }
+
+  function handleDevicePair() {
+    var raw = window.location.hash || "";
+    var query = raw.indexOf("?") !== -1 ? raw.slice(raw.indexOf("?") + 1) : "";
+    var encoded = "";
+    try {
+      encoded = new URLSearchParams(query).get("data") || "";
+    } catch (err) {
+      encoded = "";
+    }
+    var pair = (window.SET_SYNC && encoded) ? window.SET_SYNC.parsePairingData(encoded) : null;
+    if (!pair) {
+      setView('<div class="card empty-state">' + icon("lock", "icon--lg") + '<h2 class="empty-state__title">Mã ghép đôi không hợp lệ</h2><p>Link ghép đôi bị thiếu hoặc hỏng dữ liệu. Hãy tạo lại QR từ mục Phụ huynh trên máy đã cài.</p><a class="btn btn--primary" href="#/home">Về trang chủ</a></div>');
+      return;
+    }
+    var host = pair.endpointUrl.replace(/^https:\/\//, "").split("/")[0];
+    var tailTok = pair.familyToken.length > 4 ? "•••" + pair.familyToken.slice(-4) : "••••";
+    setView(
+      '<div class="card" style="max-width:600px;margin:28px auto;padding:28px">' +
+      '<div class="eyebrow">Ghép đôi thiết bị</div>' +
+      '<h1 style="margin:8px 0 10px">Kích hoạt Đồng bộ Google Drive?</h1>' +
+      '<p>Thiết bị này sẽ tự động đồng bộ tiến độ học (XP, bài học, Kho báu SRS, Điểm kiểm tra) qua Web App tại <code>' + esc(host) + '</code> (mã <code>' + esc(tailTok) + "</code>).</p>" +
+      '<div class="cta-row" style="margin-top:20px">' +
+      '<button class="btn btn--primary" type="button" id="confirm-pair-btn">' + icon("check") + "Xác nhận ghép đôi & Đồng bộ ngay</button>" +
+      '<a class="btn btn--outline" href="#/home">Hủy</a>' +
+      "</div>" +
+      '<p class="dev-note" id="pair-status" role="status" aria-live="polite" style="margin-top:10px"></p>' +
+      "</div>"
+    );
+    var confirmBtn = document.getElementById("confirm-pair-btn");
+    var pairStatus = document.getElementById("pair-status");
+    if (confirmBtn) {
+      confirmBtn.addEventListener("click", function () {
+        confirmBtn.disabled = true;
+        if (pairStatus) pairStatus.textContent = "Đang kiểm tra kết nối và gộp tiến độ…";
+        window.SET_SYNC.saveConfig({ endpointUrl: pair.endpointUrl, familyToken: pair.familyToken, lastStatus: "ok", lastError: "" });
+        runCloudSync(true).then(function (res) {
+          if (res && res.ok) {
+            toast("Ghép đôi & đồng bộ Google Drive thành công!");
+            window.location.replace("#/home");
+          } else {
+            confirmBtn.disabled = false;
+            if (pairStatus) pairStatus.textContent = (res && res.error) || "Không kết nối được với máy chủ đồng bộ.";
+          }
+        });
+      });
     }
   }
 
@@ -2650,6 +2758,10 @@
       handleSharedImport();
       return;
     }
+    if (path === "pair") {
+      handleDevicePair();
+      return;
+    }
     if (path === "lesson") {
       var lesson = lessonById(parts[1]);
       if (!lesson && (!MODEL.loaded.science || !MODEL.loaded.math)) {
@@ -2893,6 +3005,17 @@
       }
       currentRoute = null;
       onRouteChange();
+      updateSyncFooter();
+      runCloudSync(false);
+    });
+
+    var lastVisSync = 0;
+    window.addEventListener("online", function () { runCloudSync(false); });
+    document.addEventListener("visibilitychange", function () {
+      if (document.visibilityState === "visible" && Date.now() - lastVisSync > 30000) {
+        lastVisSync = Date.now();
+        runCloudSync(false);
+      }
     });
 
     registerServiceWorker();
