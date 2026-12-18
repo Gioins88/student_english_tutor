@@ -735,9 +735,16 @@
         return '<button class="' + cls + '" type="button" data-pal-idx="' + idx + '" aria-label="Câu ' + (idx + 1) + '">' + (idx + 1) + "</button>";
       }).join("");
 
-      var passageHtml = q.passage
-        ? '<div class="exam-passage"><h4>' + esc(q.passage.title || "Đoạn văn") + '</h4><p class="exam-passage__en">' + esc(q.passage.text_en) + "</p></div>"
-        : "";
+      var passageHtml = "";
+      if (q.passage) {
+        var pBody = q.passage.text_en
+          ? '<p class="exam-passage__en">' + esc(q.passage.text_en) + "</p>"
+          : "";
+        if (q.passage.text_vi && (!q.passage.text_en || rawExam.subject === "math")) {
+          pBody += '<p class="exam-passage__vi">' + esc(q.passage.text_vi) + "</p>";
+        }
+        passageHtml = '<div class="exam-passage"><h4>' + esc(q.passage.title || "Ngữ cảnh chung") + "</h4>" + pBody + "</div>";
+      }
 
       var bodyHtml = "";
       if (q.type === "mcq" || q.type === "listening_mcq") {
@@ -757,7 +764,7 @@
         }).join("");
         bodyHtml = passageHtml + listenCtrl + '<div class="answers" role="group">' + optsHtml + "</div>";
       } else if (q.type === "typing") {
-        bodyHtml = '<div class="exam-typing-wrap">' +
+        bodyHtml = passageHtml + '<div class="exam-typing-wrap">' +
           '<input class="exam-text-input" id="exam-typing-input" type="text" autocomplete="off" autocapitalize="none" spellcheck="false" value="' + esc(resp.text || "") + '" placeholder="' + esc(q.placeholder || "Nhập đáp án của con...") + '">' +
           "</div>";
       } else if (q.type === "speaking") {
@@ -810,7 +817,7 @@
           : '<div class="exam-num-wrap">' +
             '<input class="exam-num-input exam-num-input--wide" id="exam-num-input" type="text" inputmode="decimal" placeholder="Nhập đáp số..." value="' + esc(resp.text || "") + '">' +
             unitHtml + "</div>";
-        bodyHtml = inputsHtml +
+        bodyHtml = passageHtml + inputsHtml +
           '<div style="margin-top:14px">' +
           '<button class="btn btn--outline btn--sm" type="button" id="exam-pad-toggle">' + icon("pen") + (scratchOpen ? "Ẩn bảng nháp" : "Mở bảng nháp tính tay") + "</button>" +
           (scratchOpen ? '<div class="exam-pad-box"><canvas id="exam-pad-canvas" width="520" height="220"></canvas><div class="exam-pad-tools"><button class="btn btn--ghost btn--sm" type="button" id="exam-pad-clear">Xóa nháp</button></div></div>' : "") +
