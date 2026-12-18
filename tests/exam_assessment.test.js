@@ -128,7 +128,9 @@ test("computeAssessment combines lesson sections, SRS due mistakes, and exam his
       "grade3_math_u1_numbers_sequences:math-theory": { done: 10, total: 10, completed: true },
       "grade3_math_u2_add_sub_symbols:math-practice": { done: 10, total: 10, completed: true },
       "grade3_math_u3_mult_factors:math-practice": { done: 10, total: 10, completed: true },
-      "grade3_math_u4_fractions:math-word": { done: 10, total: 10, completed: true }
+      "grade3_math_u4_fractions:math-word": { done: 10, total: 10, completed: true },
+      "grade3_math_u5_rounding_division:math-practice": { done: 10, total: 10, completed: true },
+      "grade3_math_u6_2d_symmetry:math-theory": { done: 10, total: 10, completed: true }
     },
     mistakes: {
       "grade3_math_u4_fractions:math_q13": {

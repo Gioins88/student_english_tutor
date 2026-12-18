@@ -5754,6 +5754,944 @@
           "warnings": []
         }
       }
+    },
+    {
+      "schema_version": "1.0.0",
+      "lesson_id": "grade3_sci_u3b_chemical_reactions",
+      "subject": "science",
+      "content_lang": "vi",
+      "grade_level": "3",
+      "cefr": "A1",
+      "unit": "Chương 3 · Vật chất (Phần 2)",
+      "title": "Phản ứng hóa học & Hiện tượng gỉ sét",
+      "subtitle_vi": "Nhận biết chất mới từ phản ứng hóa học, hiện tượng gỉ sét và 4 cách phòng ngừa.",
+      "source_pdf": "3.4_Phản-ứng-hóa-học.pdf",
+      "theme": "science",
+      "estimated_minutes": 18,
+      "learning_objectives": [
+        "Kể được các chất mới hình thành từ phản ứng hóa học (bê tông, tro và khí, gỉ sét).",
+        "Trình bày được hiện tượng gỉ sét (oxy hóa sắt tạo lớp nâu đỏ) và tác hại.",
+        "Nêu được các cách phòng ngừa gỉ sét: sơn chống gỉ, lọc khí giảm mưa axit, giữ khô ráo, dùng đồng/nhôm/titan."
+      ],
+      "vocabulary": [],
+      "grammar_patterns": [],
+      "reading_dialogues": [
+        {
+          "id": "sci3b_read_1",
+          "title": "Bí mật biến đổi chất & Cách chống gỉ sét",
+          "lines": [
+            {
+              "speaker": "An",
+              "en": "Why did Dad paint our iron gate today?",
+              "vi": "Sao hôm nay bố lại sơn lại cổng sắt thế mẹ?"
+            },
+            {
+              "speaker": "Mẹ",
+              "en": "Because iron rusts when exposed to air and water!",
+              "vi": "Vì sắt để ngoài không khí và nước sẽ bị oxy hóa tạo lớp gỉ màu nâu đỏ!"
+            },
+            {
+              "speaker": "An",
+              "en": "Is rusting a chemical reaction?",
+              "vi": "Gỉ sét có phải là phản ứng hóa học không ạ?"
+            },
+            {
+              "speaker": "Mẹ",
+              "en": "Yes! Just like mixing cement, sand, water, and limestone into concrete, or burning coal into ash and gases — a new substance is formed.",
+              "vi": "Đúng rồi! Cũng như trộn xi-măng, cát, nước, đá vôi thành bê tông hay đốt than thành tro và khí — đều tạo ra chất mới."
+            },
+            {
+              "speaker": "An",
+              "en": "So anti-rust paint, keeping metal dry, filtering air, and using aluminum or titanium all help prevent rust!",
+              "vi": "Vậy sơn chống gỉ, giữ khô ráo, lọc khí giảm mưa axit và dùng đồng, nhôm, titan đều giúp ngăn gỉ sét!"
+            }
+          ],
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Bài 3.4: Phản ứng hóa học & Hiện tượng gỉ sét"
+        }
+      ],
+      "science_blocks": {
+        "concept_cards": [
+          {
+            "id": "sci3b_c1",
+            "term_vi": "Phản ứng hóa học",
+            "term_en": "Chemical reaction",
+            "definition_vi": "Quá trình một số chất trộn với nhau, biến đổi và hình thành chất mới hoặc vật liệu mới.",
+            "definition_en": "Process where substances combine and change into a new substance or material.",
+            "example_vi": "Trộn xi-măng, cát, nước, đá vôi tạo thành bê tông.",
+            "example_en": "Mixing cement, sand, water, limestone forms concrete.",
+            "icon": "⚗️",
+            "source_page": 1
+          },
+          {
+            "id": "sci3b_c2",
+            "term_vi": "Chất mới",
+            "term_en": "New substance",
+            "definition_vi": "Chất được tạo ra sau phản ứng hóa học, có tính chất khác với các chất ban đầu.",
+            "definition_en": "Substance formed after a chemical reaction with different properties.",
+            "example_vi": "Tro và các chất khí sinh ra khi đốt than.",
+            "example_en": "Ash and gases formed when burning coal.",
+            "icon": "✨",
+            "source_page": 1
+          },
+          {
+            "id": "sci3b_c3",
+            "term_vi": "Tạo bê tông",
+            "term_en": "Making concrete",
+            "definition_vi": "Trộn xi-măng với cát, nước và đá vôi tạo phản ứng hóa học hình thành bê tông cứng chắc.",
+            "definition_en": "Mixing cement, sand, water, and limestone reacts to form hard concrete.",
+            "example_vi": "Dùng bê tông để xây cầu, đường và nhà cao tầng.",
+            "example_en": "Concrete is used to build bridges, roads, and buildings.",
+            "icon": "🧱",
+            "source_page": 1
+          },
+          {
+            "id": "sci3b_c4",
+            "term_vi": "Đốt cháy nhiên liệu",
+            "term_en": "Burning coal / combustion",
+            "definition_vi": "Đốt than tạo ra phản ứng hóa học sinh ra tro và các chất khí khác.",
+            "definition_en": "Burning coal causes a chemical reaction producing ash and gases.",
+            "example_vi": "Than cháy hết chỉ còn lại lớp tro xám.",
+            "example_en": "After burning, coal turns into gray ash.",
+            "icon": "🔥",
+            "source_page": 1
+          },
+          {
+            "id": "sci3b_c5",
+            "term_vi": "Hiện tượng gỉ sét",
+            "term_en": "Rusting",
+            "definition_vi": "Hiện tượng kim loại (đặc biệt là sắt và hợp kim của sắt) bị oxy hóa trong môi trường tự nhiên.",
+            "definition_en": "Oxidation of metals, especially iron and its alloys, in nature.",
+            "example_vi": "Thanh sắt để ngoài mưa lâu ngày bị gỉ.",
+            "example_en": "An iron bar left in the rain becomes rusty.",
+            "icon": "🔩",
+            "source_page": 1
+          },
+          {
+            "id": "sci3b_c6",
+            "term_vi": "Lớp gỉ màu nâu đỏ",
+            "term_en": "Reddish-brown rust layer",
+            "definition_vi": "Lớp phủ xốp màu nâu đỏ xuất hiện trên bề mặt kim loại bị oxy hóa.",
+            "definition_en": "A reddish-brown coating that forms on oxidized metal surfaces.",
+            "example_vi": "Xích xe đạp bị gỉ có màu nâu đỏ và dễ gãy.",
+            "example_en": "A rusty bike chain turns reddish-brown and brittle.",
+            "icon": "🟤",
+            "source_page": 1
+          },
+          {
+            "id": "sci3b_c7",
+            "term_vi": "Tác hại của gỉ sét",
+            "term_en": "Damage from rust",
+            "definition_vi": "Gỉ sét làm ăn mòn, hư hại xe cộ, cầu cống, tòa nhà và nhiều đồ dùng kim loại.",
+            "definition_en": "Rust damages vehicles, bridges, buildings, and metal objects.",
+            "example_vi": "Khung cửa sắt bị gỉ dễ mục và hỏng bản lề.",
+            "example_en": "Rusty iron window frames weaken and break.",
+            "icon": "⚠️",
+            "source_page": 1
+          },
+          {
+            "id": "sci3b_c8",
+            "term_vi": "Sơn chống gỉ",
+            "term_en": "Anti-rust paint",
+            "definition_vi": "Phủ lớp sơn lên bề mặt kim loại để tạo màng ngăn tiếp xúc trực tiếp với không khí và nước.",
+            "definition_en": "Coating metal with paint to block direct contact with air and water.",
+            "example_vi": "Sơn cổng sắt và vỏ tàu thủy định kỳ.",
+            "example_en": "Painting iron gates and ship hulls regularly.",
+            "icon": "🎨",
+            "source_page": 1
+          },
+          {
+            "id": "sci3b_c9",
+            "term_vi": "Giữ kim loại khô ráo",
+            "term_en": "Keeping metal dry",
+            "definition_vi": "Tránh để đồ kim loại ở nơi có độ ẩm cao hoặc tiếp xúc với nước để hạn chế oxy hóa.",
+            "definition_en": "Avoiding damp places or water contact to slow oxidation.",
+            "example_vi": "Lau khô dao, kéo và dụng cụ sau khi rửa.",
+            "example_en": "Wiping knives and tools dry after washing.",
+            "icon": "☀️",
+            "source_page": 1
+          },
+          {
+            "id": "sci3b_c10",
+            "term_vi": "Hợp kim ít bị gỉ & Lọc khí",
+            "term_en": "Corrosion-resistant metals & Air filtration",
+            "definition_vi": "Dùng đồng, nhôm, titan ít bị oxy hóa hơn sắt; dùng hệ thống lọc khí để giảm mưa axit.",
+            "definition_en": "Using copper, aluminum, titanium; filtering air to reduce acid rain.",
+            "example_vi": "Khung máy bay làm bằng hợp kim nhôm và titan.",
+            "example_en": "Aircraft frames use aluminum and titanium alloys.",
+            "icon": "🛡️",
+            "source_page": 1
+          }
+        ],
+        "sort_challenges": [
+          {
+            "id": "sci3b_sort_1",
+            "title_vi": "Phân loại biến đổi: Phản ứng hóa học vs Biến đổi vật lý",
+            "title_en": "Chemical Reaction vs Physical Change",
+            "prompt_vi": "Kéo từng hiện tượng vào nhóm đúng: Tạo chất mới hay Giữ nguyên chất ban đầu?",
+            "prompt_en": "Sort each phenomenon into Chemical Reaction or Physical Change.",
+            "buckets": [
+              "Phản ứng hóa học (tạo chất mới)",
+              "Không tạo chất mới"
+            ],
+            "items": [
+              {
+                "text": "Đốt than thành tro và khí",
+                "bucket": 0
+              },
+              {
+                "text": "Sắt bị gỉ nâu đỏ ngoài mưa",
+                "bucket": 0
+              },
+              {
+                "text": "Trộn xi-măng, cát, nước thành bê tông",
+                "bucket": 0
+              },
+              {
+                "text": "Nước đá tan thành nước lỏng",
+                "bucket": 1
+              }
+            ],
+            "hint_vi": "Phản ứng hóa học luôn tạo ra chất mới hoặc vật liệu mới."
+          },
+          {
+            "id": "sci3b_sort_2",
+            "title_vi": "Nên làm vs Tránh làm để phòng ngừa gỉ sét",
+            "title_en": "Rust Prevention: Do vs Avoid",
+            "prompt_vi": "Phân loại các hành động sau theo tác dụng chống gỉ sét.",
+            "prompt_en": "Classify actions that prevent rust vs cause rust.",
+            "buckets": [
+              "Nên làm (Chống gỉ)",
+              "Nên tránh (Dễ gây gỉ)"
+            ],
+            "items": [
+              {
+                "text": "Phủ sơn chống gỉ lên cổng sắt",
+                "bucket": 0
+              },
+              {
+                "text": "Giữ dụng cụ sắt khô ráo",
+                "bucket": 0
+              },
+              {
+                "text": "Để xe đạp sắt ngoài trời mưa ẩm",
+                "bucket": 1
+              },
+              {
+                "text": "Để kim loại tiếp xúc mưa axit",
+                "bucket": 1
+              }
+            ],
+            "hint_vi": "Không khí ẩm, nước và mưa axit thúc đẩy gỉ sét."
+          },
+          {
+            "id": "sci3b_sort_3",
+            "title_vi": "Kim loại dễ gỉ sét vs Kim loại ít bị oxy hóa",
+            "title_en": "Rust-Prone vs Corrosion-Resistant",
+            "prompt_vi": "Phân loại các kim loại theo mức độ dễ bị oxy hóa trong tự nhiên.",
+            "prompt_en": "Sort metals by tendency to rust/oxidize.",
+            "buckets": [
+              "Dễ bị gỉ sét",
+              "Ít bị oxy hóa hơn sắt"
+            ],
+            "items": [
+              {
+                "text": "Sắt nguyên chất",
+                "bucket": 0
+              },
+              {
+                "text": "Hợp kim của sắt không sơn",
+                "bucket": 0
+              },
+              {
+                "text": "Nhôm và Titan",
+                "bucket": 1
+              },
+              {
+                "text": "Đồng",
+                "bucket": 1
+              }
+            ],
+            "hint_vi": "Sắt dễ gỉ nâu đỏ; đồng, nhôm, titan ít bị oxy hóa hơn."
+          },
+          {
+            "id": "sci3b_sort_4",
+            "title_vi": "Chất ban đầu vs Chất mới tạo thành",
+            "title_en": "Reactants vs New Products",
+            "prompt_vi": "Phân loại đâu là chất ban đầu và đâu là sản phẩm mới sau phản ứng.",
+            "prompt_en": "Sort starting substances vs newly formed substances.",
+            "buckets": [
+              "Chất ban đầu",
+              "Chất mới tạo thành"
+            ],
+            "items": [
+              {
+                "text": "Xi-măng, cát, nước, đá vôi",
+                "bucket": 0
+              },
+              {
+                "text": "Bê tông cứng chắc",
+                "bucket": 1
+              },
+              {
+                "text": "Than đá trước khi đốt",
+                "bucket": 0
+              },
+              {
+                "text": "Tro và các chất khí",
+                "bucket": 1
+              }
+            ],
+            "hint_vi": "Sau mũi tên (=>) là chất mới hình thành."
+          },
+          {
+            "id": "sci3b_sort_5",
+            "title_vi": "Nhận biết dấu hiệu gỉ sét",
+            "title_en": "Signs of Rust vs Clean Metal",
+            "prompt_vi": "Phân loại đặc điểm của kim loại bị gỉ và kim loại được bảo vệ tốt.",
+            "prompt_en": "Classify signs of rusted metal vs protected metal.",
+            "buckets": [
+              "Dấu hiệu bị gỉ sét",
+              "Kim loại được bảo vệ"
+            ],
+            "items": [
+              {
+                "text": "Có lớp phủ màu nâu đỏ",
+                "bucket": 0
+              },
+              {
+                "text": "Bề mặt sần sùi, dễ mục gãy",
+                "bucket": 0
+              },
+              {
+                "text": "Có lớp sơn phủ kín bóng đẹp",
+                "bucket": 1
+              },
+              {
+                "text": "Khô ráo, sáng bóng",
+                "bucket": 1
+              }
+            ],
+            "hint_vi": "Gỉ sét thường tạo lớp phủ màu nâu đỏ trên bề mặt."
+          },
+          {
+            "id": "sci3b_sort_6",
+            "title_vi": "Giải pháp bảo vệ: Bề mặt vs Môi trường",
+            "title_en": "Surface Protection vs Environment Control",
+            "prompt_vi": "Phân loại giải pháp chống gỉ tác động vào bề mặt kim loại hay môi trường.",
+            "prompt_en": "Classify protection methods.",
+            "buckets": [
+              "Bảo vệ bề mặt / Vật liệu",
+              "Kiểm soát môi trường"
+            ],
+            "items": [
+              {
+                "text": "Dùng sơn chống gỉ",
+                "bucket": 0
+              },
+              {
+                "text": "Thay sắt bằng nhôm hoặc titan",
+                "bucket": 0
+              },
+              {
+                "text": "Dùng hệ thống lọc khí giảm mưa axit",
+                "bucket": 1
+              },
+              {
+                "text": "Tránh đặt đồ ở nơi độ ẩm cao",
+                "bucket": 1
+              }
+            ],
+            "hint_vi": "Sơn và chọn hợp kim là ở vật liệu; lọc khí và giữ khô ráo là ở môi trường."
+          },
+          {
+            "id": "sci3b_sort_7",
+            "title_vi": "Tác hại của gỉ sét đối với đồ vật",
+            "title_en": "Objects Affected by Rust",
+            "prompt_vi": "Phân loại đồ vật nào có nguy cơ hư hại do gỉ sét sắt.",
+            "prompt_en": "Sort objects vulnerable to iron rusting.",
+            "buckets": [
+              "Dễ bị hư hại do gỉ sét",
+              "Không bị gỉ sét"
+            ],
+            "items": [
+              {
+                "text": "Xe cộ có khung sắt",
+                "bucket": 0
+              },
+              {
+                "text": "Cầu thép và cốt thép tòa nhà",
+                "bucket": 0
+              },
+              {
+                "text": "Cốc thủy tinh",
+                "bucket": 1
+              },
+              {
+                "text": "Ghế nhựa",
+                "bucket": 1
+              }
+            ],
+            "hint_vi": "Chỉ kim loại (nhất là sắt) mới bị gỉ sét."
+          },
+          {
+            "id": "sci3b_sort_8",
+            "title_vi": "Ví dụ phản ứng hóa học trong đời sống",
+            "title_en": "Everyday Chemical Reactions",
+            "prompt_vi": "Nhóm các ví dụ theo loại phản ứng được học trong Bài 3.4.",
+            "prompt_en": "Group examples from Lesson 3.4.",
+            "buckets": [
+              "Phản ứng tạo vật liệu / nhiệt",
+              "Phản ứng oxy hóa (gỉ sét)"
+            ],
+            "items": [
+              {
+                "text": "Xi-măng + cát + nước + đá vôi => bê tông",
+                "bucket": 0
+              },
+              {
+                "text": "Đốt than => tro và chất khí",
+                "bucket": 0
+              },
+              {
+                "text": "Sắt để ngoài không khí ẩm => gỉ nâu đỏ",
+                "bucket": 1
+              },
+              {
+                "text": "Đinh sắt ngâm nước lâu ngày bị gỉ",
+                "bucket": 1
+              }
+            ],
+            "hint_vi": "Gỉ sét là phản ứng oxy hóa kim loại."
+          },
+          {
+            "id": "sci3b_sort_9",
+            "title_vi": "Đúng hay Sai về Phản ứng hóa học?",
+            "title_en": "True or False: Chemical Reactions",
+            "prompt_vi": "Phân loại các nhận định sau thành Đúng hoặc Sai.",
+            "prompt_en": "Classify statements as True or False.",
+            "buckets": [
+              "Nhận định Đúng",
+              "Nhận định Sai"
+            ],
+            "items": [
+              {
+                "text": "Phản ứng hóa học tạo ra chất mới",
+                "bucket": 0
+              },
+              {
+                "text": "Sơn chống gỉ ngăn kim loại tiếp xúc không khí và nước",
+                "bucket": 0
+              },
+              {
+                "text": "Gỉ sét có màu xanh lá và làm sắt cứng hơn",
+                "bucket": 1
+              },
+              {
+                "text": "Mưa axit giúp bảo vệ sắt khỏi gỉ",
+                "bucket": 1
+              }
+            ],
+            "hint_vi": "Gỉ sét có màu nâu đỏ và làm hư hại kim loại."
+          },
+          {
+            "id": "sci3b_sort_10",
+            "title_vi": "Chuẩn bị thí nghiệm quan sát gỉ sét",
+            "title_en": "Rust Observation Setup",
+            "prompt_vi": "Phân loại yếu tố giúp đinh sắt nhanh gỉ vs giữ đinh sắt không gỉ.",
+            "prompt_en": "Sort conditions that promote vs prevent rusting.",
+            "buckets": [
+              "Làm đinh sắt nhanh gỉ",
+              "Giúp đinh sắt không gỉ"
+            ],
+            "items": [
+              {
+                "text": "Tiếp xúc trực tiếp với nước và không khí",
+                "bucket": 0
+              },
+              {
+                "text": "Đặt ở nơi độ ẩm cao",
+                "bucket": 0
+              },
+              {
+                "text": "Sơn phủ kín bề mặt đinh",
+                "bucket": 1
+              },
+              {
+                "text": "Cất trong hộp kín khô ráo",
+                "bucket": 1
+              }
+            ],
+            "hint_vi": "Cần cả không khí (oxy) và nước ẩm để sắt bị gỉ nhanh."
+          }
+        ],
+        "sequence_challenges": [
+          {
+            "id": "sci3b_seq_1",
+            "title_vi": "Quá trình hình thành gỉ sét",
+            "title_en": "How Rust Forms",
+            "prompt_vi": "Sắp xếp trình tự hình thành gỉ sét trên thanh sắt.",
+            "prompt_en": "Order the steps of rust formation.",
+            "steps": [
+              "Thanh sắt tiếp xúc với không khí và nước ẩm",
+              "Sắt bị oxy hóa trong môi trường tự nhiên",
+              "Lớp phủ màu nâu đỏ hình thành trên bề mặt",
+              "Kim loại bị ăn mòn và hư hại dần"
+            ],
+            "explanation_vi": "Sắt tiếp xúc nước và không khí sẽ bị oxy hóa tạo lớp gỉ nâu đỏ."
+          },
+          {
+            "id": "sci3b_seq_2",
+            "title_vi": "Quy trình tạo bê tông",
+            "title_en": "Making Concrete",
+            "prompt_vi": "Sắp xếp các bước tạo thành bê tông trong xây dựng.",
+            "prompt_en": "Order the steps to make concrete.",
+            "steps": [
+              "Chuẩn bị xi-măng, cát, đá vôi và nước",
+              "Trộn đều các nguyên liệu với nhau",
+              "Phản ứng hóa học xảy ra giữa các chất",
+              "Hình thành vật liệu mới là bê tông cứng chắc"
+            ],
+            "explanation_vi": "Trộn xi-măng, cát, nước, đá vôi tạo phản ứng hóa học sinh ra bê tông."
+          },
+          {
+            "id": "sci3b_seq_3",
+            "title_vi": "Quy trình sơn chống gỉ cho cổng sắt",
+            "title_en": "Painting an Iron Gate",
+            "prompt_vi": "Sắp xếp các bước sơn chống gỉ đúng cách.",
+            "prompt_en": "Order the steps to apply anti-rust paint.",
+            "steps": [
+              "Làm sạch bụi bẩn và lau thật khô cổng sắt",
+              "Quét lớp sơn chống gỉ phủ kín bề mặt",
+              "Chờ lớp sơn khô tạo thành màng bảo vệ",
+              "Kim loại được ngăn cách với không khí và nước"
+            ],
+            "explanation_vi": "Phải làm sạch và khô bề mặt trước khi sơn tạo màng chắn không khí và nước."
+          },
+          {
+            "id": "sci3b_seq_4",
+            "title_vi": "Quá trình đốt cháy than",
+            "title_en": "Burning Coal",
+            "prompt_vi": "Sắp xếp diễn biến phản ứng khi đốt than.",
+            "prompt_en": "Order the process of burning coal.",
+            "steps": [
+              "Đặt than khô vào bếp và châm lửa",
+              "Than phản ứng với oxy khi cháy tỏa nhiệt",
+              "Các chất khí bay lên trong quá trình cháy",
+              "Phần còn lại sau phản ứng là tro"
+            ],
+            "explanation_vi": "Đốt than là phản ứng hóa học tạo ra tro và các chất khí khác."
+          },
+          {
+            "id": "sci3b_seq_5",
+            "title_vi": "Bảo quản dụng cụ kim loại sau khi dùng",
+            "title_en": "Tool Care After Use",
+            "prompt_vi": "Sắp xếp các bước bảo quản kéo/dao bằng sắt sau khi rửa.",
+            "prompt_en": "Order how to care for metal tools.",
+            "steps": [
+              "Rửa sạch dụng cụ bằng nước",
+              "Dùng khăn lau thật khô bề mặt kim loại",
+              "Kiểm tra xem có vết ẩm đọng lại không",
+              "Cất dụng cụ ở nơi khô ráo, thoáng mát"
+            ],
+            "explanation_vi": "Giữ kim loại khô ráo, tránh độ ẩm cao giúp ngăn ngừa gỉ sét."
+          },
+          {
+            "id": "sci3b_seq_6",
+            "title_vi": "Giảm thiểu mưa axit gây gỉ công trình",
+            "title_en": "Reducing Acid Rain",
+            "prompt_vi": "Sắp xếp chuỗi nguyên nhân – giải pháp giảm mưa axit.",
+            "prompt_en": "Order the air filtration solution chain.",
+            "steps": [
+              "Nhà máy lắp đặt hệ thống lọc khí thải",
+              "Lượng khí gây ô nhiễm không khí giảm xuống",
+              "Giảm hiện tượng mưa axit ăn mòn",
+              "Cầu cống và tòa nhà kim loại bền lâu hơn"
+            ],
+            "explanation_vi": "Hệ thống lọc khí giúp giảm ô nhiễm không khí gây mưa axit."
+          },
+          {
+            "id": "sci3b_seq_7",
+            "title_vi": "Chọn vật liệu chống gỉ khi thiết kế xe đạp",
+            "title_en": "Choosing Rust-Resistant Materials",
+            "prompt_vi": "Sắp xếp các bước chọn vật liệu bền cho khung xe.",
+            "prompt_en": "Order material selection for a durable bike.",
+            "steps": [
+              "Xác định bộ phận thường tiếp xúc nắng mưa",
+              "So sánh sắt dễ gỉ với hợp kim nhôm hoặc titan",
+              "Chọn hợp kim nhôm/titan ít bị oxy hóa",
+              "Phủ thêm lớp sơn bảo vệ tăng độ bền"
+            ],
+            "explanation_vi": "Dùng nhôm, titan hoặc hợp kim ít bị oxy hóa hơn sắt giúp hạn chế gỉ."
+          },
+          {
+            "id": "sci3b_seq_8",
+            "title_vi": "Thí nghiệm nhận biết phản ứng hóa học",
+            "title_en": "Identifying a Chemical Reaction",
+            "prompt_vi": "Sắp xếp các bước kiểm tra xem có phản ứng hóa học xảy ra hay không.",
+            "prompt_en": "Order steps to identify a chemical reaction.",
+            "steps": [
+              "Quan sát trạng thái, màu sắc các chất ban đầu",
+              "Trộn hoặc đun nóng các chất với nhau",
+              "Quan sát xem có chất mới (tro, khí, gỉ, bê tông) tạo ra không",
+              "Kết luận có phản ứng hóa học nếu xuất hiện chất mới"
+            ],
+            "explanation_vi": "Dấu hiệu cốt lõi của phản ứng hóa học là hình thành chất mới."
+          },
+          {
+            "id": "sci3b_seq_9",
+            "title_vi": "Xử lý xe đạp bị gỉ nhẹ ở xích",
+            "title_en": "Fixing a Slightly Rusty Chain",
+            "prompt_vi": "Sắp xếp trình tự xử lý khi phát hiện xích xe bắt đầu gỉ.",
+            "prompt_en": "Order steps to treat early rust.",
+            "steps": [
+              "Quan sát phát hiện vết gỉ màu nâu đỏ",
+              "Làm sạch lớp gỉ và lau khô xích xe",
+              "Tra dầu/chất bảo vệ ngăn tiếp xúc nước và không khí",
+              "Cất xe dưới mái che khô ráo khi không dùng"
+            ],
+            "explanation_vi": "Loại bỏ ẩm và tạo lớp ngăn không khí-nước giúp chặn gỉ lan rộng."
+          },
+          {
+            "id": "sci3b_seq_10",
+            "title_vi": "Tổng kết 3 phản ứng hóa học Bài 3.4",
+            "title_en": "Reviewing 3 Key Reactions",
+            "prompt_vi": "Sắp xếp từ khái niệm đến ví dụ và phòng ngừa theo mạch bài học.",
+            "prompt_en": "Order the lesson flow.",
+            "steps": [
+              "Hiểu phản ứng hóa học là quá trình tạo chất mới",
+              "Nhận biết ví dụ: trộn bê tông, đốt than, gỉ sét",
+              "Hiểu gỉ sét là oxy hóa sắt tạo lớp nâu đỏ",
+              "Áp dụng sơn, giữ khô ráo, lọc khí và dùng hợp kim"
+            ],
+            "explanation_vi": "Mạch bài 3.4 đi từ khái niệm phản ứng hóa học đến hiện tượng gỉ sét và phòng ngừa."
+          }
+        ]
+      },
+      "quiz_bank": [
+        {
+          "id": "sci3b_q1",
+          "game_type": "quiz",
+          "skill": "science",
+          "prompt_en": "What is a chemical reaction?",
+          "prompt_vi": "Phản ứng hóa học là gì?",
+          "options": [
+            "Quá trình các chất trộn với nhau biến đổi và tạo thành chất mới hoặc vật liệu mới",
+            "Quá trình cắt nhỏ một tờ giấy thành nhiều mảnh",
+            "Quá trình nước lỏng đông đặc thành nước đá",
+            "Quá trình trộn cát khô với sỏi mà không đổi chất"
+          ],
+          "answer_index": 0,
+          "hint_vi": "Nhớ từ khóa: biến đổi và hình thành chất mới.",
+          "explanation_vi": "Khi trộn một số chất với nhau, chúng biến đổi và hình thành chất mới hoặc vật liệu mới — gọi là phản ứng hóa học.",
+          "audio_text": "Chemical reaction forms a new substance.",
+          "difficulty": "easy",
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Khi trộn một số chất với nhau, chúng biến đổi và hình thành một chất mới hoặc một vật liệu mới."
+        },
+        {
+          "id": "sci3b_q2",
+          "game_type": "quiz",
+          "skill": "science",
+          "prompt_en": "Mixing cement, sand, water, and limestone forms what new material?",
+          "prompt_vi": "Trộn xi-măng với cát, nước và đá vôi tạo thành vật liệu mới nào?",
+          "options": [
+            "Gỉ sét",
+            "Bê tông",
+            "Thủy tinh",
+            "Tro xám"
+          ],
+          "answer_index": 1,
+          "hint_vi": "Vật liệu rất cứng dùng để xây nhà và cầu đường.",
+          "explanation_vi": "Trộn xi-măng với cát, nước, đá vôi tạo phản ứng hóa học sinh ra bê tông.",
+          "audio_text": "Concrete",
+          "difficulty": "easy",
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Trộn xi-măng với cát, nước, đá vôi => bê tông"
+        },
+        {
+          "id": "sci3b_q3",
+          "game_type": "quiz",
+          "skill": "science",
+          "prompt_en": "What is formed when coal is burned?",
+          "prompt_vi": "Khi đốt than, phản ứng hóa học tạo ra những chất mới nào?",
+          "options": [
+            "Bê tông và nước",
+            "Cát và đá vôi",
+            "Tro và các chất khí khác",
+            "Gỉ sét màu nâu đỏ"
+          ],
+          "answer_index": 2,
+          "hint_vi": "Quan sát phần còn lại trong bếp than và khói bay lên.",
+          "explanation_vi": "Đốt than tạo ra tro và các chất khí khác.",
+          "audio_text": "Ash and gases",
+          "difficulty": "easy",
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Đốt than => tro và các chất khí khác"
+        },
+        {
+          "id": "sci3b_q4",
+          "game_type": "quiz",
+          "skill": "science",
+          "prompt_en": "Which metal is most known for rusting easily in nature?",
+          "prompt_vi": "Hiện tượng gỉ sét thường xảy ra nhất ở kim loại nào?",
+          "options": [
+            "Nhôm và titan",
+            "Đồng",
+            "Vàng nguyên chất",
+            "Sắt và hợp kim của sắt"
+          ],
+          "answer_index": 3,
+          "hint_vi": "Loại kim loại phổ biến làm đinh, cổng và khung xe.",
+          "explanation_vi": "Gỉ sét xảy ra khi kim loại, đặc biệt là sắt và hợp kim của nó, bị oxy hóa.",
+          "audio_text": "Iron and its alloys",
+          "difficulty": "easy",
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "đặc biệt là sắt và hợp kim của nó bị oxy hóa"
+        },
+        {
+          "id": "sci3b_q5",
+          "game_type": "quiz",
+          "skill": "science",
+          "prompt_en": "What color is the coating formed by rust?",
+          "prompt_vi": "Lớp gỉ sét trên bề mặt kim loại thường có màu gì?",
+          "options": [
+            "Màu nâu đỏ",
+            "Màu xanh dương",
+            "Màu trắng trong suốt",
+            "Màu tím than"
+          ],
+          "answer_index": 0,
+          "hint_vi": "Màu của những chiếc đinh sắt cũ để ngoài mưa.",
+          "explanation_vi": "Gỉ sét thường tạo ra một lớp phủ màu nâu đỏ trên bề mặt kim loại.",
+          "audio_text": "Reddish brown",
+          "difficulty": "easy",
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "lớp phủ màu nâu đỏ trên bề mặt kim loại"
+        },
+        {
+          "id": "sci3b_q6",
+          "game_type": "quiz",
+          "skill": "science",
+          "prompt_en": "What process causes iron to rust in the natural environment?",
+          "prompt_vi": "Quá trình nào gây ra hiện tượng gỉ sét trên sắt trong tự nhiên?",
+          "options": [
+            "Kim loại bị đông đặc",
+            "Kim loại bị oxy hóa",
+            "Kim loại bị bay hơi",
+            "Kim loại bị hòa tan thành đường"
+          ],
+          "answer_index": 1,
+          "hint_vi": "Liên quan đến khí oxy trong không khí.",
+          "explanation_vi": "Gỉ sét là hiện tượng sắt và hợp kim của nó bị oxy hóa trong môi trường tự nhiên.",
+          "audio_text": "Oxidation",
+          "difficulty": "medium",
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "bị oxy hóa trong môi trường tự nhiên"
+        },
+        {
+          "id": "sci3b_q7",
+          "game_type": "quiz",
+          "skill": "science",
+          "prompt_en": "How does anti-rust paint protect metal?",
+          "prompt_vi": "Sơn chống gỉ bảo vệ kim loại bằng cách nào?",
+          "options": [
+            "Biến sắt thành đồng và nhôm",
+            "Hút thêm độ ẩm từ không khí vào kim loại",
+            "Tạo lớp màng ngăn kim loại tiếp xúc trực tiếp với không khí và nước",
+            "Làm cho kim loại nóng chảy nhanh hơn"
+          ],
+          "answer_index": 2,
+          "hint_vi": "Lớp sơn giống như chiếc áo mưa che chắn bề mặt.",
+          "explanation_vi": "Sơn chống gỉ tạo lớp màng bảo vệ kim loại khỏi tiếp xúc trực tiếp với không khí và nước.",
+          "audio_text": "Creates a protective barrier",
+          "difficulty": "medium",
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "tạo lớp màng bảo vệ kim loại khỏi tiếp xúc trực tiếp với không khí và nước"
+        },
+        {
+          "id": "sci3b_q8",
+          "game_type": "quiz",
+          "skill": "science",
+          "prompt_en": "Which metals oxidize less than iron?",
+          "prompt_vi": "Những kim loại/hợp kim nào ít bị oxy hóa hơn sắt?",
+          "options": [
+            "Than, tro, khí",
+            "Xi-măng, cát, đá vôi",
+            "Giấy, gỗ, nhựa",
+            "Đồng, nhôm, titan"
+          ],
+          "answer_index": 3,
+          "hint_vi": "Đây đều là các kim loại nhẹ hoặc bền dùng trong kỹ thuật.",
+          "explanation_vi": "Sử dụng kim loại hợp kim như đồng, nhôm hoặc titan vì chúng ít bị oxy hóa hơn sắt.",
+          "audio_text": "Copper, aluminum, titanium",
+          "difficulty": "medium",
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "đồng, nhôm hoặc titan, ít bị oxy hóa hơn sắt"
+        },
+        {
+          "id": "sci3b_q9",
+          "game_type": "quiz",
+          "skill": "science",
+          "prompt_en": "Why should we use air filtration systems?",
+          "prompt_vi": "Sử dụng hệ thống lọc khí giúp ích gì trong việc phòng ngừa gỉ sét?",
+          "options": [
+            "Giảm ô nhiễm không khí gây ra mưa axit",
+            "Làm tăng độ ẩm xung quanh thanh sắt",
+            "Giúp đốt than tạo nhiều tro hơn",
+            "Làm sắt đổi màu nâu đỏ nhanh hơn"
+          ],
+          "answer_index": 0,
+          "hint_vi": "Liên quan đến loại mưa có tính ăn mòn kim loại.",
+          "explanation_vi": "Hệ thống lọc khí giúp giảm ô nhiễm không khí gây ra mưa axit.",
+          "audio_text": "Reduces acid rain",
+          "difficulty": "medium",
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "giảm ô nhiễm không khí gây ra mưa axit"
+        },
+        {
+          "id": "sci3b_q10",
+          "game_type": "quiz",
+          "skill": "science",
+          "prompt_en": "What is the negative impact of rust?",
+          "prompt_vi": "Tác động xấu của hiện tượng gỉ sét là gì?",
+          "options": [
+            "Giúp cầu sắt chắc chắn và nhẹ hơn",
+            "Làm hư hại xe cộ, các tòa nhà và nhiều vật bằng kim loại",
+            "Tạo ra nguồn năng lượng tái tạo",
+            "Biến sắt thành bê tông xây dựng"
+          ],
+          "answer_index": 1,
+          "hint_vi": "Nghĩ đến độ bền của xe cộ và công trình.",
+          "explanation_vi": "Gỉ sét gây hư hại xe cộ, các tòa nhà và nhiều vật khác làm từ kim loại.",
+          "audio_text": "Damages vehicles and buildings",
+          "difficulty": "easy",
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "hư hại xe cộ, các tòa nhà và nhiều vật khác làm từ kim loại"
+        },
+        {
+          "id": "sci3b_q11",
+          "game_type": "quiz",
+          "skill": "science",
+          "prompt_en": "Where should metal tools be stored to prevent rust?",
+          "prompt_vi": "Để hạn chế gỉ sét, ta nên bảo quản đồ dùng kim loại như thế nào?",
+          "options": [
+            "Đặt ngoài sân không có mái che",
+            "Ngâm trong chậu nước sạch mỗi ngày",
+            "Giữ khô ráo, tránh nơi có độ ẩm cao hoặc tiếp xúc nước",
+            "Phủ đất ướt lên bề mặt kim loại"
+          ],
+          "answer_index": 2,
+          "hint_vi": "Tránh nước và hơi ẩm.",
+          "explanation_vi": "Cần giữ kim loại khô ráo, tránh để ở nơi có độ ẩm cao hoặc tiếp xúc với nước.",
+          "audio_text": "Keep metal dry",
+          "difficulty": "easy",
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Giữ kim loại khô ráo, tránh để ở nơi có độ ẩm cao hoặc tiếp xúc với nước"
+        },
+        {
+          "id": "sci3b_q12",
+          "game_type": "quiz",
+          "skill": "science",
+          "prompt_en": "Which is NOT a chemical reaction?",
+          "prompt_vi": "Hiện tượng nào dưới đây KHÔNG phải là phản ứng hóa học?",
+          "options": [
+            "Đốt than thành tro và khí",
+            "Trộn xi-măng, cát, nước, đá vôi thành bê tông",
+            "Sắt bị gỉ sét ngoài trời",
+            "Xé đôi một tờ giấy"
+          ],
+          "answer_index": 3,
+          "hint_vi": "Tìm hiện tượng không hề tạo ra chất mới.",
+          "explanation_vi": "Xé giấy chỉ thay đổi hình dạng kích thước, vẫn là giấy — không tạo chất mới.",
+          "audio_text": "Tearing paper",
+          "difficulty": "medium",
+          "source_page": 1,
+          "source_type": "ai_generated_practice",
+          "source_quote": "Bài 3.4: Phản ứng hóa học tạo chất mới"
+        },
+        {
+          "id": "sci3b_q13",
+          "game_type": "quiz",
+          "skill": "science",
+          "prompt_en": "Why does an unpainted iron gate rust faster near the sea or in the rain?",
+          "prompt_vi": "Vì sao cổng sắt không sơn đặt ở nơi ẩm ướt hoặc ngoài mưa lại nhanh gỉ?",
+          "options": [
+            "Vì sắt tiếp xúc trực tiếp với nước và không khí nên dễ bị oxy hóa",
+            "Vì nước biến sắt thành nhựa",
+            "Vì gió làm sắt hóa thành tro",
+            "Vì ánh nắng làm sắt tan chảy"
+          ],
+          "answer_index": 0,
+          "hint_vi": "Sắt cần nước và không khí để oxy hóa.",
+          "explanation_vi": "Không có lớp sơn ngăn cách, sắt tiếp xúc trực tiếp với nước và không khí nên bị oxy hóa thành gỉ.",
+          "audio_text": "Direct contact with air and water",
+          "difficulty": "medium",
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "tiếp xúc trực tiếp với không khí và nước"
+        },
+        {
+          "id": "sci3b_q14",
+          "game_type": "quiz",
+          "skill": "science",
+          "prompt_en": "Which measure helps prevent rust on a bridge?",
+          "prompt_vi": "Biện pháp nào phù hợp nhất để bảo vệ cây cầu sắt khỏi gỉ sét?",
+          "options": [
+            "Đốt than dưới chân cầu",
+            "Phủ sơn chống gỉ định kỳ và dùng hợp kim bền",
+            "Bọc cầu bằng giấy báo ướt",
+            "Rửa cầu bằng nước mưa mỗi ngày"
+          ],
+          "answer_index": 1,
+          "hint_vi": "Tạo lớp màng bảo vệ bề mặt.",
+          "explanation_vi": "Phủ sơn chống gỉ ngăn tiếp xúc với nước/không khí và dùng hợp kim ít oxy hóa giúp cầu bền lâu.",
+          "audio_text": "Anti-rust paint",
+          "difficulty": "easy",
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Sử dụng sơn chống gỉ để tạo lớp màng bảo vệ"
+        },
+        {
+          "id": "sci3b_q15",
+          "game_type": "quiz",
+          "skill": "science",
+          "prompt_en": "How do you recognize a chemical reaction occurred?",
+          "prompt_vi": "Dấu hiệu quan trọng nhất để nhận biết đã có phản ứng hóa học xảy ra là gì?",
+          "options": [
+            "Vật chỉ bị di chuyển từ chỗ này sang chỗ khác",
+            "Chỉ thay đổi vị trí của các hạt mà giữ nguyên chất",
+            "Có chất mới hoặc vật liệu mới được hình thành",
+            "Vật chỉ lạnh đi một chút"
+          ],
+          "answer_index": 2,
+          "hint_vi": "Đọc lại định nghĩa ở mục 1 của Bài 3.4.",
+          "explanation_vi": "Phản ứng hóa học là quá trình các chất biến đổi và hình thành chất mới hoặc vật liệu mới.",
+          "audio_text": "New substance formed",
+          "difficulty": "easy",
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "hình thành một chất mới hoặc một vật liệu mới"
+        }
+      ],
+      "metadata": {
+        "source_pdfs": [
+          "3.4_Phản-ứng-hóa-học.pdf"
+        ],
+        "curated_at": "2026-12-18"
+      }
     }
   ]
 }

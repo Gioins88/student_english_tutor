@@ -7514,6 +7514,2482 @@
           "warnings": []
         }
       }
+    },
+    {
+      "schema_version": "1.0.0",
+      "lesson_id": "grade3_math_u8_time",
+      "subject": "math",
+      "content_lang": "vi",
+      "grade_level": "3",
+      "cefr": "A1",
+      "unit": "Chương 8 · Thời gian & Thời gian biểu",
+      "title": "Đổi đơn vị thời gian, Hệ 12h–24h & Thời gian biểu",
+      "subtitle_vi": "Thành thạo đổi giây–phút–giờ–ngày–năm, xem giờ 12h/24h và tính khoảng thời gian.",
+      "source_pdf": "Bài 8.1_Kiến thức cần nhớ-1.pdf",
+      "theme": "math",
+      "estimated_minutes": 20,
+      "learning_objectives": [
+        "Nắm mối quan hệ và đổi đơn vị đo thời gian (giây, phút, giờ, ngày, tuần, tháng, năm).",
+        "Đổi giờ chính xác giữa hệ 12 giờ (AM/PM) và hệ 24 giờ.",
+        "Đọc thời gian biểu và tính khoảng thời gian bằng trục thời gian hoặc đặt tính."
+      ],
+      "vocabulary": [],
+      "grammar_patterns": [],
+      "reading_dialogues": [
+        {
+          "id": "grade3_math_u8_time_read",
+          "title": "Hành trình tàu điện & Thời gian biểu",
+          "lines": [
+            {
+              "speaker": "Minh",
+              "en": "Our train leaves at 3:10 p.m — what is that in 24-hour time?",
+              "vi": "Tàu chạy lúc 3:10 p.m — đổi sang hệ 24 giờ là mấy giờ?"
+            },
+            {
+              "speaker": "Cô giáo",
+              "en": "For PM hours, add 12: 3 + 12 = 15, so it is 15:10!",
+              "vi": "Với giờ PM, ta cộng thêm 12: 3 + 12 = 15, vậy là 15:10!"
+            },
+            {
+              "speaker": "Minh",
+              "en": "And to find elapsed time from 12:25 to 13:00, we rewrite 13:00 as 12h 60m and subtract!",
+              "vi": "Còn tìm khoảng thời gian từ 12:25 đến 13:00 thì đổi 13:00 thành 12 giờ 60 phút rồi trừ, ra 35 phút!"
+            }
+          ],
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Đổi đơn vị thời gian, Hệ 12h–24h & Thời gian biểu"
+        }
+      ],
+      "math_blocks": {
+        "worked_examples": [
+          {
+            "id": "m8_ex1",
+            "title_vi": "Đổi số đo thời gian & phân số giờ",
+            "title_en": "Converting time units",
+            "problem_vi": "Đổi: 2 giờ 30 phút = ? phút; và 7 1/2 giờ = ? phút.",
+            "problem_en": "Convert 2h 30m and 7 1/2 hours to minutes.",
+            "steps": [
+              "1 giờ = 60 phút.",
+              "2 giờ 30 phút = 60 × 2 + 30 = 120 + 30 = 150 phút.",
+              "7 1/2 giờ = 60 × 7 + 60 : 2 = 420 + 30 = 450 phút."
+            ],
+            "final_answer": "150 phút và 450 phút"
+          },
+          {
+            "id": "m8_ex2",
+            "title_vi": "Tính khoảng thời gian (đặt tính trừ)",
+            "title_en": "Elapsed time subtraction",
+            "problem_vi": "Một ngày học từ 7:45 a.m đến 3:45 p.m kéo dài bao lâu?",
+            "problem_en": "School starts at 7:45 a.m and ends at 3:45 p.m. How long is it?",
+            "steps": [
+              "Đổi 3:45 p.m sang hệ 24 giờ: 3 + 12 = 15 giờ 45 phút.",
+              "Trừ theo cột: 15 giờ 45 phút − 7 giờ 45 phút = 8 giờ 00 phút."
+            ],
+            "final_answer": "8 giờ"
+          },
+          {
+            "id": "m8_ex3",
+            "title_vi": "Đọc thời gian biểu rạp chiếu phim",
+            "title_en": "Reading cinema schedule",
+            "problem_vi": "Phim dài 1 giờ 30 phút chiếu lúc 17:30 (suất 4). Khán giả ra khỏi rạp lúc mấy giờ?",
+            "problem_en": "A 1h 30m movie starts at 17:30. When does it end?",
+            "steps": [
+              "Cộng thời lượng vào giờ bắt đầu: 17 giờ 30 phút + 1 giờ 30 phút.",
+              "30 phút + 30 phút = 60 phút = 1 giờ.",
+              "17 giờ + 1 giờ + 1 giờ = 19 giờ 00 phút."
+            ],
+            "final_answer": "19:00"
+          }
+        ],
+        "math_problems": [
+          {
+            "id": "m8_pr1",
+            "problem_type": "calc",
+            "prompt_vi": "3 giờ = ? phút",
+            "prompt_en": "3 hours = ? minutes",
+            "answer_num": 180,
+            "unit": "phút",
+            "tolerance": 0,
+            "steps_solution": [
+              "1 giờ = 60 phút",
+              "3 × 60 = 180"
+            ],
+            "hint_vi": "Nhân 3 với 60."
+          },
+          {
+            "id": "m8_pr2",
+            "problem_type": "calc",
+            "prompt_vi": "2 ngày = ? giờ",
+            "prompt_en": "2 days = ? hours",
+            "answer_num": 48,
+            "unit": "giờ",
+            "tolerance": 0,
+            "steps_solution": [
+              "1 ngày = 24 giờ",
+              "2 × 24 = 48"
+            ],
+            "hint_vi": "Nhân 2 với 24."
+          },
+          {
+            "id": "m8_pr3",
+            "problem_type": "calc",
+            "prompt_vi": "4 năm = ? tháng",
+            "prompt_en": "4 years = ? months",
+            "answer_num": 48,
+            "unit": "tháng",
+            "tolerance": 0,
+            "steps_solution": [
+              "1 năm = 12 tháng",
+              "4 × 12 = 48"
+            ],
+            "hint_vi": "Nhân 4 với 12."
+          },
+          {
+            "id": "m8_pr4",
+            "problem_type": "calc",
+            "prompt_vi": "21 ngày = ? tuần",
+            "prompt_en": "21 days = ? weeks",
+            "answer_num": 3,
+            "unit": "tuần",
+            "tolerance": 0,
+            "steps_solution": [
+              "1 tuần = 7 ngày",
+              "21 : 7 = 3"
+            ],
+            "hint_vi": "Chia 21 cho 7."
+          },
+          {
+            "id": "m8_pr5",
+            "problem_type": "calc",
+            "prompt_vi": "240 giờ = ? ngày",
+            "prompt_en": "240 hours = ? days",
+            "answer_num": 10,
+            "unit": "ngày",
+            "tolerance": 0,
+            "steps_solution": [
+              "1 ngày = 24 giờ",
+              "240 : 24 = 10"
+            ],
+            "hint_vi": "Chia 240 cho 24."
+          },
+          {
+            "id": "m8_pr6",
+            "problem_type": "calc",
+            "prompt_vi": "8 giờ = ? phút",
+            "prompt_en": "8 hours = ? minutes",
+            "answer_num": 480,
+            "unit": "phút",
+            "tolerance": 0,
+            "steps_solution": [
+              "1 giờ = 60 phút",
+              "8 × 60 = 480"
+            ],
+            "hint_vi": "Nhân 8 với 60."
+          },
+          {
+            "id": "m8_pr7",
+            "problem_type": "calc",
+            "prompt_vi": "2 giờ 30 phút = ? phút",
+            "prompt_en": "2 hours 30 minutes = ? minutes",
+            "answer_num": 150,
+            "unit": "phút",
+            "tolerance": 0,
+            "steps_solution": [
+              "2 × 60 = 120",
+              "120 + 30 = 150"
+            ],
+            "hint_vi": "Đổi 2 giờ ra phút rồi cộng 30."
+          },
+          {
+            "id": "m8_pr8",
+            "problem_type": "calc",
+            "prompt_vi": "1/3 giờ = ? phút",
+            "prompt_en": "1/3 hour = ? minutes",
+            "answer_num": 20,
+            "unit": "phút",
+            "tolerance": 0,
+            "steps_solution": [
+              "60 : 3 = 20"
+            ],
+            "hint_vi": "Lấy 60 chia 3."
+          },
+          {
+            "id": "m8_pr9",
+            "problem_type": "calc",
+            "prompt_vi": "7 giờ 30 phút (7 1/2 giờ) = ? phút",
+            "prompt_en": "7.5 hours = ? minutes",
+            "answer_num": 450,
+            "unit": "phút",
+            "tolerance": 0,
+            "steps_solution": [
+              "7 × 60 = 420",
+              "420 + 30 = 450"
+            ],
+            "hint_vi": "7×60 + 30."
+          },
+          {
+            "id": "m8_pr10",
+            "problem_type": "word",
+            "prompt_vi": "Tiết 5B bắt đầu lúc 12:25 và kết thúc lúc 13:00. Tiết học dài bao nhiêu phút?",
+            "prompt_en": "Class starts at 12:25 and ends at 13:00. Duration in minutes?",
+            "answer_num": 35,
+            "unit": "phút",
+            "tolerance": 0,
+            "steps_solution": [
+              "13:00 = 12h 60m",
+              "60 − 25 = 35 phút"
+            ],
+            "hint_vi": "Đổi 13:00 thành 12 giờ 60 phút."
+          },
+          {
+            "id": "m8_pr11",
+            "problem_type": "word",
+            "prompt_vi": "Em học bài từ 7:45 p.m trong 45 phút. Đổi 7:45 p.m sang hệ 24 giờ, giờ bắt đầu là mấy giờ mấy phút? (Nhập số giờ hệ 24h)",
+            "prompt_en": "Convert 7:45 p.m to 24h hour number",
+            "answer_num": 19,
+            "unit": "giờ",
+            "tolerance": 0,
+            "steps_solution": [
+              "7 + 12 = 19"
+            ],
+            "hint_vi": "Giờ PM cộng 12."
+          },
+          {
+            "id": "m8_pr12",
+            "problem_type": "word",
+            "prompt_vi": "Từ ngày 1/1/2001 đến hết 31/12/2006 cách nhau bao nhiêu năm?",
+            "prompt_en": "From 1/1/2001 to 31/12/2006 is how many years?",
+            "answer_num": 6,
+            "unit": "năm",
+            "tolerance": 0,
+            "steps_solution": [
+              "Các năm: 2001, 2002, 2003, 2004, 2005, 2006 => 6 năm"
+            ],
+            "hint_vi": "Đếm cả năm 2001 đến 2006."
+          },
+          {
+            "id": "m8_pr13",
+            "problem_type": "word",
+            "prompt_vi": "Từ thứ Hai ngày 2/12 đến thứ Sáu ngày 6/12 cách nhau mấy ngày?",
+            "prompt_en": "From Dec 2 to Dec 6 is how many days?",
+            "answer_num": 4,
+            "unit": "ngày",
+            "tolerance": 0,
+            "steps_solution": [
+              "6 − 2 = 4 ngày"
+            ],
+            "hint_vi": "Lấy 6 trừ 2."
+          },
+          {
+            "id": "m8_pr14",
+            "problem_type": "word",
+            "prompt_vi": "Từ thứ Tư 11/9 đến thứ Ba 8/10 là bao nhiêu tuần?",
+            "prompt_en": "From Wed Sep 11 to Tue Oct 8 is how many weeks?",
+            "answer_num": 4,
+            "unit": "tuần",
+            "tolerance": 0,
+            "steps_solution": [
+              "Tháng 9 có 30 ngày: 11/9 đến 8/10 là 27–28 ngày ≈ 4 tuần"
+            ],
+            "hint_vi": "Từ thứ Tư đến hết thứ Ba sau là 1 tuần; đếm 4 tuần."
+          },
+          {
+            "id": "m8_pr15",
+            "problem_type": "word",
+            "prompt_vi": "Lớp tập hát kết thúc lúc 9:30 a.m, kéo dài 20 phút. Vậy bắt đầu lúc 9 giờ bao nhiêu phút?",
+            "prompt_en": "Ended at 9:30 a.m after 20 min. Start minute?",
+            "answer_num": 10,
+            "unit": "phút",
+            "tolerance": 0,
+            "steps_solution": [
+              "9:30 − 20 phút = 9:10"
+            ],
+            "hint_vi": "Lấy 30 − 20."
+          }
+        ],
+        "theory_puzzles": [
+          {
+            "id": "m8_p1",
+            "puzzle_type": "conversion",
+            "title_vi": "Mối quan hệ đơn vị thời gian",
+            "title_en": "Time unit relations",
+            "prompt_vi": "1 ngày có bao nhiêu giờ và 1 giờ có bao nhiêu phút?",
+            "prompt_en": "How many hours in 1 day and minutes in 1 hour?",
+            "options": [
+              "24 giờ và 60 phút",
+              "12 giờ và 60 phút",
+              "24 giờ và 100 phút",
+              "60 giờ và 24 phút"
+            ],
+            "answer_index": 0,
+            "hints": [
+              "Một vòng quay ngày đêm gồm sáng và tối.",
+              "Mỗi giờ chia thành 60 phần bằng nhau."
+            ],
+            "explanation_vi": "1 ngày = 24 giờ; 1 giờ = 60 phút; 1 phút = 60 giây.",
+            "explanation_en": "1 day = 24 hours; 1 hour = 60 minutes."
+          },
+          {
+            "id": "m8_p2",
+            "puzzle_type": "conversion",
+            "title_vi": "Đổi năm và tuần",
+            "title_en": "Years and weeks",
+            "prompt_vi": "3 năm bằng bao nhiêu tháng, và 1 tuần có mấy ngày?",
+            "prompt_en": "3 years = ? months, 1 week = ? days",
+            "options": [
+              "36 tháng và 5 ngày",
+              "36 tháng và 7 ngày",
+              "30 tháng và 7 ngày",
+              "24 tháng và 7 ngày"
+            ],
+            "answer_index": 1,
+            "hints": [
+              "1 năm = 12 tháng.",
+              "Nhân 12 với 3."
+            ],
+            "explanation_vi": "1 năm = 12 tháng nên 3 năm = 36 tháng; 1 tuần = 7 ngày.",
+            "explanation_en": "3 years = 36 months; 1 week = 7 days."
+          },
+          {
+            "id": "m8_p3",
+            "puzzle_type": "fraction_time",
+            "title_vi": "Phân số của 1 giờ",
+            "title_en": "Fraction of an hour",
+            "prompt_vi": "1/3 giờ bằng bao nhiêu phút?",
+            "prompt_en": "1/3 hour equals how many minutes?",
+            "options": [
+              "12 phút",
+              "15 phút",
+              "20 phút",
+              "30 phút"
+            ],
+            "answer_index": 2,
+            "hints": [
+              "1 giờ = 60 phút.",
+              "Lấy 60 phút chia cho 3."
+            ],
+            "explanation_vi": "60 : 3 = 20 phút.",
+            "explanation_en": "60 / 3 = 20 minutes."
+          },
+          {
+            "id": "m8_p4",
+            "puzzle_type": "clock_24h",
+            "title_vi": "Quy tắc đổi PM sang hệ 24 giờ",
+            "title_en": "PM to 24-hour clock",
+            "prompt_vi": "Để đổi giờ PM (từ 1:00 p.m đến 11:59 p.m) sang hệ 24 giờ, ta làm thế nào?",
+            "prompt_en": "How do we convert PM time to 24-hour format?",
+            "options": [
+              "Nhân số giờ với 2",
+              "Giữ nguyên số giờ",
+              "Trừ đi 12 ở số giờ",
+              "Cộng thêm 12 vào số giờ"
+            ],
+            "answer_index": 3,
+            "hints": [
+              "Buổi chiều bắt đầu sau 12 giờ trưa.",
+              "Ví dụ 3:45 p.m thành 15:45."
+            ],
+            "explanation_vi": "Giờ PM cộng thêm 12 (riêng 12 PM = 12 giờ trưa).",
+            "explanation_en": "Add 12 to PM hours (except 12 PM = 12:00)."
+          },
+          {
+            "id": "m8_p5",
+            "puzzle_type": "clock_24h",
+            "title_vi": "Giờ đặc biệt 12 AM và 12 PM",
+            "title_en": "12 AM vs 12 PM",
+            "prompt_vi": "Trong hệ 24 giờ, 12:00 trưa (12 PM) và 12:00 đêm (12 AM) viết là gì?",
+            "prompt_en": "What are 12 PM and 12 AM in 24-hour time?",
+            "options": [
+              "12 giờ và 24 giờ (hoặc 00:00)",
+              "24 giờ và 12 giờ",
+              "0 giờ và 12 giờ",
+              "12 giờ và 13 giờ"
+            ],
+            "answer_index": 0,
+            "hints": [
+              "Giữa trưa là 12 giờ.",
+              "Nửa đêm kết thúc 1 ngày 24 giờ."
+            ],
+            "explanation_vi": "12 PM = 12 giờ trưa; 12 AM = 24 giờ (0 giờ).",
+            "explanation_en": "12 PM = 12:00; 12 AM = 24:00 / 00:00."
+          },
+          {
+            "id": "m8_p6",
+            "puzzle_type": "clock_read",
+            "title_vi": "Đọc giờ kém trên đồng hồ",
+            "title_en": "Reading 'minutes to' the hour",
+            "prompt_vi": "6 giờ 55 phút còn được gọi là mấy giờ?",
+            "prompt_en": "6:55 can also be read as?",
+            "options": [
+              "5 giờ kém 7 phút",
+              "7 giờ kém 5 phút",
+              "6 giờ kém 5 phút",
+              "7 giờ 5 phút"
+            ],
+            "answer_index": 1,
+            "hints": [
+              "Còn thiếu bao nhiêu phút nữa thì đến 7 giờ?",
+              "60 - 55 = 5 phút."
+            ],
+            "explanation_vi": "6 giờ 55 phút thiếu 5 phút nữa là 7 giờ => 7 giờ kém 5 phút.",
+            "explanation_en": "6:55 is 5 minutes to 7."
+          },
+          {
+            "id": "m8_p7",
+            "puzzle_type": "elapsed",
+            "title_vi": "Công thức tìm khoảng thời gian",
+            "title_en": "Finding elapsed time",
+            "prompt_vi": "Muốn tìm thời gian đi (khoảng thời gian), ta lấy:",
+            "prompt_en": "To find elapsed time, we compute:",
+            "options": [
+              "Giờ xuất phát × 2",
+              "Giờ xuất phát − Giờ đến",
+              "Giờ đến − Giờ xuất phát",
+              "Giờ đến + Giờ xuất phát"
+            ],
+            "answer_index": 2,
+            "hints": [
+              "Thời điểm sau trừ thời điểm trước.",
+              "Ví dụ kết thúc 6:30 trừ bắt đầu 6:00."
+            ],
+            "explanation_vi": "Khoảng thời gian = Giờ kết thúc (giờ đến) − Giờ bắt đầu (xuất phát).",
+            "explanation_en": "Elapsed time = End time - Start time."
+          },
+          {
+            "id": "m8_p8",
+            "puzzle_type": "elapsed_borrow",
+            "title_vi": "Mượn 1 giờ = 60 phút khi trừ",
+            "title_en": "Borrowing 60 minutes",
+            "prompt_vi": "Khi tính 13 giờ 00 phút − 12 giờ 25 phút, ta đổi 13 giờ 00 phút thành:",
+            "prompt_en": "To subtract 12:25 from 13:00, rewrite 13:00 as:",
+            "options": [
+              "13 giờ 60 phút",
+              "12 giờ 100 phút",
+              "11 giờ 60 phút",
+              "12 giờ 60 phút"
+            ],
+            "answer_index": 3,
+            "hints": [
+              "Mượn 1 giờ ở hàng giờ đổi sang phút.",
+              "1 giờ = 60 phút."
+            ],
+            "explanation_vi": "13 giờ 00 phút = 12 giờ 60 phút, rồi lấy 60 − 25 = 35 phút.",
+            "explanation_en": "13:00 = 12h 60m, so 12h60m - 12h25m = 35m."
+          },
+          {
+            "id": "m8_p9",
+            "puzzle_type": "calendar",
+            "title_vi": "Tính số tháng trọn vẹn",
+            "title_en": "Counting full months",
+            "prompt_vi": "Từ ngày 1 tháng 4 đến hết ngày 30 tháng 6 cách nhau bao nhiêu tháng?",
+            "prompt_en": "From April 1 to June 30 is how many months?",
+            "options": [
+              "3 tháng",
+              "2 tháng",
+              "4 tháng",
+              "6 tháng"
+            ],
+            "answer_index": 0,
+            "hints": [
+              "Đếm các tháng: tháng 4, tháng 5, tháng 6.",
+              "Mỗi tháng tính trọn từ ngày đầu đến ngày cuối."
+            ],
+            "explanation_vi": "Gồm trọn tháng 4, tháng 5, tháng 6 => 3 tháng.",
+            "explanation_en": "April, May, June = 3 months."
+          },
+          {
+            "id": "m8_p10",
+            "puzzle_type": "timetable",
+            "title_vi": "Đọc thời gian biểu",
+            "title_en": "Using a timetable",
+            "prompt_vi": "Khi đến ga lúc 7:45 a.m và có các chuyến lúc 7:30, 7:55, 8:10, ta đi được chuyến nào sớm nhất?",
+            "prompt_en": "Arriving at 7:45 a.m, which train is earliest?",
+            "options": [
+              "Chuyến nào cũng được",
+              "Chuyến 7:55",
+              "Chuyến 7:30",
+              "Chuyến 8:10"
+            ],
+            "answer_index": 1,
+            "hints": [
+              "Chuyến 7:30 đã chạy trước khi ta tới.",
+              "Chọn chuyến gần nhất sau 7:45."
+            ],
+            "explanation_vi": "7:30 đã qua; chuyến kế tiếp sớm nhất sau 7:45 là 7:55.",
+            "explanation_en": "7:30 already left; earliest after 7:45 is 7:55."
+          }
+        ]
+      },
+      "quiz_bank": [
+        {
+          "id": "m8_q1",
+          "game_type": "quiz",
+          "skill": "math",
+          "prompt_en": "3 hours = ? minutes",
+          "prompt_vi": "3 giờ bằng bao nhiêu phút?",
+          "options": [
+            "180 phút",
+            "120 phút",
+            "240 phút",
+            "90 phút"
+          ],
+          "answer_index": 0,
+          "hint_vi": "1 giờ = 60 phút.",
+          "explanation_vi": "3 × 60 = 180 phút.",
+          "audio_text": "3 hours = ? minutes",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "3 × 60 = 180 phút."
+        },
+        {
+          "id": "m8_q2",
+          "game_type": "quiz",
+          "skill": "math",
+          "prompt_en": "2 days = ? hours",
+          "prompt_vi": "2 ngày bằng bao nhiêu giờ?",
+          "options": [
+            "36 giờ",
+            "48 giờ",
+            "24 giờ",
+            "72 giờ"
+          ],
+          "answer_index": 1,
+          "hint_vi": "1 ngày = 24 giờ.",
+          "explanation_vi": "2 × 24 = 48 giờ.",
+          "audio_text": "2 days = ? hours",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "2 × 24 = 48 giờ."
+        },
+        {
+          "id": "m8_q3",
+          "game_type": "quiz",
+          "skill": "math",
+          "prompt_en": "4 years = ? months",
+          "prompt_vi": "4 năm bằng bao nhiêu tháng?",
+          "options": [
+            "36 tháng",
+            "40 tháng",
+            "48 tháng",
+            "24 tháng"
+          ],
+          "answer_index": 2,
+          "hint_vi": "1 năm = 12 tháng.",
+          "explanation_vi": "4 × 12 = 48 tháng.",
+          "audio_text": "4 years = ? months",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "4 × 12 = 48 tháng."
+        },
+        {
+          "id": "m8_q4",
+          "game_type": "quiz",
+          "skill": "math",
+          "prompt_en": "21 days = ? weeks",
+          "prompt_vi": "21 ngày bằng bao nhiêu tuần?",
+          "options": [
+            "2 tuần",
+            "7 tuần",
+            "4 tuần",
+            "3 tuần"
+          ],
+          "answer_index": 3,
+          "hint_vi": "1 tuần = 7 ngày.",
+          "explanation_vi": "21 : 7 = 3 tuần.",
+          "audio_text": "21 days = ? weeks",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "21 : 7 = 3 tuần."
+        },
+        {
+          "id": "m8_q5",
+          "game_type": "quiz",
+          "skill": "math",
+          "prompt_en": "240 hours = ? days",
+          "prompt_vi": "240 giờ bằng bao nhiêu ngày?",
+          "options": [
+            "10 ngày",
+            "20 ngày",
+            "12 ngày",
+            "8 ngày"
+          ],
+          "answer_index": 0,
+          "hint_vi": "1 ngày = 24 giờ.",
+          "explanation_vi": "240 : 24 = 10 ngày.",
+          "audio_text": "240 hours = ? days",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "240 : 24 = 10 ngày."
+        },
+        {
+          "id": "m8_q6",
+          "game_type": "quiz",
+          "skill": "math",
+          "prompt_en": "1/3 hour = ? minutes",
+          "prompt_vi": "1/3 giờ bằng bao nhiêu phút?",
+          "options": [
+            "10 phút",
+            "20 phút",
+            "30 phút",
+            "15 phút"
+          ],
+          "answer_index": 1,
+          "hint_vi": "60 : 3.",
+          "explanation_vi": "60 : 3 = 20 phút.",
+          "audio_text": "1/3 hour = ? minutes",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "60 : 3 = 20 phút."
+        },
+        {
+          "id": "m8_q7",
+          "game_type": "quiz",
+          "skill": "math",
+          "prompt_en": "Convert 3:45 p.m to 24-hour clock.",
+          "prompt_vi": "Đổi 3:45 p.m sang hệ 24 giờ:",
+          "options": [
+            "03:45",
+            "13:45",
+            "15:45",
+            "16:45"
+          ],
+          "answer_index": 2,
+          "hint_vi": "Cộng 12 vào giờ PM.",
+          "explanation_vi": "3 + 12 = 15 => 15:45.",
+          "audio_text": "Convert 3:45 p.m to 24-hour clock.",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "3 + 12 = 15 => 15:45."
+        },
+        {
+          "id": "m8_q8",
+          "game_type": "quiz",
+          "skill": "math",
+          "prompt_en": "Convert 7:45 p.m to 24-hour clock.",
+          "prompt_vi": "Đổi 7:45 p.m sang hệ 24 giờ:",
+          "options": [
+            "20:45",
+            "17:45",
+            "07:45",
+            "19:45"
+          ],
+          "answer_index": 3,
+          "hint_vi": "7 + 12 = 19.",
+          "explanation_vi": "7:45 p.m = 19:45.",
+          "audio_text": "Convert 7:45 p.m to 24-hour clock.",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "7:45 p.m = 19:45."
+        },
+        {
+          "id": "m8_q9",
+          "game_type": "quiz",
+          "skill": "math",
+          "prompt_en": "6:55 is also called:",
+          "prompt_vi": "6 giờ 55 phút còn được đọc là:",
+          "options": [
+            "7 giờ kém 5 phút",
+            "6 giờ kém 5 phút",
+            "7 giờ 5 phút",
+            "6 giờ 5 phút"
+          ],
+          "answer_index": 0,
+          "hint_vi": "Thiếu 5 phút tới 7 giờ.",
+          "explanation_vi": "7 giờ kém 5 phút.",
+          "audio_text": "6:55 is also called:",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "7 giờ kém 5 phút."
+        },
+        {
+          "id": "m8_q10",
+          "game_type": "quiz",
+          "skill": "math",
+          "prompt_en": "Class from 12:25 to 13:00 lasts:",
+          "prompt_vi": "Tiết học từ 12:25 đến 13:00 kéo dài:",
+          "options": [
+            "25 phút",
+            "35 phút",
+            "45 phút",
+            "30 phút"
+          ],
+          "answer_index": 1,
+          "hint_vi": "12 giờ 60 phút − 12 giờ 25 phút.",
+          "explanation_vi": "60 − 25 = 35 phút.",
+          "audio_text": "Class from 12:25 to 13:00 lasts:",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "60 − 25 = 35 phút."
+        },
+        {
+          "id": "m8_q11",
+          "game_type": "quiz",
+          "skill": "math",
+          "prompt_en": "Start 7:45 p.m for 45 minutes. End time?",
+          "prompt_vi": "Bắt đầu học lúc 7:45 p.m trong 45 phút. Xong lúc mấy giờ?",
+          "options": [
+            "8:45 p.m (20:45)",
+            "8:15 p.m (20:15)",
+            "8:30 p.m (20:30)",
+            "9:00 p.m (21:00)"
+          ],
+          "answer_index": 2,
+          "hint_vi": "7:45 + 15 phút = 8:00, còn 30 phút nữa.",
+          "explanation_vi": "7:45 p.m + 45 phút = 8:30 p.m.",
+          "audio_text": "Start 7:45 p.m for 45 minutes. End time?",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "7:45 p.m + 45 phút = 8:30 p.m."
+        },
+        {
+          "id": "m8_q12",
+          "game_type": "quiz",
+          "skill": "math",
+          "prompt_en": "End 9:30 a.m after 20 min. Start time?",
+          "prompt_vi": "Kết thúc tập hát lúc 9:30 a.m, kéo dài 20 phút. Bắt đầu lúc:",
+          "options": [
+            "9:00 a.m",
+            "9:50 a.m",
+            "9:20 a.m",
+            "9:10 a.m"
+          ],
+          "answer_index": 3,
+          "hint_vi": "Lấy 9:30 trừ 20 phút.",
+          "explanation_vi": "9:30 − 20 phút = 9:10 a.m.",
+          "audio_text": "End 9:30 a.m after 20 min. Start time?",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "9:30 − 20 phút = 9:10 a.m."
+        },
+        {
+          "id": "m8_q13",
+          "game_type": "quiz",
+          "skill": "math",
+          "prompt_en": "Movie at 17:30 lasts 1h 30m. Exit time?",
+          "prompt_vi": "Phim chiếu lúc 17:30 dài 1 giờ 30 phút. Ra khỏi rạp lúc:",
+          "options": [
+            "19:00",
+            "18:30",
+            "18:00",
+            "19:30"
+          ],
+          "answer_index": 0,
+          "hint_vi": "17:30 + 1h 30m.",
+          "explanation_vi": "17:30 + 1:30 = 19:00.",
+          "audio_text": "Movie at 17:30 lasts 1h 30m. Exit time?",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "17:30 + 1:30 = 19:00."
+        },
+        {
+          "id": "m8_q14",
+          "game_type": "quiz",
+          "skill": "math",
+          "prompt_en": "Shows: 10:30, 12:45, 15:10, 17:30, 19:50. Arrive 3:00 p.m, earliest show?",
+          "prompt_vi": "Grace đến rạp lúc 3:00 p.m (15:00). Suất chiếu sớm nhất xem được là:",
+          "options": [
+            "Suất 2 (12:45)",
+            "Suất 3 (15:10)",
+            "Suất 5 (19:50)",
+            "Suất 4 (17:30)"
+          ],
+          "answer_index": 1,
+          "hint_vi": "3:00 p.m = 15:00.",
+          "explanation_vi": "Suất 3 lúc 15:10 là suất sớm nhất sau 15:00.",
+          "audio_text": "Shows: 10:30, 12:45, 15:10, 17:30, 19:50. Arrive 3:00 p.m, earliest show?",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Suất 3 lúc 15:10 là suất sớm nhất sau 15:00."
+        },
+        {
+          "id": "m8_q15",
+          "game_type": "quiz",
+          "skill": "math",
+          "prompt_en": "From April 1 to June 30 is how many months?",
+          "prompt_vi": "Từ 1/4 đến hết 30/6 cách nhau bao nhiêu tháng?",
+          "options": [
+            "4 tháng",
+            "2 tháng",
+            "3 tháng",
+            "5 tháng"
+          ],
+          "answer_index": 2,
+          "hint_vi": "Tháng 4, 5, 6.",
+          "explanation_vi": "Trọn 3 tháng: 4, 5 và 6.",
+          "audio_text": "From April 1 to June 30 is how many months?",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Trọn 3 tháng: 4, 5 và 6."
+        }
+      ],
+      "metadata": {
+        "source_pdfs": [
+          "Bài 8.1_Kiến thức cần nhớ-1.pdf",
+          "Bài 8.2_Kiến thức cần nhớ-1.pdf",
+          "Phiếu_cuối_tuần_Toán_Tuần_17.pdf"
+        ],
+        "curated_at": "2026-12-18"
+      }
+    },
+    {
+      "schema_version": "1.0.0",
+      "lesson_id": "grade3_math_u9_probability",
+      "subject": "math",
+      "content_lang": "vi",
+      "grade_level": "3",
+      "cefr": "A1",
+      "unit": "Chương 9 · Xác suất",
+      "title": "Ngôn ngữ khả năng & Thử nghiệm ngẫu nhiên",
+      "subtitle_vi": "Mô tả biến cố bằng ngôn ngữ xác suất (0% đến 100%) và lập bảng kiểm đếm thí nghiệm.",
+      "source_pdf": "Bài 9.1_Kiến thức cần nhớ.pdf",
+      "theme": "math",
+      "estimated_minutes": 20,
+      "learning_objectives": [
+        "Sử dụng 5 mức ngôn ngữ khả năng: Không thể, Ít khả năng, 50-50, Nhiều khả năng, Chắc chắn.",
+        "Thực hiện và ghi lại kết quả thí nghiệm ngẫu nhiên bằng bảng kiểm đếm.",
+        "Nhận xét và sửa phát biểu chưa chính xác dựa trên số liệu thí nghiệm."
+      ],
+      "vocabulary": [],
+      "grammar_patterns": [],
+      "reading_dialogues": [
+        {
+          "id": "grade3_math_u9_probability_read",
+          "title": "Thử nghiệm vòng quay & Ngôn ngữ xác suất",
+          "lines": [
+            {
+              "speaker": "Sal",
+              "en": "Out of 30 spins, 8 were black, 7 gray, and 15 white.",
+              "vi": "Trong 30 lần quay: 8 lần màu đen, 7 lần màu xám và 15 lần màu trắng."
+            },
+            {
+              "speaker": "Jina",
+              "en": "Half of 30 is 15. So non-white (8 + 7 = 15) is a 50-50 chance!",
+              "vi": "Một nửa của 30 là 15. Vậy ô không phải màu trắng (8 + 7 = 15) có 50-50 khả năng!"
+            },
+            {
+              "speaker": "Sal",
+              "en": "And non-gray is 8 + 15 = 23 out of 30, which is more than half — so it is Likely!",
+              "vi": "Còn không phải màu xám là 8 + 15 = 23 lần > 15, nên phải là Nhiều khả năng xảy ra!"
+            }
+          ],
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Ngôn ngữ khả năng & Thử nghiệm ngẫu nhiên"
+        }
+      ],
+      "math_blocks": {
+        "worked_examples": [
+          {
+            "id": "m9_ex1",
+            "title_vi": "Đánh giá khả năng trong giỏ hoa quả",
+            "title_en": "Fruit basket probability",
+            "problem_vi": "Giỏ có 1 dứa, 1 dưa hấu, 2 táo. Xét câu: '50-50 khả năng lấy được táo' Đúng hay Sai?",
+            "problem_en": "1 pineapple, 1 watermelon, 2 apples. Is apple 50-50?",
+            "steps": [
+              "Tổng số quả = 1 + 1 + 2 = 4 quả.",
+              "Số quả táo = 2 quả, đúng bằng một nửa của 4 (2/4 = 50%).",
+              "Vậy phát biểu Đúng."
+            ],
+            "final_answer": "Đúng (50-50 khả năng)"
+          },
+          {
+            "id": "m9_ex2",
+            "title_vi": "Kiểm đếm kết quả thí nghiệm tung đồng xu",
+            "title_en": "Tallying coin flips",
+            "problem_vi": "Jina tung đồng xu được 12 mặt ngửa và 9 mặt sấp. Tổng số lần tung là bao nhiêu?",
+            "problem_en": "12 heads and 9 tails. Total flips?",
+            "steps": [
+              "Tổng số lần tung = Số lần ngửa + Số lần sấp.",
+              "12 + 9 = 21 lần."
+            ],
+            "final_answer": "21 lần"
+          },
+          {
+            "id": "m9_ex3",
+            "title_vi": "Sửa phát biểu sai về vòng quay của Sal",
+            "title_en": "Correcting Sal's claim",
+            "problem_vi": "Quay 30 lần: Đen 8, Xám 7, Trắng 15. Sal nói: 'Không phải màu xám là 50-50'. Đúng hay Sai?",
+            "problem_en": "30 spins: 8 black, 7 gray, 15 white. Non-gray = 50-50?",
+            "steps": [
+              "Số lần không phải màu xám = 8 + 15 = 23 lần.",
+              "Một nửa của 30 là 15. Vì 23 > 15 nên không phải 50-50.",
+              "Sửa lại: Nhiều khả năng xảy ra."
+            ],
+            "final_answer": "Sai — Nhiều khả năng xảy ra"
+          }
+        ],
+        "math_problems": [
+          {
+            "id": "m9_pr1",
+            "problem_type": "calc",
+            "prompt_vi": "Jina tung đồng xu được 12 mặt ngửa và 9 mặt sấp. Tổng số lần Jina đã tung là bao nhiêu?",
+            "prompt_en": "12 heads + 9 tails = ? total flips",
+            "answer_num": 21,
+            "unit": "lần",
+            "tolerance": 0,
+            "steps_solution": [
+              "12 + 9 = 21"
+            ],
+            "hint_vi": "Cộng số mặt ngửa và mặt sấp."
+          },
+          {
+            "id": "m9_pr2",
+            "problem_type": "calc",
+            "prompt_vi": "Túi quà có 6 tất đỏ và 4 tất xanh. Tổng số chiếc tất trong túi là:",
+            "prompt_en": "6 red + 4 blue = ?",
+            "answer_num": 10,
+            "unit": "chiếc",
+            "tolerance": 0,
+            "steps_solution": [
+              "6 + 4 = 10"
+            ],
+            "hint_vi": "Cộng 6 và 4."
+          },
+          {
+            "id": "m9_pr3",
+            "problem_type": "calc",
+            "prompt_vi": "Khay bánh có 9 bánh nâu, 2 bánh đỏ, 4 bánh xanh. Tổng số bánh là:",
+            "prompt_en": "9 + 2 + 4 = ?",
+            "answer_num": 15,
+            "unit": "cái",
+            "tolerance": 0,
+            "steps_solution": [
+              "9 + 2 + 4 = 15"
+            ],
+            "hint_vi": "Cộng cả 3 màu."
+          },
+          {
+            "id": "m9_pr4",
+            "problem_type": "calc",
+            "prompt_vi": "Sal quay 30 lần: Đen 8, Trắng 15. Còn lại là màu Xám. Số lần vào màu Xám là:",
+            "prompt_en": "30 - 8 - 15 = ?",
+            "answer_num": 7,
+            "unit": "lần",
+            "tolerance": 0,
+            "steps_solution": [
+              "30 − (8 + 15) = 7"
+            ],
+            "hint_vi": "Lấy 30 trừ tổng Đen và Trắng."
+          },
+          {
+            "id": "m9_pr5",
+            "problem_type": "calc",
+            "prompt_vi": "Số lần quay vào ô KHÔNG phải màu xám (Đen 8, Trắng 15) là bao nhiêu?",
+            "prompt_en": "Non-gray spins = 8 + 15 = ?",
+            "answer_num": 23,
+            "unit": "lần",
+            "tolerance": 0,
+            "steps_solution": [
+              "8 + 15 = 23"
+            ],
+            "hint_vi": "Cộng Đen và Trắng."
+          },
+          {
+            "id": "m9_pr6",
+            "problem_type": "calc",
+            "prompt_vi": "Số lần quay vào ô KHÔNG phải màu trắng (Đen 8, Xám 7) là bao nhiêu?",
+            "prompt_en": "Non-white spins = 8 + 7 = ?",
+            "answer_num": 15,
+            "unit": "lần",
+            "tolerance": 0,
+            "steps_solution": [
+              "8 + 7 = 15"
+            ],
+            "hint_vi": "Cộng Đen và Xám."
+          },
+          {
+            "id": "m9_pr7",
+            "problem_type": "calc",
+            "prompt_vi": "Giỏ có 1 dứa, 1 dưa hấu, 2 táo. Tổng số quả trong giỏ là:",
+            "prompt_en": "1 + 1 + 2 = ?",
+            "answer_num": 4,
+            "unit": "quả",
+            "tolerance": 0,
+            "steps_solution": [
+              "1 + 1 + 2 = 4"
+            ],
+            "hint_vi": "Đếm tất cả quả."
+          },
+          {
+            "id": "m9_pr8",
+            "problem_type": "calc",
+            "prompt_vi": "Trong 30 lần quay, một nửa số lần quay là bao nhiêu lần?",
+            "prompt_en": "Half of 30 = ?",
+            "answer_num": 15,
+            "unit": "lần",
+            "tolerance": 0,
+            "steps_solution": [
+              "30 : 2 = 15"
+            ],
+            "hint_vi": "Chia 30 cho 2."
+          },
+          {
+            "id": "m9_pr9",
+            "problem_type": "word",
+            "prompt_vi": "Một sự việc CHẮC CHẮN xảy ra ứng với xác suất bao nhiêu phần trăm?",
+            "prompt_en": "Certain event percentage = ?%",
+            "answer_num": 100,
+            "unit": "%",
+            "tolerance": 0,
+            "steps_solution": [
+              "Chắc chắn = 100%"
+            ],
+            "hint_vi": "Mức cao nhất trên thang xác suất."
+          },
+          {
+            "id": "m9_pr10",
+            "problem_type": "word",
+            "prompt_vi": "Một sự việc KHÔNG THỂ xảy ra ứng với xác suất bao nhiêu phần trăm?",
+            "prompt_en": "Impossible event percentage = ?%",
+            "answer_num": 0,
+            "unit": "%",
+            "tolerance": 0,
+            "steps_solution": [
+              "Không thể = 0%"
+            ],
+            "hint_vi": "Mức thấp nhất trên thang xác suất."
+          },
+          {
+            "id": "m9_pr11",
+            "problem_type": "word",
+            "prompt_vi": "Một sự việc có cơ hội 50-50 ứng với bao nhiêu phần trăm?",
+            "prompt_en": "Even chance percentage = ?%",
+            "answer_num": 50,
+            "unit": "%",
+            "tolerance": 0,
+            "steps_solution": [
+              "50-50 = 50%"
+            ],
+            "hint_vi": "Đúng một nửa."
+          },
+          {
+            "id": "m9_pr12",
+            "problem_type": "word",
+            "prompt_vi": "Hộp có 10 bi gồm 7 bi xanh và 3 bi đỏ. Cần thêm ít nhất mấy bi đỏ nữa để cơ hội lấy bi xanh và bi đỏ là 50-50? (Tổng mới 14)",
+            "prompt_en": "7 blue, 3 red. Add how many red to reach 50-50?",
+            "answer_num": 4,
+            "unit": "viên",
+            "tolerance": 0,
+            "steps_solution": [
+              "7 − 3 = 4 viên bi đỏ"
+            ],
+            "hint_vi": "Để bằng 7 bi xanh cần thêm 4 bi đỏ."
+          }
+        ],
+        "theory_puzzles": [
+          {
+            "id": "m9_p1",
+            "puzzle_type": "prob_scale",
+            "title_vi": "Khái niệm Xác suất",
+            "title_en": "What is Probability?",
+            "prompt_vi": "Xác suất là gì?",
+            "prompt_en": "What does probability measure?",
+            "options": [
+              "Khả năng một điều gì đó sẽ xảy ra",
+              "Độ dài của một đoạn thẳng",
+              "Khoảng thời gian giữa hai mốc",
+              "Tổng số phần bằng nhau của hình"
+            ],
+            "answer_index": 0,
+            "hints": [
+              "Liên quan đến mức độ có thể xảy ra của sự việc."
+            ],
+            "explanation_vi": "Xác suất là khả năng một điều gì đó (biến cố) sẽ xảy ra.",
+            "explanation_en": "Probability is the chance an event will happen."
+          },
+          {
+            "id": "m9_p2",
+            "puzzle_type": "prob_scale",
+            "title_vi": "Mức 0% — Không thể xảy ra",
+            "title_en": "Impossible (0%)",
+            "prompt_vi": "'Con mèo sẽ bay trên bầu trời ngày hôm nay' thuộc mức khả năng nào?",
+            "prompt_en": "A cat flying in the sky today is:",
+            "options": [
+              "Ít khả năng xảy ra",
+              "Không thể xảy ra (0%)",
+              "Chắc chắn xảy ra (100%)",
+              "50-50 khả năng"
+            ],
+            "answer_index": 1,
+            "hints": [
+              "Mèo không có cánh và không thể tự bay."
+            ],
+            "explanation_vi": "Sự việc không bao giờ có thể xảy ra => Không thể xảy ra (0%).",
+            "explanation_en": "Impossible event (0%)."
+          },
+          {
+            "id": "m9_p3",
+            "puzzle_type": "prob_scale",
+            "title_vi": "Mức 100% — Chắc chắn xảy ra",
+            "title_en": "Certain (100%)",
+            "prompt_vi": "'Em sẽ thở hôm nay' hoặc 'Em đang làm phiếu tuần 18' là biến cố:",
+            "prompt_en": "Breathing today is:",
+            "options": [
+              "50-50 cơ hội",
+              "Ít khả năng xảy ra",
+              "Chắc chắn xảy ra (100%)",
+              "Nhiều khả năng xảy ra"
+            ],
+            "answer_index": 2,
+            "hints": [
+              "Chắc chắn 100% sẽ xảy ra."
+            ],
+            "explanation_vi": "Biến cố luôn luôn xảy ra => Chắc chắn xảy ra (100%).",
+            "explanation_en": "Certain event (100%)."
+          },
+          {
+            "id": "m9_p4",
+            "puzzle_type": "prob_scale",
+            "title_vi": "Mức 50-50 cơ hội",
+            "title_en": "Even chance (50-50)",
+            "prompt_vi": "Khi tung một đồng xu cân đối (2 mặt sấp/ngửa), khả năng ra mặt sấp là:",
+            "prompt_en": "Flipping a fair coin for tails is:",
+            "options": [
+              "Chắc chắn xảy ra",
+              "Ít khả năng xảy ra",
+              "Không thể xảy ra",
+              "50-50 khả năng (= 50%)"
+            ],
+            "answer_index": 3,
+            "hints": [
+              "Có 2 kết quả ngang nhau: 1 sấp, 1 ngửa."
+            ],
+            "explanation_vi": "1 trên 2 khả năng ngang nhau => 50-50 cơ hội (= 50%).",
+            "explanation_en": "Equal 1 out of 2 => 50-50 chance."
+          },
+          {
+            "id": "m9_p5",
+            "puzzle_type": "prob_compare",
+            "title_vi": "So sánh Nhiều vs Ít khả năng",
+            "title_en": "Likely vs Unlikely",
+            "prompt_vi": "Túi có 6 tất đỏ và 4 tất xanh. Chọn ngẫu nhiên 1 chiếc tất xanh là:",
+            "prompt_en": "6 red, 4 blue socks. Picking blue is:",
+            "options": [
+              "Ít khả năng xảy ra (< 50%)",
+              "Nhiều khả năng xảy ra (> 50%)",
+              "50-50 khả năng",
+              "Không thể xảy ra"
+            ],
+            "answer_index": 0,
+            "hints": [
+              "4 ít hơn một nửa của 10."
+            ],
+            "explanation_vi": "4/10 < 5/10 (50%) nên là ít khả năng xảy ra.",
+            "explanation_en": "4 out of 10 < 50%, so unlikely."
+          },
+          {
+            "id": "m9_p6",
+            "puzzle_type": "prob_compare",
+            "title_vi": "Khay bánh gừng",
+            "title_en": "Gingerbread tray",
+            "prompt_vi": "Khay có 15 bánh: 9 nâu, 2 đỏ, 4 xanh. Chọn được bánh nâu là:",
+            "prompt_en": "15 cookies: 9 brown, 2 red, 4 green. Picking brown is:",
+            "options": [
+              "Ít khả năng xảy ra",
+              "Nhiều khả năng xảy ra (> 50%)",
+              "Chắc chắn xảy ra",
+              "50-50 khả năng"
+            ],
+            "answer_index": 1,
+            "hints": [
+              "9 lớn hơn một nửa của 15 (7,5)."
+            ],
+            "explanation_vi": "9/15 > 50% nên nhiều khả năng xảy ra.",
+            "explanation_en": "9 out of 15 > 50%, so likely."
+          },
+          {
+            "id": "m9_p7",
+            "puzzle_type": "prob_basket",
+            "title_vi": "Giỏ hoa quả của Mia",
+            "title_en": "Mia's fruit basket",
+            "prompt_vi": "Giỏ có 1 dứa, 1 dưa hấu, 2 táo (tổng 4 quả). Khả năng lấy được táo là:",
+            "prompt_en": "1 pineapple, 1 watermelon, 2 apples. Picking apple is:",
+            "options": [
+              "Chắc chắn xảy ra",
+              "Ít khả năng xảy ra",
+              "50-50 khả năng",
+              "Không có khả năng"
+            ],
+            "answer_index": 2,
+            "hints": [
+              "Có 2 táo trong tổng số 4 quả (2/4 = 1/2)."
+            ],
+            "explanation_vi": "2 trên 4 quả là táo => đúng 50-50 khả năng!",
+            "explanation_en": "2 out of 4 = 50-50 chance."
+          },
+          {
+            "id": "m9_p8",
+            "puzzle_type": "prob_basket",
+            "title_vi": "Vật không có trong giỏ",
+            "title_en": "Missing item",
+            "prompt_vi": "Trong giỏ chỉ có dứa, dưa hấu và táo. Lấy được quả nho là:",
+            "prompt_en": "Basket has pineapple, watermelon, apples. Picking grape is:",
+            "options": [
+              "Ít khả năng xảy ra",
+              "Nhiều khả năng",
+              "50-50 khả năng",
+              "Không có khả năng (0%)"
+            ],
+            "answer_index": 3,
+            "hints": [
+              "Trong giỏ không có quả nho nào."
+            ],
+            "explanation_vi": "Số quả nho = 0 => Không có khả năng.",
+            "explanation_en": "0 grapes => Impossible."
+          },
+          {
+            "id": "m9_p9",
+            "puzzle_type": "prob_spinner",
+            "title_vi": "Phản biện kết quả vòng quay của Sal",
+            "title_en": "Critiquing Sal's spinner",
+            "prompt_vi": "Sal quay 30 lần: Đen 8, Xám 7, Trắng 15. Quay vào ô KHÔNG phải màu xám có 8+15=23 lần. Vậy nhận định đúng là:",
+            "prompt_en": "Out of 30 spins: 8 black, 7 gray, 15 white. Non-gray = 23/30:",
+            "options": [
+              "Nhiều khả năng xảy ra (vì 23 > 15)",
+              "50-50 khả năng",
+              "Ít khả năng xảy ra",
+              "Không thể xảy ra"
+            ],
+            "answer_index": 0,
+            "hints": [
+              "Một nửa của 30 là 15."
+            ],
+            "explanation_vi": "23 > 15 (một nửa của 30) nên là nhiều khả năng xảy ra.",
+            "explanation_en": "23 > 15 (half of 30), so likely."
+          },
+          {
+            "id": "m9_p10",
+            "puzzle_type": "prob_spinner",
+            "title_vi": "Ô không phải màu trắng",
+            "title_en": "Non-white spins",
+            "prompt_vi": "Với 30 lần quay (Đen 8, Xám 7, Trắng 15), khả năng vào ô KHÔNG phải màu trắng là:",
+            "prompt_en": "Non-white = 8 + 7 = 15 out of 30:",
+            "options": [
+              "Chắc chắn xảy ra",
+              "50-50 khả năng (vì 15/30 = 50%)",
+              "Nhiều khả năng xảy ra",
+              "Ít khả năng xảy ra"
+            ],
+            "answer_index": 1,
+            "hints": [
+              "8 + 7 = 15 lần, đúng bằng nửa của 30."
+            ],
+            "explanation_vi": "15 trên 30 lần => 50-50 khả năng.",
+            "explanation_en": "15 out of 30 = 50-50."
+          }
+        ]
+      },
+      "quiz_bank": [
+        {
+          "id": "m9_q1",
+          "game_type": "quiz",
+          "skill": "math",
+          "prompt_en": "A cat flying in the sky today is:",
+          "prompt_vi": "'Con mèo sẽ bay trên bầu trời ngày hôm nay' là biến cố:",
+          "options": [
+            "Không thể xảy ra",
+            "Ít khả năng xảy ra",
+            "50-50 khả năng",
+            "Chắc chắn xảy ra"
+          ],
+          "answer_index": 0,
+          "hint_vi": "Mèo không biết bay.",
+          "explanation_vi": "Không thể xảy ra (0%).",
+          "audio_text": "A cat flying in the sky today is:",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Không thể xảy ra (0%)."
+        },
+        {
+          "id": "m9_q2",
+          "game_type": "quiz",
+          "skill": "math",
+          "prompt_en": "Getting tails when flipping a coin is:",
+          "prompt_vi": "Khi tung một đồng xu, khả năng nhận được mặt sấp là:",
+          "options": [
+            "Chắc chắn xảy ra",
+            "50-50 khả năng",
+            "Nhiều khả năng xảy ra",
+            "Không thể xảy ra"
+          ],
+          "answer_index": 1,
+          "hint_vi": "Đồng xu có 2 mặt ngang nhau.",
+          "explanation_vi": "50-50 khả năng.",
+          "audio_text": "Getting tails when flipping a coin is:",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "50-50 khả năng."
+        },
+        {
+          "id": "m9_q3",
+          "game_type": "quiz",
+          "skill": "math",
+          "prompt_en": "6 red, 4 blue socks. Picking a blue sock is:",
+          "prompt_vi": "Túi có 6 tất đỏ, 4 tất xanh. Chọn được 1 tất xanh là:",
+          "options": [
+            "Không thể xảy ra",
+            "Nhiều khả năng xảy ra",
+            "Ít khả năng xảy ra",
+            "Chắc chắn xảy ra"
+          ],
+          "answer_index": 2,
+          "hint_vi": "4 < 5 (nửa của 10).",
+          "explanation_vi": "4 trên 10 < 50% => Ít khả năng xảy ra.",
+          "audio_text": "6 red, 4 blue socks. Picking a blue sock is:",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "4 trên 10 < 50% => Ít khả năng xảy ra."
+        },
+        {
+          "id": "m9_q4",
+          "game_type": "quiz",
+          "skill": "math",
+          "prompt_en": "Doing Week 18 worksheet right now is:",
+          "prompt_vi": "'Em đang làm phiếu cuối tuần tuần 18' là biến cố:",
+          "options": [
+            "50-50 khả năng",
+            "Ít khả năng xảy ra",
+            "Không thể xảy ra",
+            "Chắc chắn xảy ra"
+          ],
+          "answer_index": 3,
+          "hint_vi": "Việc đang diễn ra.",
+          "explanation_vi": "Chắc chắn xảy ra (100%).",
+          "audio_text": "Doing Week 18 worksheet right now is:",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Chắc chắn xảy ra (100%)."
+        },
+        {
+          "id": "m9_q5",
+          "game_type": "quiz",
+          "skill": "math",
+          "prompt_en": "15 cookies: 9 brown, 2 red, 4 green. Picking brown is:",
+          "prompt_vi": "Khay có 15 bánh: 9 nâu, 2 đỏ, 4 xanh. Chọn được bánh nâu là:",
+          "options": [
+            "Nhiều khả năng xảy ra",
+            "Ít khả năng xảy ra",
+            "50-50 khả năng",
+            "Không thể xảy ra"
+          ],
+          "answer_index": 0,
+          "hint_vi": "9 > 7,5.",
+          "explanation_vi": "9/15 > 50% => Nhiều khả năng xảy ra.",
+          "audio_text": "15 cookies: 9 brown, 2 red, 4 green. Picking brown is:",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "9/15 > 50% => Nhiều khả năng xảy ra."
+        },
+        {
+          "id": "m9_q6",
+          "game_type": "quiz",
+          "skill": "math",
+          "prompt_en": "1 pineapple, 1 watermelon, 2 apples. 'Certain to pick pineapple' is:",
+          "prompt_vi": "Giỏ có 1 dứa, 1 dưa hấu, 2 táo. Câu 'Mia chắc chắn lấy được quả dứa' là:",
+          "options": [
+            "50-50",
+            "Sai",
+            "Đúng",
+            "Không xác định"
+          ],
+          "answer_index": 1,
+          "hint_vi": "Còn có dưa hấu và táo nữa.",
+          "explanation_vi": "Sai, vì có thể lấy trúng táo hoặc dưa hấu.",
+          "audio_text": "1 pineapple, 1 watermelon, 2 apples. 'Certain to pick pineapple' is:",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Sai, vì có thể lấy trúng táo hoặc dưa hấu."
+        },
+        {
+          "id": "m9_q7",
+          "game_type": "quiz",
+          "skill": "math",
+          "prompt_en": "Same basket: 'Impossible to pick a grape' is:",
+          "prompt_vi": "Giỏ có 1 dứa, 1 dưa hấu, 2 táo. Câu 'Không có khả năng lấy được quả nho' là:",
+          "options": [
+            "50-50",
+            "Sai",
+            "Đúng",
+            "Nhiều khả năng"
+          ],
+          "answer_index": 2,
+          "hint_vi": "Có quả nho nào trong giỏ không?",
+          "explanation_vi": "Đúng, vì trong giỏ không có nho.",
+          "audio_text": "Same basket: 'Impossible to pick a grape' is:",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Đúng, vì trong giỏ không có nho."
+        },
+        {
+          "id": "m9_q8",
+          "game_type": "quiz",
+          "skill": "math",
+          "prompt_en": "Same basket: '50-50 chance to pick an apple' is:",
+          "prompt_vi": "Giỏ có 1 dứa, 1 dưa hấu, 2 táo. Câu '50-50 khả năng lấy được quả táo' là:",
+          "options": [
+            "Sai",
+            "Không thể",
+            "Chắc chắn",
+            "Đúng"
+          ],
+          "answer_index": 3,
+          "hint_vi": "2 táo / 4 quả.",
+          "explanation_vi": "Đúng, vì 2/4 = 50%.",
+          "audio_text": "Same basket: '50-50 chance to pick an apple' is:",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Đúng, vì 2/4 = 50%."
+        },
+        {
+          "id": "m9_q9",
+          "game_type": "quiz",
+          "skill": "math",
+          "prompt_en": "Jina flipped 12 heads and 9 tails. Total flips?",
+          "prompt_vi": "Jina tung đồng xu được 12 mặt ngửa và 9 mặt sấp. Tổng số lần tung là:",
+          "options": [
+            "21",
+            "12",
+            "19",
+            "24"
+          ],
+          "answer_index": 0,
+          "hint_vi": "12 + 9.",
+          "explanation_vi": "12 + 9 = 21.",
+          "audio_text": "Jina flipped 12 heads and 9 tails. Total flips?",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "12 + 9 = 21."
+        },
+        {
+          "id": "m9_q10",
+          "game_type": "quiz",
+          "skill": "math",
+          "prompt_en": "Sal spun 30 times: 8 black, 7 gray, 15 white. Chance of red is:",
+          "prompt_vi": "Vòng quay của Sal chỉ có đen, xám, trắng. Khả năng quay vào ô màu đỏ là:",
+          "options": [
+            "Ít khả năng xảy ra",
+            "Không có khả năng",
+            "Nhiều khả năng xảy ra",
+            "50-50 khả năng"
+          ],
+          "answer_index": 1,
+          "hint_vi": "Trên vòng quay không có màu đỏ.",
+          "explanation_vi": "Không có khả năng.",
+          "audio_text": "Sal spun 30 times: 8 black, 7 gray, 15 white. Chance of red is:",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Không có khả năng."
+        },
+        {
+          "id": "m9_q11",
+          "game_type": "quiz",
+          "skill": "math",
+          "prompt_en": "Sal spun 30 times: 8 black, 7 gray, 15 white. Chance of black is:",
+          "prompt_vi": "Với kết quả Đen 8/30, khả năng quay vào ô màu đen là:",
+          "options": [
+            "Chắc chắn xảy ra",
+            "Nhiều khả năng xảy ra",
+            "Ít khả năng xảy ra",
+            "50-50 khả năng"
+          ],
+          "answer_index": 2,
+          "hint_vi": "8 < 15.",
+          "explanation_vi": "8/30 < 50% => Ít khả năng xảy ra.",
+          "audio_text": "Sal spun 30 times: 8 black, 7 gray, 15 white. Chance of black is:",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "8/30 < 50% => Ít khả năng xảy ra."
+        },
+        {
+          "id": "m9_q12",
+          "game_type": "quiz",
+          "skill": "math",
+          "prompt_en": "Chance of non-white (8 black + 7 gray out of 30) is:",
+          "prompt_vi": "Khả năng quay vào ô KHÔNG phải màu trắng (8+7 = 15/30) là:",
+          "options": [
+            "Không có khả năng",
+            "Nhiều khả năng xảy ra",
+            "Ít khả năng xảy ra",
+            "50-50 khả năng"
+          ],
+          "answer_index": 3,
+          "hint_vi": "15 = một nửa của 30.",
+          "explanation_vi": "15/30 = 50% => 50-50 khả năng.",
+          "audio_text": "Chance of non-white (8 black + 7 gray out of 30) is:",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "15/30 = 50% => 50-50 khả năng."
+        },
+        {
+          "id": "m9_q13",
+          "game_type": "quiz",
+          "skill": "math",
+          "prompt_en": "Why is Sal's claim 'non-gray is 50-50' wrong?",
+          "prompt_vi": "Vì sao Sal nói 'không phải màu xám là 50-50' chưa chính xác?",
+          "options": [
+            "Vì 23/30 lớn hơn một nửa của 30 (phải là nhiều khả năng)",
+            "Vì 7/30 bằng một nửa của 30",
+            "Vì màu xám không có trên vòng quay",
+            "Vì 8 + 15 = 15"
+          ],
+          "answer_index": 0,
+          "hint_vi": "Tính tổng Đen + Trắng.",
+          "explanation_vi": "8 + 15 = 23 > 15, nên phải là nhiều khả năng xảy ra.",
+          "audio_text": "Why is Sal's claim 'non-gray is 50-50' wrong?",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "8 + 15 = 23 > 15, nên phải là nhiều khả năng xảy ra."
+        },
+        {
+          "id": "m9_q14",
+          "game_type": "quiz",
+          "skill": "math",
+          "prompt_en": "Probability < 50% (but > 0%) is described as:",
+          "prompt_vi": "Khả năng nhỏ hơn 50% (nhưng lớn hơn 0%) được mô tả là:",
+          "options": [
+            "Không thể xảy ra",
+            "Ít khả năng xảy ra (Khả năng thấp)",
+            "50-50 cơ hội",
+            "Nhiều khả năng xảy ra"
+          ],
+          "answer_index": 1,
+          "hint_vi": "Đọc thang xác suất Bài 9.1.",
+          "explanation_vi": "Nhỏ hơn 50% là khả năng thấp / ít khả năng xảy ra.",
+          "audio_text": "Probability < 50% (but > 0%) is described as:",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Nhỏ hơn 50% là khả năng thấp / ít khả năng xảy ra."
+        },
+        {
+          "id": "m9_q15",
+          "game_type": "quiz",
+          "skill": "math",
+          "prompt_en": "Probability > 50% (but < 100%) is described as:",
+          "prompt_vi": "Khả năng lớn hơn 50% (nhưng nhỏ hơn 100%) được mô tả là:",
+          "options": [
+            "Ít khả năng xảy ra",
+            "Chắc chắn xảy ra",
+            "Nhiều khả năng xảy ra (Khả năng cao)",
+            "50-50 cơ hội"
+          ],
+          "answer_index": 2,
+          "hint_vi": "Đọc thang xác suất Bài 9.1.",
+          "explanation_vi": "Lớn hơn 50% là khả năng cao / nhiều khả năng xảy ra.",
+          "audio_text": "Probability > 50% (but < 100%) is described as:",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Lớn hơn 50% là khả năng cao / nhiều khả năng xảy ra."
+        }
+      ],
+      "metadata": {
+        "source_pdfs": [
+          "Bài 9.1_Kiến thức cần nhớ.pdf",
+          "Phiếu_cuối_tuần_Toán_tuần_18.pdf"
+        ],
+        "curated_at": "2026-12-18"
+      }
+    },
+    {
+      "schema_version": "1.0.0",
+      "lesson_id": "grade3_math_u11_fraction_compare",
+      "subject": "math",
+      "content_lang": "vi",
+      "grade_level": "3",
+      "cefr": "A1",
+      "unit": "Chương 11 · Phân số bằng nhau & So sánh",
+      "title": "Phân số bằng nhau, So sánh & Sắp xếp phân số",
+      "subtitle_vi": "Tạo phân số bằng nhau bằng nhân/chia và so sánh phân số cùng tử, cùng mẫu, khác mẫu.",
+      "source_pdf": "Bài 11.1_Kiến thức cần nhớ.pdf",
+      "theme": "math",
+      "estimated_minutes": 20,
+      "learning_objectives": [
+        "Tìm phân số bằng nhau bằng cách nhân hoặc chia cả tử và mẫu với cùng số khác 0.",
+        "Nhận biết phân số nhỏ hơn 1 (tử số < mẫu số).",
+        "So sánh và sắp xếp phân số bằng bức tường phân số hoặc quy đồng mẫu số."
+      ],
+      "vocabulary": [],
+      "grammar_patterns": [],
+      "reading_dialogues": [
+        {
+          "id": "grade3_math_u11_fraction_compare_read",
+          "title": "Bí kíp so sánh phân số",
+          "lines": [
+            {
+              "speaker": "An",
+              "en": "Which is larger: 1/2 or 5/8?",
+              "vi": "Phân số nào lớn hơn: 1/2 hay 5/8?"
+            },
+            {
+              "speaker": "Bình",
+              "en": "Multiply 1/2 by 4 top and bottom to get 4/8. Since 4/8 < 5/8, 1/2 < 5/8!",
+              "vi": "Nhân cả tử và mẫu của 1/2 với 4 được 4/8. Vì 4/8 < 5/8 nên 1/2 < 5/8!"
+            },
+            {
+              "speaker": "An",
+              "en": "And if numerators are equal, like 1/3 and 1/5, the larger denominator means a smaller fraction!",
+              "vi": "Còn nếu cùng tử số như 1/3 và 1/5, mẫu số càng lớn thì phân số càng nhỏ!"
+            }
+          ],
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Phân số bằng nhau, So sánh & Sắp xếp phân số"
+        }
+      ],
+      "math_blocks": {
+        "worked_examples": [
+          {
+            "id": "m11_ex1",
+            "title_vi": "So sánh 1/2 và 5/8",
+            "title_en": "Compare 1/2 and 5/8",
+            "problem_vi": "So sánh hai phân số 1/2 và 5/8.",
+            "problem_en": "Compare 1/2 and 5/8.",
+            "steps": [
+              "Đưa 1/2 về mẫu số 8 bằng cách nhân cả tử và mẫu với 4: 1/2 = 4/8.",
+              "So sánh hai phân số cùng mẫu: 4/8 < 5/8.",
+              "Vậy 1/2 < 5/8."
+            ],
+            "final_answer": "1/2 < 5/8"
+          },
+          {
+            "id": "m11_ex2",
+            "title_vi": "So sánh 2/3 và 4/5",
+            "title_en": "Compare 2/3 and 4/5",
+            "problem_vi": "So sánh hai phân số 2/3 và 4/5.",
+            "problem_en": "Compare 2/3 and 4/5.",
+            "steps": [
+              "Chọn mẫu số chung là 15.",
+              "2/3 = (2×5)/(3×5) = 10/15.",
+              "4/5 = (4×3)/(5×3) = 12/15.",
+              "Vì 10/15 < 12/15 nên 2/3 < 4/5."
+            ],
+            "final_answer": "2/3 < 4/5"
+          },
+          {
+            "id": "m11_ex3",
+            "title_vi": "Tạo phân số bằng nhau bằng nhân hoặc chia",
+            "title_en": "Finding equivalent fractions",
+            "problem_vi": "Tìm số còn thiếu: 3/4 = ?/12 và 6/10 = 3/?",
+            "problem_en": "3/4 = ?/12 and 6/10 = 3/?",
+            "steps": [
+              "3/4 -> mẫu 4×3 = 12 => tử 3×3 = 9 => 9/12.",
+              "6/10 -> tử 6:2 = 3 => mẫu 10:2 = 5 => 3/5."
+            ],
+            "final_answer": "9 và 5"
+          }
+        ],
+        "math_problems": [
+          {
+            "id": "m11_pr1",
+            "problem_type": "calc",
+            "prompt_vi": "Tìm tử số còn thiếu: 1/2 = ?/8",
+            "prompt_en": "1/2 = ?/8",
+            "answer_num": 4,
+            "unit": "",
+            "tolerance": 0,
+            "steps_solution": [
+              "Mẫu tăng 4 lần (2×4=8)",
+              "Tử nhân 4: 1×4 = 4"
+            ],
+            "hint_vi": "Nhân cả tử và mẫu với 4."
+          },
+          {
+            "id": "m11_pr2",
+            "problem_type": "calc",
+            "prompt_vi": "Tìm tử số còn thiếu: 2/3 = ?/15",
+            "prompt_en": "2/3 = ?/15",
+            "answer_num": 10,
+            "unit": "",
+            "tolerance": 0,
+            "steps_solution": [
+              "3×5=15",
+              "2×5 = 10"
+            ],
+            "hint_vi": "Nhân cả tử và mẫu với 5."
+          },
+          {
+            "id": "m11_pr3",
+            "problem_type": "calc",
+            "prompt_vi": "Tìm tử số còn thiếu: 4/5 = ?/15",
+            "prompt_en": "4/5 = ?/15",
+            "answer_num": 12,
+            "unit": "",
+            "tolerance": 0,
+            "steps_solution": [
+              "5×3=15",
+              "4×3 = 12"
+            ],
+            "hint_vi": "Nhân cả tử và mẫu với 3."
+          },
+          {
+            "id": "m11_pr4",
+            "problem_type": "calc",
+            "prompt_vi": "Tìm mẫu số còn thiếu: 3/4 = 9/?",
+            "prompt_en": "3/4 = 9/?",
+            "answer_num": 12,
+            "unit": "",
+            "tolerance": 0,
+            "steps_solution": [
+              "3×3=9",
+              "4×3 = 12"
+            ],
+            "hint_vi": "Nhân cả tử và mẫu với 3."
+          },
+          {
+            "id": "m11_pr5",
+            "problem_type": "calc",
+            "prompt_vi": "Rút gọn: 6/10 = 3/?",
+            "prompt_en": "6/10 = 3/?",
+            "answer_num": 5,
+            "unit": "",
+            "tolerance": 0,
+            "steps_solution": [
+              "6:2=3",
+              "10:2 = 5"
+            ],
+            "hint_vi": "Chia cả tử và mẫu cho 2."
+          },
+          {
+            "id": "m11_pr6",
+            "problem_type": "calc",
+            "prompt_vi": "Tìm tử số còn thiếu: 3/5 = ?/20",
+            "prompt_en": "3/5 = ?/20",
+            "answer_num": 12,
+            "unit": "",
+            "tolerance": 0,
+            "steps_solution": [
+              "5×4=20",
+              "3×4 = 12"
+            ],
+            "hint_vi": "Nhân cả tử và mẫu với 4."
+          },
+          {
+            "id": "m11_pr7",
+            "problem_type": "calc",
+            "prompt_vi": "Rút gọn: 8/12 = ?/3",
+            "prompt_en": "8/12 = ?/3",
+            "answer_num": 2,
+            "unit": "",
+            "tolerance": 0,
+            "steps_solution": [
+              "12:4=3",
+              "8:4 = 2"
+            ],
+            "hint_vi": "Chia cả tử và mẫu cho 4."
+          },
+          {
+            "id": "m11_pr8",
+            "problem_type": "calc",
+            "prompt_vi": "Tìm mẫu số còn thiếu: 2/7 = 6/?",
+            "prompt_en": "2/7 = 6/?",
+            "answer_num": 21,
+            "unit": "",
+            "tolerance": 0,
+            "steps_solution": [
+              "2×3=6",
+              "7×3 = 21"
+            ],
+            "hint_vi": "Nhân cả tử và mẫu với 3."
+          },
+          {
+            "id": "m11_pr9",
+            "problem_type": "calc",
+            "prompt_vi": "Tìm tử số còn thiếu để phân số bằng 1: ?/8 = 1",
+            "prompt_en": "?/8 = 1",
+            "answer_num": 8,
+            "unit": "",
+            "tolerance": 0,
+            "steps_solution": [
+              "Tử số bằng mẫu số thì phân số bằng 1"
+            ],
+            "hint_vi": "8/8 = 1."
+          },
+          {
+            "id": "m11_pr10",
+            "problem_type": "calc",
+            "prompt_vi": "Phân số ?/9 là phân số lớn nhất nhỏ hơn 1 (tử số là số tự nhiên). Tìm tử số.",
+            "prompt_en": "Greatest numerator < 9",
+            "answer_num": 8,
+            "unit": "",
+            "tolerance": 0,
+            "steps_solution": [
+              "Tử số < 9 nên lớn nhất là 8"
+            ],
+            "hint_vi": "8 < 9."
+          },
+          {
+            "id": "m11_pr11",
+            "problem_type": "word",
+            "prompt_vi": "Lan ăn 1/2 cái bánh, Minh ăn 5/8 cái bánh cùng cỡ. Quy đồng 1/2 thành ?/8 để so sánh. Nhập tử số mới của 1/2.",
+            "prompt_en": "Convert 1/2 to ?/8",
+            "answer_num": 4,
+            "unit": "",
+            "tolerance": 0,
+            "steps_solution": [
+              "1/2 = 4/8 < 5/8"
+            ],
+            "hint_vi": "1×4 = 4."
+          },
+          {
+            "id": "m11_pr12",
+            "problem_type": "word",
+            "prompt_vi": "Quy đồng 3/4 và 5/6 về mẫu số chung nhỏ nhất. Mẫu số chung đó là bao nhiêu?",
+            "prompt_en": "LCD of 4 and 6",
+            "answer_num": 12,
+            "unit": "",
+            "tolerance": 0,
+            "steps_solution": [
+              "12 chia hết cho cả 4 và 6"
+            ],
+            "hint_vi": "4×3 = 12 và 6×2 = 12."
+          }
+        ],
+        "theory_puzzles": [
+          {
+            "id": "m11_p1",
+            "puzzle_type": "frac_eq",
+            "title_vi": "Khái niệm phân số bằng nhau",
+            "title_en": "Equivalent fractions",
+            "prompt_vi": "Phân số bằng nhau là các phân số có đặc điểm gì?",
+            "prompt_en": "What are equivalent fractions?",
+            "options": [
+              "Có giá trị bằng nhau dù tử số và mẫu số khác nhau",
+              "Luôn có tử số giống hệt nhau",
+              "Luôn có mẫu số bằng 1",
+              "Có tử số lớn hơn mẫu số"
+            ],
+            "answer_index": 0,
+            "hints": [
+              "Ví dụ 1/2 và 4/8 cùng chỉ một nửa."
+            ],
+            "explanation_vi": "Phân số bằng nhau là các phân số có giá trị bằng nhau.",
+            "explanation_en": "Equivalent fractions have the same value."
+          },
+          {
+            "id": "m11_p2",
+            "puzzle_type": "frac_lt1",
+            "title_vi": "Phân số nhỏ hơn 1",
+            "title_en": "Fractions less than 1",
+            "prompt_vi": "Phân số nhỏ hơn 1 khi nào?",
+            "prompt_en": "When is a fraction less than 1?",
+            "options": [
+              "Tử số lớn hơn mẫu số",
+              "Tử số nhỏ hơn mẫu số",
+              "Mẫu số bằng 0",
+              "Tử số bằng mẫu số"
+            ],
+            "answer_index": 1,
+            "hints": [
+              "So sánh tử số và mẫu số."
+            ],
+            "explanation_vi": "Phân số nhỏ hơn 1 là phân số có tử số < mẫu số.",
+            "explanation_en": "Numerator < denominator means < 1."
+          },
+          {
+            "id": "m11_p3",
+            "puzzle_type": "frac_rule",
+            "title_vi": "Cách 1 tạo phân số bằng nhau",
+            "title_en": "Method 1: Multiply",
+            "prompt_vi": "Để tạo phân số bằng nhau bằng Cách 1, ta:",
+            "prompt_en": "How do we make an equivalent fraction by multiplying?",
+            "options": [
+              "Nhân cả tử và mẫu với 0",
+              "Chỉ nhân tử số, giữ nguyên mẫu số",
+              "Nhân cả tử số và mẫu số với cùng một số khác 0",
+              "Cộng cả tử số và mẫu số với cùng một số"
+            ],
+            "answer_index": 2,
+            "hints": [
+              "Phải tác động giống nhau lên cả tử và mẫu."
+            ],
+            "explanation_vi": "Nhân cả tử số và mẫu số với cùng một số khác 0.",
+            "explanation_en": "Multiply both numerator and denominator by the same non-zero number."
+          },
+          {
+            "id": "m11_p4",
+            "puzzle_type": "frac_rule",
+            "title_vi": "Cách 2 tạo phân số bằng nhau (rút gọn)",
+            "title_en": "Method 2: Divide",
+            "prompt_vi": "Để tạo phân số bằng nhau bằng Cách 2, ta:",
+            "prompt_en": "How do we simplify to an equivalent fraction?",
+            "options": [
+              "Chia tử số cho 2, mẫu số cho 3",
+              "Đổi chỗ tử số và mẫu số",
+              "Trừ cả tử số và mẫu số cho cùng một số",
+              "Chia cả tử số và mẫu số cho cùng một số khác 0"
+            ],
+            "answer_index": 3,
+            "hints": [
+              "Phép chia ngược lại của Cách 1."
+            ],
+            "explanation_vi": "Chia cả tử số và mẫu số cho cùng một số khác 0.",
+            "explanation_en": "Divide both numerator and denominator by the same non-zero number."
+          },
+          {
+            "id": "m11_p5",
+            "puzzle_type": "frac_comp",
+            "title_vi": "So sánh 2 phân số CÙNG MẪU SỐ",
+            "title_en": "Same denominator comparison",
+            "prompt_vi": "Khi hai phân số có cùng mẫu số:",
+            "prompt_en": "When two fractions have the same denominator:",
+            "options": [
+              "Tử số càng lớn thì phân số càng lớn",
+              "Tử số càng lớn thì phân số càng nhỏ",
+              "Hai phân số luôn bằng nhau",
+              "Không thể so sánh được"
+            ],
+            "answer_index": 0,
+            "hints": [
+              "Chia bánh thành số phần bằng nhau; lấy nhiều phần hơn thì nhiều hơn."
+            ],
+            "explanation_vi": "Phân số cùng mẫu số: Tử số càng lớn thì phân số càng lớn.",
+            "explanation_en": "Larger numerator = larger fraction."
+          },
+          {
+            "id": "m11_p6",
+            "puzzle_type": "frac_comp",
+            "title_vi": "So sánh 2 phân số CÙNG TỬ SỐ",
+            "title_en": "Same numerator comparison",
+            "prompt_vi": "Khi hai phân số có cùng tử số:",
+            "prompt_en": "When two fractions have the same numerator:",
+            "options": [
+              "Phân số luôn lớn hơn 1",
+              "Mẫu số càng lớn thì phân số càng nhỏ",
+              "Tử số quyết định tất cả",
+              "Mẫu số càng lớn thì phân số càng lớn"
+            ],
+            "answer_index": 1,
+            "hints": [
+              "Cái bánh chia cho càng nhiều người thì mỗi phần càng bé."
+            ],
+            "explanation_vi": "Phân số cùng tử số: Mẫu số càng lớn thì phân số càng nhỏ.",
+            "explanation_en": "Larger denominator = smaller fraction."
+          },
+          {
+            "id": "m11_p7",
+            "puzzle_type": "frac_common",
+            "title_vi": "Đưa về cùng mẫu số",
+            "title_en": "Common denominator",
+            "prompt_vi": "Để so sánh 1/2 và 5/8, ta đổi 1/2 thành phân số nào có mẫu số là 8?",
+            "prompt_en": "Convert 1/2 to denominator 8:",
+            "options": [
+              "2/8",
+              "5/8",
+              "4/8",
+              "6/8"
+            ],
+            "answer_index": 2,
+            "hints": [
+              "Nhân cả tử và mẫu của 1/2 với 4."
+            ],
+            "explanation_vi": "1/2 = (1×4)/(2×4) = 4/8. Vì 4/8 < 5/8 nên 1/2 < 5/8.",
+            "explanation_en": "1/2 = 4/8 < 5/8."
+          },
+          {
+            "id": "m11_p8",
+            "puzzle_type": "frac_common",
+            "title_vi": "Quy đồng 2/3 và 4/5",
+            "title_en": "Comparing 2/3 and 4/5",
+            "prompt_vi": "Để so sánh 2/3 và 4/5 bằng cách đưa về mẫu số chung 15, ta được:",
+            "prompt_en": "Convert 2/3 and 4/5 to denominator 15:",
+            "options": [
+              "6/15 và 12/15 => 2/3 < 4/5",
+              "12/15 và 10/15 => 2/3 > 4/5",
+              "10/15 và 8/15 => 2/3 > 4/5",
+              "10/15 và 12/15 => 2/3 < 4/5"
+            ],
+            "answer_index": 3,
+            "hints": [
+              "2/3 nhân 5; 4/5 nhân 3."
+            ],
+            "explanation_vi": "2/3 = 10/15 và 4/5 = 12/15. Vì 10/15 < 12/15 nên 2/3 < 4/5.",
+            "explanation_en": "2/3 = 10/15 < 12/15 = 4/5."
+          },
+          {
+            "id": "m11_p9",
+            "puzzle_type": "frac_wall",
+            "title_vi": "Sử dụng Bức tường phân số",
+            "title_en": "Fraction wall",
+            "prompt_vi": "Ngoài cách quy đồng mẫu số, ta còn có thể so sánh phân số trực quan bằng:",
+            "prompt_en": "Another visual tool to compare fractions is:",
+            "options": [
+              "Bức tường phân số",
+              "Đồng hồ kim",
+              "Thước đo góc",
+              "Vòng quay xác suất"
+            ],
+            "answer_index": 0,
+            "hints": [
+              "Gồm các thanh bằng nhau chia thành 2, 3, 4, 5, 6, 8 phần."
+            ],
+            "explanation_vi": "Cách 1: Sử dụng bức tường phân số; Cách 2: Đưa về phân số cùng mẫu số.",
+            "explanation_en": "Method 1: Fraction wall; Method 2: Common denominator."
+          },
+          {
+            "id": "m11_p10",
+            "puzzle_type": "frac_order",
+            "title_vi": "Sắp xếp phân số cùng tử số",
+            "title_en": "Ordering unit fractions",
+            "prompt_vi": "Sắp xếp các phân số 1/2, 1/5, 1/3 theo thứ tự từ bé đến lớn:",
+            "prompt_en": "Order 1/2, 1/5, 1/3 from least to greatest:",
+            "options": [
+              "1/5 < 1/2 < 1/3",
+              "1/5 < 1/3 < 1/2",
+              "1/2 < 1/3 < 1/5",
+              "1/3 < 1/5 < 1/2"
+            ],
+            "answer_index": 1,
+            "hints": [
+              "Cùng tử số là 1: mẫu số càng lớn thì phân số càng bé."
+            ],
+            "explanation_vi": "Vì 5 > 3 > 2 nên 1/5 < 1/3 < 1/2.",
+            "explanation_en": "5 > 3 > 2 => 1/5 < 1/3 < 1/2."
+          }
+        ]
+      },
+      "quiz_bank": [
+        {
+          "id": "m11_q1",
+          "game_type": "quiz",
+          "skill": "math",
+          "prompt_en": "Equivalent fractions have:",
+          "prompt_vi": "Phân số bằng nhau là các phân số có:",
+          "options": [
+            "Giá trị bằng nhau",
+            "Tử số bằng nhau nhưng mẫu khác nhau",
+            "Mẫu số bằng 0",
+            "Tử số luôn lớn hơn mẫu số"
+          ],
+          "answer_index": 0,
+          "hint_vi": "Ví dụ 1/2 = 4/8.",
+          "explanation_vi": "Phân số bằng nhau là các phân số có giá trị bằng nhau.",
+          "audio_text": "Equivalent fractions have:",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Phân số bằng nhau là các phân số có giá trị bằng nhau."
+        },
+        {
+          "id": "m11_q2",
+          "game_type": "quiz",
+          "skill": "math",
+          "prompt_en": "A fraction is less than 1 when:",
+          "prompt_vi": "Phân số nhỏ hơn 1 là phân số có:",
+          "options": [
+            "Tử số > mẫu số",
+            "Tử số < mẫu số",
+            "Tử số = mẫu số",
+            "Mẫu số = 1"
+          ],
+          "answer_index": 1,
+          "hint_vi": "Ví dụ 3/4 < 1.",
+          "explanation_vi": "Tử số nhỏ hơn mẫu số thì phân số nhỏ hơn 1.",
+          "audio_text": "A fraction is less than 1 when:",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Tử số nhỏ hơn mẫu số thì phân số nhỏ hơn 1."
+        },
+        {
+          "id": "m11_q3",
+          "game_type": "quiz",
+          "skill": "math",
+          "prompt_en": "Which fraction is equivalent to 1/2?",
+          "prompt_vi": "Phân số nào bằng phân số 1/2?",
+          "options": [
+            "2/6",
+            "5/8",
+            "4/8",
+            "3/8"
+          ],
+          "answer_index": 2,
+          "hint_vi": "Nhân cả tử và mẫu của 1/2 với 4.",
+          "explanation_vi": "1/2 = 4/8.",
+          "audio_text": "Which fraction is equivalent to 1/2?",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "1/2 = 4/8."
+        },
+        {
+          "id": "m11_q4",
+          "game_type": "quiz",
+          "skill": "math",
+          "prompt_en": "Which fraction is equivalent to 2/3?",
+          "prompt_vi": "Phân số nào bằng phân số 2/3?",
+          "options": [
+            "12/15",
+            "8/15",
+            "6/15",
+            "10/15"
+          ],
+          "answer_index": 3,
+          "hint_vi": "Nhân cả tử và mẫu với 5.",
+          "explanation_vi": "2/3 = 10/15.",
+          "audio_text": "Which fraction is equivalent to 2/3?",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "2/3 = 10/15."
+        },
+        {
+          "id": "m11_q5",
+          "game_type": "quiz",
+          "skill": "math",
+          "prompt_en": "Which fraction is equivalent to 4/5?",
+          "prompt_vi": "Phân số nào bằng phân số 4/5?",
+          "options": [
+            "12/15",
+            "10/15",
+            "8/15",
+            "14/15"
+          ],
+          "answer_index": 0,
+          "hint_vi": "Nhân cả tử và mẫu với 3.",
+          "explanation_vi": "4/5 = 12/15.",
+          "audio_text": "Which fraction is equivalent to 4/5?",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "4/5 = 12/15."
+        },
+        {
+          "id": "m11_q6",
+          "game_type": "quiz",
+          "skill": "math",
+          "prompt_en": "Compare 1/2 and 5/8:",
+          "prompt_vi": "So sánh 1/2 và 5/8:",
+          "options": [
+            "Không so sánh được",
+            "1/2 < 5/8",
+            "1/2 = 5/8",
+            "1/2 > 5/8"
+          ],
+          "answer_index": 1,
+          "hint_vi": "Đổi 1/2 = 4/8.",
+          "explanation_vi": "4/8 < 5/8 nên 1/2 < 5/8.",
+          "audio_text": "Compare 1/2 and 5/8:",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "4/8 < 5/8 nên 1/2 < 5/8."
+        },
+        {
+          "id": "m11_q7",
+          "game_type": "quiz",
+          "skill": "math",
+          "prompt_en": "Compare 2/3 and 4/5:",
+          "prompt_vi": "So sánh 2/3 và 4/5:",
+          "options": [
+            "2/3 = 4/5",
+            "2/3 > 4/5",
+            "2/3 < 4/5",
+            "Không so sánh được"
+          ],
+          "answer_index": 2,
+          "hint_vi": "Đưa về mẫu số 15.",
+          "explanation_vi": "10/15 < 12/15 nên 2/3 < 4/5.",
+          "audio_text": "Compare 2/3 and 4/5:",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "10/15 < 12/15 nên 2/3 < 4/5."
+        },
+        {
+          "id": "m11_q8",
+          "game_type": "quiz",
+          "skill": "math",
+          "prompt_en": "Same denominator: larger numerator means:",
+          "prompt_vi": "Với hai phân số cùng mẫu số, tử số càng lớn thì:",
+          "options": [
+            "Phân số càng nhỏ",
+            "Hai phân số bằng nhau",
+            "Phân số càng gần 0",
+            "Phân số càng lớn"
+          ],
+          "answer_index": 3,
+          "hint_vi": "Ví dụ 5/8 > 4/8.",
+          "explanation_vi": "Cùng mẫu số: tử số càng lớn thì phân số càng lớn.",
+          "audio_text": "Same denominator: larger numerator means:",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Cùng mẫu số: tử số càng lớn thì phân số càng lớn."
+        },
+        {
+          "id": "m11_q9",
+          "game_type": "quiz",
+          "skill": "math",
+          "prompt_en": "Same numerator: larger denominator means:",
+          "prompt_vi": "Với hai phân số cùng tử số, mẫu số càng lớn thì:",
+          "options": [
+            "Phân số càng nhỏ",
+            "Phân số càng lớn",
+            "Phân số lớn hơn 1",
+            "Hai phân số bằng nhau"
+          ],
+          "answer_index": 0,
+          "hint_vi": "Ví dụ 1/8 < 1/2.",
+          "explanation_vi": "Cùng tử số: mẫu số càng lớn thì phân số càng nhỏ.",
+          "audio_text": "Same numerator: larger denominator means:",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Cùng tử số: mẫu số càng lớn thì phân số càng nhỏ."
+        },
+        {
+          "id": "m11_q10",
+          "game_type": "quiz",
+          "skill": "math",
+          "prompt_en": "Compare 3/7 and 3/5:",
+          "prompt_vi": "So sánh 3/7 và 3/5:",
+          "options": [
+            "3/7 > 3/5",
+            "3/7 < 3/5",
+            "3/7 = 3/5",
+            "3/7 = 1"
+          ],
+          "answer_index": 1,
+          "hint_vi": "Cùng tử số là 3, so sánh mẫu 7 > 5.",
+          "explanation_vi": "Cùng tử số, mẫu lớn hơn thì phân số nhỏ hơn => 3/7 < 3/5.",
+          "audio_text": "Compare 3/7 and 3/5:",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Cùng tử số, mẫu lớn hơn thì phân số nhỏ hơn => 3/7 < 3/5."
+        },
+        {
+          "id": "m11_q11",
+          "game_type": "quiz",
+          "skill": "math",
+          "prompt_en": "Order from smallest to largest: 5/9, 2/9, 7/9",
+          "prompt_vi": "Sắp xếp từ bé đến lớn: 5/9, 2/9, 7/9",
+          "options": [
+            "2/9, 7/9, 5/9",
+            "7/9, 5/9, 2/9",
+            "2/9, 5/9, 7/9",
+            "5/9, 2/9, 7/9"
+          ],
+          "answer_index": 2,
+          "hint_vi": "Cùng mẫu số là 9.",
+          "explanation_vi": "2 < 5 < 7 => 2/9 < 5/9 < 7/9.",
+          "audio_text": "Order from smallest to largest: 5/9, 2/9, 7/9",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "2 < 5 < 7 => 2/9 < 5/9 < 7/9."
+        },
+        {
+          "id": "m11_q12",
+          "game_type": "quiz",
+          "skill": "math",
+          "prompt_en": "Order from largest to smallest: 1/3, 1/6, 1/2",
+          "prompt_vi": "Sắp xếp từ lớn đến bé: 1/3, 1/6, 1/2",
+          "options": [
+            "1/6, 1/3, 1/2",
+            "1/3, 1/2, 1/6",
+            "1/2, 1/6, 1/3",
+            "1/2, 1/3, 1/6"
+          ],
+          "answer_index": 3,
+          "hint_vi": "Cùng tử số là 1.",
+          "explanation_vi": "2 < 3 < 6 => 1/2 > 1/3 > 1/6.",
+          "audio_text": "Order from largest to smallest: 1/3, 1/6, 1/2",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "2 < 3 < 6 => 1/2 > 1/3 > 1/6."
+        },
+        {
+          "id": "m11_q13",
+          "game_type": "quiz",
+          "skill": "math",
+          "prompt_en": "How to create equivalent fractions?",
+          "prompt_vi": "Hai cách tạo phân số bằng nhau là:",
+          "options": [
+            "Nhân hoặc chia cả tử số và mẫu số cho cùng một số khác 0",
+            "Cộng hoặc trừ tử số và mẫu số với cùng một số",
+            "Nhân cả tử và mẫu với 0",
+            "Chỉ nhân tử số với 2"
+          ],
+          "answer_index": 0,
+          "hint_vi": "Xem mục 1 Bài 11.1.",
+          "explanation_vi": "Nhân hoặc chia cả tử số và mẫu số với cùng một số khác 0.",
+          "audio_text": "How to create equivalent fractions?",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Nhân hoặc chia cả tử số và mẫu số với cùng một số khác 0."
+        },
+        {
+          "id": "m11_q14",
+          "game_type": "quiz",
+          "skill": "math",
+          "prompt_en": "Simplify 8/12:",
+          "prompt_vi": "Rút gọn phân số 8/12 ta được:",
+          "options": [
+            "4/5",
+            "2/3",
+            "3/4",
+            "1/2"
+          ],
+          "answer_index": 1,
+          "hint_vi": "Chia cả tử và mẫu cho 4.",
+          "explanation_vi": "8:4 = 2; 12:4 = 3 => 2/3.",
+          "audio_text": "Simplify 8/12:",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "8:4 = 2; 12:4 = 3 => 2/3."
+        },
+        {
+          "id": "m11_q15",
+          "game_type": "quiz",
+          "skill": "math",
+          "prompt_en": "Which fraction is less than 1?",
+          "prompt_vi": "Phân số nào sau đây nhỏ hơn 1?",
+          "options": [
+            "7/5",
+            "8/8",
+            "5/8",
+            "9/8"
+          ],
+          "answer_index": 2,
+          "hint_vi": "Tử số < mẫu số.",
+          "explanation_vi": "5 < 8 nên 5/8 < 1.",
+          "audio_text": "Which fraction is less than 1?",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "5 < 8 nên 5/8 < 1."
+        }
+      ],
+      "metadata": {
+        "source_pdfs": [
+          "Bài 11.1_Kiến thức cần nhớ.pdf"
+        ],
+        "curated_at": "2026-12-18"
+      }
     }
   ]
 }

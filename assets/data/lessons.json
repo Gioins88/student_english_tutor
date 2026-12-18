@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "generated_at": "2026-11-15",
-  "lesson_count": 18,
+  "lesson_count": 26,
   "lessons": [
     {
       "schema_version": "1.0.0",
@@ -14402,6 +14402,4282 @@
             "skill 'reading' is unused"
           ]
         }
+      }
+    },
+    {
+      "schema_version": "1.0.0",
+      "lesson_id": "grade4_review_week14_eot1",
+      "grade_level": "4",
+      "cefr": "A1-A2",
+      "unit": "Unit 1–4 · Week 14",
+      "title": "End of Term 1 Revision · Week 14",
+      "subtitle_vi": "Ôn tập tổng hợp Từ vựng & Ngữ pháp Học kì 1 (Units 1–4) chuẩn bị kiểm tra EOT 1.",
+      "source_pdf": "S4_W14_Classletter.pdf",
+      "theme": "space_academy",
+      "estimated_minutes": 20,
+      "learning_objectives": [
+        "Ôn tập từ vựng trọng tâm Units 1–4 (thể thao, nghề trường học, vũ trụ, cảnh quan).",
+        "Thành thạo V-ing/to-V, so sánh hơn/nhất, câu hỏi đuôi và hiện tại tiếp diễn."
+      ],
+      "vocabulary": [
+        {
+          "id": "w14_v1",
+          "word": "long jump",
+          "ipa": "/lɒŋ dʒʌmp/",
+          "pos": "noun",
+          "meaning_vi": "môn nhảy xa",
+          "example_en": "Athletes try to jump far in the long jump.",
+          "example_vi": "Các vận động viên cố gắng nhảy thật xa ở môn nhảy xa.",
+          "mnemonic_vi": "Long (dài) + jump (nhảy) = nhảy xa.",
+          "icon": "🏃",
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "long jump"
+        },
+        {
+          "id": "w14_v2",
+          "word": "skateboarding",
+          "ipa": "/ˈskeɪtbɔːdɪŋ/",
+          "pos": "noun",
+          "meaning_vi": "môn trượt ván",
+          "example_en": "Skateboarding is riding a board with wheels while doing tricks.",
+          "example_vi": "Trượt ván là đi trên ván có bánh xe và biểu diễn kỹ thuật.",
+          "mnemonic_vi": "Skate (trượt) + board (ván).",
+          "icon": "🛹",
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "skateboarding"
+        },
+        {
+          "id": "w14_v3",
+          "word": "headteacher",
+          "ipa": "/ˌhedˈtiːtʃə(r)/",
+          "pos": "noun",
+          "meaning_vi": "hiệu trưởng",
+          "example_en": "The headteacher is in charge of the entire school.",
+          "example_vi": "Hiệu trưởng phụ trách toàn bộ nhà trường.",
+          "mnemonic_vi": "Head (đứng đầu) + teacher (giáo viên).",
+          "icon": "🏫",
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "headteacher"
+        },
+        {
+          "id": "w14_v4",
+          "word": "school nurse",
+          "ipa": "/skuːl nɜːs/",
+          "pos": "noun",
+          "meaning_vi": "y tá học đường",
+          "example_en": "If students feel sick, they see the school nurse.",
+          "example_vi": "Nếu học sinh bị ốm, các em gặp y tá học đường.",
+          "mnemonic_vi": "Nurse chăm sóc sức khỏe ở trường.",
+          "icon": "🩺",
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "school nurse"
+        },
+        {
+          "id": "w14_v5",
+          "word": "leaflet",
+          "ipa": "/ˈliːflət/",
+          "pos": "noun",
+          "meaning_vi": "tờ rơi thông tin",
+          "example_en": "We handed out a printed leaflet about the event.",
+          "example_vi": "Chúng tôi phát tờ rơi in sẵn về sự kiện.",
+          "mnemonic_vi": "Leaf (lá/tờ giấy mỏng) + -let (nhỏ).",
+          "icon": "📄",
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "leaflet"
+        },
+        {
+          "id": "w14_v6",
+          "word": "Northern lights",
+          "ipa": "/ˈnɔːðən laɪts/",
+          "pos": "noun",
+          "meaning_vi": "cực quang phương Bắc",
+          "example_en": "The Northern lights appear as colorful waves in the polar sky.",
+          "example_vi": "Cực quang xuất hiện như những dải sóng nhiều màu trên bầu trời vùng cực.",
+          "mnemonic_vi": "Ánh sáng rực rỡ ở phương Bắc.",
+          "icon": "🌌",
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Northern lights"
+        },
+        {
+          "id": "w14_v7",
+          "word": "icy",
+          "ipa": "/ˈaɪsi/",
+          "pos": "adjective",
+          "meaning_vi": "đóng băng, trơn trượt",
+          "example_en": "Roads become dangerous when they are icy in winter.",
+          "example_vi": "Đường trở nên nguy hiểm khi đóng băng vào mùa đông.",
+          "mnemonic_vi": "Ice (băng) + y = có băng.",
+          "icon": "🧊",
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "icy"
+        },
+        {
+          "id": "w14_v8",
+          "word": "telescope",
+          "ipa": "/ˈtelɪskəʊp/",
+          "pos": "noun",
+          "meaning_vi": "kính thiên văn",
+          "example_en": "Scientists use a telescope to study stars.",
+          "example_vi": "Các nhà khoa học dùng kính thiên văn để nghiên cứu các ngôi sao.",
+          "mnemonic_vi": "Tele (xa) + scope (nhìn).",
+          "icon": "🔭",
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "telescope"
+        },
+        {
+          "id": "w14_v9",
+          "word": "rover",
+          "ipa": "/ˈrəʊvə(r)/",
+          "pos": "noun",
+          "meaning_vi": "xe tự hành thám hiểm hành tinh",
+          "example_en": "The rover explores the planet's surface and sends pictures to Earth.",
+          "example_vi": "Xe tự hành thám hiểm bề mặt hành tinh và gửi ảnh về Trái Đất.",
+          "mnemonic_vi": "Rove = đi thám hiểm khắp nơi.",
+          "icon": "🤖",
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "rover"
+        },
+        {
+          "id": "w14_v10",
+          "word": "huge",
+          "ipa": "/hjuːdʒ/",
+          "pos": "adjective",
+          "meaning_vi": "khổng lồ, to lớn",
+          "example_en": "Jupiter is a huge gas planet with many moons.",
+          "example_vi": "Sao Mộc là hành tinh khí khổng lồ có nhiều mặt trăng.",
+          "mnemonic_vi": "To lớn hơn cả big.",
+          "icon": "🪐",
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "huge"
+        }
+      ],
+      "grammar_patterns": [
+        {
+          "id": "w14_g1",
+          "pattern": "EOT1 Review: V-ing / to-V, Comparatives & Question Tags",
+          "explanation_vi": "Ôn tập học kì 1: enjoy + V-ing, promise + to-V, so sánh hơn (-er / more + adj), câu hỏi đuôi (isn't it?), và hiện tại tiếp diễn (am/is/are + V-ing).",
+          "lego_blocks": [
+            "enjoy + V-ing",
+            "promise + to-V",
+            "adj-er + than",
+            "..., isn't it?",
+            "be + V-ing (now)"
+          ],
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "My brother enjoys playing basketball. She promised to help me."
+        }
+      ],
+      "reading_dialogues": [
+        {
+          "id": "grade4_review_week14_eot1_read",
+          "title": "End of Term 1 Revision · Week 14",
+          "lines": [
+            {
+              "speaker": "Liam",
+              "en": "Are you ready for the End of Term 1 test?",
+              "vi": "Cậu đã sẵn sàng cho bài kiểm tra Cuối kì 1 chưa?"
+            },
+            {
+              "speaker": "Mia",
+              "en": "Yes! I reviewed sports like long jump and skateboarding, and space words like telescope and rover.",
+              "vi": "Rồi! Mình đã ôn từ vựng thể thao như nhảy xa, trượt ván và từ vũ trụ như kính thiên văn, xe tự hành."
+            },
+            {
+              "speaker": "Liam",
+              "en": "Remember: enjoy + V-ing, promise + to-V, and Jupiter is larger than Earth, isn't it?",
+              "vi": "Nhớ nhé: enjoy + V-ing, promise + to-V, và sao Mộc lớn hơn Trái Đất, phải không?"
+            }
+          ],
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "End of Term 1 Revision · Week 14"
+        }
+      ],
+      "quiz_bank": [
+        {
+          "id": "w14_q1",
+          "game_type": "quiz",
+          "skill": "vocabulary",
+          "prompt_en": "Athletes jump far in the ___.",
+          "prompt_vi": "Chọn từ đúng: nhảy xa",
+          "options": [
+            "long jump",
+            "karate",
+            "rugby",
+            "surfing"
+          ],
+          "answer_index": 0,
+          "hint_vi": "Có từ jump.",
+          "explanation_vi": "long jump = môn nhảy xa.",
+          "audio_text": "Athletes jump far in the ___.",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "long jump = môn nhảy xa."
+        },
+        {
+          "id": "w14_q2",
+          "game_type": "quiz",
+          "skill": "vocabulary",
+          "prompt_en": "Who is in charge of the entire school?",
+          "prompt_vi": "Ai phụ trách toàn bộ nhà trường?",
+          "options": [
+            "school nurse",
+            "headteacher",
+            "cook",
+            "caretaker"
+          ],
+          "answer_index": 1,
+          "hint_vi": "Người đứng đầu giáo viên.",
+          "explanation_vi": "headteacher = hiệu trưởng.",
+          "audio_text": "Who is in charge of the entire school?",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "headteacher = hiệu trưởng."
+        },
+        {
+          "id": "w14_q3",
+          "game_type": "quiz",
+          "skill": "vocabulary",
+          "prompt_en": "Scientists use a ___ to study stars.",
+          "prompt_vi": "Các nhà khoa học dùng gì để quan sát các vì sao?",
+          "options": [
+            "compass",
+            "leaflet",
+            "telescope",
+            "rover"
+          ],
+          "answer_index": 2,
+          "hint_vi": "Kính nhìn xa.",
+          "explanation_vi": "telescope = kính thiên văn.",
+          "audio_text": "Scientists use a ___ to study stars.",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "telescope = kính thiên văn."
+        },
+        {
+          "id": "w14_q4",
+          "game_type": "quiz",
+          "skill": "vocabulary",
+          "prompt_en": "The ___ explores a planet's surface.",
+          "prompt_vi": "Thiết bị nào thám hiểm bề mặt hành tinh?",
+          "options": [
+            "snowboard",
+            "headteacher",
+            "leaflet",
+            "rover"
+          ],
+          "answer_index": 3,
+          "hint_vi": "Xe tự hành trên sao Hỏa.",
+          "explanation_vi": "rover = xe tự hành.",
+          "audio_text": "The ___ explores a planet's surface.",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "rover = xe tự hành."
+        },
+        {
+          "id": "w14_q5",
+          "game_type": "quiz",
+          "skill": "vocabulary",
+          "prompt_en": "Colorful waves in the polar sky are the ___.",
+          "prompt_vi": "Hiện tượng dải ánh sáng nhiều màu ở vùng cực là:",
+          "options": [
+            "Northern lights",
+            "icy roads",
+            "leaflets",
+            "earthquakes"
+          ],
+          "answer_index": 0,
+          "hint_vi": "Cực quang phương Bắc.",
+          "explanation_vi": "Northern lights.",
+          "audio_text": "Colorful waves in the polar sky are the ___.",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Northern lights."
+        },
+        {
+          "id": "w14_q6",
+          "game_type": "quiz",
+          "skill": "grammar",
+          "prompt_en": "My brother enjoys ___ basketball after school.",
+          "prompt_vi": "Chọn dạng đúng của động từ sau 'enjoy':",
+          "options": [
+            "played",
+            "playing",
+            "to play",
+            "play"
+          ],
+          "answer_index": 1,
+          "hint_vi": "enjoy + V-ing.",
+          "explanation_vi": "Sau enjoy dùng V-ing => playing.",
+          "audio_text": "My brother enjoys ___ basketball after school.",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Sau enjoy dùng V-ing => playing."
+        },
+        {
+          "id": "w14_q7",
+          "game_type": "quiz",
+          "skill": "grammar",
+          "prompt_en": "She promised ___ me with my homework tonight.",
+          "prompt_vi": "Chọn dạng đúng sau 'promised':",
+          "options": [
+            "helped",
+            "helping",
+            "to help",
+            "help"
+          ],
+          "answer_index": 2,
+          "hint_vi": "promise + to-V.",
+          "explanation_vi": "Sau promise dùng to-V => to help.",
+          "audio_text": "She promised ___ me with my homework tonight.",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Sau promise dùng to-V => to help."
+        },
+        {
+          "id": "w14_q8",
+          "game_type": "quiz",
+          "skill": "grammar",
+          "prompt_en": "Mount Everest is the highest mountain, ___?",
+          "prompt_vi": "Chọn câu hỏi đuôi đúng:",
+          "options": [
+            "isn't he",
+            "isn't they",
+            "aren't it",
+            "isn't it"
+          ],
+          "answer_index": 3,
+          "hint_vi": "Chủ ngữ là Mount Everest (vật số ít).",
+          "explanation_vi": "Dùng isn't it.",
+          "audio_text": "Mount Everest is the highest mountain, ___?",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Dùng isn't it."
+        },
+        {
+          "id": "w14_q9",
+          "game_type": "quiz",
+          "skill": "grammar",
+          "prompt_en": "The weather is getting ___ than yesterday.",
+          "prompt_vi": "Chọn so sánh hơn đúng của 'cold':",
+          "options": [
+            "colder",
+            "cold",
+            "more cold",
+            "coldest"
+          ],
+          "answer_index": 0,
+          "hint_vi": "Tính từ ngắn thêm -er.",
+          "explanation_vi": "colder than.",
+          "audio_text": "The weather is getting ___ than yesterday.",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "colder than."
+        },
+        {
+          "id": "w14_q10",
+          "game_type": "quiz",
+          "skill": "grammar",
+          "prompt_en": "Right now, they ___ the classroom decorations.",
+          "prompt_vi": "Chọn thì hiện tại tiếp diễn đúng của 'make':",
+          "options": [
+            "are make",
+            "are making",
+            "are makeing",
+            "is making"
+          ],
+          "answer_index": 1,
+          "hint_vi": "Bỏ 'e' rồi thêm -ing.",
+          "explanation_vi": "are making.",
+          "audio_text": "Right now, they ___ the classroom decorations.",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "are making."
+        },
+        {
+          "id": "w14_q11",
+          "game_type": "quiz",
+          "skill": "grammar",
+          "prompt_en": "Fix the mistake: 'She jumps often rope.'",
+          "prompt_vi": "Sửa vị trí trạng từ tần suất:",
+          "options": [
+            "She jumps rope oftenly.",
+            "She is often jump rope.",
+            "She often jumps rope.",
+            "Often she jump rope."
+          ],
+          "answer_index": 2,
+          "hint_vi": "Trạng từ tần suất đứng trước động từ thường.",
+          "explanation_vi": "She often jumps rope.",
+          "audio_text": "Fix the mistake: 'She jumps often rope.'",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "She often jumps rope."
+        },
+        {
+          "id": "w14_q12",
+          "game_type": "quiz",
+          "skill": "grammar",
+          "prompt_en": "His favorite food is okra, ___?",
+          "prompt_vi": "Chọn câu hỏi đuôi đúng:",
+          "options": [
+            "is it",
+            "isn't he",
+            "doesn't it",
+            "isn't it"
+          ],
+          "answer_index": 3,
+          "hint_vi": "Vế trước khẳng định (is) => vế sau phủ định.",
+          "explanation_vi": "isn't it.",
+          "audio_text": "His favorite food is okra, ___?",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "isn't it."
+        },
+        {
+          "id": "w14_q13",
+          "game_type": "quiz",
+          "skill": "vocabulary",
+          "prompt_en": "We handed out a printed ___ about the event.",
+          "prompt_vi": "Từ nào nghĩa là tờ rơi?",
+          "options": [
+            "leaflet",
+            "telescope",
+            "volcano",
+            "continent"
+          ],
+          "answer_index": 0,
+          "hint_vi": "Tờ giấy thông tin nhỏ.",
+          "explanation_vi": "leaflet.",
+          "audio_text": "We handed out a printed ___ about the event.",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "leaflet."
+        },
+        {
+          "id": "w14_q14",
+          "game_type": "quiz",
+          "skill": "vocabulary",
+          "prompt_en": "Roads are dangerous when they are ___ in winter.",
+          "prompt_vi": "Đường trơn nguy hiểm vì:",
+          "options": [
+            "huge",
+            "icy",
+            "humid",
+            "dry"
+          ],
+          "answer_index": 1,
+          "hint_vi": "Tính từ của ice.",
+          "explanation_vi": "icy = đóng băng.",
+          "audio_text": "Roads are dangerous when they are ___ in winter.",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "icy = đóng băng."
+        }
+      ],
+      "metadata": {
+        "source_pdfs": [
+          "S4_W14_Classletter.pdf",
+          "S4_W14_Weekly Worksheet.pdf",
+          "S4_W14_Weekly Worksheet Keys.pdf",
+          "S4_NỘI DUNG ÔN TẬP_ END OF TERM 1_ 2026.2027.pdf",
+          "Vocab and grammar practice.pdf"
+        ],
+        "curated_at": "2026-12-18"
+      }
+    },
+    {
+      "schema_version": "1.0.0",
+      "lesson_id": "grade4_u6_week16_readers",
+      "grade_level": "4",
+      "cefr": "A1-A2",
+      "unit": "Unit 6 · Week 16",
+      "title": "Empowered Readers: The Gingerbread Man · Week 16",
+      "subtitle_vi": "Phân tích các yếu tố câu chuyện (Title, Character, Setting, Problem, Events, Ending) và viết Book Review.",
+      "source_pdf": "S4_W16_Classletter.docx.pdf",
+      "theme": "space_academy",
+      "estimated_minutes": 20,
+      "learning_objectives": [
+        "Hiểu 6 yếu tố cấu thành câu chuyện và mẫu Book Review.",
+        "Đọc hiểu truyện The Gingerbread Man và rút ra bài học."
+      ],
+      "vocabulary": [
+        {
+          "id": "w16_v1",
+          "word": "title",
+          "ipa": "/ˈtaɪtl/",
+          "pos": "noun",
+          "meaning_vi": "tên truyện / tiêu đề",
+          "example_en": "The title of the story is The Gingerbread Man.",
+          "example_vi": "Tên của câu chuyện là Cậu bé Bánh gừng.",
+          "mnemonic_vi": "Title = tên tác phẩm.",
+          "icon": "📖",
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "title"
+        },
+        {
+          "id": "w16_v2",
+          "word": "character",
+          "ipa": "/ˈkærəktə(r)/",
+          "pos": "noun",
+          "meaning_vi": "nhân vật trong truyện",
+          "example_en": "A character is a person or animal in a story.",
+          "example_vi": "Nhân vật là người hoặc con vật trong câu chuyện.",
+          "mnemonic_vi": "Mỗi truyện có nhân vật chính và phụ.",
+          "icon": "🦊",
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "character"
+        },
+        {
+          "id": "w16_v3",
+          "word": "setting",
+          "ipa": "/ˈsetɪŋ/",
+          "pos": "noun",
+          "meaning_vi": "bối cảnh (nơi chốn & thời gian)",
+          "example_en": "Setting tells where and when a story happens.",
+          "example_vi": "Bối cảnh cho biết câu chuyện xảy ra ở đâu và khi nào.",
+          "mnemonic_vi": "Set = đặt bối cảnh.",
+          "icon": "🏞️",
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "setting"
+        },
+        {
+          "id": "w16_v4",
+          "word": "problem",
+          "ipa": "/ˈprɒbləm/",
+          "pos": "noun",
+          "meaning_vi": "vấn đề / rắc rối",
+          "example_en": "A problem is something difficult that needs a solution.",
+          "example_vi": "Vấn đề là điều khó khăn cần được giải quyết.",
+          "mnemonic_vi": "The Gingerbread Man cần qua sông.",
+          "icon": "❓",
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "problem"
+        },
+        {
+          "id": "w16_v5",
+          "word": "events",
+          "ipa": "/ɪˈvents/",
+          "pos": "noun",
+          "meaning_vi": "các sự kiện / tình tiết",
+          "example_en": "Events are the things that happen in a story.",
+          "example_vi": "Sự kiện là những việc diễn ra trong câu chuyện.",
+          "mnemonic_vi": "Event 1, Event 2, Event 3.",
+          "icon": "📝",
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "events"
+        },
+        {
+          "id": "w16_v6",
+          "word": "ending",
+          "ipa": "/ˈendɪŋ/",
+          "pos": "noun",
+          "meaning_vi": "kết thúc truyện",
+          "example_en": "The ending is the last part of a story.",
+          "example_vi": "Kết thúc là phần cuối cùng của câu chuyện.",
+          "mnemonic_vi": "End + ing = phần kết.",
+          "icon": "🏁",
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "ending"
+        },
+        {
+          "id": "w16_v7",
+          "word": "oven",
+          "ipa": "/ˈʌvn/",
+          "pos": "noun",
+          "meaning_vi": "lò nướng",
+          "example_en": "When she opened the oven, he jumped out.",
+          "example_vi": "Khi bà mở lò nướng, cậu ta nhảy ra ngoài.",
+          "mnemonic_vi": "Nướng bánh gừng trong oven.",
+          "icon": "🔥",
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "oven"
+        },
+        {
+          "id": "w16_v8",
+          "word": "escape",
+          "ipa": "/ɪˈskeɪp/",
+          "pos": "verb",
+          "meaning_vi": "trốn thoát",
+          "example_en": "Luckily, the Gingerbread Man jumped off and escaped.",
+          "example_vi": "May mắn thay, Bánh gừng nhảy xuống và trốn thoát.",
+          "mnemonic_vi": "Thoát khỏi nguy hiểm.",
+          "icon": "💨",
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "escape"
+        },
+        {
+          "id": "w16_v9",
+          "word": "author",
+          "ipa": "/ˈɔːθə(r)/",
+          "pos": "noun",
+          "meaning_vi": "tác giả",
+          "example_en": "Write the book title and author in your book review.",
+          "example_vi": "Viết tên sách và tác giả trong bài giới thiệu sách.",
+          "mnemonic_vi": "Người viết ra cuốn sách.",
+          "icon": "✍️",
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "author"
+        },
+        {
+          "id": "w16_v10",
+          "word": "illustrator",
+          "ipa": "/ˈɪləstreɪtə(r)/",
+          "pos": "noun",
+          "meaning_vi": "họa sĩ minh họa",
+          "example_en": "The illustrator draws pictures for the story.",
+          "example_vi": "Họa sĩ minh họa vẽ tranh cho câu chuyện.",
+          "mnemonic_vi": "Illustrate = vẽ minh họa.",
+          "icon": "🎨",
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "illustrator"
+        }
+      ],
+      "grammar_patterns": [
+        {
+          "id": "w16_g1",
+          "pattern": "Story Elements & Book Review Structure",
+          "explanation_vi": "Cấu trúc phân tích truyện & Book Review: Title (Tên truyện) → Author/Illustrator → Setting (Bối cảnh) → Character (Nhân vật) → Problem & Events → Ending & Star Rating.",
+          "lego_blocks": [
+            "Title & Author",
+            "Setting (where/when)",
+            "Character",
+            "Problem -> Events",
+            "Ending & Rating"
+          ],
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "title, character, setting, problem, events, ending"
+        }
+      ],
+      "reading_dialogues": [
+        {
+          "id": "grade4_u6_week16_readers_read",
+          "title": "Empowered Readers: The Gingerbread Man · Week 16",
+          "lines": [
+            {
+              "speaker": "Narrator",
+              "en": "An old woman baked a gingerbread man. When she opened the oven, he jumped out and ran away!",
+              "vi": "Một bà lão nướng bánh gừng. Khi bà mở lò nướng, cậu nhảy ra và chạy mất!"
+            },
+            {
+              "speaker": "Gingerbread Man",
+              "en": "I can't swim across the river! Can you help me, Fox?",
+              "vi": "Mình không biết bơi qua sông! Cáo ơi giúp mình với?"
+            },
+            {
+              "speaker": "Narrator",
+              "en": "He climbed onto the fox's tail, back, and nose. Suddenly, the fox opened its mouth, but he jumped off and escaped! He learned not to be too proud.",
+              "vi": "Cậu trèo lên đuôi, lưng rồi mũi cáo. Bất ngờ cáo há miệng, nhưng cậu kịp nhảy xuống trốn thoát và rút ra bài học không nên quá kiêu ngạo."
+            }
+          ],
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Empowered Readers: The Gingerbread Man · Week 16"
+        }
+      ],
+      "quiz_bank": [
+        {
+          "id": "w16_q1",
+          "game_type": "quiz",
+          "skill": "vocabulary",
+          "prompt_en": "What is 'the name of a story'?",
+          "prompt_vi": "Từ nào chỉ 'tên của câu chuyện'?",
+          "options": [
+            "title",
+            "setting",
+            "ending",
+            "problem"
+          ],
+          "answer_index": 0,
+          "hint_vi": "Nằm ở trang bìa.",
+          "explanation_vi": "title = tiêu đề / tên truyện.",
+          "audio_text": "What is 'the name of a story'?",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "title = tiêu đề / tên truyện."
+        },
+        {
+          "id": "w16_q2",
+          "game_type": "quiz",
+          "skill": "vocabulary",
+          "prompt_en": "What is 'where and when a story happens'?",
+          "prompt_vi": "Từ nào chỉ 'nơi chốn và thời gian câu chuyện diễn ra'?",
+          "options": [
+            "author",
+            "setting",
+            "character",
+            "title"
+          ],
+          "answer_index": 1,
+          "hint_vi": "Bối cảnh truyện.",
+          "explanation_vi": "setting = bối cảnh.",
+          "audio_text": "What is 'where and when a story happens'?",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "setting = bối cảnh."
+        },
+        {
+          "id": "w16_q3",
+          "game_type": "quiz",
+          "skill": "vocabulary",
+          "prompt_en": "A person or animal in a story is a ___.",
+          "prompt_vi": "Người hoặc con vật trong truyện gọi là:",
+          "options": [
+            "oven",
+            "rating",
+            "character",
+            "event"
+          ],
+          "answer_index": 2,
+          "hint_vi": "Nhân vật.",
+          "explanation_vi": "character.",
+          "audio_text": "A person or animal in a story is a ___.",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "character."
+        },
+        {
+          "id": "w16_q4",
+          "game_type": "quiz",
+          "skill": "vocabulary",
+          "prompt_en": "Something difficult that needs a solution is a ___.",
+          "prompt_vi": "Điều khó khăn cần giải quyết trong truyện là:",
+          "options": [
+            "ending",
+            "title",
+            "tail",
+            "problem"
+          ],
+          "answer_index": 3,
+          "hint_vi": "Vấn đề.",
+          "explanation_vi": "problem.",
+          "audio_text": "Something difficult that needs a solution is a ___.",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "problem."
+        },
+        {
+          "id": "w16_q5",
+          "game_type": "quiz",
+          "skill": "vocabulary",
+          "prompt_en": "Things that happen in a story are ___.",
+          "prompt_vi": "Những việc diễn ra trong truyện là:",
+          "options": [
+            "events",
+            "illustrators",
+            "ovens",
+            "settings"
+          ],
+          "answer_index": 0,
+          "hint_vi": "Sự kiện.",
+          "explanation_vi": "events.",
+          "audio_text": "Things that happen in a story are ___.",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "events."
+        },
+        {
+          "id": "w16_q6",
+          "game_type": "quiz",
+          "skill": "vocabulary",
+          "prompt_en": "The last part of a story is the ___.",
+          "prompt_vi": "Phần cuối cùng của câu chuyện là:",
+          "options": [
+            "title",
+            "ending",
+            "character",
+            "setting"
+          ],
+          "answer_index": 1,
+          "hint_vi": "Phần kết.",
+          "explanation_vi": "ending.",
+          "audio_text": "The last part of a story is the ___.",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "ending."
+        },
+        {
+          "id": "w16_q7",
+          "game_type": "quiz",
+          "skill": "reading",
+          "prompt_en": "Where did the Gingerbread Man jump out from?",
+          "prompt_vi": "Cậu bé Bánh gừng nhảy ra từ đâu?",
+          "options": [
+            "the river",
+            "the forest",
+            "the oven",
+            "the school"
+          ],
+          "answer_index": 2,
+          "hint_vi": "Nơi bà lão nướng bánh.",
+          "explanation_vi": "He jumped out of the oven.",
+          "audio_text": "Where did the Gingerbread Man jump out from?",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "He jumped out of the oven."
+        },
+        {
+          "id": "w16_q8",
+          "game_type": "quiz",
+          "skill": "reading",
+          "prompt_en": "Why couldn't the Gingerbread Man cross the river alone?",
+          "prompt_vi": "Vì sao Bánh gừng không tự qua sông được?",
+          "options": [
+            "He lost his shoes.",
+            "He was sleeping.",
+            "The river was frozen.",
+            "He couldn't swim."
+          ],
+          "answer_index": 3,
+          "hint_vi": "Đọc đoạn 2 truyện.",
+          "explanation_vi": "He couldn't swim.",
+          "audio_text": "Why couldn't the Gingerbread Man cross the river alone?",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "He couldn't swim."
+        },
+        {
+          "id": "w16_q9",
+          "game_type": "quiz",
+          "skill": "reading",
+          "prompt_en": "In what order did he climb on the fox?",
+          "prompt_vi": "Cậu trèo lên người cáo theo thứ tự nào?",
+          "options": [
+            "tail -> back -> nose",
+            "nose -> back -> tail",
+            "head -> tail -> back",
+            "back -> nose -> tail"
+          ],
+          "answer_index": 0,
+          "hint_vi": "Từ phía sau lên phía trước.",
+          "explanation_vi": "He climbed onto the tail, then back, then nose.",
+          "audio_text": "In what order did he climb on the fox?",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "He climbed onto the tail, then back, then nose."
+        },
+        {
+          "id": "w16_q10",
+          "game_type": "quiz",
+          "skill": "reading",
+          "prompt_en": "What happened at the end of the story?",
+          "prompt_vi": "Chuyện gì xảy ra ở cuối truyện?",
+          "options": [
+            "He fell asleep in the oven.",
+            "He jumped off and escaped.",
+            "He swam across alone.",
+            "The old woman caught him."
+          ],
+          "answer_index": 1,
+          "hint_vi": "May mắn cậu đã thoát nạn.",
+          "explanation_vi": "He jumped onto the riverbank and escaped.",
+          "audio_text": "What happened at the end of the story?",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "He jumped onto the riverbank and escaped."
+        },
+        {
+          "id": "w16_q11",
+          "game_type": "quiz",
+          "skill": "reading",
+          "prompt_en": "What lesson did the Gingerbread Man learn?",
+          "prompt_vi": "Bánh gừng đã rút ra bài học gì?",
+          "options": [
+            "To bake more bread",
+            "To swim faster",
+            "Not to be too proud",
+            "To never eat cookies"
+          ],
+          "answer_index": 2,
+          "hint_vi": "Đọc câu cuối đoạn II.",
+          "explanation_vi": "He learned not to be too proud.",
+          "audio_text": "What lesson did the Gingerbread Man learn?",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "He learned not to be too proud."
+        },
+        {
+          "id": "w16_q12",
+          "game_type": "quiz",
+          "skill": "vocabulary",
+          "prompt_en": "Who draws pictures for a book?",
+          "prompt_vi": "Ai là người vẽ tranh cho sách?",
+          "options": [
+            "author",
+            "character",
+            "setting",
+            "illustrator"
+          ],
+          "answer_index": 3,
+          "hint_vi": "Họa sĩ minh họa.",
+          "explanation_vi": "illustrator.",
+          "audio_text": "Who draws pictures for a book?",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "illustrator."
+        },
+        {
+          "id": "w16_q13",
+          "game_type": "quiz",
+          "skill": "vocabulary",
+          "prompt_en": "Who writes the book?",
+          "prompt_vi": "Ai là người viết nên cuốn sách?",
+          "options": [
+            "author",
+            "illustrator",
+            "ending",
+            "oven"
+          ],
+          "answer_index": 0,
+          "hint_vi": "Tác giả.",
+          "explanation_vi": "author.",
+          "audio_text": "Who writes the book?",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "author."
+        },
+        {
+          "id": "w16_q14",
+          "game_type": "quiz",
+          "skill": "vocabulary",
+          "prompt_en": "To get away from danger means to ___.",
+          "prompt_vi": "Trốn thoát khỏi nguy hiểm là:",
+          "options": [
+            "hurry",
+            "escape",
+            "rate",
+            "bake"
+          ],
+          "answer_index": 1,
+          "hint_vi": "Động từ trốn thoát.",
+          "explanation_vi": "escape.",
+          "audio_text": "To get away from danger means to ___.",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "escape."
+        }
+      ],
+      "metadata": {
+        "source_pdfs": [
+          "S4_W16_Classletter.docx.pdf",
+          "S4_W16_Weekly_worksheet-4.pdf",
+          "Book Review templates_Một số gợi ý trình bày sản phẩm đọc sách.pdf"
+        ],
+        "curated_at": "2026-12-18"
+      }
+    },
+    {
+      "schema_version": "1.0.0",
+      "lesson_id": "grade4_u5_week17_superhero",
+      "grade_level": "4",
+      "cefr": "A1-A2",
+      "unit": "Unit 5: Adventure · Week 17",
+      "title": "Create a Superhero & The Seekers · Week 17",
+      "subtitle_vi": "Từ vựng phẩm chất anh hùng, động từ hướng dẫn vẽ và câu mệnh lệnh (Imperatives).",
+      "source_pdf": "S4_W17_Classletter.pdf",
+      "theme": "space_academy",
+      "estimated_minutes": 20,
+      "learning_objectives": [
+        "Nắm vững từ vựng Unit 5 (phẩm chất siêu anh hùng & bối cảnh phiêu lưu).",
+        "Sử dụng thành thạo câu mệnh lệnh khẳng định và phủ định (Don't + V)."
+      ],
+      "vocabulary": [
+        {
+          "id": "w17_v1",
+          "word": "create",
+          "ipa": "/kriˈeɪt/",
+          "pos": "verb",
+          "meaning_vi": "tạo ra, sáng tạo",
+          "example_en": "Create a superhero with special powers.",
+          "example_vi": "Hãy sáng tạo một siêu anh hùng có sức mạnh đặc biệt.",
+          "mnemonic_vi": "Create -> creative (sáng tạo).",
+          "icon": "⚡",
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "create"
+        },
+        {
+          "id": "w17_v2",
+          "word": "describe",
+          "ipa": "/dɪˈskraɪb/",
+          "pos": "verb",
+          "meaning_vi": "miêu tả",
+          "example_en": "Describe your superhero's personality and costume.",
+          "example_vi": "Hãy miêu tả tính cách và trang phục siêu anh hùng của em.",
+          "mnemonic_vi": "Viết/nói chi tiết đặc điểm.",
+          "icon": "🗣️",
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "describe"
+        },
+        {
+          "id": "w17_v3",
+          "word": "guideline",
+          "ipa": "/ˈɡaɪdlaɪn/",
+          "pos": "noun",
+          "meaning_vi": "nét phác thảo / hướng dẫn",
+          "example_en": "Draw light guidelines first, then rub them out.",
+          "example_vi": "Vẽ các nét phác thảo mờ trước, sau đó tẩy đi.",
+          "mnemonic_vi": "Guide (dẫn đường) + line (nét).",
+          "icon": "✏️",
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "guideline"
+        },
+        {
+          "id": "w17_v4",
+          "word": "rub out",
+          "ipa": "/rʌb aʊt/",
+          "pos": "verb",
+          "meaning_vi": "tẩy xóa (bằng gôm)",
+          "example_en": "Don't press hard so you can rub out the lines easily.",
+          "example_vi": "Đừng ấn bút quá mạnh để dễ tẩy nét thừa.",
+          "mnemonic_vi": "Rub = chà, out = mất đi.",
+          "icon": "🧽",
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "rub out"
+        },
+        {
+          "id": "w17_v5",
+          "word": "intelligent",
+          "ipa": "/ɪnˈtelɪdʒənt/",
+          "pos": "adjective",
+          "meaning_vi": "thông minh",
+          "example_en": "An intelligent hero solves tricky puzzles.",
+          "example_vi": "Anh hùng thông minh giải được những câu đố hóc búa.",
+          "mnemonic_vi": "Đồng nghĩa với smart / clever.",
+          "icon": "🧠",
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "intelligent"
+        },
+        {
+          "id": "w17_v6",
+          "word": "honest",
+          "ipa": "/ˈɒnɪst/",
+          "pos": "adjective",
+          "meaning_vi": "trung thực, thật thà",
+          "example_en": "Be honest and always tell the truth.",
+          "example_vi": "Hãy trung thực và luôn nói sự thật.",
+          "mnemonic_vi": "Âm 'h' câm: /ˈɒnɪst/.",
+          "icon": "🤝",
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "honest"
+        },
+        {
+          "id": "w17_v7",
+          "word": "loyal",
+          "ipa": "/ˈlɔɪəl/",
+          "pos": "adjective",
+          "meaning_vi": "trung thành",
+          "example_en": "Loyal guardians protect the peaceful kingdom.",
+          "example_vi": "Những người bảo vệ trung thành gìn giữ vương quốc yên bình.",
+          "mnemonic_vi": "Luôn sát cánh cùng bạn bè.",
+          "icon": "🛡️",
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "loyal"
+        },
+        {
+          "id": "w17_v8",
+          "word": "athletic",
+          "ipa": "/æθˈletɪk/",
+          "pos": "adjective",
+          "meaning_vi": "khỏe khoắn, giỏi thể thao",
+          "example_en": "The athletic hero can jump over tall buildings.",
+          "example_vi": "Anh hùng khỏe khoắn có thể nhảy qua các tòa nhà cao.",
+          "mnemonic_vi": "Athlete (vận động viên).",
+          "icon": "💪",
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "athletic"
+        },
+        {
+          "id": "w17_v9",
+          "word": "powerful",
+          "ipa": "/ˈpaʊəfl/",
+          "pos": "adjective",
+          "meaning_vi": "mạnh mẽ, quyền năng",
+          "example_en": "A flash of light gave her a powerful shield.",
+          "example_vi": "Một tia sáng đã ban cho cô ấy chiếc khiên đầy sức mạnh.",
+          "mnemonic_vi": "Power (sức mạnh) + -ful.",
+          "icon": "🌟",
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "powerful"
+        },
+        {
+          "id": "w17_v10",
+          "word": "brave",
+          "ipa": "/breɪv/",
+          "pos": "adjective",
+          "meaning_vi": "dũng cảm",
+          "example_en": "The brave seekers crossed the narrow mountain track.",
+          "example_vi": "Những người tìm kiếm dũng cảm vượt qua con đường núi hẹp.",
+          "mnemonic_vi": "Không sợ hiểm nguy.",
+          "icon": "🦁",
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "brave"
+        }
+      ],
+      "grammar_patterns": [
+        {
+          "id": "w17_g1",
+          "pattern": "Imperatives: V (base) ... / Don't + V (base) ...",
+          "explanation_vi": "Câu mệnh lệnh dùng để hướng dẫn từng bước: Khẳng định dùng động từ nguyên mẫu (Draw a circle. Add details.); Phủ định dùng Don't + V nguyên mẫu (Don't press too hard!).",
+          "lego_blocks": [
+            "V (base) + object",
+            "Don't + V (base) + ..."
+          ],
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Unit 5 Lesson 5.2: Câu mệnh lệnh (Imperatives)"
+        }
+      ],
+      "reading_dialogues": [
+        {
+          "id": "grade4_u5_week17_superhero_read",
+          "title": "Create a Superhero & The Seekers · Week 17",
+          "lines": [
+            {
+              "speaker": "Coach",
+              "en": "Let's create a superhero! First, draw light guidelines for the head and body.",
+              "vi": "Hãy cùng sáng tạo một siêu anh hùng nhé! Đầu tiên, vẽ các nét phác thảo mờ cho đầu và thân."
+            },
+            {
+              "speaker": "Student",
+              "en": "Should I press hard with my pencil?",
+              "vi": "Em có nên ấn mạnh bút chì không ạ?"
+            },
+            {
+              "speaker": "Coach",
+              "en": "Don't press too hard! Later you will rub out the guidelines, add a cape, and describe whether your hero is brave, loyal, intelligent, or powerful.",
+              "vi": "Đừng ấn quá mạnh! Sau đó em sẽ tẩy các nét phác thảo đi, vẽ thêm áo choàng và miêu tả xem anh hùng của em dũng cảm, trung thành, thông minh hay mạnh mẽ."
+            }
+          ],
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Create a Superhero & The Seekers · Week 17"
+        }
+      ],
+      "quiz_bank": [
+        {
+          "id": "w17_q1",
+          "game_type": "quiz",
+          "skill": "vocabulary",
+          "prompt_en": "___ too hard on your pencil!",
+          "prompt_vi": "Chọn câu mệnh lệnh phủ định đúng:",
+          "options": [
+            "Don't press",
+            "Not press",
+            "Doesn't press",
+            "No pressing"
+          ],
+          "answer_index": 0,
+          "hint_vi": "Phủ định câu mệnh lệnh dùng Don't + V.",
+          "explanation_vi": "Don't press too hard!",
+          "audio_text": "___ too hard on your pencil!",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Don't press too hard!"
+        },
+        {
+          "id": "w17_q2",
+          "game_type": "quiz",
+          "skill": "vocabulary",
+          "prompt_en": "Use an eraser to ___ the guidelines.",
+          "prompt_vi": "Dùng tẩy để làm gì với nét phác thảo?",
+          "options": [
+            "describe",
+            "rub out",
+            "sniff",
+            "create"
+          ],
+          "answer_index": 1,
+          "hint_vi": "Cụm động từ nghĩa là tẩy xóa.",
+          "explanation_vi": "rub out = tẩy đi.",
+          "audio_text": "Use an eraser to ___ the guidelines.",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "rub out = tẩy đi."
+        },
+        {
+          "id": "w17_q3",
+          "game_type": "quiz",
+          "skill": "vocabulary",
+          "prompt_en": "Which adjective means 'always telling the truth'?",
+          "prompt_vi": "Tính từ nào nghĩa là 'trung thực'?",
+          "options": [
+            "icy",
+            "wicked",
+            "honest",
+            "narrow"
+          ],
+          "answer_index": 2,
+          "hint_vi": "Bắt đầu bằng chữ h câm.",
+          "explanation_vi": "honest = trung thực.",
+          "audio_text": "Which adjective means 'always telling the truth'?",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "honest = trung thực."
+        },
+        {
+          "id": "w17_q4",
+          "game_type": "quiz",
+          "skill": "vocabulary",
+          "prompt_en": "Which adjective means 'smart and clever'?",
+          "prompt_vi": "Tính từ nào nghĩa là 'thông minh'?",
+          "options": [
+            "peaceful",
+            "captured",
+            "scared",
+            "intelligent"
+          ],
+          "answer_index": 3,
+          "hint_vi": "Tương đương smart.",
+          "explanation_vi": "intelligent = thông minh.",
+          "audio_text": "Which adjective means 'smart and clever'?",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "intelligent = thông minh."
+        },
+        {
+          "id": "w17_q5",
+          "game_type": "quiz",
+          "skill": "vocabulary",
+          "prompt_en": "A ___ friend always supports you.",
+          "prompt_vi": "Người bạn luôn trung thành gắn bó là:",
+          "options": [
+            "loyal",
+            "wicked",
+            "narrow",
+            "tiny"
+          ],
+          "answer_index": 0,
+          "hint_vi": "Trung thành.",
+          "explanation_vi": "loyal.",
+          "audio_text": "A ___ friend always supports you.",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "loyal."
+        },
+        {
+          "id": "w17_q6",
+          "game_type": "quiz",
+          "skill": "vocabulary",
+          "prompt_en": "Strong and fit for sports means ___.",
+          "prompt_vi": "Khỏe khoắn, giỏi thể thao là:",
+          "options": [
+            "peaceful",
+            "athletic",
+            "honest",
+            "wicked"
+          ],
+          "answer_index": 1,
+          "hint_vi": "Liên quan đến athlete.",
+          "explanation_vi": "athletic.",
+          "audio_text": "Strong and fit for sports means ___.",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "athletic."
+        },
+        {
+          "id": "w17_q7",
+          "game_type": "quiz",
+          "skill": "vocabulary",
+          "prompt_en": "Having great strength or energy means ___.",
+          "prompt_vi": "Có sức mạnh lớn là:",
+          "options": [
+            "narrow",
+            "calm",
+            "powerful",
+            "honest"
+          ],
+          "answer_index": 2,
+          "hint_vi": "Power + ful.",
+          "explanation_vi": "powerful.",
+          "audio_text": "Having great strength or energy means ___.",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "powerful."
+        },
+        {
+          "id": "w17_q8",
+          "game_type": "quiz",
+          "skill": "vocabulary",
+          "prompt_en": "Not afraid of danger means ___.",
+          "prompt_vi": "Dũng cảm, không sợ nguy hiểm là:",
+          "options": [
+            "icy",
+            "lost",
+            "wicked",
+            "brave"
+          ],
+          "answer_index": 3,
+          "hint_vi": "Dũng cảm.",
+          "explanation_vi": "brave.",
+          "audio_text": "Not afraid of danger means ___.",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "brave."
+        },
+        {
+          "id": "w17_q9",
+          "game_type": "quiz",
+          "skill": "grammar",
+          "prompt_en": "___ a cape and a shield to your superhero.",
+          "prompt_vi": "Chọn động từ nguyên mẫu cho câu mệnh lệnh:",
+          "options": [
+            "Add",
+            "Adding",
+            "Added",
+            "To add"
+          ],
+          "answer_index": 0,
+          "hint_vi": "Câu mệnh lệnh bắt đầu bằng V nguyên mẫu.",
+          "explanation_vi": "Add a cape...",
+          "audio_text": "___ a cape and a shield to your superhero.",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Add a cape..."
+        },
+        {
+          "id": "w17_q10",
+          "game_type": "quiz",
+          "skill": "grammar",
+          "prompt_en": "___ forget to color your hero's costume!",
+          "prompt_vi": "Chọn mệnh lệnh phủ định:",
+          "options": [
+            "Aren't",
+            "Don't",
+            "Not",
+            "Didn't"
+          ],
+          "answer_index": 1,
+          "hint_vi": "Don't + V nguyên mẫu.",
+          "explanation_vi": "Don't forget!",
+          "audio_text": "___ forget to color your hero's costume!",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Don't forget!"
+        },
+        {
+          "id": "w17_q11",
+          "game_type": "quiz",
+          "skill": "vocabulary",
+          "prompt_en": "A ___ is a deep, narrow valley with steep sides.",
+          "prompt_vi": "Hẻm núi sâu trong Unit 5 Wordlist là:",
+          "options": [
+            "campsite",
+            "sword",
+            "ravine",
+            "guideline"
+          ],
+          "answer_index": 2,
+          "hint_vi": "Địa hình hiểm trở trong The Seekers.",
+          "explanation_vi": "ravine = hẻm núi sâu.",
+          "audio_text": "A ___ is a deep, narrow valley with steep sides.",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "ravine = hẻm núi sâu."
+        },
+        {
+          "id": "w17_q12",
+          "game_type": "quiz",
+          "skill": "vocabulary",
+          "prompt_en": "The opposite of 'peaceful' or 'kind' in stories is ___.",
+          "prompt_vi": "Kẻ xấu xa, độc ác trong truyện là:",
+          "options": [
+            "honest",
+            "loyal",
+            "brave",
+            "wicked"
+          ],
+          "answer_index": 3,
+          "hint_vi": "Tính từ chỉ nhân vật phản diện.",
+          "explanation_vi": "wicked.",
+          "audio_text": "The opposite of 'peaceful' or 'kind' in stories is ___.",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "wicked."
+        },
+        {
+          "id": "w17_q13",
+          "game_type": "quiz",
+          "skill": "vocabulary",
+          "prompt_en": "To tell what someone looks like or acts like is to ___.",
+          "prompt_vi": "Miêu tả là:",
+          "options": [
+            "describe",
+            "rub out",
+            "capture",
+            "press"
+          ],
+          "answer_index": 0,
+          "hint_vi": "Động từ miêu tả.",
+          "explanation_vi": "describe.",
+          "audio_text": "To tell what someone looks like or acts like is to ___.",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "describe."
+        },
+        {
+          "id": "w17_q14",
+          "game_type": "quiz",
+          "skill": "vocabulary",
+          "prompt_en": "Light pencil lines that help you draw are ___.",
+          "prompt_vi": "Các nét vẽ phác thảo ban đầu là:",
+          "options": [
+            "guardians",
+            "guidelines",
+            "valleys",
+            "dilemmas"
+          ],
+          "answer_index": 1,
+          "hint_vi": "Guide + lines.",
+          "explanation_vi": "guidelines.",
+          "audio_text": "Light pencil lines that help you draw are ___.",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "guidelines."
+        }
+      ],
+      "metadata": {
+        "source_pdfs": [
+          "S4_W17_Classletter.pdf",
+          "S4_Wordlist_Unit 5 - Adventure.pdf"
+        ],
+        "curated_at": "2026-12-18"
+      }
+    },
+    {
+      "schema_version": "1.0.0",
+      "lesson_id": "grade4_u5_week18_adventure",
+      "grade_level": "4",
+      "cefr": "A1-A2",
+      "unit": "Unit 5: Adventure · Week 18",
+      "title": "Adventure Stories & Past Continuous · Week 18",
+      "subtitle_vi": "Kể chuyện phiêu lưu với Quá khứ đơn & Quá khứ tiếp diễn (was/were + V-ing).",
+      "source_pdf": "S4_W18_Classletter.docx.pdf",
+      "theme": "space_academy",
+      "estimated_minutes": 20,
+      "learning_objectives": [
+        "Ghi nhớ từ vựng kể chuyện phiêu lưu (campsite, bush, stare, sniff, hide, exciting).",
+        "Phân biệt và kết hợp Quá khứ tiếp diễn (hành động nền) với Quá khứ đơn."
+      ],
+      "vocabulary": [
+        {
+          "id": "w18_v1",
+          "word": "campsite",
+          "ipa": "/ˈkæmpsaɪt/",
+          "pos": "noun",
+          "meaning_vi": "khu cắm trại",
+          "example_en": "We slept in a camping tent at a campsite in the mountains.",
+          "example_vi": "Chúng tôi ngủ trong lều ở khu cắm trại trên núi.",
+          "mnemonic_vi": "Camp (cắm trại) + site (địa điểm).",
+          "icon": "⛺",
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "campsite"
+        },
+        {
+          "id": "w18_v2",
+          "word": "bush",
+          "ipa": "/bʊʃ/",
+          "pos": "noun",
+          "meaning_vi": "bụi cây",
+          "example_en": "We hid behind the bush and looked through the leaves.",
+          "example_vi": "Chúng tôi nấp sau bụi cây và nhìn qua kẽ lá.",
+          "mnemonic_vi": "Cây bụi thấp.",
+          "icon": "🌿",
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "bush"
+        },
+        {
+          "id": "w18_v3",
+          "word": "stare",
+          "ipa": "/steə(r)/",
+          "pos": "verb",
+          "meaning_vi": "nhìn chằm chằm",
+          "example_en": "We stopped to stare at the bear for a long time.",
+          "example_vi": "Chúng tôi dừng lại nhìn chằm chằm con gấu hồi lâu.",
+          "mnemonic_vi": "Nhìn không chớp mắt.",
+          "icon": "👀",
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "stare"
+        },
+        {
+          "id": "w18_v4",
+          "word": "sniff",
+          "ipa": "/snɪf/",
+          "pos": "verb",
+          "meaning_vi": "đánh hơi, ngửi",
+          "example_en": "The bear stood up to sniff the air with its big black nose.",
+          "example_vi": "Con gấu đứng dậy đánh hơi không khí bằng chiếc mũi đen to.",
+          "mnemonic_vi": "Hít ngửi bằng mũi.",
+          "icon": "🐻",
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "sniff"
+        },
+        {
+          "id": "w18_v5",
+          "word": "exciting",
+          "ipa": "/ɪkˈsaɪtɪŋ/",
+          "pos": "adjective",
+          "meaning_vi": "hào hứng, thú vị",
+          "example_en": "Our family's journey to Phu Quoc was so exciting!",
+          "example_vi": "Chuyến đi Phú Quốc của gia đình thật thú vị!",
+          "mnemonic_vi": "Vật/chuyện gây hào hứng dùng -ing.",
+          "icon": "🎉",
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "exciting"
+        },
+        {
+          "id": "w18_v6",
+          "word": "hide",
+          "ipa": "/haɪd/",
+          "pos": "verb",
+          "meaning_vi": "trốn, ẩn nấp (hid)",
+          "example_en": "The bear was behind the bush to hide from us.",
+          "example_vi": "Con gấu nấp sau bụi cây để trốn chúng tôi.",
+          "mnemonic_vi": "Quá khứ: hide -> hid.",
+          "icon": "🙈",
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "hide"
+        },
+        {
+          "id": "w18_v7",
+          "word": "wild",
+          "ipa": "/waɪld/",
+          "pos": "adjective",
+          "meaning_vi": "hoang dã",
+          "example_en": "There were lots of wild animals and birds in the jungle.",
+          "example_vi": "Có rất nhiều động vật và chim hoang dã trong rừng.",
+          "mnemonic_vi": "Sống ngoài tự nhiên.",
+          "icon": "🦜",
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "wild"
+        },
+        {
+          "id": "w18_v8",
+          "word": "strange",
+          "ipa": "/streɪndʒ/",
+          "pos": "adjective",
+          "meaning_vi": "kỳ lạ",
+          "example_en": "We saw a strange black shape on the road.",
+          "example_vi": "Chúng tôi thấy một bóng đen kỳ lạ trên đường.",
+          "mnemonic_vi": "Khác thường, khó hiểu.",
+          "icon": "🛸",
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "strange"
+        },
+        {
+          "id": "w18_v9",
+          "word": "dilemma",
+          "ipa": "/dɪˈlemə/",
+          "pos": "noun",
+          "meaning_vi": "tình huống tiến thoái lưỡng nan / rắc rối",
+          "example_en": "Every adventure story has a character, setting, and dilemma.",
+          "example_vi": "Mỗi truyện phiêu lưu đều có nhân vật, bối cảnh và tình huống khó xử.",
+          "mnemonic_vi": "Khó khăn buộc nhân vật phải lựa chọn.",
+          "icon": "🧭",
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "dilemma"
+        },
+        {
+          "id": "w18_v10",
+          "word": "detective",
+          "ipa": "/dɪˈtektɪv/",
+          "pos": "noun",
+          "meaning_vi": "thám tử",
+          "example_en": "A clever detective helps solve a crime and catch bad guys.",
+          "example_vi": "Thám tử thông minh giúp phá án và bắt kẻ xấu.",
+          "mnemonic_vi": "Detect = phát hiện manh mối.",
+          "icon": "🕵️",
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "detective"
+        }
+      ],
+      "grammar_patterns": [
+        {
+          "id": "w18_g1",
+          "pattern": "Past Continuous (was/were + V-ing) + when + Past Simple",
+          "explanation_vi": "Dùng thì Quá khứ tiếp diễn (I/He/She + was + V-ing; You/We/They + were + V-ing) diễn tả hành động đang làm nền, thì một hành động Quá khứ đơn xen vào (when + V2/ed).",
+          "lego_blocks": [
+            "One evening, we were walking...",
+            "When + S + V2/ed,",
+            "S + was/were + V-ing"
+          ],
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "One evening, my brother and I were walking back to the campsite. Then we saw a bear."
+        }
+      ],
+      "reading_dialogues": [
+        {
+          "id": "grade4_u5_week18_adventure_read",
+          "title": "Adventure Stories & Past Continuous · Week 18",
+          "lines": [
+            {
+              "speaker": "Tom",
+              "en": "What happened at your campsite last weekend?",
+              "vi": "Cuối tuần trước ở khu cắm trại có chuyện gì thế?"
+            },
+            {
+              "speaker": "Ben",
+              "en": "One evening, my brother and I were walking back to the campsite when we saw a strange black shape near a bush!",
+              "vi": "Một buổi tối, anh em mình đang đi bộ về khu cắm trại thì thấy một bóng đen kỳ lạ gần bụi cây!"
+            },
+            {
+              "speaker": "Tom",
+              "en": "Was it a wild black bear?",
+              "vi": "Có phải gấu đen hoang dã không?"
+            },
+            {
+              "speaker": "Ben",
+              "en": "Yes! It stood up to sniff the air while we were hiding behind the bush. It was scary but exciting!",
+              "vi": "Đúng rồi! Nó đứng dậy đánh hơi trong lúc bọn mình đang nấp sau bụi cây. Hơi sợ nhưng thật thú vị!"
+            }
+          ],
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Adventure Stories & Past Continuous · Week 18"
+        }
+      ],
+      "quiz_bank": [
+        {
+          "id": "w18_q1",
+          "game_type": "quiz",
+          "skill": "vocabulary",
+          "prompt_en": "We slept in a tent at a ___ in the mountains.",
+          "prompt_vi": "Địa điểm cắm trại là:",
+          "options": [
+            "campsite",
+            "classroom",
+            "bakery",
+            "harbor"
+          ],
+          "answer_index": 0,
+          "hint_vi": "Camp + site.",
+          "explanation_vi": "campsite.",
+          "audio_text": "We slept in a tent at a ___ in the mountains.",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "campsite."
+        },
+        {
+          "id": "w18_q2",
+          "game_type": "quiz",
+          "skill": "vocabulary",
+          "prompt_en": "We hid behind a ___ and looked through the leaves.",
+          "prompt_vi": "Nấp sau đâu để nhìn qua kẽ lá?",
+          "options": [
+            "rover",
+            "bush",
+            "roof",
+            "river"
+          ],
+          "answer_index": 1,
+          "hint_vi": "Bụi cây.",
+          "explanation_vi": "bush.",
+          "audio_text": "We hid behind a ___ and looked through the leaves.",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "bush."
+        },
+        {
+          "id": "w18_q3",
+          "game_type": "quiz",
+          "skill": "vocabulary",
+          "prompt_en": "The bear stood up to ___ the air with its nose.",
+          "prompt_vi": "Dùng mũi ngửi/đánh hơi là:",
+          "options": [
+            "stare",
+            "bake",
+            "sniff",
+            "draw"
+          ],
+          "answer_index": 2,
+          "hint_vi": "Hành động bằng mũi.",
+          "explanation_vi": "sniff.",
+          "audio_text": "The bear stood up to ___ the air with its nose.",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "sniff."
+        },
+        {
+          "id": "w18_q4",
+          "game_type": "quiz",
+          "skill": "vocabulary",
+          "prompt_en": "We stopped to ___ at the bear for a long time.",
+          "prompt_vi": "Nhìn chằm chằm là:",
+          "options": [
+            "solve",
+            "hide",
+            "sniff",
+            "stare"
+          ],
+          "answer_index": 3,
+          "hint_vi": "Hành động bằng mắt.",
+          "explanation_vi": "stare.",
+          "audio_text": "We stopped to ___ at the bear for a long time.",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "stare."
+        },
+        {
+          "id": "w18_q5",
+          "game_type": "quiz",
+          "skill": "vocabulary",
+          "prompt_en": "Our journey to Phu Quoc was so ___!",
+          "prompt_vi": "Chuyến đi thật thú vị:",
+          "options": [
+            "exciting",
+            "wicked",
+            "tiny",
+            "icy"
+          ],
+          "answer_index": 0,
+          "hint_vi": "Tính từ chỉ cảm giác hào hứng.",
+          "explanation_vi": "exciting.",
+          "audio_text": "Our journey to Phu Quoc was so ___!",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "exciting."
+        },
+        {
+          "id": "w18_q6",
+          "game_type": "quiz",
+          "skill": "grammar",
+          "prompt_en": "When the phone rang, I ___ TV.",
+          "prompt_vi": "Chọn dạng đúng quá khứ tiếp diễn:",
+          "options": [
+            "am watching",
+            "was watching",
+            "were watching",
+            "watched"
+          ],
+          "answer_index": 1,
+          "hint_vi": "Chủ ngữ 'I' đi với 'was'.",
+          "explanation_vi": "I was watching TV.",
+          "audio_text": "When the phone rang, I ___ TV.",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "I was watching TV."
+        },
+        {
+          "id": "w18_q7",
+          "game_type": "quiz",
+          "skill": "grammar",
+          "prompt_en": "When it started to rain, we ___ football.",
+          "prompt_vi": "Sửa lỗi 'we were play football':",
+          "options": [
+            "was playing",
+            "played",
+            "were playing",
+            "are playing"
+          ],
+          "answer_index": 2,
+          "hint_vi": "we + were + V-ing.",
+          "explanation_vi": "we were playing.",
+          "audio_text": "When it started to rain, we ___ football.",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "we were playing."
+        },
+        {
+          "id": "w18_q8",
+          "game_type": "quiz",
+          "skill": "grammar",
+          "prompt_en": "Mom ___ gingerbread cookies yesterday evening.",
+          "prompt_vi": "Sửa lỗi 'Mom were baking':",
+          "options": [
+            "Mom baking",
+            "Mom is baking",
+            "Mom were bake",
+            "Mom was baking"
+          ],
+          "answer_index": 3,
+          "hint_vi": "Mom (ngôi 3 số ít) dùng was.",
+          "explanation_vi": "Mom was baking.",
+          "audio_text": "Mom ___ gingerbread cookies yesterday evening.",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Mom was baking."
+        },
+        {
+          "id": "w18_q9",
+          "game_type": "quiz",
+          "skill": "grammar",
+          "prompt_en": "Mike ___ do any homework yesterday.",
+          "prompt_vi": "Sửa lỗi 'Mike doesn't do ... yesterday':",
+          "options": [
+            "didn't",
+            "don't",
+            "wasn't",
+            "weren't"
+          ],
+          "answer_index": 0,
+          "hint_vi": "Quá khứ đơn phủ định dùng didn't.",
+          "explanation_vi": "Mike didn't do...",
+          "audio_text": "Mike ___ do any homework yesterday.",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Mike didn't do..."
+        },
+        {
+          "id": "w18_q10",
+          "game_type": "quiz",
+          "skill": "grammar",
+          "prompt_en": "Why ___ your teacher absent last week?",
+          "prompt_vi": "Sửa lỗi 'Why were your teacher absent':",
+          "options": [
+            "is",
+            "was",
+            "were",
+            "did"
+          ],
+          "answer_index": 1,
+          "hint_vi": "your teacher là số ít.",
+          "explanation_vi": "Why was your teacher...",
+          "audio_text": "Why ___ your teacher absent last week?",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Why was your teacher..."
+        },
+        {
+          "id": "w18_q11",
+          "game_type": "quiz",
+          "skill": "grammar",
+          "prompt_en": "One evening, we ___ back to the campsite when we saw a bear.",
+          "prompt_vi": "Hành động đang diễn ra làm nền:",
+          "options": [
+            "was walking",
+            "walk",
+            "were walking",
+            "are walking"
+          ],
+          "answer_index": 2,
+          "hint_vi": "we + were + V-ing.",
+          "explanation_vi": "were walking.",
+          "audio_text": "One evening, we ___ back to the campsite when we saw a bear.",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "were walking."
+        },
+        {
+          "id": "w18_q12",
+          "game_type": "quiz",
+          "skill": "vocabulary",
+          "prompt_en": "A ___ solves a crime and catches bad guys.",
+          "prompt_vi": "Ai là người phá án bắt kẻ xấu?",
+          "options": [
+            "farmer",
+            "chef",
+            "pilot",
+            "detective"
+          ],
+          "answer_index": 3,
+          "hint_vi": "Thám tử.",
+          "explanation_vi": "detective.",
+          "audio_text": "A ___ solves a crime and catches bad guys.",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "detective."
+        },
+        {
+          "id": "w18_q13",
+          "game_type": "quiz",
+          "skill": "vocabulary",
+          "prompt_en": "Animals living free in nature are ___ animals.",
+          "prompt_vi": "Động vật hoang dã là:",
+          "options": [
+            "wild",
+            "tame",
+            "icy",
+            "narrow"
+          ],
+          "answer_index": 0,
+          "hint_vi": "Hoang dã.",
+          "explanation_vi": "wild.",
+          "audio_text": "Animals living free in nature are ___ animals.",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "wild."
+        },
+        {
+          "id": "w18_q14",
+          "game_type": "quiz",
+          "skill": "vocabulary",
+          "prompt_en": "A tough problem or choice in a story is a ___.",
+          "prompt_vi": "Tình huống khó xử trong truyện là:",
+          "options": [
+            "tent",
+            "dilemma",
+            "campsite",
+            "title"
+          ],
+          "answer_index": 1,
+          "hint_vi": "Từ vựng Unit 5.",
+          "explanation_vi": "dilemma.",
+          "audio_text": "A tough problem or choice in a story is a ___.",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "dilemma."
+        }
+      ],
+      "metadata": {
+        "source_pdfs": [
+          "S4_W18_Classletter.docx.pdf",
+          "S4_W18_U5_Weekly Worksheet.pdf"
+        ],
+        "curated_at": "2026-12-18"
+      }
+    },
+    {
+      "schema_version": "1.0.0",
+      "lesson_id": "grade4_grammar_irregular_verbs",
+      "grade_level": "4",
+      "cefr": "A1-A2",
+      "unit": "Grammar",
+      "title": "50 Common Irregular Verbs",
+      "subtitle_vi": "Bảng 50 động từ bất quy tắc thông dụng (V1 – V2 – V3) chia theo nhóm quy luật dễ nhớ.",
+      "source_pdf": "50_common_irregular_verbs_list.pdf",
+      "theme": "space_academy",
+      "estimated_minutes": 20,
+      "learning_objectives": [
+        "Thuộc và phân biệt 3 cột V1–V2–V3 của 50 động từ bất quy tắc phổ biến.",
+        "Vận dụng chia động từ quá khứ đơn chính xác khi kể chuyện."
+      ],
+      "vocabulary": [
+        {
+          "id": "iv_v1",
+          "word": "be → was/were → been",
+          "ipa": "/biː/",
+          "pos": "verb",
+          "meaning_vi": "thì, là, ở",
+          "example_en": "She was happy yesterday; they have been here.",
+          "example_vi": "Hôm qua cô ấy vui; họ đã ở đây.",
+          "mnemonic_vi": "Động từ to be bất quy tắc số 1.",
+          "icon": "⭐",
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "be → was/were → been"
+        },
+        {
+          "id": "iv_v2",
+          "word": "begin → began → begun",
+          "ipa": "/bɪˈɡɪn/",
+          "pos": "verb",
+          "meaning_vi": "bắt đầu",
+          "example_en": "The adventure began at sunrise.",
+          "example_vi": "Cuộc phiêu lưu bắt đầu lúc bình minh.",
+          "mnemonic_vi": "i → a → u (begin-began-begun).",
+          "icon": "🚀",
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "begin → began → begun"
+        },
+        {
+          "id": "iv_v3",
+          "word": "bring → brought → brought",
+          "ipa": "/brɪŋ/",
+          "pos": "verb",
+          "meaning_vi": "mang theo",
+          "example_en": "He brought a compass to the camp.",
+          "example_vi": "Cậu ấy mang theo la bàn đến trại.",
+          "mnemonic_vi": "Nhóm đuôi -ought.",
+          "icon": "🎒",
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "bring → brought → brought"
+        },
+        {
+          "id": "iv_v4",
+          "word": "buy → bought → bought",
+          "ipa": "/baɪ/",
+          "pos": "verb",
+          "meaning_vi": "mua",
+          "example_en": "Mom bought fresh fruit at the market.",
+          "example_vi": "Mẹ đã mua trái cây tươi ở chợ.",
+          "mnemonic_vi": "Giống bring → brought, buy → bought.",
+          "icon": "🛒",
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "buy → bought → bought"
+        },
+        {
+          "id": "iv_v5",
+          "word": "choose → chose → chosen",
+          "ipa": "/tʃuːz/",
+          "pos": "verb",
+          "meaning_vi": "chọn lựa",
+          "example_en": "Mia chose an adventure book.",
+          "example_vi": "Mia đã chọn một cuốn sách phiêu lưu.",
+          "mnemonic_vi": "Bớt một chữ o: choose → chose.",
+          "icon": "🎯",
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "choose → chose → chosen"
+        },
+        {
+          "id": "iv_v6",
+          "word": "eat → ate → eaten",
+          "ipa": "/iːt/",
+          "pos": "verb",
+          "meaning_vi": "ăn",
+          "example_en": "We ate gingerbread cookies.",
+          "example_vi": "Chúng tôi đã ăn bánh quy gừng.",
+          "mnemonic_vi": "eat → ate → eaten.",
+          "icon": "🍪",
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "eat → ate → eaten"
+        },
+        {
+          "id": "iv_v7",
+          "word": "fly → flew → flown",
+          "ipa": "/flaɪ/",
+          "pos": "verb",
+          "meaning_vi": "bay",
+          "example_en": "Birds flew over the valley.",
+          "example_vi": "Những chú chim bay qua thung lũng.",
+          "mnemonic_vi": "Nhóm -ew / -own (fly, know).",
+          "icon": "🕊️",
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "fly → flew → flown"
+        },
+        {
+          "id": "iv_v8",
+          "word": "give → gave → given",
+          "ipa": "/ɡɪv/",
+          "pos": "verb",
+          "meaning_vi": "tặng, đưa cho",
+          "example_en": "Dad gave me a new telescope.",
+          "example_vi": "Bố tặng tôi chiếc kính thiên văn mới.",
+          "mnemonic_vi": "give → gave → given.",
+          "icon": "🎁",
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "give → gave → given"
+        },
+        {
+          "id": "iv_v9",
+          "word": "go → went → gone",
+          "ipa": "/ɡəʊ/",
+          "pos": "verb",
+          "meaning_vi": "đi",
+          "example_en": "They went to the campsite last Sunday.",
+          "example_vi": "Họ đã đi cắm trại Chủ nhật tuần trước.",
+          "mnemonic_vi": "Đổi hẳn sang went!",
+          "icon": "🚶",
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "go → went → gone"
+        },
+        {
+          "id": "iv_v10",
+          "word": "know → knew → known",
+          "ipa": "/nəʊ/",
+          "pos": "verb",
+          "meaning_vi": "biết",
+          "example_en": "She knew the answer right away.",
+          "example_vi": "Cô ấy biết ngay câu trả lời.",
+          "mnemonic_vi": "Chữ 'k' câm ở đầu.",
+          "icon": "💡",
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "know → knew → known"
+        },
+        {
+          "id": "iv_v11",
+          "word": "see → saw → seen",
+          "ipa": "/siː/",
+          "pos": "verb",
+          "meaning_vi": "nhìn thấy",
+          "example_en": "We saw a black bear near the bush.",
+          "example_vi": "Chúng tôi nhìn thấy một con gấu đen gần bụi cây.",
+          "mnemonic_vi": "see → saw → seen.",
+          "icon": "👁️",
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "see → saw → seen"
+        },
+        {
+          "id": "iv_v12",
+          "word": "write → wrote → written",
+          "ipa": "/raɪt/",
+          "pos": "verb",
+          "meaning_vi": "viết",
+          "example_en": "I wrote a book review yesterday.",
+          "example_vi": "Hôm qua tôi đã viết bài giới thiệu sách.",
+          "mnemonic_vi": "write → wrote → written (gấp đôi t).",
+          "icon": "✍️",
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "write → wrote → written"
+        }
+      ],
+      "grammar_patterns": [
+        {
+          "id": "iv_g1",
+          "pattern": "Irregular Verb Patterns (V1 → V2 Past Simple → V3 Past Participle)",
+          "explanation_vi": "Động từ bất quy tắc không thêm -ed ở quá khứ. Chia 4 nhóm dễ nhớ: (1) Giữ nguyên 3 cột (put-put-put, let-let-let); (2) Đổi i-a-u (begin-began-begun, sing-sang-sung, swim-swam-swum); (3) Đuôi -ought (bring-brought, buy-bought); (4) Khác biệt hoàn toàn (go-went-gone, eat-ate-eaten, see-saw-seen).",
+          "lego_blocks": [
+            "put-put-put",
+            "begin-began-begun",
+            "buy-bought-bought",
+            "go-went-gone"
+          ],
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "50 Common Irregular Verbs: Infinitive - Past simple - Past participle"
+        }
+      ],
+      "reading_dialogues": [
+        {
+          "id": "grade4_grammar_irregular_verbs_read",
+          "title": "50 Common Irregular Verbs",
+          "lines": [
+            {
+              "speaker": "Teacher",
+              "en": "Quick irregular verb challenge! What is the past simple of 'go', 'see', and 'buy'?",
+              "vi": "Thử thách nhanh động từ bất quy tắc! Quá khứ đơn của 'go', 'see' và 'buy' là gì?"
+            },
+            {
+              "speaker": "Linh",
+              "en": "Go becomes went, see becomes saw, and buy becomes bought!",
+              "vi": "Go thành went, see thành saw, và buy thành bought ạ!"
+            },
+            {
+              "speaker": "Teacher",
+              "en": "Great! And don't forget 'put' stays 'put', and 'read' is spelled 'read' but pronounced /red/!",
+              "vi": "Giỏi lắm! Đừng quên 'put' giữ nguyên là 'put', còn 'read' viết giống nhau nhưng quá khứ đọc là /red/ nhé!"
+            }
+          ],
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "50 Common Irregular Verbs"
+        }
+      ],
+      "quiz_bank": [
+        {
+          "id": "iv_q1",
+          "game_type": "quiz",
+          "skill": "grammar",
+          "prompt_en": "Past simple of 'go' is ___.",
+          "prompt_vi": "Quá khứ đơn của 'go' là:",
+          "options": [
+            "went",
+            "goed",
+            "gone",
+            "goes"
+          ],
+          "answer_index": 0,
+          "hint_vi": "Đổi hoàn toàn.",
+          "explanation_vi": "go → went → gone.",
+          "audio_text": "Past simple of 'go' is ___.",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "go → went → gone."
+        },
+        {
+          "id": "iv_q2",
+          "game_type": "quiz",
+          "skill": "grammar",
+          "prompt_en": "Past simple of 'buy' is ___.",
+          "prompt_vi": "Quá khứ đơn của 'buy' là:",
+          "options": [
+            "buys",
+            "bought",
+            "brought",
+            "buyed"
+          ],
+          "answer_index": 1,
+          "hint_vi": "Bắt đầu bằng b, không có r.",
+          "explanation_vi": "buy → bought → bought.",
+          "audio_text": "Past simple of 'buy' is ___.",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "buy → bought → bought."
+        },
+        {
+          "id": "iv_q3",
+          "game_type": "quiz",
+          "skill": "grammar",
+          "prompt_en": "Past simple of 'bring' is ___.",
+          "prompt_vi": "Quá khứ đơn của 'bring' là:",
+          "options": [
+            "bought",
+            "bringed",
+            "brought",
+            "brang"
+          ],
+          "answer_index": 2,
+          "hint_vi": "Có chữ r: bring → brought.",
+          "explanation_vi": "bring → brought → brought.",
+          "audio_text": "Past simple of 'bring' is ___.",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "bring → brought → brought."
+        },
+        {
+          "id": "iv_q4",
+          "game_type": "quiz",
+          "skill": "grammar",
+          "prompt_en": "Past simple of 'eat' is ___.",
+          "prompt_vi": "Quá khứ đơn của 'eat' là:",
+          "options": [
+            "eated",
+            "eating",
+            "eaten",
+            "ate"
+          ],
+          "answer_index": 3,
+          "hint_vi": "3 chữ cái.",
+          "explanation_vi": "eat → ate → eaten.",
+          "audio_text": "Past simple of 'eat' is ___.",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "eat → ate → eaten."
+        },
+        {
+          "id": "iv_q5",
+          "game_type": "quiz",
+          "skill": "grammar",
+          "prompt_en": "Past simple of 'see' is ___.",
+          "prompt_vi": "Quá khứ đơn của 'see' là:",
+          "options": [
+            "saw",
+            "seed",
+            "seen",
+            "sawed"
+          ],
+          "answer_index": 0,
+          "hint_vi": "see → saw → seen.",
+          "explanation_vi": "see → saw.",
+          "audio_text": "Past simple of 'see' is ___.",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "see → saw."
+        },
+        {
+          "id": "iv_q6",
+          "game_type": "quiz",
+          "skill": "grammar",
+          "prompt_en": "Past simple of 'fly' is ___.",
+          "prompt_vi": "Quá khứ đơn của 'fly' là:",
+          "options": [
+            "flied",
+            "flew",
+            "flies",
+            "flown"
+          ],
+          "answer_index": 1,
+          "hint_vi": "Đuôi -ew.",
+          "explanation_vi": "fly → flew → flown.",
+          "audio_text": "Past simple of 'fly' is ___.",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "fly → flew → flown."
+        },
+        {
+          "id": "iv_q7",
+          "game_type": "quiz",
+          "skill": "grammar",
+          "prompt_en": "Past simple of 'begin' is ___.",
+          "prompt_vi": "Quá khứ đơn của 'begin' là:",
+          "options": [
+            "begins",
+            "begined",
+            "began",
+            "begun"
+          ],
+          "answer_index": 2,
+          "hint_vi": "Nhóm i → a → u.",
+          "explanation_vi": "begin → began → begun.",
+          "audio_text": "Past simple of 'begin' is ___.",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "begin → began → begun."
+        },
+        {
+          "id": "iv_q8",
+          "game_type": "quiz",
+          "skill": "grammar",
+          "prompt_en": "Past simple of 'put' is ___.",
+          "prompt_vi": "Quá khứ đơn của 'put' là:",
+          "options": [
+            "pat",
+            "putted",
+            "puted",
+            "put"
+          ],
+          "answer_index": 3,
+          "hint_vi": "Cả 3 cột giống nhau.",
+          "explanation_vi": "put → put → put.",
+          "audio_text": "Past simple of 'put' is ___.",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "put → put → put."
+        },
+        {
+          "id": "iv_q9",
+          "game_type": "quiz",
+          "skill": "grammar",
+          "prompt_en": "Past simple of 'choose' is ___.",
+          "prompt_vi": "Quá khứ đơn của 'choose' là:",
+          "options": [
+            "chose",
+            "choosed",
+            "chosen",
+            "chosed"
+          ],
+          "answer_index": 0,
+          "hint_vi": "Bỏ 1 chữ o.",
+          "explanation_vi": "choose → chose → chosen.",
+          "audio_text": "Past simple of 'choose' is ___.",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "choose → chose → chosen."
+        },
+        {
+          "id": "iv_q10",
+          "game_type": "quiz",
+          "skill": "grammar",
+          "prompt_en": "Past simple of 'know' is ___.",
+          "prompt_vi": "Quá khứ đơn của 'know' là:",
+          "options": [
+            "known",
+            "knew",
+            "knews",
+            "knowed"
+          ],
+          "answer_index": 1,
+          "hint_vi": "Giống fly → flew.",
+          "explanation_vi": "know → knew → known.",
+          "audio_text": "Past simple of 'know' is ___.",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "know → knew → known."
+        },
+        {
+          "id": "iv_q11",
+          "game_type": "quiz",
+          "skill": "grammar",
+          "prompt_en": "Past simple of 'swim' is ___.",
+          "prompt_vi": "Quá khứ đơn của 'swim' là:",
+          "options": [
+            "swum",
+            "swimmed",
+            "swam",
+            "swims"
+          ],
+          "answer_index": 2,
+          "hint_vi": "Nhóm i → a → u.",
+          "explanation_vi": "swim → swam → swum.",
+          "audio_text": "Past simple of 'swim' is ___.",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "swim → swam → swum."
+        },
+        {
+          "id": "iv_q12",
+          "game_type": "quiz",
+          "skill": "grammar",
+          "prompt_en": "Past simple of 'write' is ___.",
+          "prompt_vi": "Quá khứ đơn của 'write' là:",
+          "options": [
+            "writ",
+            "writed",
+            "written",
+            "wrote"
+          ],
+          "answer_index": 3,
+          "hint_vi": "i → o.",
+          "explanation_vi": "write → wrote → written.",
+          "audio_text": "Past simple of 'write' is ___.",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "write → wrote → written."
+        },
+        {
+          "id": "iv_q13",
+          "game_type": "quiz",
+          "skill": "grammar",
+          "prompt_en": "Past simple of 'read' is pronounced ___.",
+          "prompt_vi": "Quá khứ của 'read' viết là read nhưng đọc như thế nào?",
+          "options": [
+            "/red/ (như màu đỏ)",
+            "/riːd/",
+            "/rʌd/",
+            "/reɪd/"
+          ],
+          "answer_index": 0,
+          "hint_vi": "Đọc giống từ 'red'.",
+          "explanation_vi": "read → read (/red/).",
+          "audio_text": "Past simple of 'read' is pronounced ___.",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "read → read (/red/)."
+        },
+        {
+          "id": "iv_q14",
+          "game_type": "quiz",
+          "skill": "grammar",
+          "prompt_en": "Past simple of 'give' is ___.",
+          "prompt_vi": "Quá khứ đơn của 'give' là:",
+          "options": [
+            "gived",
+            "gave",
+            "gaves",
+            "given"
+          ],
+          "answer_index": 1,
+          "hint_vi": "i → a.",
+          "explanation_vi": "give → gave → given.",
+          "audio_text": "Past simple of 'give' is ___.",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "give → gave → given."
+        }
+      ],
+      "metadata": {
+        "source_pdfs": [
+          "50_common_irregular_verbs_list.pdf"
+        ],
+        "curated_at": "2026-12-18"
+      }
+    },
+    {
+      "schema_version": "1.0.0",
+      "lesson_id": "grade4_reading_nature_culture",
+      "grade_level": "4",
+      "cefr": "A1-A2",
+      "unit": "Reading Lab",
+      "title": "Daffodil Day & Summer in Australia",
+      "subtitle_vi": "Đọc hiểu mở rộng về Thiên nhiên, Môi trường và Câu chuyện nghị lực tại Úc.",
+      "source_pdf": "Daffodil Day Reading Comprehension Activity.pdf",
+      "theme": "space_academy",
+      "estimated_minutes": 20,
+      "learning_objectives": [
+        "Luyện kỹ năng đọc hiểu (skimming & scanning) qua 3 văn bản thực tế.",
+        "Mở rộng từ vựng về thời tiết, động vật thích nghi và bảo vệ môi trường."
+      ],
+      "vocabulary": [
+        {
+          "id": "au_v1",
+          "word": "energetic",
+          "ipa": "/ˌenəˈdʒetɪk/",
+          "pos": "adjective",
+          "meaning_vi": "tràn đầy năng lượng",
+          "example_en": "At nine years old, Missy was an energetic little girl.",
+          "example_vi": "Năm chín tuổi, Missy là một cô bé tràn đầy năng lượng.",
+          "mnemonic_vi": "Energy (năng lượng) + -tic.",
+          "icon": "⚡",
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "energetic"
+        },
+        {
+          "id": "au_v2",
+          "word": "isolation",
+          "ipa": "/ˌaɪsəˈleɪʃn/",
+          "pos": "noun",
+          "meaning_vi": "sự cách ly y tế",
+          "example_en": "When her immunity was low, she was put in isolation.",
+          "example_vi": "Khi hệ miễn dịch yếu, cô bé phải nằm phòng cách ly.",
+          "mnemonic_vi": "Isolate = tách riêng để bảo vệ.",
+          "icon": "🏥",
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "isolation"
+        },
+        {
+          "id": "au_v3",
+          "word": "treatment",
+          "ipa": "/ˈtriːtmənt/",
+          "pos": "noun",
+          "meaning_vi": "quá trình điều trị",
+          "example_en": "Thankfully, Missy's treatment was successful.",
+          "example_vi": "May mắn thay, quá trình điều trị của Missy đã thành công.",
+          "mnemonic_vi": "Treat (chữa trị) + -ment.",
+          "icon": "💊",
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "treatment"
+        },
+        {
+          "id": "au_v4",
+          "word": "humid",
+          "ipa": "/ˈhjuːmɪd/",
+          "pos": "adjective",
+          "meaning_vi": "ẩm ướt",
+          "example_en": "Some parts of Australia are humid and others are dry.",
+          "example_vi": "Một số vùng ở Úc ẩm ướt, còn vùng khác thì khô hạn.",
+          "mnemonic_vi": "Không khí nhiều hơi nước.",
+          "icon": "💧",
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "humid"
+        },
+        {
+          "id": "au_v5",
+          "word": "nocturnal",
+          "ipa": "/nɒkˈtɜːnl/",
+          "pos": "adjective",
+          "meaning_vi": "hoạt động về đêm",
+          "example_en": "Sugar gliders are nocturnal, so they are active at night.",
+          "example_vi": "Sóc bay Úc hoạt động về đêm nên chúng thức vào ban đêm mát mẻ.",
+          "mnemonic_vi": "Ngủ ngày, hoạt động đêm.",
+          "icon": "🦉",
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "nocturnal"
+        },
+        {
+          "id": "au_v6",
+          "word": "adapt",
+          "ipa": "/əˈdæpt/",
+          "pos": "verb",
+          "meaning_vi": "thích nghi",
+          "example_en": "Native animals have adapted to survive the heat.",
+          "example_vi": "Động vật bản địa đã thích nghi để sống sót qua cái nóng.",
+          "mnemonic_vi": "Thay đổi để phù hợp môi trường.",
+          "icon": "🦘",
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "adapt"
+        },
+        {
+          "id": "au_v7",
+          "word": "litter",
+          "ipa": "/ˈlɪtə(r)/",
+          "pos": "noun",
+          "meaning_vi": "rác thải vứt bừa bãi",
+          "example_en": "Litter is any rubbish like paper, cans, and plastics on the ground.",
+          "example_vi": "Rác xả bừa bãi là giấy, lon, nhựa bị vứt trên mặt đất.",
+          "mnemonic_vi": "Luôn bỏ rác vào thùng, không xả litter.",
+          "icon": "🗑️",
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "litter"
+        },
+        {
+          "id": "au_v8",
+          "word": "habitat",
+          "ipa": "/ˈhæbɪtæt/",
+          "pos": "noun",
+          "meaning_vi": "môi trường sống tự nhiên",
+          "example_en": "Litter on roads can force animals to leave their habitats.",
+          "example_vi": "Rác ven đường khiến động vật phải rời bỏ môi trường sống.",
+          "mnemonic_vi": "Nơi sinh sống của loài vật.",
+          "icon": "🌳",
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "habitat"
+        },
+        {
+          "id": "au_v9",
+          "word": "hazard",
+          "ipa": "/ˈhæzəd/",
+          "pos": "noun",
+          "meaning_vi": "mối nguy hiểm",
+          "example_en": "Litter is a hazard to animals in the ocean.",
+          "example_vi": "Rác thải là mối nguy hại cho động vật dưới đại dương.",
+          "mnemonic_vi": "Đồng nghĩa với danger.",
+          "icon": "⚠️",
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "hazard"
+        },
+        {
+          "id": "au_v10",
+          "word": "reduce",
+          "ipa": "/rɪˈdjuːs/",
+          "pos": "verb",
+          "meaning_vi": "cắt giảm, giảm bớt",
+          "example_en": "It is important that people reduce the amount of litter.",
+          "example_vi": "Mọi người cần cắt giảm lượng rác thải vứt ra.",
+          "mnemonic_vi": "Re-duce = làm giảm xuống.",
+          "icon": "♻️",
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "reduce"
+        }
+      ],
+      "grammar_patterns": [
+        {
+          "id": "au_g1",
+          "pattern": "Cause & Effect Connectors: because, so, therefore",
+          "explanation_vi": "Liên từ chỉ nguyên nhân – kết quả trong bài đọc hiểu: 'because' nêu lý do (Snakes are active because they are cold-blooded); 'so' và 'therefore' nêu kết quả (Sugar gliders are nocturnal, so they are active at night).",
+          "lego_blocks": [
+            "Clause + because + Reason",
+            "Reason + , so + Result",
+            "It is therefore important to..."
+          ],
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Sugar gliders are nocturnal so they are active during the cooler nights."
+        }
+      ],
+      "reading_dialogues": [
+        {
+          "id": "grade4_reading_nature_culture_read",
+          "title": "Daffodil Day & Summer in Australia",
+          "lines": [
+            {
+              "speaker": "Passage 1 (Daffodil Day)",
+              "en": "Missy was nine when she got sick and spent three months in hospital, even in isolation. On December 13, she rang the final chemotherapy bell after successful treatment.",
+              "vi": "Missy chín tuổi bị bệnh và nằm viện 3 tháng, có lúc phải cách ly. Ngày 13/12, em rung chuông kết thúc hóa trị thành công."
+            },
+            {
+              "speaker": "Passage 2 (Summer in Australia)",
+              "en": "In Australia, summer is December, January and February. Koalas rest in tree shade, nocturnal sugar gliders come out at night, and kangaroos lick themselves to keep cool.",
+              "vi": "Ở Úc, mùa hè là tháng 12, 1 và 2. Gấu túi nghỉ dưới bóng cây, sóc bay hoạt động ban đêm, còn chuột túi liếm mình để làm mát."
+            },
+            {
+              "speaker": "Passage 3 (Keep Australia Beautiful)",
+              "en": "Litter like plastic bags and cans is a hazard to ocean and land animals. Putting rubbish in the bin and reducing waste protects their habitats.",
+              "vi": "Rác xả bừa bãi như túi nhựa và lon là mối nguy cho động vật biển và đất liền. Bỏ rác đúng nơi và giảm rác giúp bảo vệ môi trường sống."
+            }
+          ],
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Daffodil Day & Summer in Australia"
+        }
+      ],
+      "quiz_bank": [
+        {
+          "id": "au_q1",
+          "game_type": "quiz",
+          "skill": "reading",
+          "prompt_en": "In Australia, which months are Summer?",
+          "prompt_vi": "Ở Úc, mùa hè rơi vào những tháng nào?",
+          "options": [
+            "December, January and February",
+            "June, July and August",
+            "March, April and May",
+            "September, October and November"
+          ],
+          "answer_index": 0,
+          "hint_vi": "Úc nằm ở Nam bán cầu.",
+          "explanation_vi": "Mùa hè ở Úc là tháng 12, 1 và 2.",
+          "audio_text": "In Australia, which months are Summer?",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Mùa hè ở Úc là tháng 12, 1 và 2."
+        },
+        {
+          "id": "au_q2",
+          "game_type": "quiz",
+          "skill": "reading",
+          "prompt_en": "Why are sugar gliders active at night?",
+          "prompt_vi": "Vì sao sóc bay Úc hoạt động vào ban đêm?",
+          "options": [
+            "They like snowstorms.",
+            "They are nocturnal and nights are cooler.",
+            "They eat only at noon.",
+            "They cannot see in the dark."
+          ],
+          "answer_index": 1,
+          "hint_vi": "Tìm từ nocturnal trong bảng.",
+          "explanation_vi": "Chúng là loài hoạt động về đêm (nocturnal) khi trời mát hơn.",
+          "audio_text": "Why are sugar gliders active at night?",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Chúng là loài hoạt động về đêm (nocturnal) khi trời mát hơn."
+        },
+        {
+          "id": "au_q3",
+          "game_type": "quiz",
+          "skill": "reading",
+          "prompt_en": "How do kangaroos keep cool in summer?",
+          "prompt_vi": "Chuột túi (kangaroos) làm mát cơ thể vào mùa hè bằng cách nào?",
+          "options": [
+            "They hibernate underground.",
+            "They swim in icy rivers.",
+            "They lick themselves because they do not sweat.",
+            "They wear wet leaves."
+          ],
+          "answer_index": 2,
+          "hint_vi": "Chúng không đổ mồ hôi.",
+          "explanation_vi": "Kangaroos không đổ mồ hôi nên chúng liếm lên cơ thể để hạ nhiệt.",
+          "audio_text": "How do kangaroos keep cool in summer?",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Kangaroos không đổ mồ hôi nên chúng liếm lên cơ thể để hạ nhiệt."
+        },
+        {
+          "id": "au_q4",
+          "game_type": "quiz",
+          "skill": "reading",
+          "prompt_en": "Why are snakes most active in summer?",
+          "prompt_vi": "Vì sao rắn hoạt động mạnh nhất vào mùa hè?",
+          "options": [
+            "They hate winter rain.",
+            "They eat koala leaves.",
+            "They are nocturnal birds.",
+            "They are cold-blooded and need heat to warm their bodies."
+          ],
+          "answer_index": 3,
+          "hint_vi": "Động vật máu lạnh.",
+          "explanation_vi": "Rắn là loài máu lạnh nên cần nhiệt độ ấm để làm ấm cơ thể.",
+          "audio_text": "Why are snakes most active in summer?",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Rắn là loài máu lạnh nên cần nhiệt độ ấm để làm ấm cơ thể."
+        },
+        {
+          "id": "au_q5",
+          "game_type": "quiz",
+          "skill": "reading",
+          "prompt_en": "Why was Missy put in hospital isolation?",
+          "prompt_vi": "Vì sao bé Missy phải nằm phòng cách ly?",
+          "options": [
+            "Her immunity was compromised during treatment.",
+            "She wanted a quiet room to read.",
+            "She broke her leg playing rugby.",
+            "She visited Australia in summer."
+          ],
+          "answer_index": 0,
+          "hint_vi": "Liên quan đến hệ miễn dịch.",
+          "explanation_vi": "Hệ miễn dịch của em bị suy giảm trong lúc điều trị.",
+          "audio_text": "Why was Missy put in hospital isolation?",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Hệ miễn dịch của em bị suy giảm trong lúc điều trị."
+        },
+        {
+          "id": "au_q6",
+          "game_type": "quiz",
+          "skill": "reading",
+          "prompt_en": "What happened on the 13th of December for Missy?",
+          "prompt_vi": "Ngày 13/12 có sự kiện vui nào với Missy?",
+          "options": [
+            "She moved to Queensland.",
+            "She rang the final chemotherapy bell after successful treatment.",
+            "She started primary school.",
+            "She adopted a sugar glider."
+          ],
+          "answer_index": 1,
+          "hint_vi": "Đánh dấu kết thúc điều trị thành công.",
+          "explanation_vi": "Em rung chiếc chuông kết thúc đợt hóa trị cuối cùng.",
+          "audio_text": "What happened on the 13th of December for Missy?",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Em rung chiếc chuông kết thúc đợt hóa trị cuối cùng."
+        },
+        {
+          "id": "au_q7",
+          "game_type": "quiz",
+          "skill": "reading",
+          "prompt_en": "What is 'litter'?",
+          "prompt_vi": "'Litter' nghĩa là gì?",
+          "options": [
+            "A winter storm in Australia",
+            "A baby kangaroo",
+            "Rubbish like paper, cans, and plastics left on the ground",
+            "A type of yellow flower"
+          ],
+          "answer_index": 2,
+          "hint_vi": "Rác thải ngoài môi trường.",
+          "explanation_vi": "Litter là rác vứt bừa bãi trên mặt đất.",
+          "audio_text": "What is 'litter'?",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Litter là rác vứt bừa bãi trên mặt đất."
+        },
+        {
+          "id": "au_q8",
+          "game_type": "quiz",
+          "skill": "reading",
+          "prompt_en": "Why is litter dangerous to sea animals?",
+          "prompt_vi": "Vì sao rác thải nguy hiểm cho động vật biển?",
+          "options": [
+            "It turns into rocks.",
+            "It makes ocean water too warm.",
+            "It helps fish swim faster.",
+            "They may mistake it for food and choke or get trapped."
+          ],
+          "answer_index": 3,
+          "hint_vi": "Đọc đoạn 2 bài Keep Australia Beautiful.",
+          "explanation_vi": "Chúng dễ ăn nhầm làm nghẹt thở hoặc bị mắc kẹt trong túi nhựa.",
+          "audio_text": "Why is litter dangerous to sea animals?",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Chúng dễ ăn nhầm làm nghẹt thở hoặc bị mắc kẹt trong túi nhựa."
+        },
+        {
+          "id": "au_q9",
+          "game_type": "quiz",
+          "skill": "vocabulary",
+          "prompt_en": "Animals active at night are called ___.",
+          "prompt_vi": "Động vật hoạt động về đêm gọi là:",
+          "options": [
+            "nocturnal",
+            "energetic",
+            "humid",
+            "cold-blooded"
+          ],
+          "answer_index": 0,
+          "hint_vi": "Bắt đầu bằng chữ n.",
+          "explanation_vi": "nocturnal.",
+          "audio_text": "Animals active at night are called ___.",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "nocturnal."
+        },
+        {
+          "id": "au_q10",
+          "game_type": "quiz",
+          "skill": "vocabulary",
+          "prompt_en": "To change in order to survive in a new environment is to ___.",
+          "prompt_vi": "Thích nghi là:",
+          "options": [
+            "choke",
+            "adapt",
+            "reduce",
+            "lick"
+          ],
+          "answer_index": 1,
+          "hint_vi": "Động từ bắt đầu bằng a.",
+          "explanation_vi": "adapt.",
+          "audio_text": "To change in order to survive in a new environment is to ___.",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "adapt."
+        },
+        {
+          "id": "au_q11",
+          "game_type": "quiz",
+          "skill": "vocabulary",
+          "prompt_en": "The natural home of an animal is its ___.",
+          "prompt_vi": "Môi trường sống tự nhiên của động vật là:",
+          "options": [
+            "treatment",
+            "hazard",
+            "habitat",
+            "isolation"
+          ],
+          "answer_index": 2,
+          "hint_vi": "Nơi sinh sống.",
+          "explanation_vi": "habitat.",
+          "audio_text": "The natural home of an animal is its ___.",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "habitat."
+        },
+        {
+          "id": "au_q12",
+          "game_type": "quiz",
+          "skill": "vocabulary",
+          "prompt_en": "A danger or risk to animals is a ___.",
+          "prompt_vi": "Mối nguy hại là:",
+          "options": [
+            "bin",
+            "season",
+            "habitat",
+            "hazard"
+          ],
+          "answer_index": 3,
+          "hint_vi": "Đồng nghĩa danger.",
+          "explanation_vi": "hazard.",
+          "audio_text": "A danger or risk to animals is a ___.",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "hazard."
+        },
+        {
+          "id": "au_q13",
+          "game_type": "quiz",
+          "skill": "reading",
+          "prompt_en": "Which season in Australia is cold with rain and storms (June–August)?",
+          "prompt_vi": "Mùa nào ở Úc lạnh, hay có mưa bão (tháng 6–8)?",
+          "options": [
+            "Winter",
+            "Summer",
+            "Spring",
+            "Autumn"
+          ],
+          "answer_index": 0,
+          "hint_vi": "Ngược với Bắc bán cầu.",
+          "explanation_vi": "Tháng 6, 7, 8 là mùa đông (Winter) ở Úc.",
+          "audio_text": "Which season in Australia is cold with rain and storms (June–August)?",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Tháng 6, 7, 8 là mùa đông (Winter) ở Úc."
+        },
+        {
+          "id": "au_q14",
+          "game_type": "quiz",
+          "skill": "vocabulary",
+          "prompt_en": "Keep Australia Beautiful Week teaches us to ___ litter.",
+          "prompt_vi": "Tuần lễ Giữ nước Úc tươi đẹp dạy chúng ta làm gì với rác?",
+          "options": [
+            "increase",
+            "reduce",
+            "throw",
+            "hide"
+          ],
+          "answer_index": 1,
+          "hint_vi": "Cắt giảm rác thải.",
+          "explanation_vi": "reduce = giảm bớt.",
+          "audio_text": "Keep Australia Beautiful Week teaches us to ___ litter.",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "reduce = giảm bớt."
+        }
+      ],
+      "metadata": {
+        "source_pdfs": [
+          "Daffodil Day Reading Comprehension Activity.pdf",
+          "Summer in Australia Differentiated Reading Comprehension Activity.pdf",
+          "Keep Australia Beautiful Differentiated Reading Comprehension Activity.pdf"
+        ],
+        "curated_at": "2026-12-18"
+      }
+    },
+    {
+      "schema_version": "1.0.0",
+      "lesson_id": "grade4_reading_science_fun",
+      "grade_level": "4",
+      "cefr": "A1-A2",
+      "unit": "Reading Lab",
+      "title": "Fidget Spinners & Silkworm Life Cycle",
+      "subtitle_vi": "Đọc hiểu khoa học – công nghệ: Lịch sử Fidget Spinner & Vòng đời con Tằm.",
+      "source_pdf": "Fidget Spinners Differentiated Comprehension Activity.pdf",
+      "theme": "space_academy",
+      "estimated_minutes": 20,
+      "learning_objectives": [
+        "Đọc hiểu thông tin thực tế (non-fiction) và trả lời câu hỏi chi tiết.",
+        "Nhận biết cấu trúc bị động hiện tại đơn (is/are made from, is used for)."
+      ],
+      "vocabulary": [
+        {
+          "id": "fs_v1",
+          "word": "inventor",
+          "ipa": "/ɪnˈventə(r)/",
+          "pos": "noun",
+          "meaning_vi": "nhà phát minh",
+          "example_en": "Catherine Hettinger was an American inventor.",
+          "example_vi": "Catherine Hettinger là một nhà phát minh người Mỹ.",
+          "mnemonic_vi": "Invent (phát minh) + -or (người).",
+          "icon": "💡",
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "inventor"
+        },
+        {
+          "id": "fs_v2",
+          "word": "material",
+          "ipa": "/məˈtɪəriəl/",
+          "pos": "noun",
+          "meaning_vi": "vật liệu, chất liệu",
+          "example_en": "Spinners are made from stainless steel, brass, ceramic, or plastic.",
+          "example_vi": "Con quay được làm từ thép không gỉ, đồng thau, gốm hoặc nhựa.",
+          "mnemonic_vi": "Chất tạo nên đồ vật.",
+          "icon": "🔩",
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "material"
+        },
+        {
+          "id": "fs_v3",
+          "word": "concentrate",
+          "ipa": "/ˈkɒnsntreɪt/",
+          "pos": "verb",
+          "meaning_vi": "tập trung chú ý",
+          "example_en": "Some children use spinners to help them concentrate.",
+          "example_vi": "Một số trẻ dùng con quay để giúp tập trung hơn.",
+          "mnemonic_vi": "Tập trung tâm trí.",
+          "icon": "🎯",
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "concentrate"
+        },
+        {
+          "id": "fs_v4",
+          "word": "distraction",
+          "ipa": "/dɪˈstrækʃn/",
+          "pos": "noun",
+          "meaning_vi": "sự xao nhãng",
+          "example_en": "Some schools banned them as a distraction to pupils.",
+          "example_vi": "Một số trường cấm vì cho rằng chúng gây xao nhãng cho học sinh.",
+          "mnemonic_vi": "Trái nghĩa với concentration.",
+          "icon": "📢",
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "distraction"
+        },
+        {
+          "id": "fs_v5",
+          "word": "vibration",
+          "ipa": "/vaɪˈbreɪʃn/",
+          "pos": "noun",
+          "meaning_vi": "độ rung",
+          "example_en": "Different materials change the vibration and spin time.",
+          "example_vi": "Vật liệu khác nhau làm thay đổi độ rung và thời gian quay.",
+          "mnemonic_vi": "Vibrate = rung lắc.",
+          "icon": "〰️",
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "vibration"
+        },
+        {
+          "id": "fs_v6",
+          "word": "life cycle",
+          "ipa": "/ˈlaɪf saɪkl/",
+          "pos": "noun",
+          "meaning_vi": "vòng đời",
+          "example_en": "There are four stages in a silkworm's life cycle.",
+          "example_vi": "Có bốn giai đoạn trong vòng đời của con tằm.",
+          "mnemonic_vi": "Life (sự sống) + cycle (vòng lặp).",
+          "icon": "🔄",
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "life cycle"
+        },
+        {
+          "id": "fs_v7",
+          "word": "hibernate",
+          "ipa": "/ˈhaɪbəneɪt/",
+          "pos": "verb",
+          "meaning_vi": "ngủ đông",
+          "example_en": "If it is too cold, silkworm eggs can hibernate until it is warmer.",
+          "example_vi": "Nếu trời quá lạnh, trứng tằm có thể ngủ đông chờ ấm lên.",
+          "mnemonic_vi": "Tạm ngừng phát triển khi trời lạnh.",
+          "icon": "❄️",
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "hibernate"
+        },
+        {
+          "id": "fs_v8",
+          "word": "larvae",
+          "ipa": "/ˈlɑːviː/",
+          "pos": "noun",
+          "meaning_vi": "ấu trùng (sâu tằm)",
+          "example_en": "Silkworms are the larvae (caterpillars) that hatch from eggs.",
+          "example_vi": "Tằm là ấu trùng (sâu) nở ra từ trứng.",
+          "mnemonic_vi": "Số ít: larva; số nhiều: larvae.",
+          "icon": "🐛",
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "larvae"
+        },
+        {
+          "id": "fs_v9",
+          "word": "shed",
+          "ipa": "/ʃed/",
+          "pos": "verb",
+          "meaning_vi": "lột (da/xác)",
+          "example_en": "Larvae shed their skin four times over a month.",
+          "example_vi": "Ấu trùng lột xác bốn lần trong một tháng.",
+          "mnemonic_vi": "Thay lớp da cũ để lớn lên.",
+          "icon": "✨",
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "shed"
+        },
+        {
+          "id": "fs_v10",
+          "word": "cocoon",
+          "ipa": "/kəˈkuːn/",
+          "pos": "noun",
+          "meaning_vi": "kén tằm",
+          "example_en": "It takes 150 silkworm cocoons to make one silk tie.",
+          "example_vi": "Cần tới 150 kén tằm để dệt một chiếc cà vạt lụa.",
+          "mnemonic_vi": "Vỏ tơ bọc quanh nhộng.",
+          "icon": "🥚",
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "cocoon"
+        }
+      ],
+      "grammar_patterns": [
+        {
+          "id": "fs_g1",
+          "pattern": "Passive Voice in Facts: is/are + V3 (made from, banned, used for)",
+          "explanation_vi": "Câu bị động diễn tả sự thật khoa học và vật liệu: 'Fidget spinners are made from steel or plastic' (được làm từ...); 'Silk is used for clothing' (được dùng để...).",
+          "lego_blocks": [
+            "S + is/are + made from + material",
+            "S + is/are + used for + noun"
+          ],
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "They are made from a range of materials like stainless steel, brass, ceramics, titanium, copper and plastic."
+        }
+      ],
+      "reading_dialogues": [
+        {
+          "id": "grade4_reading_science_fun_read",
+          "title": "Fidget Spinners & Silkworm Life Cycle",
+          "lines": [
+            {
+              "speaker": "Text 1 (Fidget Spinners)",
+              "en": "Fidget spinners have a center ball and three branches. Created by Catherine Hettinger in the 1990s, they are made from steel, brass, plastic, or ceramic. Some help kids concentrate, while some schools ban them as a distraction.",
+              "vi": "Con quay có bi ở giữa và 3 nhánh. Do Catherine Hettinger tạo ra vào thập niên 1990, làm từ thép, đồng thau, nhựa hoặc gốm. Có trẻ dùng để tập trung, nhưng vài trường cấm vì gây xao nhãng."
+            },
+            {
+              "speaker": "Text 2 (Silkworm Life Cycle)",
+              "en": "Silkworms have four life-cycle stages. Females lay 300–500 eggs on mulberry leaves. After 14 days, larvae hatch, eat only mulberry leaves, and shed their skin four times before spinning a cocoon. It takes 150 cocoons to make one silk tie!",
+              "vi": "Tằm có 4 giai đoạn vòng đời. Tằm cái đẻ 300–500 trứng trên lá dâu. Sau 14 ngày, sâu nở, chỉ ăn lá dâu và lột xác 4 lần trước khi nhả tơ kết kén. Cần 150 kén để làm 1 chiếc cà vạt lụa!"
+            }
+          ],
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Fidget Spinners & Silkworm Life Cycle"
+        }
+      ],
+      "quiz_bank": [
+        {
+          "id": "fs_q1",
+          "game_type": "quiz",
+          "skill": "reading",
+          "prompt_en": "Who invented the fidget spinner in the early 1990s?",
+          "prompt_vi": "Ai đã sáng tạo ra fidget spinner vào đầu thập niên 1990?",
+          "options": [
+            "Catherine Hettinger",
+            "Missy Anj",
+            "Lionel Messi",
+            "Sal Jina"
+          ],
+          "answer_index": 0,
+          "hint_vi": "Một nhà phát minh người Mỹ.",
+          "explanation_vi": "Catherine Hettinger sáng tạo cho con gái 8 tuổi.",
+          "audio_text": "Who invented the fidget spinner in the early 1990s?",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Catherine Hettinger sáng tạo cho con gái 8 tuổi."
+        },
+        {
+          "id": "fs_q2",
+          "game_type": "quiz",
+          "skill": "reading",
+          "prompt_en": "How do different materials affect a fidget spinner?",
+          "prompt_vi": "Các vật liệu khác nhau làm thay đổi điều gì ở con quay?",
+          "options": [
+            "Number of legs",
+            "Vibration and spin time",
+            "Weather in Australia",
+            "Color of mulberry leaves"
+          ],
+          "answer_index": 1,
+          "hint_vi": "Đọc đoạn 1 bài Fidget Spinners.",
+          "explanation_vi": "Thay đổi độ rung (vibration) và thời gian quay.",
+          "audio_text": "How do different materials affect a fidget spinner?",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Thay đổi độ rung (vibration) và thời gian quay."
+        },
+        {
+          "id": "fs_q3",
+          "game_type": "quiz",
+          "skill": "reading",
+          "prompt_en": "Why have some schools banned fidget spinners?",
+          "prompt_vi": "Vì sao một số trường học cấm mang fidget spinner?",
+          "options": [
+            "They melt in summer.",
+            "They are nocturnal.",
+            "They can be a distraction and a danger to others.",
+            "They are too expensive."
+          ],
+          "answer_index": 2,
+          "hint_vi": "Ảnh hưởng tới việc học của bạn khác.",
+          "explanation_vi": "Vì chúng gây xao nhãng (distraction) và có thể nguy hiểm.",
+          "audio_text": "Why have some schools banned fidget spinners?",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Vì chúng gây xao nhãng (distraction) và có thể nguy hiểm."
+        },
+        {
+          "id": "fs_q4",
+          "game_type": "quiz",
+          "skill": "reading",
+          "prompt_en": "How many branches does a classic fidget spinner have?",
+          "prompt_vi": "Con quay truyền thống có mấy nhánh quanh trục giữa?",
+          "options": [
+            "One branch",
+            "Five branches",
+            "Ten branches",
+            "Three branches"
+          ],
+          "answer_index": 3,
+          "hint_vi": "Đọc câu đầu tiên.",
+          "explanation_vi": "Three branches.",
+          "audio_text": "How many branches does a classic fidget spinner have?",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Three branches."
+        },
+        {
+          "id": "fs_q5",
+          "game_type": "quiz",
+          "skill": "reading",
+          "prompt_en": "How many stages are in a silkworm's life cycle?",
+          "prompt_vi": "Vòng đời của con tằm gồm mấy giai đoạn?",
+          "options": [
+            "Four stages",
+            "Two stages",
+            "Six stages",
+            "Ten stages"
+          ],
+          "answer_index": 0,
+          "hint_vi": "Trứng → Sâu → Nhộng (kén) → Ngài.",
+          "explanation_vi": "Four stages.",
+          "audio_text": "How many stages are in a silkworm's life cycle?",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Four stages."
+        },
+        {
+          "id": "fs_q6",
+          "game_type": "quiz",
+          "skill": "reading",
+          "prompt_en": "What do silkworm caterpillars ONLY eat?",
+          "prompt_vi": "Sâu tằm (larvae) CHỈ ăn loại lá nào?",
+          "options": [
+            "Banana leaves",
+            "Mulberry leaves",
+            "Grass",
+            "Oak leaves"
+          ],
+          "answer_index": 1,
+          "hint_vi": "Lá cây dâu tằm.",
+          "explanation_vi": "Mulberry leaves.",
+          "audio_text": "What do silkworm caterpillars ONLY eat?",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Mulberry leaves."
+        },
+        {
+          "id": "fs_q7",
+          "game_type": "quiz",
+          "skill": "reading",
+          "prompt_en": "How many times do silkworm larvae shed their skin in a month?",
+          "prompt_vi": "Sâu tằm lột xác mấy lần trong khoảng 1 tháng?",
+          "options": [
+            "Once",
+            "Never",
+            "Four times",
+            "Ten times"
+          ],
+          "answer_index": 2,
+          "hint_vi": "Đọc đoạn 3 bài Silkworm.",
+          "explanation_vi": "Four times.",
+          "audio_text": "How many times do silkworm larvae shed their skin in a month?",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Four times."
+        },
+        {
+          "id": "fs_q8",
+          "game_type": "quiz",
+          "skill": "reading",
+          "prompt_en": "How many cocoons are needed to make one silk tie?",
+          "prompt_vi": "Cần bao nhiêu kén tằm để làm một chiếc cà vạt lụa?",
+          "options": [
+            "50 cocoons",
+            "500 cocoons",
+            "14 cocoons",
+            "150 cocoons"
+          ],
+          "answer_index": 3,
+          "hint_vi": "Đọc khung 'Did You Know?'.",
+          "explanation_vi": "One hundred and fifty (150) cocoons.",
+          "audio_text": "How many cocoons are needed to make one silk tie?",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "One hundred and fifty (150) cocoons."
+        },
+        {
+          "id": "fs_q9",
+          "game_type": "quiz",
+          "skill": "reading",
+          "prompt_en": "About how long does it take for silkworm eggs to hatch?",
+          "prompt_vi": "Trứng tằm mất khoảng bao lâu để nở?",
+          "options": [
+            "About 14 days",
+            "About 2 hours",
+            "About 1 year",
+            "About 6 months"
+          ],
+          "answer_index": 0,
+          "hint_vi": "2 tuần.",
+          "explanation_vi": "About fourteen days.",
+          "audio_text": "About how long does it take for silkworm eggs to hatch?",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "About fourteen days."
+        },
+        {
+          "id": "fs_q10",
+          "game_type": "quiz",
+          "skill": "vocabulary",
+          "prompt_en": "To focus your mind on your work is to ___.",
+          "prompt_vi": "Tập trung là:",
+          "options": [
+            "hibernate",
+            "concentrate",
+            "spin",
+            "shed"
+          ],
+          "answer_index": 1,
+          "hint_vi": "Động từ bắt đầu bằng c.",
+          "explanation_vi": "concentrate.",
+          "audio_text": "To focus your mind on your work is to ___.",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "concentrate."
+        },
+        {
+          "id": "fs_q11",
+          "game_type": "quiz",
+          "skill": "vocabulary",
+          "prompt_en": "Something that stops you from paying attention is a ___.",
+          "prompt_vi": "Thứ gây xao nhãng là:",
+          "options": [
+            "material",
+            "cocoon",
+            "distraction",
+            "vibration"
+          ],
+          "answer_index": 2,
+          "hint_vi": "Danh từ.",
+          "explanation_vi": "distraction.",
+          "audio_text": "Something that stops you from paying attention is a ___.",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "distraction."
+        },
+        {
+          "id": "fs_q12",
+          "game_type": "quiz",
+          "skill": "vocabulary",
+          "prompt_en": "To sleep or stay inactive during cold weather is to ___.",
+          "prompt_vi": "Ngủ đông là:",
+          "options": [
+            "invent",
+            "concentrate",
+            "ban",
+            "hibernate"
+          ],
+          "answer_index": 3,
+          "hint_vi": "Từ chỉ trạng thái qua mùa lạnh.",
+          "explanation_vi": "hibernate.",
+          "audio_text": "To sleep or stay inactive during cold weather is to ___.",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "hibernate."
+        },
+        {
+          "id": "fs_q13",
+          "game_type": "quiz",
+          "skill": "vocabulary",
+          "prompt_en": "To drop old skin so you can grow bigger is to ___.",
+          "prompt_vi": "Lột da/xác là:",
+          "options": [
+            "shed",
+            "flick",
+            "ban",
+            "lay"
+          ],
+          "answer_index": 0,
+          "hint_vi": "4 chữ cái.",
+          "explanation_vi": "shed.",
+          "audio_text": "To drop old skin so you can grow bigger is to ___.",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "shed."
+        },
+        {
+          "id": "fs_q14",
+          "game_type": "quiz",
+          "skill": "grammar",
+          "prompt_en": "Fidget spinners ___ from steel, brass, or plastic.",
+          "prompt_vi": "Chọn dạng bị động đúng:",
+          "options": [
+            "is make",
+            "are made",
+            "are making",
+            "made"
+          ],
+          "answer_index": 1,
+          "hint_vi": "Chủ ngữ số nhiều + are + V3.",
+          "explanation_vi": "are made.",
+          "audio_text": "Fidget spinners ___ from steel, brass, or plastic.",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "are made."
+        }
+      ],
+      "metadata": {
+        "source_pdfs": [
+          "Fidget Spinners Differentiated Comprehension Activity.pdf",
+          "Life Cycle of a Silkworm Differentiated Reading Comprehension Activity.pdf"
+        ],
+        "curated_at": "2026-12-18"
+      }
+    },
+    {
+      "schema_version": "1.0.0",
+      "lesson_id": "grade4_seasonal_christmas",
+      "grade_level": "4",
+      "cefr": "A1-A2",
+      "unit": "Seasonal · Dec",
+      "title": "Christmas Challenge & Craft",
+      "subtitle_vi": "Từ vựng Giáng sinh, thử thách 25 ngày Advent và câu mệnh lệnh hướng dẫn làm thủ công.",
+      "source_pdf": "Christmas Challenge.pdf",
+      "theme": "space_academy",
+      "estimated_minutes": 20,
+      "learning_objectives": [
+        "Ghi nhớ 10 từ vựng chủ đề Giáng sinh & làm thủ công (craft).",
+        "Hiểu từ nối trình tự (First, Next, Repeat) và câu mệnh lệnh."
+      ],
+      "vocabulary": [
+        {
+          "id": "xm_v1",
+          "word": "decorate",
+          "ipa": "/ˈdekəreɪt/",
+          "pos": "verb",
+          "meaning_vi": "trang trí",
+          "example_en": "Decorate your Christmas tree with ornaments.",
+          "example_vi": "Trang trí cây thông Giáng sinh bằng đồ trang sức.",
+          "mnemonic_vi": "Decoration = đồ trang trí.",
+          "icon": "🎄",
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "decorate"
+        },
+        {
+          "id": "xm_v2",
+          "word": "ornament",
+          "ipa": "/ˈɔːnəmənt/",
+          "pos": "noun",
+          "meaning_vi": "đồ trang trí cây thông",
+          "example_en": "Color and cut out snowflakes and ornaments.",
+          "example_vi": "Tô màu và cắt bông tuyết cùng đồ trang trí.",
+          "mnemonic_vi": "Quả châu, ngôi sao treo cây thông.",
+          "icon": "🔔",
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "ornament"
+        },
+        {
+          "id": "xm_v3",
+          "word": "snowflake",
+          "ipa": "/ˈsnəʊfleɪk/",
+          "pos": "noun",
+          "meaning_vi": "bông tuyết",
+          "example_en": "Cut out paper snowflakes for the window.",
+          "example_vi": "Cắt những bông tuyết giấy dán cửa sổ.",
+          "mnemonic_vi": "Snow (tuyết) + flake (mảnh).",
+          "icon": "❄️",
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "snowflake"
+        },
+        {
+          "id": "xm_v4",
+          "word": "stocking",
+          "ipa": "/ˈstɒkɪŋ/",
+          "pos": "noun",
+          "meaning_vi": "chiếc tất Giáng sinh",
+          "example_en": "Make a stocking and hang it near the tree.",
+          "example_vi": "Làm một chiếc tất Giáng sinh và treo gần cây thông.",
+          "mnemonic_vi": "Tất đựng quà đêm Noel.",
+          "icon": "🧦",
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "stocking"
+        },
+        {
+          "id": "xm_v5",
+          "word": "costume",
+          "ipa": "/ˈkɒstjuːm/",
+          "pos": "noun",
+          "meaning_vi": "trang phục hóa trang",
+          "example_en": "Wear Christmas costumes for the family photo.",
+          "example_vi": "Mặc trang phục Giáng sinh để chụp ảnh gia đình.",
+          "mnemonic_vi": "Đừng nhầm với custom (phong tục).",
+          "icon": "🎅",
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "costume"
+        },
+        {
+          "id": "xm_v6",
+          "word": "diorama",
+          "ipa": "/ˌdaɪəˈrɑːmə/",
+          "pos": "noun",
+          "meaning_vi": "mô hình cảnh 3D thu nhỏ",
+          "example_en": "Fold and glue the pieces to build a Christmas Tree diorama.",
+          "example_vi": "Gấp và dán các mảnh để làm mô hình 3D cây thông Noel.",
+          "mnemonic_vi": "Mô hình giấy gập nổi.",
+          "icon": "🏠",
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "diorama"
+        },
+        {
+          "id": "xm_v7",
+          "word": "fold",
+          "ipa": "/fəʊld/",
+          "pos": "verb",
+          "meaning_vi": "gấp lại",
+          "example_en": "Fold on the solid line according to the arrows.",
+          "example_vi": "Gấp theo đường nét liền theo hướng mũi tên.",
+          "mnemonic_vi": "Unfold = mở ra.",
+          "icon": "📐",
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "fold"
+        },
+        {
+          "id": "xm_v8",
+          "word": "scissors",
+          "ipa": "/ˈsɪzəz/",
+          "pos": "noun",
+          "meaning_vi": "cái kéo",
+          "example_en": "You will need scissors, glue, and coloring crayons.",
+          "example_vi": "Em sẽ cần kéo, hồ dán và bút sáp màu.",
+          "mnemonic_vi": "Luôn dùng số nhiều (a pair of scissors).",
+          "icon": "✂️",
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "scissors"
+        },
+        {
+          "id": "xm_v9",
+          "word": "glue",
+          "ipa": "/ɡluː/",
+          "pos": "noun / verb",
+          "meaning_vi": "hồ dán / dán keo",
+          "example_en": "Add glue to the underside and stick to page one.",
+          "example_vi": "Bôi hồ vào mặt dưới và dán vào trang một.",
+          "mnemonic_vi": "Chất kết dính.",
+          "icon": "🧴",
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "glue"
+        },
+        {
+          "id": "xm_v10",
+          "word": "tidy up",
+          "ipa": "/ˈtaɪdi ʌp/",
+          "pos": "verb",
+          "meaning_vi": "dọn dẹp gọn gàng",
+          "example_en": "Tidy up your room before the holiday!",
+          "example_vi": "Dọn dẹp phòng gọn gàng trước ngày lễ nhé!",
+          "mnemonic_vi": "Giúp bố mẹ dọn phòng.",
+          "icon": "🧹",
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "tidy up"
+        }
+      ],
+      "grammar_patterns": [
+        {
+          "id": "xm_g1",
+          "pattern": "Sequence Words in Instructions: First, Next, Then, Finally",
+          "explanation_vi": "Dùng từ nối trình tự (First/Starting with → Next → Repeat/Finally) kết hợp câu mệnh lệnh (Cut out..., Color..., Fold..., Stick...) để hướng dẫn làm thủ công (Craft).",
+          "lego_blocks": [
+            "First, cut out...",
+            "Next, color...",
+            "Then, fold on the line...",
+            "Finally, stick together"
+          ],
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Cut out the Christmas Tree Diorama Craft. Next, color each of the pieces."
+        }
+      ],
+      "reading_dialogues": [
+        {
+          "id": "grade4_seasonal_christmas_read",
+          "title": "Christmas Challenge & Craft",
+          "lines": [
+            {
+              "speaker": "Elf",
+              "en": "Welcome to the 25 Days of Christmas Challenge! Today, let's decorate our tree with snowflakes and ornaments.",
+              "vi": "Chào mừng đến với Thử thách 25 ngày Giáng sinh! Hôm nay hãy trang trí cây thông bằng bông tuyết và đồ treo nhé."
+            },
+            {
+              "speaker": "Kid",
+              "en": "How do we make the Christmas Tree Diorama Craft?",
+              "vi": "Làm mô hình 3D cây thông Giáng sinh như thế nào ạ?"
+            },
+            {
+              "speaker": "Elf",
+              "en": "First, cut out the pieces with scissors and color them. Next, fold on the solid line, add glue, and stick them together!",
+              "vi": "Đầu tiên, dùng kéo cắt các mảnh và tô màu. Tiếp theo, gấp theo đường nét liền, bôi hồ rồi dán chúng lại với nhau!"
+            }
+          ],
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Christmas Challenge & Craft"
+        }
+      ],
+      "quiz_bank": [
+        {
+          "id": "xm_q1",
+          "game_type": "quiz",
+          "skill": "vocabulary",
+          "prompt_en": "___ your Christmas tree with stars and lights.",
+          "prompt_vi": "Động từ 'trang trí' cây thông là:",
+          "options": [
+            "Decorate",
+            "Fold",
+            "Glue",
+            "Sniff"
+          ],
+          "answer_index": 0,
+          "hint_vi": "Bắt đầu bằng D.",
+          "explanation_vi": "Decorate.",
+          "audio_text": "___ your Christmas tree with stars and lights.",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Decorate."
+        },
+        {
+          "id": "xm_q2",
+          "game_type": "quiz",
+          "skill": "vocabulary",
+          "prompt_en": "Hang a ___ to hold small Christmas gifts.",
+          "prompt_vi": "Treo vật gì để đựng quà Noel?",
+          "options": [
+            "glue",
+            "stocking",
+            "diorama",
+            "scissors"
+          ],
+          "answer_index": 1,
+          "hint_vi": "Chiếc tất lớn.",
+          "explanation_vi": "stocking.",
+          "audio_text": "Hang a ___ to hold small Christmas gifts.",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "stocking."
+        },
+        {
+          "id": "xm_q3",
+          "game_type": "quiz",
+          "skill": "vocabulary",
+          "prompt_en": "Cut paper into pretty six-sided ___.",
+          "prompt_vi": "Bông tuyết cắt từ giấy là:",
+          "options": [
+            "crayons",
+            "letters",
+            "snowflakes",
+            "cupcakes"
+          ],
+          "answer_index": 2,
+          "hint_vi": "Snow + flakes.",
+          "explanation_vi": "snowflakes.",
+          "audio_text": "Cut paper into pretty six-sided ___.",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "snowflakes."
+        },
+        {
+          "id": "xm_q4",
+          "game_type": "quiz",
+          "skill": "vocabulary",
+          "prompt_en": "You use ___ to cut out paper pieces.",
+          "prompt_vi": "Dụng cụ dùng để cắt giấy là:",
+          "options": [
+            "costumes",
+            "glue",
+            "movies",
+            "scissors"
+          ],
+          "answer_index": 3,
+          "hint_vi": "Luôn có -s ở cuối.",
+          "explanation_vi": "scissors.",
+          "audio_text": "You use ___ to cut out paper pieces.",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "scissors."
+        },
+        {
+          "id": "xm_q5",
+          "game_type": "quiz",
+          "skill": "vocabulary",
+          "prompt_en": "Add ___ to stick page two to page one.",
+          "prompt_vi": "Dùng gì để dán các mảnh giấy?",
+          "options": [
+            "glue",
+            "snow",
+            "cookies",
+            "songs"
+          ],
+          "answer_index": 0,
+          "hint_vi": "Hồ dán.",
+          "explanation_vi": "glue.",
+          "audio_text": "Add ___ to stick page two to page one.",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "glue."
+        },
+        {
+          "id": "xm_q6",
+          "game_type": "quiz",
+          "skill": "vocabulary",
+          "prompt_en": "___ on the solid line according to the arrows.",
+          "prompt_vi": "Gấp theo đường nét liền:",
+          "options": [
+            "Rub out",
+            "Fold",
+            "Bake",
+            "Tidy up"
+          ],
+          "answer_index": 1,
+          "hint_vi": "Động từ gấp giấy.",
+          "explanation_vi": "Fold.",
+          "audio_text": "___ on the solid line according to the arrows.",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Fold."
+        },
+        {
+          "id": "xm_q7",
+          "game_type": "quiz",
+          "skill": "vocabulary",
+          "prompt_en": "A 3D paper scene craft is a ___.",
+          "prompt_vi": "Mô hình cảnh 3D thu nhỏ gọi là:",
+          "options": [
+            "letter",
+            "stocking",
+            "diorama",
+            "crayon"
+          ],
+          "answer_index": 2,
+          "hint_vi": "Christmas Tree ___ Craft.",
+          "explanation_vi": "diorama.",
+          "audio_text": "A 3D paper scene craft is a ___.",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "diorama."
+        },
+        {
+          "id": "xm_q8",
+          "game_type": "quiz",
+          "skill": "vocabulary",
+          "prompt_en": "___ your room and help prepare a meal!",
+          "prompt_vi": "Cụm từ 'dọn dẹp gọn gàng' là:",
+          "options": [
+            "Take off",
+            "Run away",
+            "Rub out",
+            "Tidy up"
+          ],
+          "answer_index": 3,
+          "hint_vi": "Tidy + up.",
+          "explanation_vi": "Tidy up.",
+          "audio_text": "___ your room and help prepare a meal!",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Tidy up."
+        },
+        {
+          "id": "xm_q9",
+          "game_type": "quiz",
+          "skill": "vocabulary",
+          "prompt_en": "Wear Christmas ___ for the holiday party.",
+          "prompt_vi": "Trang phục hóa trang lễ hội là:",
+          "options": [
+            "costumes",
+            "scissors",
+            "arrows",
+            "ornaments"
+          ],
+          "answer_index": 0,
+          "hint_vi": "Mặc lên người.",
+          "explanation_vi": "costumes.",
+          "audio_text": "Wear Christmas ___ for the holiday party.",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "costumes."
+        },
+        {
+          "id": "xm_q10",
+          "game_type": "quiz",
+          "skill": "vocabulary",
+          "prompt_en": "Shiny balls and stars hung on a tree are ___.",
+          "prompt_vi": "Đồ vật treo trang trí trên cây thông là:",
+          "options": [
+            "pages",
+            "ornaments",
+            "crayons",
+            "letters"
+          ],
+          "answer_index": 1,
+          "hint_vi": "Đồ trang trí.",
+          "explanation_vi": "ornaments.",
+          "audio_text": "Shiny balls and stars hung on a tree are ___.",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "ornaments."
+        },
+        {
+          "id": "xm_q11",
+          "game_type": "quiz",
+          "skill": "grammar",
+          "prompt_en": "Which sequence word starts the instructions?",
+          "prompt_vi": "Từ nối nào thường dùng cho bước ĐẦU TIÊN?",
+          "options": [
+            "Underside",
+            "Finally",
+            "First",
+            "Already"
+          ],
+          "answer_index": 2,
+          "hint_vi": "Bước 1.",
+          "explanation_vi": "First.",
+          "audio_text": "Which sequence word starts the instructions?",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "First."
+        },
+        {
+          "id": "xm_q12",
+          "game_type": "quiz",
+          "skill": "grammar",
+          "prompt_en": "___ out the pieces, then color them.",
+          "prompt_vi": "Chọn mệnh lệnh đúng:",
+          "options": [
+            "Cutting",
+            "To cut",
+            "Cuts",
+            "Cut"
+          ],
+          "answer_index": 3,
+          "hint_vi": "Động từ nguyên mẫu.",
+          "explanation_vi": "Cut out the pieces.",
+          "audio_text": "___ out the pieces, then color them.",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Cut out the pieces."
+        },
+        {
+          "id": "xm_q13",
+          "game_type": "quiz",
+          "skill": "reading",
+          "prompt_en": "How many days of fun activities are in the Advent Challenge?",
+          "prompt_vi": "Thử thách Advent có bao nhiêu ngày hoạt động?",
+          "options": [
+            "25 days",
+            "7 days",
+            "10 days",
+            "31 days"
+          ],
+          "answer_index": 0,
+          "hint_vi": "Đếm từ 1 đến ngày Giáng sinh.",
+          "explanation_vi": "25 days of fun Christmas activities.",
+          "audio_text": "How many days of fun activities are in the Advent Challenge?",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "25 days of fun Christmas activities."
+        },
+        {
+          "id": "xm_q14",
+          "game_type": "quiz",
+          "skill": "reading",
+          "prompt_en": "What tools are needed for the Christmas Diorama Craft?",
+          "prompt_vi": "Cần những dụng cụ nào để làm Diorama cây thông?",
+          "options": [
+            "Only a tennis ball",
+            "Printed pieces, scissors, glue, coloring crayons",
+            "Only a telescope",
+            "A frying pan and oven"
+          ],
+          "answer_index": 1,
+          "hint_vi": "Đọc mục 'You will need'.",
+          "explanation_vi": "Printed diorama pieces, scissors, glue, and coloring crayons.",
+          "audio_text": "What tools are needed for the Christmas Diorama Craft?",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Printed diorama pieces, scissors, glue, and coloring crayons."
+        }
+      ],
+      "metadata": {
+        "source_pdfs": [
+          "Christmas Challenge.pdf",
+          "Christmas Diorama Craft.pdf"
+        ],
+        "curated_at": "2026-12-18"
       }
     }
   ]
