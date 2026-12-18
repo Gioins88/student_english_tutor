@@ -156,3 +156,49 @@ test("buildPairingUrl and parsePairingData round-trip safely via LZString", () =
     familyToken: "bongcorn-secret-2026"
   });
 });
+
+test("mergeProgress respects newer _resetAt by clearing stale learning status while keeping XP and stars", () => {
+  const staleRemote = {
+    xp: 11252,
+    stars: 536,
+    sections: { "u1:vocab": { done: 10, total: 10, completed: true } },
+    remembered: { "u1:v1": true },
+    answered: { "u1:q1": true },
+    mistakes: { "u1:q2": { wrongCount: 2, dueAt: 100 } },
+    examHistory: [{ exam_id: "exam_math_midterm_01", completedAt: 1000, scorePct: 80 }],
+    stickers: { first_star: "2026-11-15" },
+    pet: { fed: 4, level: 2 },
+    _resetAt: 0
+  };
+  const resetLocal = {
+    xp: 11252,
+    stars: 536,
+    sections: {},
+    remembered: {},
+    answered: {},
+    mistakes: {},
+    examHistory: [],
+    stickers: { first_star: "2026-11-15" },
+    pet: { fed: 4, level: 2 },
+    _resetAt: 1797605329919
+  };
+
+  const merged = SYNC.mergeProgress(resetLocal, staleRemote);
+  assert.equal(merged.xp, 11252);
+  assert.equal(merged.stars, 536);
+  assert.equal(merged.pet.fed, 4);
+  assert.equal(merged.stickers.first_star, "2026-11-15");
+  assert.deepEqual(merged.sections, {});
+  assert.deepEqual(merged.remembered, {});
+  assert.deepEqual(merged.answered, {});
+  assert.deepEqual(merged.mistakes, {});
+  assert.deepEqual(merged.examHistory, []);
+  assert.equal(merged._resetAt, 1797605329919);
+
+  // Reverse direction (stale device pulls reset from Drive)
+  const mergedReverse = SYNC.mergeProgress(staleRemote, resetLocal);
+  assert.equal(mergedReverse.xp, 11252);
+  assert.equal(mergedReverse.stars, 536);
+  assert.deepEqual(mergedReverse.sections, {});
+  assert.equal(mergedReverse._resetAt, 1797605329919);
+});

@@ -240,9 +240,32 @@
       .slice(-50);
   }
 
+  function stripLearningState(src) {
+    return {
+      xp: src.xp,
+      stars: src.stars,
+      streak: src.streak,
+      lastActiveDay: src.lastActiveDay,
+      stickers: src.stickers,
+      pet: src.pet,
+      shields: src.shields,
+      shieldGrantedFor: src.shieldGrantedFor,
+      lastLesson: null,
+      activeSubject: src.activeSubject,
+      bilingual: src.bilingual,
+      _resetAt: src._resetAt
+    };
+  }
+
   function mergeProgress(local, remote) {
     var l = (local && typeof local === "object") ? local : {};
     var r = (remote && typeof remote === "object") ? remote : {};
+
+    var lReset = Number(l._resetAt) || 0;
+    var rReset = Number(r._resetAt) || 0;
+    var resetAt = Math.max(lReset, rReset);
+    if (lReset > rReset) r = stripLearningState(r);
+    else if (rReset > lReset) l = stripLearningState(l);
 
     var remembered = unionBoolMap(l.remembered, r.remembered);
     var review = unionBoolMap(l.review, r.review);
@@ -275,7 +298,8 @@
       examHistory: mergeExamHistory(l.examHistory, r.examHistory),
       lastLesson: l.lastLesson || r.lastLesson || null,
       activeSubject: l.activeSubject || r.activeSubject || "english",
-      bilingual: Boolean(l.bilingual !== undefined ? l.bilingual : r.bilingual)
+      bilingual: Boolean(l.bilingual !== undefined ? l.bilingual : r.bilingual),
+      _resetAt: resetAt
     };
   }
 
@@ -298,7 +322,8 @@
       pet: prog.pet || { fed: 0, level: 1 },
       shields: Number(prog.shields) || 0,
       shieldGrantedFor: Number(prog.shieldGrantedFor) || 0,
-      examHistory: Array.isArray(prog.examHistory) ? prog.examHistory : []
+      examHistory: Array.isArray(prog.examHistory) ? prog.examHistory : [],
+      _resetAt: Number(prog._resetAt) || 0
     };
     return stableStringify(core);
   }

@@ -30,7 +30,12 @@
           "difficulty": "easy",
           "prompt_en": "Who looks after the books and helps students borrow them at school?",
           "prompt_vi": "Ai là người trông coi thư viện và giúp học sinh mượn sách ở trường?",
-          "options": ["The librarian", "The caretaker", "The cook", "The PE teacher"],
+          "options": [
+            "The librarian",
+            "The caretaker",
+            "The cook",
+            "The PE teacher"
+          ],
           "answer_index": 0,
           "explanation_vi": "Librarian là thủ thư (người quản lý thư viện)."
         },
@@ -42,7 +47,12 @@
           "difficulty": "medium",
           "prompt_en": "Astronomers use a ____ to look closely at stars and distant planets.",
           "prompt_vi": "Các nhà thiên văn dùng dụng cụ nào để quan sát các ngôi sao và hành tinh ở xa?",
-          "options": ["constellation", "telescope", "rainforest", "bungalow"],
+          "options": [
+            "constellation",
+            "telescope",
+            "rainforest",
+            "bungalow"
+          ],
           "answer_index": 1,
           "explanation_vi": "Telescope là kính thiên văn dùng để quan sát vật thể ở rất xa."
         },
@@ -54,7 +64,12 @@
           "difficulty": "medium",
           "prompt_en": "Which type of house uses solar panels and recycled materials to protect nature?",
           "prompt_vi": "Loại nhà nào dùng pin mặt trời và vật liệu tái chế để bảo vệ môi trường?",
-          "options": ["A yurt", "A stilt house", "An eco-house", "A detached garage"],
+          "options": [
+            "A yurt",
+            "A stilt house",
+            "An eco-house",
+            "A detached garage"
+          ],
           "answer_index": 2,
           "explanation_vi": "Eco-house là ngôi nhà sinh thái thân thiện với thiên nhiên."
         },
@@ -66,7 +81,12 @@
           "difficulty": "easy",
           "prompt_en": "Are there ____ strawberries left in the fridge for our fruit salad?",
           "prompt_vi": "Chọn từ đúng điền vào chỗ trống trong câu hỏi:",
-          "options": ["a", "an", "some", "any"],
+          "options": [
+            "a",
+            "an",
+            "some",
+            "any"
+          ],
           "answer_index": 3,
           "explanation_vi": "Trong câu hỏi và câu phủ định với danh từ đếm được số nhiều (strawberries), ta dùng 'any'."
         },
@@ -78,7 +98,12 @@
           "difficulty": "medium",
           "prompt_en": "Minh wakes up early every morning ____ football with his friends in the park.",
           "prompt_vi": "Chọn dạng động từ chỉ mục đích (Infinitive of purpose):",
-          "options": ["play", "to play", "playing", "played"],
+          "options": [
+            "play",
+            "to play",
+            "playing",
+            "played"
+          ],
           "answer_index": 1,
           "explanation_vi": "Dùng 'to + V nguyên thể' (to play) để diễn tả mục đích làm gì."
         },
@@ -90,7 +115,12 @@
           "difficulty": "medium",
           "prompt_en": "Our caretaker is very busy, so he ____ checks the school gates before 7 a.m.",
           "prompt_vi": "Chọn trạng từ tần suất hợp lý nhất về nghĩa (100% các ngày đi học):",
-          "options": ["never", "hardly ever", "always", "seldom"],
+          "options": [
+            "never",
+            "hardly ever",
+            "always",
+            "seldom"
+          ],
           "answer_index": 2,
           "explanation_vi": "'Always' (luôn luôn) phù hợp với thói quen kiểm tra cổng trường mỗi sáng."
         },
@@ -107,7 +137,12 @@
           },
           "prompt_en": "Where do cacao trees grow?",
           "prompt_vi": "Theo đoạn văn, cây ca-cao mọc ở đâu?",
-          "options": ["In warm rainforests", "In freezing deserts", "Under the ocean", "On snowy mountains"],
+          "options": [
+            "In warm rainforests",
+            "In freezing deserts",
+            "Under the ocean",
+            "On snowy mountains"
+          ],
           "answer_index": 0,
           "explanation_vi": "Đoạn văn nêu rõ: 'growing on cacao trees in warm rainforests'."
         },
@@ -124,7 +159,12 @@
           },
           "prompt_en": "What do farmers do right after drying the cacao beans in the sun?",
           "prompt_vi": "Sau khi phơi khô hạt ca-cao dưới nắng, nông dân làm gì?",
-          "options": ["Put them in the freezer", "Plant them underwater", "Add salt and pepper", "Roast them until they smell sweet"],
+          "options": [
+            "Put them in the freezer",
+            "Plant them underwater",
+            "Add salt and pepper",
+            "Roast them until they smell sweet"
+          ],
           "answer_index": 3,
           "explanation_vi": "Câu văn: 'dry the cacao beans in the sun, and roast them until they smell sweet'."
         },
@@ -141,7 +181,12 @@
           },
           "prompt_en": "Which ingredients are mixed with the smooth cacao paste to make chocolate bars?",
           "prompt_vi": "Những nguyên liệu nào được trộn với bột ca-cao nhão để làm thành thanh sô-cô-la?",
-          "options": ["Lemon juice and honey", "Cocoa butter, milk, and sugar", "Rice and beans", "Water and mud"],
+          "options": [
+            "Lemon juice and honey",
+            "Cocoa butter, milk, and sugar",
+            "Rice and beans",
+            "Water and mud"
+          ],
           "answer_index": 1,
           "explanation_vi": "Nhà máy trộn bột nhão với 'cocoa butter, milk, and sugar'."
         },
@@ -154,7 +199,12 @@
           "audio_text": "On Saturdays, Leo goes skateboarding in the park, and his sister practises karate at the sports centre.",
           "prompt_en": "Listen and choose what Leo's sister practises on Saturdays.",
           "prompt_vi": "Nghe đoạn audio và chọn môn mà em gái của Leo tập vào thứ Bảy:",
-          "options": ["Snowboarding", "Basketball", "Karate", "Surfing"],
+          "options": [
+            "Snowboarding",
+            "Basketball",
+            "Karate",
+            "Surfing"
+          ],
           "answer_index": 2,
           "explanation_vi": "Câu audio: '...and his sister practises karate at the sports centre.'"
         },
@@ -185,7 +235,12 @@
           "audio_text": "Our eco-house sits near the countryside and uses solar panels on the roof to heat water.",
           "prompt_en": "Listen and pick the feature on the roof of the eco-house.",
           "prompt_vi": "Nghe và chọn thiết bị đặt trên mái của ngôi nhà sinh thái:",
-          "options": ["Recycled bottles", "A water tank", "A telescope", "Solar panels"],
+          "options": [
+            "Recycled bottles",
+            "A water tank",
+            "A telescope",
+            "Solar panels"
+          ],
           "answer_index": 3,
           "explanation_vi": "Câu đọc nêu: 'uses solar panels on the roof to heat water'."
         },
@@ -197,7 +252,10 @@
           "difficulty": "medium",
           "prompt_en": "Type the English word for a spacecraft or vehicle sent to explore Mars (starts with 'r', 5 letters): _ _ _ _ _",
           "prompt_vi": "Viết từ tiếng Anh chỉ xe tự hành thám hiểm hành tinh (5 chữ cái, bắt đầu bằng 'r'):",
-          "accepted_answers": ["rover", "a rover"],
+          "accepted_answers": [
+            "rover",
+            "a rover"
+          ],
           "placeholder": "Nhập 1 từ tiếng Anh...",
           "explanation_vi": "Đáp án đúng là 'rover' (xe tự hành thám hiểm bề mặt hành tinh)."
         },
@@ -209,7 +267,9 @@
           "difficulty": "medium",
           "prompt_en": "Complete the sentence with ONE word ('some' or 'any'): We have ____ fresh milk in the bottle.",
           "prompt_vi": "Điền ĐÚNG 1 từ ('some' hoặc 'any') để hoàn thành câu khẳng định:",
-          "accepted_answers": ["some"],
+          "accepted_answers": [
+            "some"
+          ],
           "placeholder": "some hoặc any",
           "explanation_vi": "Đây là câu khẳng định nên ta dùng 'some' trước danh từ không đếm được 'milk'."
         },
@@ -334,16 +394,54 @@
           "prompt_en": "Classify each animal into Vertebrate or Invertebrate.",
           "prompt_vi": "Phân loại các sinh vật sau vào đúng nhóm Có xương sống hoặc Không xương sống:",
           "categories": [
-            { "id": "vertebrate", "label_vi": "Có xương sống (Vertebrate)", "label_en": "Vertebrate" },
-            { "id": "invertebrate", "label_vi": "Không xương sống (Invertebrate)", "label_en": "Invertebrate" }
+            {
+              "id": "vertebrate",
+              "label_vi": "Có xương sống (Vertebrate)",
+              "label_en": "Vertebrate"
+            },
+            {
+              "id": "invertebrate",
+              "label_vi": "Không xương sống (Invertebrate)",
+              "label_en": "Invertebrate"
+            }
           ],
           "items": [
-            { "id": "s1_frog", "label_vi": "Ếch xanh (Frog)", "label_en": "Frog", "category_id": "vertebrate" },
-            { "id": "s1_crab", "label_vi": "Cua biển (Crab - vỏ cứng ngoài)", "label_en": "Crab", "category_id": "invertebrate" },
-            { "id": "s1_eagle", "label_vi": "Chim đại bàng (Eagle)", "label_en": "Eagle", "category_id": "vertebrate" },
-            { "id": "s1_worm", "label_vi": "Giun đất (Earthworm)", "label_en": "Earthworm", "category_id": "invertebrate" },
-            { "id": "s1_fish", "label_vi": "Cá chép (Carp)", "label_en": "Carp", "category_id": "vertebrate" },
-            { "id": "s1_spider", "label_vi": "Nhện (Spider)", "label_en": "Spider", "category_id": "invertebrate" }
+            {
+              "id": "s1_frog",
+              "label_vi": "Ếch xanh (Frog)",
+              "label_en": "Frog",
+              "category_id": "vertebrate"
+            },
+            {
+              "id": "s1_crab",
+              "label_vi": "Cua biển (Crab - vỏ cứng ngoài)",
+              "label_en": "Crab",
+              "category_id": "invertebrate"
+            },
+            {
+              "id": "s1_eagle",
+              "label_vi": "Chim đại bàng (Eagle)",
+              "label_en": "Eagle",
+              "category_id": "vertebrate"
+            },
+            {
+              "id": "s1_worm",
+              "label_vi": "Giun đất (Earthworm)",
+              "label_en": "Earthworm",
+              "category_id": "invertebrate"
+            },
+            {
+              "id": "s1_fish",
+              "label_vi": "Cá chép (Carp)",
+              "label_en": "Carp",
+              "category_id": "vertebrate"
+            },
+            {
+              "id": "s1_spider",
+              "label_vi": "Nhện (Spider)",
+              "label_en": "Spider",
+              "category_id": "invertebrate"
+            }
           ],
           "explanation_vi": "Ếch, đại bàng, cá chép đều có xương sống bên trong; cua, nhện (có bộ xương ngoài) và giun đất thuộc nhóm không xương sống."
         },
@@ -356,17 +454,59 @@
           "prompt_en": "Sort each substance by its state of matter at room temperature.",
           "prompt_vi": "Phân loại các vật chất sau theo thể Rắn, Lỏng hoặc Khí ở nhiệt độ phòng:",
           "categories": [
-            { "id": "solid", "label_vi": "Thể Rắn (Solid)", "label_en": "Solid" },
-            { "id": "liquid", "label_vi": "Thể Lỏng (Liquid)", "label_en": "Liquid" },
-            { "id": "gas", "label_vi": "Thể Khí (Gas)", "label_en": "Gas" }
+            {
+              "id": "solid",
+              "label_vi": "Thể Rắn (Solid)",
+              "label_en": "Solid"
+            },
+            {
+              "id": "liquid",
+              "label_vi": "Thể Lỏng (Liquid)",
+              "label_en": "Liquid"
+            },
+            {
+              "id": "gas",
+              "label_vi": "Thể Khí (Gas)",
+              "label_en": "Gas"
+            }
           ],
           "items": [
-            { "id": "s2_icecube", "label_vi": "Thước kẻ gỗ", "label_en": "Wooden ruler", "category_id": "solid" },
-            { "id": "s2_juice", "label_vi": "Nước cam ép", "label_en": "Orange juice", "category_id": "liquid" },
-            { "id": "s2_oxygen", "label_vi": "Khí Ô-xy trong bình", "label_en": "Oxygen gas", "category_id": "gas" },
-            { "id": "s2_flour", "label_vi": "Bột mì khô", "label_en": "Dry flour", "category_id": "solid" },
-            { "id": "s2_milk", "label_vi": "Sữa tươi", "label_en": "Milk", "category_id": "liquid" },
-            { "id": "s2_steam", "label_vi": "Khí Các-bô-níc (CO2)", "label_en": "Carbon dioxide", "category_id": "gas" }
+            {
+              "id": "s2_icecube",
+              "label_vi": "Thước kẻ gỗ",
+              "label_en": "Wooden ruler",
+              "category_id": "solid"
+            },
+            {
+              "id": "s2_juice",
+              "label_vi": "Nước cam ép",
+              "label_en": "Orange juice",
+              "category_id": "liquid"
+            },
+            {
+              "id": "s2_oxygen",
+              "label_vi": "Khí Ô-xy trong bình",
+              "label_en": "Oxygen gas",
+              "category_id": "gas"
+            },
+            {
+              "id": "s2_flour",
+              "label_vi": "Bột mì khô",
+              "label_en": "Dry flour",
+              "category_id": "solid"
+            },
+            {
+              "id": "s2_milk",
+              "label_vi": "Sữa tươi",
+              "label_en": "Milk",
+              "category_id": "liquid"
+            },
+            {
+              "id": "s2_steam",
+              "label_vi": "Khí Các-bô-níc (CO2)",
+              "label_en": "Carbon dioxide",
+              "category_id": "gas"
+            }
           ],
           "explanation_vi": "Thước gỗ và bột mì giữ thể rắn (hạt xếp khít); nước cam và sữa là thể lỏng; Ô-xy và CO2 là thể khí."
         },
@@ -379,10 +519,26 @@
           "prompt_en": "Order the food chain by energy flow from the primary source to the top predator.",
           "prompt_vi": "Sắp xếp chuỗi thức ăn theo đúng chiều truyền năng lượng từ nguồn đầu tiên đến sinh vật cuối:",
           "steps": [
-            { "id": "fc_1", "label_vi": "Ánh sáng Mặt Trời chiếu xuống đồng cỏ", "label_en": "Sunlight" },
-            { "id": "fc_2", "label_vi": "Cỏ xanh quang hợp tạo năng lượng dự trữ", "label_en": "Grass (Producer)" },
-            { "id": "fc_3", "label_vi": "Châu chấu ăn cỏ để lấy năng lượng", "label_en": "Grasshopper (Consumer)" },
-            { "id": "fc_4", "label_vi": "Chim sáo ăn châu chấu", "label_en": "Bird (Predator)" }
+            {
+              "id": "fc_1",
+              "label_vi": "Ánh sáng Mặt Trời chiếu xuống đồng cỏ",
+              "label_en": "Sunlight"
+            },
+            {
+              "id": "fc_2",
+              "label_vi": "Cỏ xanh quang hợp tạo năng lượng dự trữ",
+              "label_en": "Grass (Producer)"
+            },
+            {
+              "id": "fc_3",
+              "label_vi": "Châu chấu ăn cỏ để lấy năng lượng",
+              "label_en": "Grasshopper (Consumer)"
+            },
+            {
+              "id": "fc_4",
+              "label_vi": "Chim sáo ăn châu chấu",
+              "label_en": "Bird (Predator)"
+            }
           ],
           "explanation_vi": "Chuỗi thức ăn bắt đầu từ năng lượng Mặt Trời -> Sinh vật sản xuất (cỏ) -> Sinh vật tiêu thụ bậc 1 (châu chấu) -> Bậc 2 (chim)."
         },
@@ -395,10 +551,26 @@
           "prompt_en": "Arrange the steps showing what happens when ice cubes are heated continuously until boiling.",
           "prompt_vi": "Sắp xếp theo đúng trình tự quá trình đun nóng liên tục một cốc nước đá:",
           "steps": [
-            { "id": "ms_1", "label_vi": "Đá ở thể rắn, các hạt rung nhẹ tại chỗ", "label_en": "Solid ice" },
-            { "id": "ms_2", "label_vi": "Đá nhận nhiệt và tan chảy (melting) thành nước lỏng", "label_en": "Melting to liquid" },
-            { "id": "ms_3", "label_vi": "Nước lỏng nóng dần, các hạt trượt nhanh hơn", "label_en": "Heating liquid water" },
-            { "id": "ms_4", "label_vi": "Nước sôi bốc hơi mạnh chuyển thành thể khí", "label_en": "Boiling into gas" }
+            {
+              "id": "ms_1",
+              "label_vi": "Đá ở thể rắn, các hạt rung nhẹ tại chỗ",
+              "label_en": "Solid ice"
+            },
+            {
+              "id": "ms_2",
+              "label_vi": "Đá nhận nhiệt và tan chảy (melting) thành nước lỏng",
+              "label_en": "Melting to liquid"
+            },
+            {
+              "id": "ms_3",
+              "label_vi": "Nước lỏng nóng dần, các hạt trượt nhanh hơn",
+              "label_en": "Heating liquid water"
+            },
+            {
+              "id": "ms_4",
+              "label_vi": "Nước sôi bốc hơi mạnh chuyển thành thể khí",
+              "label_en": "Boiling into gas"
+            }
           ],
           "explanation_vi": "Khi nhận thêm nhiệt, hạt chuyển động nhanh hơn: Rắn -> Tan chảy thành Lỏng -> Sôi/Bay hơi thành Khí."
         },
@@ -454,7 +626,12 @@
           "difficulty": "medium",
           "prompt_en": "If a person broke a rib bone slightly, which vital organs need extra protection during recovery?",
           "prompt_vi": "Nếu một người bị rạn xương sườn, các cơ quan quan trọng nào cần được bảo vệ cẩn thận nhất khi hồi phục?",
-          "options": ["Brain and eyes", "Heart and lungs", "Stomach and ankles", "Teeth and jaw"],
+          "options": [
+            "Brain and eyes",
+            "Heart and lungs",
+            "Stomach and ankles",
+            "Teeth and jaw"
+          ],
           "answer_index": 1,
           "explanation_vi": "Khung xương sườn (rib cage) bao bọc và bảo vệ trực tiếp cho tim và phổi."
         },
@@ -504,7 +681,12 @@
           "difficulty": "easy",
           "prompt_en": "Which temperature is COLDER: -8°C or -3°C?",
           "prompt_vi": "Nhiệt độ nào LẠNH HƠN (bé hơn): -8°C hay -3°C?",
-          "options": ["-3°C vì 3 < 8", "Hai nhiệt độ bằng nhau", "-8°C vì nằm bên trái -3 trên trục số", "Không so sánh được số âm"],
+          "options": [
+            "-3°C vì 3 < 8",
+            "Hai nhiệt độ bằng nhau",
+            "-8°C vì nằm bên trái -3 trên trục số",
+            "Không so sánh được số âm"
+          ],
           "answer_index": 2,
           "explanation_vi": "Trên trục số, -8 nằm bên trái -3 nên -8 < -3 (lạnh hơn)."
         },
@@ -516,7 +698,12 @@
           "difficulty": "medium",
           "prompt_en": "Round 48,520 to the nearest THOUSAND.",
           "prompt_vi": "Khi làm tròn số 48 520 đến hàng NGHÌN, ta được kết quả nào?",
-          "options": ["48 000", "49 000", "48 500", "50 000"],
+          "options": [
+            "48 000",
+            "49 000",
+            "48 500",
+            "50 000"
+          ],
           "answer_index": 1,
           "explanation_vi": "Chữ số hàng trăm là 5 (>= 5) nên ta làm tròn lên từ 48 000 thành 49 000."
         },
@@ -528,7 +715,12 @@
           "difficulty": "medium",
           "prompt_en": "An even number plus an odd number always equals...",
           "prompt_vi": "Tổng của một số CHẴN và một số LẺ luôn là...",
-          "options": ["Một số lẻ", "Một số chẵn", "Số 0", "Lúc chẵn lúc lẻ"],
+          "options": [
+            "Một số lẻ",
+            "Một số chẵn",
+            "Số 0",
+            "Lúc chẵn lúc lẻ"
+          ],
           "answer_index": 0,
           "explanation_vi": "Ví dụ: 4 + 3 = 7, 10 + 5 = 15. Chẵn + Lẻ luôn bằng Lẻ."
         },
@@ -598,7 +790,10 @@
           "lesson_id": "grade3_math_u4_fractions",
           "difficulty": "medium",
           "input_mode": "fraction",
-          "answer_fraction": { "num": 3, "den": 5 },
+          "answer_fraction": {
+            "num": 3,
+            "den": 5
+          },
           "prompt_en": "Three identical pizzas are shared equally among 5 students. What fraction of a pizza does each student get?",
           "prompt_vi": "Chia đều 3 chiếc bánh pizza cho 5 bạn. Mỗi bạn nhận được phân số nào của một chiếc bánh?",
           "unit_vi": "chiếc bánh",
@@ -612,7 +807,12 @@
           "difficulty": "easy",
           "prompt_en": "How many lines of symmetry does a non-square rectangle have?",
           "prompt_vi": "Một hình chữ nhật (không phải hình vuông) có bao nhiêu trục đối xứng?",
-          "options": ["1 trục", "2 trục", "4 trục", "0 trục"],
+          "options": [
+            "1 trục",
+            "2 trục",
+            "4 trục",
+            "0 trục"
+          ],
           "answer_index": 1,
           "explanation_vi": "Hình chữ nhật có 2 trục đối xứng đi qua trung điểm hai cặp cạnh đối diện (đường chéo không phải trục đối xứng)."
         },
@@ -624,7 +824,12 @@
           "difficulty": "easy",
           "prompt_en": "An angle measures 115°. What type of angle is it?",
           "prompt_vi": "Một góc có số đo 115° là loại góc gì?",
-          "options": ["Góc nhọn (Acute angle)", "Góc vuông (Right angle)", "Góc bẹt (Straight angle)", "Góc tù (Obtuse angle)"],
+          "options": [
+            "Góc nhọn (Acute angle)",
+            "Góc vuông (Right angle)",
+            "Góc bẹt (Straight angle)",
+            "Góc tù (Obtuse angle)"
+          ],
           "answer_index": 3,
           "explanation_vi": "Vì 90° < 115° < 180° nên góc 115° là góc tù (obtuse angle)."
         },
@@ -636,7 +841,12 @@
           "difficulty": "medium",
           "prompt_en": "Which 2D shape has 6 equal sides and 6 lines of symmetry?",
           "prompt_vi": "Hình đa giác đều nào có 6 cạnh bằng nhau và 6 trục đối xứng?",
-          "options": ["Regular hexagon (Lục giác đều)", "Pentagon (Ngũ giác)", "Isosceles triangle (Tam giác cân)", "Trapezium (Hình thang)"],
+          "options": [
+            "Regular hexagon (Lục giác đều)",
+            "Pentagon (Ngũ giác)",
+            "Isosceles triangle (Tam giác cân)",
+            "Trapezium (Hình thang)"
+          ],
           "answer_index": 0,
           "explanation_vi": "Hình lục giác đều (regular hexagon) có 6 cạnh và 6 trục đối xứng."
         },
@@ -681,6 +891,4812 @@
           "prompt_vi": "Thư viện có 6 kệ sách, mỗi kệ xếp 24 quyển sách. Hỏi có tất cả bao nhiêu quyển sách?",
           "unit_vi": "quyển",
           "explanation_vi": "Tổng số sách là 24 × 6 = 144 quyển."
+        }
+      ]
+    },
+    {
+      "exam_id": "exam_math_lv3_01",
+      "subject": "math",
+      "title": "Toán · Cấp 3 — Đề 1 (Số học & Phép tính)",
+      "subtitle": "Đánh giá nền tảng Dãy số, Cộng trừ ký hiệu ẩn, Nhân chia & Làm tròn (45 phút).",
+      "term": "Cấp 3 · 45 phút",
+      "duration_minutes": 45,
+      "pass_score_pct": 70,
+      "covered_lessons": [
+        "grade3_math_u1_numbers_sequences",
+        "grade3_math_u2_add_sub_symbols",
+        "grade3_math_u3_mult_factors",
+        "grade3_math_u4_fractions",
+        "grade3_math_u5_rounding_division",
+        "grade3_math_u6_2d_symmetry",
+        "grade3_math_u7_angles"
+      ],
+      "created_at": "2026-12-18",
+      "questions": [
+        {
+          "id": "m31_1",
+          "type": "mcq",
+          "skill": "theory",
+          "lesson_id": "grade3_math_u1_numbers_sequences",
+          "difficulty": "easy",
+          "prompt_vi": "Trong số 4 725, chữ số 7 nằm ở hàng nào và có giá trị là bao nhiêu?",
+          "prompt_en": "Digit 7 in 4725:",
+          "options": [
+            "Hàng trăm, giá trị 700",
+            "Hàng nghìn, giá trị 7000",
+            "Hàng chục, giá trị 70",
+            "Hàng đơn vị, giá trị 7"
+          ],
+          "answer_index": 0,
+          "explanation_vi": "Từ phải sang trái: đơn vị (5), chục (2), trăm (7), nghìn (4)."
+        },
+        {
+          "id": "m31_2",
+          "type": "mcq",
+          "skill": "theory",
+          "lesson_id": "grade3_math_u1_numbers_sequences",
+          "difficulty": "easy",
+          "prompt_vi": "Số nguyên âm nào lớn hơn trong hai số −3 và −8?",
+          "prompt_en": "Which is greater: -3 or -8?",
+          "options": [
+            "Không so sánh được",
+            "−3",
+            "−8",
+            "Bằng nhau"
+          ],
+          "answer_index": 1,
+          "explanation_vi": "Trên trục số, −3 nằm bên phải −8 nên −3 > −8."
+        },
+        {
+          "id": "m31_3",
+          "type": "mcq",
+          "skill": "theory",
+          "lesson_id": "grade3_math_u2_add_sub_symbols",
+          "difficulty": "easy",
+          "prompt_vi": "Tổng của một số chẵn và một số lẻ luôn là:",
+          "prompt_en": "Even + Odd =",
+          "options": [
+            "Một số chẵn",
+            "Số 0",
+            "Một số lẻ",
+            "Bội của 10"
+          ],
+          "answer_index": 2,
+          "explanation_vi": "Chẵn + Lẻ = Lẻ (ví dụ 4 + 3 = 7)."
+        },
+        {
+          "id": "m31_4",
+          "type": "mcq",
+          "skill": "theory",
+          "lesson_id": "grade3_math_u3_mult_factors",
+          "difficulty": "easy",
+          "prompt_vi": "Số nào sau đây là bội của 6?",
+          "prompt_en": "Which is a multiple of 6?",
+          "options": [
+            "19",
+            "25",
+            "32",
+            "42"
+          ],
+          "answer_index": 3,
+          "explanation_vi": "6 × 7 = 42 nên 42 là bội của 6."
+        },
+        {
+          "id": "m31_5",
+          "type": "mcq",
+          "skill": "theory",
+          "lesson_id": "grade3_math_u5_rounding_division",
+          "difficulty": "easy",
+          "prompt_vi": "Làm tròn số 648 đến hàng chục gần nhất ta được:",
+          "prompt_en": "Round 648 to nearest ten:",
+          "options": [
+            "650",
+            "640",
+            "600",
+            "700"
+          ],
+          "answer_index": 0,
+          "explanation_vi": "Chữ số hàng đơn vị là 8 ≥ 5 nên làm tròn lên thành 650."
+        },
+        {
+          "id": "m31_6",
+          "type": "math_input",
+          "skill": "computation",
+          "lesson_id": "grade3_math_u1_numbers_sequences",
+          "difficulty": "easy",
+          "prompt_vi": "Tìm số tiếp theo trong dãy số: 12, 19, 26, 33, ?",
+          "prompt_en": "Next in 12, 19, 26, 33, ?",
+          "input_mode": "number",
+          "answer_num": 40,
+          "tolerance": 0,
+          "unit_vi": "",
+          "explanation_vi": "Quy luật +7: 33 + 7 = 40."
+        },
+        {
+          "id": "m31_7",
+          "type": "math_input",
+          "skill": "computation",
+          "lesson_id": "grade3_math_u2_add_sub_symbols",
+          "difficulty": "easy",
+          "prompt_vi": "Tìm giá trị của ▲ biết: ▲ + 275 = 600.",
+          "prompt_en": "Find ▲: ▲ + 275 = 600.",
+          "input_mode": "number",
+          "answer_num": 325,
+          "tolerance": 0,
+          "unit_vi": "",
+          "explanation_vi": "▲ = 600 − 275 = 325."
+        },
+        {
+          "id": "m31_8",
+          "type": "math_input",
+          "skill": "computation",
+          "lesson_id": "grade3_math_u3_mult_factors",
+          "difficulty": "easy",
+          "prompt_vi": "Tính: 24 × 6 = ?",
+          "prompt_en": "24 × 6 = ?",
+          "input_mode": "number",
+          "answer_num": 144,
+          "tolerance": 0,
+          "unit_vi": "",
+          "explanation_vi": "20×6 + 4×6 = 120 + 24 = 144."
+        },
+        {
+          "id": "m31_9",
+          "type": "math_input",
+          "skill": "computation",
+          "lesson_id": "grade3_math_u5_rounding_division",
+          "difficulty": "easy",
+          "prompt_vi": "Tính phép chia: 84 : 4 = ?",
+          "prompt_en": "84 / 4 = ?",
+          "input_mode": "number",
+          "answer_num": 21,
+          "tolerance": 0,
+          "unit_vi": "",
+          "explanation_vi": "80:4 + 4:4 = 20 + 1 = 21."
+        },
+        {
+          "id": "m31_10",
+          "type": "math_input",
+          "skill": "computation",
+          "lesson_id": "grade3_math_u2_add_sub_symbols",
+          "difficulty": "medium",
+          "prompt_vi": "Tính nhẩm: 450 − 185 = ?",
+          "prompt_en": "450 - 185 = ?",
+          "input_mode": "number",
+          "answer_num": 265,
+          "tolerance": 0,
+          "unit_vi": "",
+          "explanation_vi": "450 − 185 = 265."
+        },
+        {
+          "id": "m31_11",
+          "type": "mcq",
+          "skill": "geometry",
+          "lesson_id": "grade3_math_u6_2d_symmetry",
+          "difficulty": "easy",
+          "prompt_vi": "Hình lục giác đều có bao nhiêu cạnh bằng nhau?",
+          "prompt_en": "How many sides in a regular hexagon?",
+          "options": [
+            "4 cạnh",
+            "6 cạnh",
+            "5 cạnh",
+            "8 cạnh"
+          ],
+          "answer_index": 1,
+          "explanation_vi": "Lục giác có 6 cạnh."
+        },
+        {
+          "id": "m31_12",
+          "type": "mcq",
+          "skill": "geometry",
+          "lesson_id": "grade3_math_u6_2d_symmetry",
+          "difficulty": "easy",
+          "prompt_vi": "Hình vuông có tất cả bao nhiêu trục đối xứng?",
+          "prompt_en": "Lines of symmetry of a square:",
+          "options": [
+            "1 trục đối xứng",
+            "2 trục đối xứng",
+            "4 trục đối xứng",
+            "0 trục đối xứng"
+          ],
+          "answer_index": 2,
+          "explanation_vi": "2 đường chéo và 2 đường nối trung điểm cạnh đối diện."
+        },
+        {
+          "id": "m31_13",
+          "type": "mcq",
+          "skill": "geometry",
+          "lesson_id": "grade3_math_u7_angles",
+          "difficulty": "easy",
+          "prompt_vi": "Góc nhỏ hơn góc vuông được gọi là:",
+          "prompt_en": "Angle smaller than a right angle:",
+          "options": [
+            "Góc bẹt",
+            "Góc tù",
+            "Góc vuông",
+            "Góc nhọn"
+          ],
+          "answer_index": 3,
+          "explanation_vi": "Góc nhọn < 90° (nhỏ hơn góc vuông)."
+        },
+        {
+          "id": "m31_14",
+          "type": "mcq",
+          "skill": "geometry",
+          "lesson_id": "grade3_math_u7_angles",
+          "difficulty": "easy",
+          "prompt_vi": "Góc lớn hơn góc vuông nhưng nhỏ hơn góc bẹt là:",
+          "prompt_en": "Angle larger than right angle:",
+          "options": [
+            "Góc tù",
+            "Góc nhọn",
+            "Góc vuông",
+            "Góc 0 độ"
+          ],
+          "answer_index": 0,
+          "explanation_vi": "Góc tù > góc vuông."
+        },
+        {
+          "id": "m31_15",
+          "type": "mcq",
+          "skill": "geometry",
+          "lesson_id": "grade3_math_u6_2d_symmetry",
+          "difficulty": "medium",
+          "prompt_vi": "Hình nào KHÔNG thể lát kín mặt phẳng chỉ bằng một loại hình giống nhau nếu đặt cạnh nhau?",
+          "prompt_en": "Which shape cannot tessellate alone easily?",
+          "options": [
+            "Hình vuông",
+            "Hình tròn",
+            "Hình lục giác đều",
+            "Hình tam giác đều"
+          ],
+          "answer_index": 1,
+          "explanation_vi": "Hình tròn luôn để lại khe hở cong."
+        },
+        {
+          "id": "m31_16",
+          "type": "math_input",
+          "skill": "word_problem",
+          "lesson_id": "grade3_math_u2_add_sub_symbols",
+          "difficulty": "easy",
+          "prompt_vi": "Thư viện có 320 quyển sách. Tuần này nhập thêm 85 quyển và cho mượn 45 quyển. Hỏi thư viện còn bao nhiêu quyển?",
+          "prompt_en": "320 + 85 - 45 = ?",
+          "input_mode": "number",
+          "answer_num": 360,
+          "tolerance": 0,
+          "unit_vi": "quyển",
+          "explanation_vi": "320 + 85 − 45 = 360 quyển."
+        },
+        {
+          "id": "m31_17",
+          "type": "math_input",
+          "skill": "word_problem",
+          "lesson_id": "grade3_math_u3_mult_factors",
+          "difficulty": "easy",
+          "prompt_vi": "Mỗi hộp có 8 chiếc bánh. Mẹ mua 7 hộp bánh. Hỏi mẹ có tất cả bao nhiêu chiếc bánh?",
+          "prompt_en": "8 × 7 = ?",
+          "input_mode": "number",
+          "answer_num": 56,
+          "tolerance": 0,
+          "unit_vi": "chiếc",
+          "explanation_vi": "8 × 7 = 56 chiếc bánh."
+        },
+        {
+          "id": "m31_18",
+          "type": "math_input",
+          "skill": "word_problem",
+          "lesson_id": "grade3_math_u5_rounding_division",
+          "difficulty": "easy",
+          "prompt_vi": "Có 72 quả cam chia đều vào 8 túi. Hỏi mỗi túi có bao nhiêu quả cam?",
+          "prompt_en": "72 / 8 = ?",
+          "input_mode": "number",
+          "answer_num": 9,
+          "tolerance": 0,
+          "unit_vi": "quả",
+          "explanation_vi": "72 : 8 = 9 quả."
+        },
+        {
+          "id": "m31_19",
+          "type": "math_input",
+          "skill": "word_problem",
+          "lesson_id": "grade3_math_u1_numbers_sequences",
+          "difficulty": "medium",
+          "prompt_vi": "Nhiệt độ ban ngày là 4°C, ban đêm giảm 7°C. Hỏi nhiệt độ ban đêm là bao nhiêu độ C?",
+          "prompt_en": "4 - 7 = ?",
+          "input_mode": "number",
+          "answer_num": -3,
+          "tolerance": 0,
+          "unit_vi": "°C",
+          "explanation_vi": "4 − 7 = −3°C."
+        },
+        {
+          "id": "m31_20",
+          "type": "math_input",
+          "skill": "word_problem",
+          "lesson_id": "grade3_math_u3_mult_factors",
+          "difficulty": "medium",
+          "prompt_vi": "Một giá sách có 4 tầng, mỗi tầng xếp 15 quyển sách. Hỏi cả giá sách có bao nhiêu quyển?",
+          "prompt_en": "4 × 15 = ?",
+          "input_mode": "number",
+          "answer_num": 60,
+          "tolerance": 0,
+          "unit_vi": "quyển",
+          "explanation_vi": "4 × 15 = 60 quyển."
+        }
+      ]
+    },
+    {
+      "exam_id": "exam_math_lv3_02",
+      "subject": "math",
+      "title": "Toán · Cấp 3 — Đề 2 (Phân số, Thời gian & Xác suất)",
+      "subtitle": "Đánh giá nền tảng Phân số, Xem giờ, Xác suất & Hình 2D–Góc (45 phút).",
+      "term": "Cấp 3 · 45 phút",
+      "duration_minutes": 45,
+      "pass_score_pct": 70,
+      "covered_lessons": [
+        "grade3_math_u4_fractions",
+        "grade3_math_u6_2d_symmetry",
+        "grade3_math_u7_angles",
+        "grade3_math_u8_time",
+        "grade3_math_u9_probability",
+        "grade3_math_u11_fraction_compare"
+      ],
+      "created_at": "2026-12-18",
+      "questions": [
+        {
+          "id": "m32_1",
+          "type": "mcq",
+          "skill": "theory",
+          "lesson_id": "grade3_math_u4_fractions",
+          "difficulty": "easy",
+          "prompt_vi": "Trong phân số 3/5, số 5 được gọi là gì?",
+          "prompt_en": "In 3/5, 5 is the:",
+          "options": [
+            "Mẫu số",
+            "Tử số",
+            "Thương số",
+            "Số dư"
+          ],
+          "answer_index": 0,
+          "explanation_vi": "Số ở dưới dấu gạch ngang là mẫu số."
+        },
+        {
+          "id": "m32_2",
+          "type": "mcq",
+          "skill": "theory",
+          "lesson_id": "grade3_math_u11_fraction_compare",
+          "difficulty": "easy",
+          "prompt_vi": "Phân số nào sau đây nhỏ hơn 1?",
+          "prompt_en": "Which fraction is < 1?",
+          "options": [
+            "5/4",
+            "4/7",
+            "7/7",
+            "9/7"
+          ],
+          "answer_index": 1,
+          "explanation_vi": "Tử số < mẫu số => 4/7 < 1."
+        },
+        {
+          "id": "m32_3",
+          "type": "mcq",
+          "skill": "theory",
+          "lesson_id": "grade3_math_u8_time",
+          "difficulty": "easy",
+          "prompt_vi": "1 ngày có bao nhiêu giờ và 1 giờ có bao nhiêu phút?",
+          "prompt_en": "Hours in a day & min in an hour:",
+          "options": [
+            "12 giờ và 60 phút",
+            "60 giờ và 24 phút",
+            "24 giờ và 60 phút",
+            "24 giờ và 30 phút"
+          ],
+          "answer_index": 2,
+          "explanation_vi": "1 ngày = 24 giờ; 1 giờ = 60 phút."
+        },
+        {
+          "id": "m32_4",
+          "type": "mcq",
+          "skill": "theory",
+          "lesson_id": "grade3_math_u9_probability",
+          "difficulty": "easy",
+          "prompt_vi": "Tung một đồng xu cân đối, khả năng xuất hiện mặt ngửa là:",
+          "prompt_en": "Fair coin heads chance:",
+          "options": [
+            "Chắc chắn xảy ra",
+            "Không thể xảy ra",
+            "Ít khả năng xảy ra",
+            "50-50 khả năng"
+          ],
+          "answer_index": 3,
+          "explanation_vi": "1 trong 2 mặt ngang nhau = 50-50."
+        },
+        {
+          "id": "m32_5",
+          "type": "mcq",
+          "skill": "theory",
+          "lesson_id": "grade3_math_u9_probability",
+          "difficulty": "easy",
+          "prompt_vi": "'Hôm nay Mặt Trời mọc ở hướng Đông' là biến cố:",
+          "prompt_en": "Sun rising in East:",
+          "options": [
+            "Chắc chắn xảy ra",
+            "50-50 khả năng",
+            "Ít khả năng xảy ra",
+            "Không thể xảy ra"
+          ],
+          "answer_index": 0,
+          "explanation_vi": "Luôn đúng 100%."
+        },
+        {
+          "id": "m32_6",
+          "type": "math_input",
+          "skill": "computation",
+          "lesson_id": "grade3_math_u4_fractions",
+          "difficulty": "easy",
+          "prompt_vi": "Một cái bánh chia làm 8 phần bằng nhau, ăn hết 3 phần. Viết phân số chỉ số phần bánh ĐÃ ĂN.",
+          "prompt_en": "Fraction eaten:",
+          "input_mode": "fraction",
+          "answer_fraction": {
+            "num": 3,
+            "den": 8
+          },
+          "explanation_vi": "3 phần trên 8 phần = 3/8."
+        },
+        {
+          "id": "m32_7",
+          "type": "math_input",
+          "skill": "computation",
+          "lesson_id": "grade3_math_u11_fraction_compare",
+          "difficulty": "easy",
+          "prompt_vi": "Rút gọn phân số 6/12 về phân số tối giản:",
+          "prompt_en": "Simplify 6/12:",
+          "input_mode": "fraction",
+          "answer_fraction": {
+            "num": 1,
+            "den": 2
+          },
+          "explanation_vi": "Chia cả tử và mẫu cho 6: 6/12 = 1/2."
+        },
+        {
+          "id": "m32_8",
+          "type": "math_input",
+          "skill": "computation",
+          "lesson_id": "grade3_math_u8_time",
+          "difficulty": "easy",
+          "prompt_vi": "Đổi: 3 giờ 15 phút = ? phút",
+          "prompt_en": "3h 15m in minutes:",
+          "input_mode": "number",
+          "answer_num": 195,
+          "tolerance": 0,
+          "unit_vi": "phút",
+          "explanation_vi": "3 × 60 + 15 = 195 phút."
+        },
+        {
+          "id": "m32_9",
+          "type": "math_input",
+          "skill": "computation",
+          "lesson_id": "grade3_math_u8_time",
+          "difficulty": "easy",
+          "prompt_vi": "Đổi: 4 tuần = ? ngày",
+          "prompt_en": "4 weeks in days:",
+          "input_mode": "number",
+          "answer_num": 28,
+          "tolerance": 0,
+          "unit_vi": "ngày",
+          "explanation_vi": "4 × 7 = 28 ngày."
+        },
+        {
+          "id": "m32_10",
+          "type": "math_input",
+          "skill": "computation",
+          "lesson_id": "grade3_math_u4_fractions",
+          "difficulty": "easy",
+          "prompt_vi": "Tính 1/4 của 36:",
+          "prompt_en": "1/4 of 36:",
+          "input_mode": "number",
+          "answer_num": 9,
+          "tolerance": 0,
+          "unit_vi": "",
+          "explanation_vi": "36 : 4 = 9."
+        },
+        {
+          "id": "m32_11",
+          "type": "mcq",
+          "skill": "geometry",
+          "lesson_id": "grade3_math_u7_angles",
+          "difficulty": "easy",
+          "prompt_vi": "Lúc 3 giờ đúng, kim giờ và kim phút tạo thành góc gì?",
+          "prompt_en": "At 3:00, clock hands form:",
+          "options": [
+            "Góc tù",
+            "Góc vuông",
+            "Góc nhọn",
+            "Góc 0 độ"
+          ],
+          "answer_index": 1,
+          "explanation_vi": "3 giờ đúng tạo góc vuông 90°."
+        },
+        {
+          "id": "m32_12",
+          "type": "mcq",
+          "skill": "geometry",
+          "lesson_id": "grade3_math_u7_angles",
+          "difficulty": "easy",
+          "prompt_vi": "Lúc 2 giờ đúng, hai kim đồng hồ tạo thành góc gì?",
+          "prompt_en": "At 2:00, clock hands form:",
+          "options": [
+            "Góc vuông",
+            "Góc tù",
+            "Góc nhọn",
+            "Góc bẹt"
+          ],
+          "answer_index": 2,
+          "explanation_vi": "Nhỏ hơn góc vuông."
+        },
+        {
+          "id": "m32_13",
+          "type": "mcq",
+          "skill": "geometry",
+          "lesson_id": "grade3_math_u6_2d_symmetry",
+          "difficulty": "easy",
+          "prompt_vi": "Hình chữ nhật có mấy góc vuông và mấy trục đối xứng?",
+          "prompt_en": "Rectangle right angles & symmetry lines:",
+          "options": [
+            "4 góc nhọn, 2 trục đối xứng",
+            "2 góc vuông, 2 trục đối xứng",
+            "4 góc vuông, 4 trục đối xứng",
+            "4 góc vuông, 2 trục đối xứng"
+          ],
+          "answer_index": 3,
+          "explanation_vi": "Hình chữ nhật có 4 góc vuông và 2 trục đối xứng."
+        },
+        {
+          "id": "m32_14",
+          "type": "mcq",
+          "skill": "geometry",
+          "lesson_id": "grade3_math_u6_2d_symmetry",
+          "difficulty": "medium",
+          "prompt_vi": "Đa giác đều có 5 cạnh bằng nhau gọi là hình gì?",
+          "prompt_en": "5-sided regular polygon:",
+          "options": [
+            "Hình ngũ giác đều",
+            "Hình lục giác đều",
+            "Hình bát giác",
+            "Hình tứ giác"
+          ],
+          "answer_index": 0,
+          "explanation_vi": "Ngũ giác = 5 cạnh."
+        },
+        {
+          "id": "m32_15",
+          "type": "mcq",
+          "skill": "geometry",
+          "lesson_id": "grade3_math_u7_angles",
+          "difficulty": "medium",
+          "prompt_vi": "Trong các góc sau: 45°, 90°, 120°, 89°, có mấy góc nhọn?",
+          "prompt_en": "How many acute angles in 45, 90, 120, 89?",
+          "options": [
+            "4 góc",
+            "2 góc (45° và 89°)",
+            "1 góc (45°)",
+            "3 góc"
+          ],
+          "answer_index": 1,
+          "explanation_vi": "Góc nhọn nhỏ hơn 90° gồm 45° và 89°."
+        },
+        {
+          "id": "m32_16",
+          "type": "math_input",
+          "skill": "word_problem",
+          "lesson_id": "grade3_math_u8_time",
+          "difficulty": "easy",
+          "prompt_vi": "Lan bắt đầu đọc sách lúc 19:20 và đọc xong lúc 19:55. Lan đã đọc sách trong bao nhiêu phút?",
+          "prompt_en": "19:20 to 19:55 in min:",
+          "input_mode": "number",
+          "answer_num": 35,
+          "tolerance": 0,
+          "unit_vi": "phút",
+          "explanation_vi": "55 − 20 = 35 phút."
+        },
+        {
+          "id": "m32_17",
+          "type": "math_input",
+          "skill": "word_problem",
+          "lesson_id": "grade3_math_u9_probability",
+          "difficulty": "easy",
+          "prompt_vi": "Túi có 5 bi đỏ và 3 bi xanh. Tổng số viên bi trong túi là bao nhiêu?",
+          "prompt_en": "5 + 3 = ?",
+          "input_mode": "number",
+          "answer_num": 8,
+          "tolerance": 0,
+          "unit_vi": "viên",
+          "explanation_vi": "5 + 3 = 8 viên bi."
+        },
+        {
+          "id": "m32_18",
+          "type": "math_input",
+          "skill": "word_problem",
+          "lesson_id": "grade3_math_u4_fractions",
+          "difficulty": "easy",
+          "prompt_vi": "Một lớp có 30 học sinh, 1/5 số học sinh tham gia câu lạc bộ Cờ vua. Hỏi có mấy bạn chơi Cờ vua?",
+          "prompt_en": "1/5 of 30:",
+          "input_mode": "number",
+          "answer_num": 6,
+          "tolerance": 0,
+          "unit_vi": "bạn",
+          "explanation_vi": "30 : 5 = 6 bạn."
+        },
+        {
+          "id": "m32_19",
+          "type": "math_input",
+          "skill": "word_problem",
+          "lesson_id": "grade3_math_u8_time",
+          "difficulty": "medium",
+          "prompt_vi": "Bộ phim dài 1 giờ 20 phút, bắt đầu lúc 14:10. Hỏi phim kết thúc lúc mấy giờ? (Nhập số phút tổng cộng kể từ 14:00: 15:30 -> nhập 90; ở đây nhập số phút của giờ kết thúc là 30)",
+          "prompt_en": "14:10 + 1h20m = 15:30. Minute part?",
+          "input_mode": "number",
+          "answer_num": 30,
+          "tolerance": 0,
+          "unit_vi": "phút",
+          "explanation_vi": "14:10 + 1h20m = 15:30 (phần phút là 30)."
+        },
+        {
+          "id": "m32_20",
+          "type": "math_input",
+          "skill": "word_problem",
+          "lesson_id": "grade3_math_u11_fraction_compare",
+          "difficulty": "medium",
+          "prompt_vi": "Tìm tử số còn thiếu để hai phân số bằng nhau: 3/4 = ?/16",
+          "prompt_en": "3/4 = ?/16",
+          "input_mode": "number",
+          "answer_num": 12,
+          "tolerance": 0,
+          "unit_vi": "",
+          "explanation_vi": "4×4=16 => 3×4 = 12."
+        }
+      ]
+    },
+    {
+      "exam_id": "exam_math_lv4_01",
+      "subject": "math",
+      "title": "Toán · Cấp 4 — Đề 1 (Vận dụng Số, Phân số & Thời gian biểu)",
+      "subtitle": "Kiểm tra vận dụng Số học, Phân số, Thời gian biểu & Hình học (45 phút).",
+      "term": "Cấp 4 · 45 phút",
+      "duration_minutes": 45,
+      "pass_score_pct": 70,
+      "covered_lessons": [
+        "grade3_math_u1_numbers_sequences",
+        "grade3_math_u2_add_sub_symbols",
+        "grade3_math_u3_mult_factors",
+        "grade3_math_u4_fractions",
+        "grade3_math_u5_rounding_division",
+        "grade3_math_u6_2d_symmetry",
+        "grade3_math_u7_angles",
+        "grade3_math_u8_time",
+        "grade3_math_u9_probability",
+        "grade3_math_u11_fraction_compare"
+      ],
+      "created_at": "2026-12-18",
+      "questions": [
+        {
+          "id": "m41_1",
+          "type": "mcq",
+          "skill": "theory",
+          "lesson_id": "grade3_math_u11_fraction_compare",
+          "difficulty": "medium",
+          "prompt_vi": "Khi so sánh 3/7 và 3/5, khẳng định nào đúng?",
+          "prompt_en": "Compare 3/7 and 3/5:",
+          "options": [
+            "3/7 < 3/5 vì cùng tử số, mẫu lớn hơn thì phân số nhỏ hơn",
+            "3/7 > 3/5 vì 7 > 5",
+            "3/7 = 3/5",
+            "Không so sánh được"
+          ],
+          "answer_index": 0,
+          "explanation_vi": "Cùng tử số: mẫu càng lớn thì phân số càng nhỏ."
+        },
+        {
+          "id": "m41_2",
+          "type": "mcq",
+          "skill": "theory",
+          "lesson_id": "grade3_math_u8_time",
+          "difficulty": "medium",
+          "prompt_vi": "Đổi 4:25 p.m sang hệ 24 giờ ta được:",
+          "prompt_en": "4:25 p.m in 24h:",
+          "options": [
+            "04:25",
+            "16:25",
+            "14:25",
+            "18:25"
+          ],
+          "answer_index": 1,
+          "explanation_vi": "4 + 12 = 16 => 16:25."
+        },
+        {
+          "id": "m41_3",
+          "type": "mcq",
+          "skill": "theory",
+          "lesson_id": "grade3_math_u3_mult_factors",
+          "difficulty": "medium",
+          "prompt_vi": "Số nào vừa là bội của 4 vừa là ước của 24?",
+          "prompt_en": "Multiple of 4 and factor of 24:",
+          "options": [
+            "6",
+            "18",
+            "12",
+            "16"
+          ],
+          "answer_index": 2,
+          "explanation_vi": "12 = 4×3 và 24 : 12 = 2."
+        },
+        {
+          "id": "m41_4",
+          "type": "mcq",
+          "skill": "theory",
+          "lesson_id": "grade3_math_u5_rounding_division",
+          "difficulty": "medium",
+          "prompt_vi": "Số 2 964 làm tròn đến hàng trăm gần nhất được:",
+          "prompt_en": "Round 2964 to nearest hundred:",
+          "options": [
+            "2 960",
+            "3 100",
+            "2 900",
+            "3 000"
+          ],
+          "answer_index": 3,
+          "explanation_vi": "Chữ số hàng chục là 6 ≥ 5 => làm tròn lên 2900 + 100 = 3000."
+        },
+        {
+          "id": "m41_5",
+          "type": "mcq",
+          "skill": "theory",
+          "lesson_id": "grade3_math_u2_add_sub_symbols",
+          "difficulty": "medium",
+          "prompt_vi": "Cho biểu thức ▲ + ▲ + ● = 20 và ▲ = 6. Giá trị của ● là:",
+          "prompt_en": "2▲ + ● = 20, ▲=6 => ●=?",
+          "options": [
+            "8",
+            "6",
+            "14",
+            "10"
+          ],
+          "answer_index": 0,
+          "explanation_vi": "6 + 6 + ● = 20 => ● = 8."
+        },
+        {
+          "id": "m41_6",
+          "type": "math_input",
+          "skill": "computation",
+          "lesson_id": "grade3_math_u8_time",
+          "difficulty": "medium",
+          "prompt_vi": "Tính khoảng thời gian từ 11:35 đến 13:10 (tính bằng phút):",
+          "prompt_en": "11:35 to 13:10 in minutes:",
+          "input_mode": "number",
+          "answer_num": 95,
+          "tolerance": 0,
+          "unit_vi": "phút",
+          "explanation_vi": "11:35 -> 12:35 (60p) -> 13:10 (+35p) = 95 phút."
+        },
+        {
+          "id": "m41_7",
+          "type": "math_input",
+          "skill": "computation",
+          "lesson_id": "grade3_math_u11_fraction_compare",
+          "difficulty": "medium",
+          "prompt_vi": "Rút gọn phân số 18/24 về phân số tối giản:",
+          "prompt_en": "Simplify 18/24:",
+          "input_mode": "fraction",
+          "answer_fraction": {
+            "num": 3,
+            "den": 4
+          },
+          "explanation_vi": "Chia cả tử và mẫu cho 6: 18/24 = 3/4."
+        },
+        {
+          "id": "m41_8",
+          "type": "math_input",
+          "skill": "computation",
+          "lesson_id": "grade3_math_u5_rounding_division",
+          "difficulty": "medium",
+          "prompt_vi": "Tính phép chia có dư: 95 : 7 được thương là bao nhiêu?",
+          "prompt_en": "Quotient of 95 / 7:",
+          "input_mode": "number",
+          "answer_num": 13,
+          "tolerance": 0,
+          "unit_vi": "",
+          "explanation_vi": "7 × 13 = 91 dư 4. Thương là 13."
+        },
+        {
+          "id": "m41_9",
+          "type": "math_input",
+          "skill": "computation",
+          "lesson_id": "grade3_math_u3_mult_factors",
+          "difficulty": "medium",
+          "prompt_vi": "Tính: 37 × 8 = ?",
+          "prompt_en": "37 × 8 = ?",
+          "input_mode": "number",
+          "answer_num": 296,
+          "tolerance": 0,
+          "unit_vi": "",
+          "explanation_vi": "30×8 + 7×8 = 240 + 56 = 296."
+        },
+        {
+          "id": "m41_10",
+          "type": "math_input",
+          "skill": "computation",
+          "lesson_id": "grade3_math_u8_time",
+          "difficulty": "medium",
+          "prompt_vi": "7 1/2 giờ bằng bao nhiêu phút?",
+          "prompt_en": "7.5 hours in minutes:",
+          "input_mode": "number",
+          "answer_num": 450,
+          "tolerance": 0,
+          "unit_vi": "phút",
+          "explanation_vi": "7×60 + 30 = 420 + 30 = 450 phút."
+        },
+        {
+          "id": "m41_11",
+          "type": "mcq",
+          "skill": "geometry",
+          "lesson_id": "grade3_math_u6_2d_symmetry",
+          "difficulty": "medium",
+          "prompt_vi": "Một hình chữ nhật có chiều dài 14 cm, chiều rộng 8 cm. Chu vi hình chữ nhật là:",
+          "prompt_en": "Perimeter of 14x8 rectangle:",
+          "options": [
+            "112 cm",
+            "44 cm",
+            "36 cm",
+            "22 cm"
+          ],
+          "answer_index": 1,
+          "explanation_vi": "(14 + 8) × 2 = 44 cm."
+        },
+        {
+          "id": "m41_12",
+          "type": "mcq",
+          "skill": "geometry",
+          "lesson_id": "grade3_math_u7_angles",
+          "difficulty": "medium",
+          "prompt_vi": "Góc tạo bởi kim giờ và kim phút lúc 4 giờ đúng là góc gì?",
+          "prompt_en": "Angle at 4:00:",
+          "options": [
+            "Góc nhọn",
+            "Góc vuông",
+            "Góc tù",
+            "Góc bẹt"
+          ],
+          "answer_index": 2,
+          "explanation_vi": "4 khoảng trên mặt đồng hồ = 120° > 90° => góc tù."
+        },
+        {
+          "id": "m41_13",
+          "type": "mcq",
+          "skill": "geometry",
+          "lesson_id": "grade3_math_u6_2d_symmetry",
+          "difficulty": "medium",
+          "prompt_vi": "Chữ cái in hoa nào sau đây có cả trục đối xứng dọc VÀ trục đối xứng ngang?",
+          "prompt_en": "Letter with both H and V symmetry:",
+          "options": [
+            "M",
+            "E",
+            "A",
+            "H"
+          ],
+          "answer_index": 3,
+          "explanation_vi": "Chữ H có cả trục ngang và trục dọc."
+        },
+        {
+          "id": "m41_14",
+          "type": "mcq",
+          "skill": "geometry",
+          "lesson_id": "grade3_math_u7_angles",
+          "difficulty": "medium",
+          "prompt_vi": "Nếu quay một góc vuông 2 lần liên tiếp cùng chiều, ta được góc bao nhiêu độ?",
+          "prompt_en": "Two right angles = ?",
+          "options": [
+            "180° (góc bẹt)",
+            "90°",
+            "270°",
+            "45°"
+          ],
+          "answer_index": 0,
+          "explanation_vi": "90° × 2 = 180°."
+        },
+        {
+          "id": "m41_15",
+          "type": "mcq",
+          "skill": "geometry",
+          "lesson_id": "grade3_math_u6_2d_symmetry",
+          "difficulty": "hard",
+          "prompt_vi": "Một hình vuông có chu vi 36 cm. Diện tích hình vuông đó là:",
+          "prompt_en": "Square P=36, Area=?",
+          "options": [
+            "72 cm²",
+            "81 cm²",
+            "18 cm²",
+            "36 cm²"
+          ],
+          "answer_index": 1,
+          "explanation_vi": "Cạnh = 36 : 4 = 9 cm => Diện tích = 9 × 9 = 81 cm²."
+        },
+        {
+          "id": "m41_16",
+          "type": "math_input",
+          "skill": "word_problem",
+          "lesson_id": "grade3_math_u4_fractions",
+          "difficulty": "medium",
+          "prompt_vi": "Trang có 48 nhãn vở. Trang cho em 1/3 số nhãn vở đó. Hỏi Trang CÒN LẠI bao nhiêu nhãn vở?",
+          "prompt_en": "48 - 1/3 of 48:",
+          "input_mode": "number",
+          "answer_num": 32,
+          "tolerance": 0,
+          "unit_vi": "nhãn",
+          "explanation_vi": "Cho em 48:3 = 16; còn lại 48 − 16 = 32 nhãn."
+        },
+        {
+          "id": "m41_17",
+          "type": "math_input",
+          "skill": "word_problem",
+          "lesson_id": "grade3_math_u8_time",
+          "difficulty": "medium",
+          "prompt_vi": "Xe buýt xuất phát lúc 8:15 và đi hết 1 giờ 50 phút. Xe đến bến lúc 10 giờ mấy phút? (Nhập số phút)",
+          "prompt_en": "8:15 + 1h50m = 10:05 -> minute part:",
+          "input_mode": "number",
+          "answer_num": 5,
+          "tolerance": 0,
+          "unit_vi": "phút",
+          "explanation_vi": "8:15 + 1h50m = 10:05."
+        },
+        {
+          "id": "m41_18",
+          "type": "math_input",
+          "skill": "word_problem",
+          "lesson_id": "grade3_math_u11_fraction_compare",
+          "difficulty": "medium",
+          "prompt_vi": "Để quy đồng 2/3 và 4/5 về mẫu số chung 15, tử số mới của 2/3 là bao nhiêu?",
+          "prompt_en": "2/3 = ?/15:",
+          "input_mode": "number",
+          "answer_num": 10,
+          "tolerance": 0,
+          "unit_vi": "",
+          "explanation_vi": "2×5 = 10."
+        },
+        {
+          "id": "m41_19",
+          "type": "math_input",
+          "skill": "word_problem",
+          "lesson_id": "grade3_math_u5_rounding_division",
+          "difficulty": "hard",
+          "prompt_vi": "Có 89 học sinh đi dã ngoại bằng xe 9 chỗ (mỗi xe chở tối đa 9 em). Cần ít nhất bao nhiêu xe?",
+          "prompt_en": "89 students in 9-seat vans:",
+          "input_mode": "number",
+          "answer_num": 10,
+          "tolerance": 0,
+          "unit_vi": "xe",
+          "explanation_vi": "89 : 9 = 9 dư 8 => cần thêm 1 xe nữa = 10 xe."
+        },
+        {
+          "id": "m41_20",
+          "type": "math_input",
+          "skill": "word_problem",
+          "lesson_id": "grade3_math_u1_numbers_sequences",
+          "difficulty": "medium",
+          "prompt_vi": "Từ ngày 1 tháng 4 đến hết ngày 31 tháng 8 cách nhau bao nhiêu tháng?",
+          "prompt_en": "Apr 1 to Aug 31 months:",
+          "input_mode": "number",
+          "answer_num": 5,
+          "tolerance": 0,
+          "unit_vi": "tháng",
+          "explanation_vi": "Tháng 4, 5, 6, 7, 8 = 5 tháng."
+        }
+      ]
+    },
+    {
+      "exam_id": "exam_math_lv4_02",
+      "subject": "math",
+      "title": "Toán · Cấp 4 — Đề 2 (Vận dụng Hình học, Góc & Xác suất)",
+      "subtitle": "Kiểm tra vận dụng Đối xứng, Góc, Thử nghiệm Xác suất & Toán lời văn (45 phút).",
+      "term": "Cấp 4 · 45 phút",
+      "duration_minutes": 45,
+      "pass_score_pct": 70,
+      "covered_lessons": [
+        "grade3_math_u1_numbers_sequences",
+        "grade3_math_u2_add_sub_symbols",
+        "grade3_math_u3_mult_factors",
+        "grade3_math_u4_fractions",
+        "grade3_math_u5_rounding_division",
+        "grade3_math_u6_2d_symmetry",
+        "grade3_math_u7_angles",
+        "grade3_math_u8_time",
+        "grade3_math_u9_probability",
+        "grade3_math_u11_fraction_compare"
+      ],
+      "created_at": "2026-12-18",
+      "questions": [
+        {
+          "id": "m42_1",
+          "type": "mcq",
+          "skill": "theory",
+          "lesson_id": "grade3_math_u9_probability",
+          "difficulty": "medium",
+          "prompt_vi": "Vòng quay 30 lần: Đỏ 6, Xanh 9, Vàng 15. Mô tả khả năng vào ô KHÔNG phải màu vàng:",
+          "prompt_en": "30 spins: 6R, 9B, 15Y. Non-yellow:",
+          "options": [
+            "50-50 khả năng (15/30)",
+            "Ít khả năng xảy ra",
+            "Nhiều khả năng xảy ra",
+            "Không thể xảy ra"
+          ],
+          "answer_index": 0,
+          "explanation_vi": "6 + 9 = 15 trên 30 lần = 50%."
+        },
+        {
+          "id": "m42_2",
+          "type": "mcq",
+          "skill": "theory",
+          "lesson_id": "grade3_math_u9_probability",
+          "difficulty": "medium",
+          "prompt_vi": "Hộp có 12 viên kẹo: 8 dâu, 3 cam, 1 chanh. Phát biểu nào ĐÚNG?",
+          "prompt_en": "12 candies: 8S, 3O, 1L:",
+          "options": [
+            "Chắc chắn lấy được kẹo dâu",
+            "Nhiều khả năng lấy được kẹo dâu",
+            "50-50 khả năng lấy được kẹo cam",
+            "Không thể lấy được kẹo chanh"
+          ],
+          "answer_index": 1,
+          "explanation_vi": "8 > 6 (một nửa của 12) => nhiều khả năng lấy kẹo dâu."
+        },
+        {
+          "id": "m42_3",
+          "type": "mcq",
+          "skill": "theory",
+          "lesson_id": "grade3_math_u11_fraction_compare",
+          "difficulty": "medium",
+          "prompt_vi": "Thứ tự ĐÚNG từ bé đến lớn của các phân số 1/2, 1/6, 1/4 là:",
+          "prompt_en": "Order 1/2, 1/6, 1/4 ascending:",
+          "options": [
+            "1/2 < 1/4 < 1/6",
+            "1/6 < 1/2 < 1/4",
+            "1/6 < 1/4 < 1/2",
+            "1/4 < 1/6 < 1/2"
+          ],
+          "answer_index": 2,
+          "explanation_vi": "Cùng tử số 1: 6 > 4 > 2 => 1/6 < 1/4 < 1/2."
+        },
+        {
+          "id": "m42_4",
+          "type": "mcq",
+          "skill": "theory",
+          "lesson_id": "grade3_math_u8_time",
+          "difficulty": "medium",
+          "prompt_vi": "Một ngày có 24 giờ, vậy 1/4 ngày bằng bao nhiêu giờ?",
+          "prompt_en": "1/4 day in hours:",
+          "options": [
+            "4 giờ",
+            "8 giờ",
+            "12 giờ",
+            "6 giờ"
+          ],
+          "answer_index": 3,
+          "explanation_vi": "24 : 4 = 6 giờ."
+        },
+        {
+          "id": "m42_5",
+          "type": "mcq",
+          "skill": "theory",
+          "lesson_id": "grade3_math_u1_numbers_sequences",
+          "difficulty": "medium",
+          "prompt_vi": "Dãy số giảm dần đều: 15, 9, 3, ?, −9. Số còn thiếu là:",
+          "prompt_en": "15, 9, 3, ?, -9:",
+          "options": [
+            "−3",
+            "−1",
+            "0",
+            "−6"
+          ],
+          "answer_index": 0,
+          "explanation_vi": "Quy luật trừ 6: 3 − 6 = −3."
+        },
+        {
+          "id": "m42_6",
+          "type": "math_input",
+          "skill": "computation",
+          "lesson_id": "grade3_math_u9_probability",
+          "difficulty": "medium",
+          "prompt_vi": "Jina tung đồng xu được 14 mặt ngửa và 11 mặt sấp. Tổng số lần tung là:",
+          "prompt_en": "14 + 11 = ?",
+          "input_mode": "number",
+          "answer_num": 25,
+          "tolerance": 0,
+          "unit_vi": "lần",
+          "explanation_vi": "14 + 11 = 25."
+        },
+        {
+          "id": "m42_7",
+          "type": "math_input",
+          "skill": "computation",
+          "lesson_id": "grade3_math_u8_time",
+          "difficulty": "medium",
+          "prompt_vi": "Tính: 420 phút = ? giờ",
+          "prompt_en": "420 min = ? hours",
+          "input_mode": "number",
+          "answer_num": 7,
+          "tolerance": 0,
+          "unit_vi": "giờ",
+          "explanation_vi": "420 : 60 = 7 giờ."
+        },
+        {
+          "id": "m42_8",
+          "type": "math_input",
+          "skill": "computation",
+          "lesson_id": "grade3_math_u11_fraction_compare",
+          "difficulty": "medium",
+          "prompt_vi": "Viết phân số bằng 3/5 có mẫu số là 25:",
+          "prompt_en": "3/5 = ?/25",
+          "input_mode": "fraction",
+          "answer_fraction": {
+            "num": 15,
+            "den": 25
+          },
+          "explanation_vi": "Nhân cả tử và mẫu với 5 => 15/25."
+        },
+        {
+          "id": "m42_9",
+          "type": "math_input",
+          "skill": "computation",
+          "lesson_id": "grade3_math_u3_mult_factors",
+          "difficulty": "medium",
+          "prompt_vi": "Tính: 48 × 5 = ?",
+          "prompt_en": "48 × 5 = ?",
+          "input_mode": "number",
+          "answer_num": 240,
+          "tolerance": 0,
+          "unit_vi": "",
+          "explanation_vi": "48 × 10 : 2 = 240."
+        },
+        {
+          "id": "m42_10",
+          "type": "math_input",
+          "skill": "computation",
+          "lesson_id": "grade3_math_u2_add_sub_symbols",
+          "difficulty": "medium",
+          "prompt_vi": "Tìm x biết: 700 − x = 246",
+          "prompt_en": "700 - x = 246",
+          "input_mode": "number",
+          "answer_num": 454,
+          "tolerance": 0,
+          "unit_vi": "",
+          "explanation_vi": "x = 700 − 246 = 454."
+        },
+        {
+          "id": "m42_11",
+          "type": "mcq",
+          "skill": "geometry",
+          "lesson_id": "grade3_math_u7_angles",
+          "difficulty": "medium",
+          "prompt_vi": "Lúc 5 giờ đúng, góc giữa kim giờ và kim phút là góc gì?",
+          "prompt_en": "Angle at 5:00:",
+          "options": [
+            "Góc nhọn",
+            "Góc tù",
+            "Góc 0°",
+            "Góc vuông"
+          ],
+          "answer_index": 1,
+          "explanation_vi": "5 khoảng = 150° > 90° => góc tù."
+        },
+        {
+          "id": "m42_12",
+          "type": "mcq",
+          "skill": "geometry",
+          "lesson_id": "grade3_math_u6_2d_symmetry",
+          "difficulty": "medium",
+          "prompt_vi": "Hình tam giác đều có bao nhiêu trục đối xứng?",
+          "prompt_en": "Symmetry lines of equilateral triangle:",
+          "options": [
+            "1 trục đối xứng",
+            "2 trục đối xứng",
+            "3 trục đối xứng",
+            "6 trục đối xứng"
+          ],
+          "answer_index": 2,
+          "explanation_vi": "3 đường cao cũng là 3 trục đối xứng."
+        },
+        {
+          "id": "m42_13",
+          "type": "mcq",
+          "skill": "geometry",
+          "lesson_id": "grade3_math_u7_angles",
+          "difficulty": "medium",
+          "prompt_vi": "Khi gấp đôi một góc vuông, ta được góc bao nhiêu độ?",
+          "prompt_en": "Half of right angle:",
+          "options": [
+            "90° (góc vuông)",
+            "60°",
+            "180° (góc bẹt)",
+            "45° (góc nhọn)"
+          ],
+          "answer_index": 3,
+          "explanation_vi": "90° : 2 = 45°."
+        },
+        {
+          "id": "m42_14",
+          "type": "mcq",
+          "skill": "geometry",
+          "lesson_id": "grade3_math_u6_2d_symmetry",
+          "difficulty": "medium",
+          "prompt_vi": "Một tấm thảm hình chữ nhật dài 12 dm, rộng 5 dm. Diện tích tấm thảm là:",
+          "prompt_en": "Area of 12x5 dm rectangle:",
+          "options": [
+            "60 dm²",
+            "34 dm²",
+            "17 dm²",
+            "30 dm²"
+          ],
+          "answer_index": 0,
+          "explanation_vi": "12 × 5 = 60 dm²."
+        },
+        {
+          "id": "m42_15",
+          "type": "mcq",
+          "skill": "geometry",
+          "lesson_id": "grade3_math_u7_angles",
+          "difficulty": "hard",
+          "prompt_vi": "Trong một hình chữ nhật có mấy góc vuông và tổng số góc tù là bao nhiêu?",
+          "prompt_en": "Right & obtuse angles in rectangle:",
+          "options": [
+            "0 góc vuông, 4 góc tù",
+            "4 góc vuông, 0 góc tù",
+            "4 góc vuông, 2 góc tù",
+            "2 góc vuông, 2 góc tù"
+          ],
+          "answer_index": 1,
+          "explanation_vi": "Cả 4 góc của hình chữ nhật đều là góc vuông."
+        },
+        {
+          "id": "m42_16",
+          "type": "math_input",
+          "skill": "word_problem",
+          "lesson_id": "grade3_math_u9_probability",
+          "difficulty": "medium",
+          "prompt_vi": "Hộp có 9 bi xanh và 5 bi đỏ. Cần thêm ít nhất mấy bi đỏ để khả năng lấy bi xanh và bi đỏ là 50-50?",
+          "prompt_en": "9 blue, 5 red -> add red for 50-50:",
+          "input_mode": "number",
+          "answer_num": 4,
+          "tolerance": 0,
+          "unit_vi": "viên",
+          "explanation_vi": "9 − 5 = 4 viên bi đỏ."
+        },
+        {
+          "id": "m42_17",
+          "type": "math_input",
+          "skill": "word_problem",
+          "lesson_id": "grade3_math_u8_time",
+          "difficulty": "medium",
+          "prompt_vi": "Tàu điện khởi hành lúc 14:40, đến ga đích lúc 15:25. Thời gian đi là bao nhiêu phút?",
+          "prompt_en": "14:40 to 15:25 in min:",
+          "input_mode": "number",
+          "answer_num": 45,
+          "tolerance": 0,
+          "unit_vi": "phút",
+          "explanation_vi": "14:40 -> 15:00 (20p) + 25p = 45 phút."
+        },
+        {
+          "id": "m42_18",
+          "type": "math_input",
+          "skill": "word_problem",
+          "lesson_id": "grade3_math_u4_fractions",
+          "difficulty": "medium",
+          "prompt_vi": "Một sợi dây dài 45 m, cắt đi 2/5 sợi dây. Hỏi đoạn dây CẮT ĐI dài bao nhiêu mét?",
+          "prompt_en": "2/5 of 45m:",
+          "input_mode": "number",
+          "answer_num": 18,
+          "tolerance": 0,
+          "unit_vi": "m",
+          "explanation_vi": "45 : 5 × 2 = 9 × 2 = 18 m."
+        },
+        {
+          "id": "m42_19",
+          "type": "math_input",
+          "skill": "word_problem",
+          "lesson_id": "grade3_math_u11_fraction_compare",
+          "difficulty": "hard",
+          "prompt_vi": "Minh ăn 3/8 cái bánh, Hoa ăn 1/2 cái bánh cùng cỡ. Quy đồng 1/2 thành ?/8. Tổng số phần bánh hai bạn đã ăn là bao nhiêu phần 8? (Nhập tử số)",
+          "prompt_en": "3/8 + 4/8 = ?/8",
+          "input_mode": "number",
+          "answer_num": 7,
+          "tolerance": 0,
+          "unit_vi": "phần",
+          "explanation_vi": "3/8 + 4/8 = 7/8."
+        },
+        {
+          "id": "m42_20",
+          "type": "math_input",
+          "skill": "word_problem",
+          "lesson_id": "grade3_math_u8_time",
+          "difficulty": "medium",
+          "prompt_vi": "Một năm không nhuận có 365 ngày. Tháng 1, tháng 2 và tháng 3 năm 2026 (năm không nhuận) có tổng cộng bao nhiêu ngày?",
+          "prompt_en": "Jan + Feb(28) + Mar 2026:",
+          "input_mode": "number",
+          "answer_num": 90,
+          "tolerance": 0,
+          "unit_vi": "ngày",
+          "explanation_vi": "31 + 28 + 31 = 90 ngày."
+        }
+      ]
+    },
+    {
+      "exam_id": "exam_math_lv5_01",
+      "subject": "math",
+      "title": "Toán · Cấp 5 — Tổng hợp Thử thách Nâng cao",
+      "subtitle": "Đề Cấp 5 gồm 60% câu Cấp 3–4 (12/20 câu) và 40% câu Nâng cao (8/20 câu) (45 phút).",
+      "term": "Cấp 5 · 45 phút",
+      "duration_minutes": 45,
+      "pass_score_pct": 70,
+      "covered_lessons": [
+        "grade3_math_u1_numbers_sequences",
+        "grade3_math_u2_add_sub_symbols",
+        "grade3_math_u3_mult_factors",
+        "grade3_math_u4_fractions",
+        "grade3_math_u5_rounding_division",
+        "grade3_math_u6_2d_symmetry",
+        "grade3_math_u7_angles",
+        "grade3_math_u8_time",
+        "grade3_math_u9_probability",
+        "grade3_math_u11_fraction_compare"
+      ],
+      "created_at": "2026-12-18",
+      "questions": [
+        {
+          "id": "m51_1",
+          "type": "mcq",
+          "skill": "theory",
+          "lesson_id": "grade3_math_u1_numbers_sequences",
+          "difficulty": "easy",
+          "prompt_vi": "Giá trị của chữ số 9 trong số 9 042 là:",
+          "prompt_en": "Value of 9 in 9042:",
+          "options": [
+            "9 000",
+            "900",
+            "90",
+            "9"
+          ],
+          "answer_index": 0,
+          "explanation_vi": "Chữ số 9 ở hàng nghìn."
+        },
+        {
+          "id": "m51_2",
+          "type": "mcq",
+          "skill": "theory",
+          "lesson_id": "grade3_math_u9_probability",
+          "difficulty": "easy",
+          "prompt_vi": "Biến cố nào có xác suất bằng 0% (Không thể xảy ra)?",
+          "prompt_en": "Which event is 0%?",
+          "options": [
+            "Tung đồng xu ra mặt ngửa",
+            "Một tuần có 9 ngày",
+            "Ngày mai trời nắng",
+            "Bốc 1 viên bi từ hộp 5 bi đỏ"
+          ],
+          "answer_index": 1,
+          "explanation_vi": "Một tuần luôn có 7 ngày."
+        },
+        {
+          "id": "m51_3",
+          "type": "mcq",
+          "skill": "theory",
+          "lesson_id": "grade3_math_u11_fraction_compare",
+          "difficulty": "medium",
+          "prompt_vi": "Sắp xếp theo thứ tự TỪ LỚN ĐẾN BÉ: 2/3, 4/5, 1/2.",
+          "prompt_en": "Order descending 2/3, 4/5, 1/2:",
+          "options": [
+            "4/5 > 1/2 > 2/3",
+            "2/3 > 4/5 > 1/2",
+            "4/5 > 2/3 > 1/2",
+            "1/2 > 2/3 > 4/5"
+          ],
+          "answer_index": 2,
+          "explanation_vi": "Quy đồng MSC 30: 24/30 > 20/30 > 15/30."
+        },
+        {
+          "id": "m51_4",
+          "type": "mcq",
+          "skill": "theory",
+          "lesson_id": "grade3_math_u8_time",
+          "difficulty": "medium",
+          "prompt_vi": "Từ 10:45 p.m hôm nay đến 6:15 a.m sáng hôm sau cách nhau bao lâu?",
+          "prompt_en": "10:45 p.m to 6:15 a.m:",
+          "options": [
+            "6 giờ 30 phút",
+            "7 giờ 15 phút",
+            "8 giờ 30 phút",
+            "7 giờ 30 phút"
+          ],
+          "answer_index": 3,
+          "explanation_vi": "10:45 p.m -> 12:00 đêm (1h15p) + 6h15p = 7h30p."
+        },
+        {
+          "id": "m51_5",
+          "type": "mcq",
+          "skill": "theory",
+          "lesson_id": "grade3_math_u3_mult_factors",
+          "difficulty": "hard",
+          "prompt_vi": "Số tự nhiên nhỏ nhất khác 0 chia hết cho cả 3, 4 và 6 là:",
+          "prompt_en": "LCM of 3, 4, 6:",
+          "options": [
+            "12",
+            "24",
+            "6",
+            "18"
+          ],
+          "answer_index": 0,
+          "explanation_vi": "12 chia hết cho 3, 4 và 6."
+        },
+        {
+          "id": "m51_6",
+          "type": "math_input",
+          "skill": "computation",
+          "lesson_id": "grade3_math_u2_add_sub_symbols",
+          "difficulty": "easy",
+          "prompt_vi": "Tính nhanh: 25 + 75 + 48 = ?",
+          "prompt_en": "25 + 75 + 48:",
+          "input_mode": "number",
+          "answer_num": 148,
+          "tolerance": 0,
+          "unit_vi": "",
+          "explanation_vi": "100 + 48 = 148."
+        },
+        {
+          "id": "m51_7",
+          "type": "math_input",
+          "skill": "computation",
+          "lesson_id": "grade3_math_u8_time",
+          "difficulty": "easy",
+          "prompt_vi": "Đổi: 5 giờ = ? phút",
+          "prompt_en": "5 hours in min:",
+          "input_mode": "number",
+          "answer_num": 300,
+          "tolerance": 0,
+          "unit_vi": "phút",
+          "explanation_vi": "5 × 60 = 300 phút."
+        },
+        {
+          "id": "m51_8",
+          "type": "math_input",
+          "skill": "computation",
+          "lesson_id": "grade3_math_u11_fraction_compare",
+          "difficulty": "medium",
+          "prompt_vi": "Rút gọn phân số 24/36 về phân số tối giản:",
+          "prompt_en": "Simplify 24/36:",
+          "input_mode": "fraction",
+          "answer_fraction": {
+            "num": 2,
+            "den": 3
+          },
+          "explanation_vi": "Chia cả tử và mẫu cho 12 => 2/3."
+        },
+        {
+          "id": "m51_9",
+          "type": "math_input",
+          "skill": "computation",
+          "lesson_id": "grade3_math_u2_add_sub_symbols",
+          "difficulty": "hard",
+          "prompt_vi": "Cho ▲ + ● = 35 và ▲ − ● = 11. Tìm giá trị của ▲.",
+          "prompt_en": "▲+●=35, ▲-●=11 => ▲=?",
+          "input_mode": "number",
+          "answer_num": 23,
+          "tolerance": 0,
+          "unit_vi": "",
+          "explanation_vi": "▲ = (35 + 11) : 2 = 23."
+        },
+        {
+          "id": "m51_10",
+          "type": "math_input",
+          "skill": "computation",
+          "lesson_id": "grade3_math_u1_numbers_sequences",
+          "difficulty": "hard",
+          "prompt_vi": "Tìm số hạng thứ 7 của dãy số: 2, 6, 12, 20, 30, 42, ?",
+          "prompt_en": "7th term in 2,6,12,20,30,42,?:",
+          "input_mode": "number",
+          "answer_num": 56,
+          "tolerance": 0,
+          "unit_vi": "",
+          "explanation_vi": "Hiệu tăng dần +4, +6, +8, +10, +12, +14 => 42 + 14 = 56 (hoặc 7×8=56)."
+        },
+        {
+          "id": "m51_11",
+          "type": "mcq",
+          "skill": "geometry",
+          "lesson_id": "grade3_math_u7_angles",
+          "difficulty": "easy",
+          "prompt_vi": "Góc vuông có số đo bằng bao nhiêu độ?",
+          "prompt_en": "Right angle degrees:",
+          "options": [
+            "60°",
+            "90°",
+            "180°",
+            "45°"
+          ],
+          "answer_index": 1,
+          "explanation_vi": "Góc vuông = 90°."
+        },
+        {
+          "id": "m51_12",
+          "type": "mcq",
+          "skill": "geometry",
+          "lesson_id": "grade3_math_u6_2d_symmetry",
+          "difficulty": "medium",
+          "prompt_vi": "Hình thoi (không phải hình vuông) có bao nhiêu trục đối xứng?",
+          "prompt_en": "Symmetry lines of a rhombus:",
+          "options": [
+            "4 trục đối xứng",
+            "1 trục đối xứng",
+            "2 trục đối xứng (hai đường chéo)",
+            "0 trục đối xứng"
+          ],
+          "answer_index": 2,
+          "explanation_vi": "Hai đường chéo vuông góc của hình thoi là 2 trục đối xứng."
+        },
+        {
+          "id": "m51_13",
+          "type": "mcq",
+          "skill": "geometry",
+          "lesson_id": "grade3_math_u7_angles",
+          "difficulty": "medium",
+          "prompt_vi": "Kim giờ và kim phút lúc 10 giờ đúng tạo thành góc nhỏ hơn là góc gì?",
+          "prompt_en": "Angle at 10:00:",
+          "options": [
+            "Góc bẹt (180°)",
+            "Góc tù (120°)",
+            "Góc vuông (90°)",
+            "Góc nhọn (60°)"
+          ],
+          "answer_index": 3,
+          "explanation_vi": "Từ số 10 đến số 12 là 2 khoảng = 60° => góc nhọn."
+        },
+        {
+          "id": "m51_14",
+          "type": "mcq",
+          "skill": "geometry",
+          "lesson_id": "grade3_math_u6_2d_symmetry",
+          "difficulty": "hard",
+          "prompt_vi": "Ghép 3 hình vuông cạnh 4 cm sát nhau thành một hình chữ nhật dài. Chu vi hình chữ nhật mới là:",
+          "prompt_en": "3 squares side 4cm in a row, perimeter:",
+          "options": [
+            "32 cm",
+            "48 cm",
+            "28 cm",
+            "36 cm"
+          ],
+          "answer_index": 0,
+          "explanation_vi": "Chiều dài 4×3 = 12 cm, rộng 4 cm => Chu vi = (12 + 4) × 2 = 32 cm."
+        },
+        {
+          "id": "m51_15",
+          "type": "mcq",
+          "skill": "geometry",
+          "lesson_id": "grade3_math_u6_2d_symmetry",
+          "difficulty": "hard",
+          "prompt_vi": "Một mảnh vườn hình chữ nhật có chu vi 50 m, chiều dài hơn chiều rộng 5 m. Diện tích mảnh vườn là:",
+          "prompt_en": "Perimeter 50m, L-W=5m, Area=?",
+          "options": [
+            "100 m²",
+            "150 m²",
+            "250 m²",
+            "125 m²"
+          ],
+          "answer_index": 1,
+          "explanation_vi": "Nửa chu vi = 25 m; Dài = (25+5):2 = 15 m; Rộng = 10 m => S = 150 m²."
+        },
+        {
+          "id": "m51_16",
+          "type": "math_input",
+          "skill": "word_problem",
+          "lesson_id": "grade3_math_u4_fractions",
+          "difficulty": "easy",
+          "prompt_vi": "Một hộp có 24 bút chì, lấy ra 1/4 số bút. Hỏi đã lấy ra bao nhiêu bút?",
+          "prompt_en": "1/4 of 24:",
+          "input_mode": "number",
+          "answer_num": 6,
+          "tolerance": 0,
+          "unit_vi": "bút",
+          "explanation_vi": "24 : 4 = 6 bút."
+        },
+        {
+          "id": "m51_17",
+          "type": "math_input",
+          "skill": "word_problem",
+          "lesson_id": "grade3_math_u9_probability",
+          "difficulty": "medium",
+          "prompt_vi": "Vòng quay có 40 lượt quay: 12 xanh, 10 đỏ, còn lại là vàng. Số lượt vào màu vàng là bao nhiêu?",
+          "prompt_en": "40 - 12 - 10 = ?",
+          "input_mode": "number",
+          "answer_num": 18,
+          "tolerance": 0,
+          "unit_vi": "lượt",
+          "explanation_vi": "40 − 22 = 18 lượt."
+        },
+        {
+          "id": "m51_18",
+          "type": "math_input",
+          "skill": "word_problem",
+          "lesson_id": "grade3_math_u8_time",
+          "difficulty": "hard",
+          "prompt_vi": "An đi từ nhà lúc 7:25 a.m, tới trường lúc 7:50 a.m. Bình đi hết thời gian gấp đôi An. Bình đi hết bao nhiêu phút?",
+          "prompt_en": "Double of (7:50 - 7:25):",
+          "input_mode": "number",
+          "answer_num": 50,
+          "tolerance": 0,
+          "unit_vi": "phút",
+          "explanation_vi": "An đi 25 phút => Bình đi 25 × 2 = 50 phút."
+        },
+        {
+          "id": "m51_19",
+          "type": "math_input",
+          "skill": "word_problem",
+          "lesson_id": "grade3_math_u4_fractions",
+          "difficulty": "hard",
+          "prompt_vi": "Một cửa hàng có 60 kg gạo. Buổi sáng bán 1/3 số gạo, buổi chiều bán 1/4 số gạo CÒN LẠI. Hỏi cả ngày bán được bao nhiêu kg gạo?",
+          "prompt_en": "1/3 of 60 + 1/4 of remainder:",
+          "input_mode": "number",
+          "answer_num": 30,
+          "tolerance": 0,
+          "unit_vi": "kg",
+          "explanation_vi": "Sáng bán 20 kg (còn 40 kg); chiều bán 40:4 = 10 kg; cả ngày 20 + 10 = 30 kg."
+        },
+        {
+          "id": "m51_20",
+          "type": "math_input",
+          "skill": "word_problem",
+          "lesson_id": "grade3_math_u5_rounding_division",
+          "difficulty": "hard",
+          "prompt_vi": "Tìm số lớn nhất có 3 chữ số khác nhau mà khi làm tròn đến hàng chục gần nhất được 980.",
+          "prompt_en": "Greatest 3-digit distinct number rounding to 980:",
+          "input_mode": "number",
+          "answer_num": 984,
+          "tolerance": 0,
+          "unit_vi": "",
+          "explanation_vi": "Các số làm tròn về 980 từ 975..984; lớn nhất khác chữ số là 984."
+        }
+      ]
+    },
+    {
+      "exam_id": "exam_eng_lv3_01",
+      "subject": "english",
+      "title": "English · Level 3 — Test 1 (Units 1–2)",
+      "subtitle": "Đánh giá 6 kỹ năng Units 1–2: Sports, Community, Earth & Solar System (45 phút).",
+      "term": "Cấp 3 · 45 phút",
+      "duration_minutes": 45,
+      "pass_score_pct": 70,
+      "covered_lessons": [
+        "grade4_u1_week01_community",
+        "grade4_u1_week02_community",
+        "grade4_u1_week03_review",
+        "grade4_u2_week04_earth",
+        "grade4_u2_week05_earth",
+        "grade4_u2_week06_earth"
+      ],
+      "created_at": "2026-12-18",
+      "questions": [
+        {
+          "id": "e31_1",
+          "type": "mcq",
+          "skill": "vocabulary",
+          "lesson_id": "grade4_u1_week01_community",
+          "difficulty": "easy",
+          "prompt_vi": "Môn thể thao 'nhảy xa' trong tiếng Anh là gì?",
+          "prompt_en": "",
+          "options": [
+            "long jump",
+            "karate",
+            "rugby",
+            "surfing"
+          ],
+          "answer_index": 0,
+          "explanation_vi": "long jump = nhảy xa."
+        },
+        {
+          "id": "e31_2",
+          "type": "mcq",
+          "skill": "vocabulary",
+          "lesson_id": "grade4_u1_week02_community",
+          "difficulty": "easy",
+          "prompt_vi": "Ai là người dọn dẹp và sửa chữa đồ đạc ở trường học?",
+          "prompt_en": "",
+          "options": [
+            "nurse",
+            "caretaker",
+            "cook",
+            "librarian"
+          ],
+          "answer_index": 1,
+          "explanation_vi": "caretaker = nhân viên bảo trì/lao công trường."
+        },
+        {
+          "id": "e31_3",
+          "type": "mcq",
+          "skill": "vocabulary",
+          "lesson_id": "grade4_u2_week04_earth",
+          "difficulty": "easy",
+          "prompt_vi": "Khu rừng mưa nhiệt đới tiếng Anh là:",
+          "prompt_en": "",
+          "options": [
+            "the Arctic",
+            "volcano",
+            "tropical rainforest",
+            "desert"
+          ],
+          "answer_index": 2,
+          "explanation_vi": "tropical rainforest = rừng mưa nhiệt đới."
+        },
+        {
+          "id": "e31_4",
+          "type": "mcq",
+          "skill": "vocabulary",
+          "lesson_id": "grade4_u2_week05_earth",
+          "difficulty": "easy",
+          "prompt_vi": "Thiết bị dùng để quan sát các ngôi sao từ xa là:",
+          "prompt_en": "",
+          "options": [
+            "skateboard",
+            "orbit",
+            "leaflet",
+            "telescope"
+          ],
+          "answer_index": 3,
+          "explanation_vi": "telescope = kính thiên văn."
+        },
+        {
+          "id": "e31_5",
+          "type": "mcq",
+          "skill": "grammar",
+          "lesson_id": "grade4_u1_week02_community",
+          "difficulty": "easy",
+          "prompt_vi": "Chọn câu đúng vị trí trạng từ tần suất:",
+          "prompt_en": "",
+          "options": [
+            "I usually ride my bike to school.",
+            "I ride usually my bike to school.",
+            "Usually I am ride my bike.",
+            "I ride my bike usually to school."
+          ],
+          "answer_index": 0,
+          "explanation_vi": "Trạng từ tần suất đứng trước động từ thường."
+        },
+        {
+          "id": "e31_6",
+          "type": "mcq",
+          "skill": "grammar",
+          "lesson_id": "grade4_u1_week01_community",
+          "difficulty": "easy",
+          "prompt_vi": "My sister enjoys ___ karate on Saturdays.",
+          "prompt_en": "",
+          "options": [
+            "do",
+            "doing",
+            "to do",
+            "did"
+          ],
+          "answer_index": 1,
+          "explanation_vi": "enjoy + V-ing => doing."
+        },
+        {
+          "id": "e31_7",
+          "type": "mcq",
+          "skill": "grammar",
+          "lesson_id": "grade4_u2_week04_earth",
+          "difficulty": "easy",
+          "prompt_vi": "The Sahara Desert is ___ than the Amazon rainforest.",
+          "prompt_en": "",
+          "options": [
+            "driest",
+            "more dry",
+            "drier",
+            "dry"
+          ],
+          "answer_index": 2,
+          "explanation_vi": "dry -> drier than."
+        },
+        {
+          "id": "e31_8",
+          "type": "mcq",
+          "skill": "grammar",
+          "lesson_id": "grade4_u2_week05_earth",
+          "difficulty": "easy",
+          "prompt_vi": "Mercury is the ___ planet to the Sun.",
+          "prompt_en": "",
+          "options": [
+            "nearer",
+            "most near",
+            "near",
+            "nearest"
+          ],
+          "answer_index": 3,
+          "explanation_vi": "So sánh nhất: the nearest."
+        },
+        {
+          "id": "e31_9",
+          "type": "mcq",
+          "skill": "reading",
+          "lesson_id": "grade4_u1_week01_community",
+          "difficulty": "easy",
+          "prompt_vi": "When does Leo play basketball?",
+          "prompt_en": "",
+          "options": [
+            "Every Tuesday",
+            "Every Sunday",
+            "Only in winter",
+            "Never"
+          ],
+          "answer_index": 0,
+          "explanation_vi": "Đoạn văn nêu: plays basketball every Tuesday.",
+          "passage": {
+            "title": "Planet Facts & Sports Club",
+            "text_en": "Leo loves skateboarding and plays basketball every Tuesday. At school, his class uses a telescope to learn about the solar system. Mercury is the closest planet to the Sun, while Jupiter is the largest.",
+            "text_vi": "Leo thích trượt ván và chơi bóng rổ mỗi thứ Ba. Ở trường, lớp bạn ấy dùng kính thiên văn tìm hiểu Hệ Mặt Trời."
+          }
+        },
+        {
+          "id": "e31_10",
+          "type": "mcq",
+          "skill": "reading",
+          "lesson_id": "grade4_u2_week05_earth",
+          "difficulty": "easy",
+          "prompt_vi": "What does Leo's class use to learn about the solar system?",
+          "prompt_en": "",
+          "options": [
+            "A surfboard",
+            "A telescope",
+            "A leaflet",
+            "A rover"
+          ],
+          "answer_index": 1,
+          "explanation_vi": "uses a telescope.",
+          "passage": {
+            "title": "Planet Facts & Sports Club",
+            "text_en": "Leo loves skateboarding and plays basketball every Tuesday. At school, his class uses a telescope to learn about the solar system. Mercury is the closest planet to the Sun, while Jupiter is the largest.",
+            "text_vi": "Leo thích trượt ván và chơi bóng rổ mỗi thứ Ba. Ở trường, lớp bạn ấy dùng kính thiên văn tìm hiểu Hệ Mặt Trời."
+          }
+        },
+        {
+          "id": "e31_11",
+          "type": "mcq",
+          "skill": "reading",
+          "lesson_id": "grade4_u2_week05_earth",
+          "difficulty": "easy",
+          "prompt_vi": "Which planet is the largest according to the text?",
+          "prompt_en": "",
+          "options": [
+            "Earth",
+            "Mercury",
+            "Jupiter",
+            "Mars"
+          ],
+          "answer_index": 2,
+          "explanation_vi": "Jupiter is the largest.",
+          "passage": {
+            "title": "Planet Facts & Sports Club",
+            "text_en": "Leo loves skateboarding and plays basketball every Tuesday. At school, his class uses a telescope to learn about the solar system. Mercury is the closest planet to the Sun, while Jupiter is the largest.",
+            "text_vi": "Leo thích trượt ván và chơi bóng rổ mỗi thứ Ba. Ở trường, lớp bạn ấy dùng kính thiên văn tìm hiểu Hệ Mặt Trời."
+          }
+        },
+        {
+          "id": "e31_12",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "lesson_id": "grade4_u1_week02_community",
+          "difficulty": "easy",
+          "prompt_vi": "Nghe và chọn nghề nghiệp được nhắc tới:",
+          "audio_text": "The school nurse looks after students when they feel sick.",
+          "options": [
+            "headteacher",
+            "cook",
+            "P.E. teacher",
+            "school nurse"
+          ],
+          "answer_index": 3,
+          "explanation_vi": "Nghe từ 'school nurse'."
+        },
+        {
+          "id": "e31_13",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "lesson_id": "grade4_u2_week06_earth",
+          "difficulty": "easy",
+          "prompt_vi": "Nghe và chọn hiện tượng thiên nhiên đúng:",
+          "audio_text": "We saw colorful northern lights in the polar sky.",
+          "options": [
+            "northern lights",
+            "lightning",
+            "rainbow",
+            "sunset"
+          ],
+          "answer_index": 0,
+          "explanation_vi": "Nghe cụm 'northern lights'."
+        },
+        {
+          "id": "e31_14",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "lesson_id": "grade4_u2_week04_earth",
+          "difficulty": "medium",
+          "prompt_vi": "Nghe và chọn tính từ miêu tả thời tiết:",
+          "audio_text": "The mountain road is icy and freezing today.",
+          "options": [
+            "sunny and calm",
+            "icy and freezing",
+            "dry and hot",
+            "warm and humid"
+          ],
+          "answer_index": 1,
+          "explanation_vi": "Nghe 'icy and freezing'."
+        },
+        {
+          "id": "e31_15",
+          "type": "typing",
+          "skill": "writing",
+          "lesson_id": "grade4_u1_week01_community",
+          "difficulty": "easy",
+          "prompt_vi": "Điền từ tiếng Anh cho môn 'trượt ván':",
+          "prompt_en": "Write the word for skateboarding:",
+          "accepted_answers": [
+            "skateboarding"
+          ],
+          "placeholder": "Nhập đáp án tiếng Anh...",
+          "explanation_vi": "skateboarding."
+        },
+        {
+          "id": "e31_16",
+          "type": "typing",
+          "skill": "writing",
+          "lesson_id": "grade4_u2_week05_earth",
+          "difficulty": "easy",
+          "prompt_vi": "Điền tên hành tinh lớn nhất Hệ Mặt Trời (viết hoa chữ đầu):",
+          "prompt_en": "Largest planet:",
+          "accepted_answers": [
+            "Jupiter",
+            "jupiter"
+          ],
+          "placeholder": "Nhập đáp án tiếng Anh...",
+          "explanation_vi": "Jupiter."
+        },
+        {
+          "id": "e31_17",
+          "type": "typing",
+          "skill": "writing",
+          "lesson_id": "grade4_u1_week03_review",
+          "difficulty": "easy",
+          "prompt_vi": "Hoàn thành câu: 'She promised ___ (help) me.'",
+          "prompt_en": "Complete with to-infinitive:",
+          "accepted_answers": [
+            "to help"
+          ],
+          "placeholder": "Nhập đáp án tiếng Anh...",
+          "explanation_vi": "promise + to-V => to help."
+        },
+        {
+          "id": "e31_18",
+          "type": "speaking",
+          "skill": "speaking",
+          "lesson_id": "grade4_u1_week01_community",
+          "difficulty": "easy",
+          "prompt_vi": "Đọc to câu sau:",
+          "target_text": "I enjoy playing football and skateboarding.",
+          "min_similarity": 0.6,
+          "skippable": true,
+          "explanation_vi": "Luyện phát âm cụm enjoy + V-ing."
+        },
+        {
+          "id": "e31_19",
+          "type": "speaking",
+          "skill": "speaking",
+          "lesson_id": "grade4_u2_week05_earth",
+          "difficulty": "easy",
+          "prompt_vi": "Đọc to câu sau:",
+          "target_text": "Jupiter is the largest planet in our solar system.",
+          "min_similarity": 0.6,
+          "skippable": true,
+          "explanation_vi": "Luyện phát âm so sánh nhất."
+        },
+        {
+          "id": "e31_20",
+          "type": "speaking",
+          "skill": "speaking",
+          "lesson_id": "grade4_u1_week02_community",
+          "difficulty": "medium",
+          "prompt_vi": "Đọc to câu sau:",
+          "target_text": "I always ride my bike to school.",
+          "min_similarity": 0.6,
+          "skippable": true,
+          "explanation_vi": "Luyện nói trạng từ tần suất."
+        }
+      ]
+    },
+    {
+      "exam_id": "exam_eng_lv3_02",
+      "subject": "english",
+      "title": "English · Level 3 — Test 2 (Units 3–4 & Readers)",
+      "subtitle": "Đánh giá 6 kỹ năng Units 3–4, Quantifiers & The Gingerbread Man (45 phút).",
+      "term": "Cấp 3 · 45 phút",
+      "duration_minutes": 45,
+      "pass_score_pct": 70,
+      "covered_lessons": [
+        "grade4_u3_week08_homes",
+        "grade4_u3_week09_homes",
+        "grade4_u4_week12_food",
+        "grade4_grammar_some_any",
+        "grade4_grammar_countable_uncountable",
+        "grade4_grammar_infinitives_purpose",
+        "grade4_u6_week16_readers"
+      ],
+      "created_at": "2026-12-18",
+      "questions": [
+        {
+          "id": "e32_1",
+          "type": "mcq",
+          "skill": "vocabulary",
+          "lesson_id": "grade4_u3_week08_homes",
+          "difficulty": "easy",
+          "prompt_vi": "Ngôi nhà xây bằng tuyết gọi là:",
+          "prompt_en": "",
+          "options": [
+            "igloo",
+            "stilt house",
+            "eco-house",
+            "apartment"
+          ],
+          "answer_index": 0,
+          "explanation_vi": "igloo = nhà tuyết."
+        },
+        {
+          "id": "e32_2",
+          "type": "mcq",
+          "skill": "vocabulary",
+          "lesson_id": "grade4_u4_wordlist_food",
+          "difficulty": "easy",
+          "prompt_vi": "Quả dứa trong tiếng Anh là:",
+          "prompt_en": "",
+          "options": [
+            "avocado",
+            "pineapple",
+            "watermelon",
+            "papaya"
+          ],
+          "answer_index": 1,
+          "explanation_vi": "pineapple = quả dứa."
+        },
+        {
+          "id": "e32_3",
+          "type": "mcq",
+          "skill": "vocabulary",
+          "lesson_id": "grade4_u6_week16_readers",
+          "difficulty": "easy",
+          "prompt_vi": "Trong truyện, 'bối cảnh (nơi chốn & thời gian)' là:",
+          "prompt_en": "",
+          "options": [
+            "ending",
+            "oven",
+            "setting",
+            "character"
+          ],
+          "answer_index": 2,
+          "explanation_vi": "setting = bối cảnh."
+        },
+        {
+          "id": "e32_4",
+          "type": "mcq",
+          "skill": "vocabulary",
+          "lesson_id": "grade4_u6_week16_readers",
+          "difficulty": "easy",
+          "prompt_vi": "Người vẽ tranh minh họa cho cuốn sách là:",
+          "prompt_en": "",
+          "options": [
+            "author",
+            "guardian",
+            "detective",
+            "illustrator"
+          ],
+          "answer_index": 3,
+          "explanation_vi": "illustrator = họa sĩ minh họa."
+        },
+        {
+          "id": "e32_5",
+          "type": "mcq",
+          "skill": "grammar",
+          "lesson_id": "grade4_grammar_some_any",
+          "difficulty": "easy",
+          "prompt_vi": "There isn't ___ milk left in the fridge.",
+          "prompt_en": "",
+          "options": [
+            "any",
+            "some",
+            "a",
+            "many"
+          ],
+          "answer_index": 0,
+          "explanation_vi": "Câu phủ định dùng any."
+        },
+        {
+          "id": "e32_6",
+          "type": "mcq",
+          "skill": "grammar",
+          "lesson_id": "grade4_grammar_countable_uncountable",
+          "difficulty": "easy",
+          "prompt_vi": "Danh từ nào sau đây là danh từ KHÔNG đếm được?",
+          "prompt_en": "",
+          "options": [
+            "sandwich",
+            "water",
+            "apple",
+            "cookie"
+          ],
+          "answer_index": 1,
+          "explanation_vi": "water là chất lỏng không đếm được."
+        },
+        {
+          "id": "e32_7",
+          "type": "mcq",
+          "skill": "grammar",
+          "lesson_id": "grade4_grammar_infinitives_purpose",
+          "difficulty": "easy",
+          "prompt_vi": "We use solar panels ___ electricity.",
+          "prompt_en": "",
+          "options": [
+            "make",
+            "made",
+            "to make",
+            "making"
+          ],
+          "answer_index": 2,
+          "explanation_vi": "Chỉ mục đích dùng to-V: to make."
+        },
+        {
+          "id": "e32_8",
+          "type": "mcq",
+          "skill": "grammar",
+          "lesson_id": "grade4_review_week14_eot1",
+          "difficulty": "easy",
+          "prompt_vi": "His favorite food is okra, ___?",
+          "prompt_en": "",
+          "options": [
+            "doesn't it",
+            "isn't he",
+            "is it",
+            "isn't it"
+          ],
+          "answer_index": 3,
+          "explanation_vi": "Chủ ngữ His favorite food => isn't it."
+        },
+        {
+          "id": "e32_9",
+          "type": "mcq",
+          "skill": "reading",
+          "lesson_id": "grade4_u6_week16_readers",
+          "difficulty": "easy",
+          "prompt_vi": "Where did the old woman bake the gingerbread man?",
+          "prompt_en": "",
+          "options": [
+            "In her oven",
+            "In a river",
+            "On a mountain",
+            "At school"
+          ],
+          "answer_index": 0,
+          "explanation_vi": "baked ... in her oven.",
+          "passage": {
+            "title": "The Gingerbread Man & Healthy Food",
+            "text_en": "An old woman baked a gingerbread man in her oven. He jumped out and ran to a river. He couldn't swim, so a fox offered to help. At home, Mia prefers eating fresh fruit and drinking some water instead of sweet snacks.",
+            "text_vi": "Bà lão nướng cậu bé bánh gừng trong lò. Cậu nhảy ra chạy tới bờ sông. Ở nhà, Mia thích ăn trái cây tươi và uống chút nước."
+          }
+        },
+        {
+          "id": "e32_10",
+          "type": "mcq",
+          "skill": "reading",
+          "lesson_id": "grade4_u6_week16_readers",
+          "difficulty": "easy",
+          "prompt_vi": "Who offered to help the gingerbread man cross the river?",
+          "prompt_en": "",
+          "options": [
+            "A bear",
+            "A fox",
+            "A tiger",
+            "A duck"
+          ],
+          "answer_index": 1,
+          "explanation_vi": "a fox offered to help.",
+          "passage": {
+            "title": "The Gingerbread Man & Healthy Food",
+            "text_en": "An old woman baked a gingerbread man in her oven. He jumped out and ran to a river. He couldn't swim, so a fox offered to help. At home, Mia prefers eating fresh fruit and drinking some water instead of sweet snacks.",
+            "text_vi": "Bà lão nướng cậu bé bánh gừng trong lò. Cậu nhảy ra chạy tới bờ sông. Ở nhà, Mia thích ăn trái cây tươi và uống chút nước."
+          }
+        },
+        {
+          "id": "e32_11",
+          "type": "mcq",
+          "skill": "reading",
+          "lesson_id": "grade4_u4_week12_food",
+          "difficulty": "easy",
+          "prompt_vi": "What does Mia prefer eating and drinking at home?",
+          "prompt_en": "",
+          "options": [
+            "Only gingerbread",
+            "Hot chocolate",
+            "Fresh fruit and water",
+            "Sweet snacks and soda"
+          ],
+          "answer_index": 2,
+          "explanation_vi": "fresh fruit and drinking some water.",
+          "passage": {
+            "title": "The Gingerbread Man & Healthy Food",
+            "text_en": "An old woman baked a gingerbread man in her oven. He jumped out and ran to a river. He couldn't swim, so a fox offered to help. At home, Mia prefers eating fresh fruit and drinking some water instead of sweet snacks.",
+            "text_vi": "Bà lão nướng cậu bé bánh gừng trong lò. Cậu nhảy ra chạy tới bờ sông. Ở nhà, Mia thích ăn trái cây tươi và uống chút nước."
+          }
+        },
+        {
+          "id": "e32_12",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "lesson_id": "grade4_grammar_some_any",
+          "difficulty": "easy",
+          "prompt_vi": "Nghe và chọn câu đúng:",
+          "audio_text": "Would you like some fresh fruit and a glass of water?",
+          "options": [
+            "five ovens",
+            "any salty chips",
+            "no water at all",
+            "some fresh fruit and water"
+          ],
+          "answer_index": 3,
+          "explanation_vi": "Lời mời lịch sự dùng some."
+        },
+        {
+          "id": "e32_13",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "lesson_id": "grade4_u6_week16_readers",
+          "difficulty": "easy",
+          "prompt_vi": "Nghe và chọn yếu tố truyện được nhắc tới:",
+          "audio_text": "The main character jumped out of the oven and escaped.",
+          "options": [
+            "character and oven",
+            "author and telescope",
+            "setting and snow",
+            "ending and rover"
+          ],
+          "answer_index": 0,
+          "explanation_vi": "Nghe character và oven."
+        },
+        {
+          "id": "e32_14",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "lesson_id": "grade4_u3_week09_homes",
+          "difficulty": "medium",
+          "prompt_vi": "Nghe và chọn loại nhà thân thiện môi trường:",
+          "audio_text": "An eco-house uses solar panels to save energy.",
+          "options": [
+            "castle",
+            "eco-house",
+            "tent",
+            "igloo"
+          ],
+          "answer_index": 1,
+          "explanation_vi": "Nghe eco-house."
+        },
+        {
+          "id": "e32_15",
+          "type": "typing",
+          "skill": "writing",
+          "lesson_id": "grade4_u6_week16_readers",
+          "difficulty": "easy",
+          "prompt_vi": "Điền từ tiếng Anh nghĩa là 'trốn thoát':",
+          "prompt_en": "Word for getting away:",
+          "accepted_answers": [
+            "escape"
+          ],
+          "placeholder": "Nhập đáp án tiếng Anh...",
+          "explanation_vi": "escape."
+        },
+        {
+          "id": "e32_16",
+          "type": "typing",
+          "skill": "writing",
+          "lesson_id": "grade4_grammar_some_any",
+          "difficulty": "easy",
+          "prompt_vi": "Điền 'some' hoặc 'any': 'Do you have ___ bananas?'",
+          "prompt_en": "Fill some or any:",
+          "accepted_answers": [
+            "any"
+          ],
+          "placeholder": "Nhập đáp án tiếng Anh...",
+          "explanation_vi": "Câu hỏi dùng any."
+        },
+        {
+          "id": "e32_17",
+          "type": "typing",
+          "skill": "writing",
+          "lesson_id": "grade4_u6_week16_readers",
+          "difficulty": "easy",
+          "prompt_vi": "Điền từ tiếng Anh cho 'lò nướng':",
+          "prompt_en": "Word for oven:",
+          "accepted_answers": [
+            "oven"
+          ],
+          "placeholder": "Nhập đáp án tiếng Anh...",
+          "explanation_vi": "oven."
+        },
+        {
+          "id": "e32_18",
+          "type": "speaking",
+          "skill": "speaking",
+          "lesson_id": "grade4_grammar_some_any",
+          "difficulty": "easy",
+          "prompt_vi": "Đọc to câu sau:",
+          "target_text": "Would you like some fruit and water?",
+          "min_similarity": 0.6,
+          "skippable": true,
+          "explanation_vi": "Luyện câu mời lịch sự với some."
+        },
+        {
+          "id": "e32_19",
+          "type": "speaking",
+          "skill": "speaking",
+          "lesson_id": "grade4_u6_week16_readers",
+          "difficulty": "easy",
+          "prompt_vi": "Đọc to câu sau:",
+          "target_text": "The Gingerbread Man jumped off and escaped.",
+          "min_similarity": 0.6,
+          "skippable": true,
+          "explanation_vi": "Luyện phát âm đuôi -ed."
+        },
+        {
+          "id": "e32_20",
+          "type": "speaking",
+          "skill": "speaking",
+          "lesson_id": "grade4_grammar_infinitives_purpose",
+          "difficulty": "medium",
+          "prompt_vi": "Đọc to câu sau:",
+          "target_text": "We use solar panels to make clean energy.",
+          "min_similarity": 0.6,
+          "skippable": true,
+          "explanation_vi": "Luyện nói mệnh đề mục đích."
+        }
+      ]
+    },
+    {
+      "exam_id": "exam_eng_lv4_01",
+      "subject": "english",
+      "title": "English · Level 4 — Test 1 (Reading Lab & Irregular Verbs)",
+      "subtitle": "Vận dụng 6 kỹ năng qua Reading Lab (Australia, Silkworms) & 50 Irregular Verbs (45 phút).",
+      "term": "Cấp 4 · 45 phút",
+      "duration_minutes": 45,
+      "pass_score_pct": 70,
+      "covered_lessons": [
+        "grade4_reading_nature_culture",
+        "grade4_reading_science_fun",
+        "grade4_grammar_irregular_verbs",
+        "grade4_review_week14_eot1"
+      ],
+      "created_at": "2026-12-18",
+      "questions": [
+        {
+          "id": "e41_1",
+          "type": "mcq",
+          "skill": "vocabulary",
+          "lesson_id": "grade4_reading_nature_culture",
+          "difficulty": "medium",
+          "prompt_vi": "Động vật hoạt động vào ban đêm gọi là:",
+          "prompt_en": "",
+          "options": [
+            "nocturnal",
+            "energetic",
+            "humid",
+            "icy"
+          ],
+          "answer_index": 0,
+          "explanation_vi": "nocturnal = hoạt động về đêm."
+        },
+        {
+          "id": "e41_2",
+          "type": "mcq",
+          "skill": "vocabulary",
+          "lesson_id": "grade4_reading_nature_culture",
+          "difficulty": "medium",
+          "prompt_vi": "Rác xả bừa bãi gây nguy hại cho động vật biển gọi là:",
+          "prompt_en": "",
+          "options": [
+            "cocoon",
+            "litter",
+            "habitat",
+            "treatment"
+          ],
+          "answer_index": 1,
+          "explanation_vi": "litter = rác thải bừa bãi."
+        },
+        {
+          "id": "e41_3",
+          "type": "mcq",
+          "skill": "vocabulary",
+          "lesson_id": "grade4_reading_science_fun",
+          "difficulty": "medium",
+          "prompt_vi": "Sâu tằm lột xác 4 lần — động từ 'lột (da/xác)' là:",
+          "prompt_en": "",
+          "options": [
+            "hibernate",
+            "concentrate",
+            "shed",
+            "invent"
+          ],
+          "answer_index": 2,
+          "explanation_vi": "shed = lột da/xác."
+        },
+        {
+          "id": "e41_4",
+          "type": "mcq",
+          "skill": "vocabulary",
+          "lesson_id": "grade4_grammar_irregular_verbs",
+          "difficulty": "medium",
+          "prompt_vi": "Quá khứ đơn và quá khứ phân từ của 'fly' là:",
+          "prompt_en": "",
+          "options": [
+            "flied – flied",
+            "flow – flown",
+            "flew – flied",
+            "flew – flown"
+          ],
+          "answer_index": 3,
+          "explanation_vi": "fly → flew → flown."
+        },
+        {
+          "id": "e41_5",
+          "type": "mcq",
+          "skill": "grammar",
+          "lesson_id": "grade4_grammar_irregular_verbs",
+          "difficulty": "medium",
+          "prompt_vi": "Quá khứ đơn của 'read' viết là 'read' nhưng đọc như thế nào?",
+          "prompt_en": "",
+          "options": [
+            "/red/ (giống màu đỏ)",
+            "/riːd/",
+            "/rʌd/",
+            "/reɪd/"
+          ],
+          "answer_index": 0,
+          "explanation_vi": "read → read (/red/)."
+        },
+        {
+          "id": "e41_6",
+          "type": "mcq",
+          "skill": "grammar",
+          "lesson_id": "grade4_reading_science_fun",
+          "difficulty": "medium",
+          "prompt_vi": "Chọn câu bị động đúng: 'Silk ___ for clothing and art.'",
+          "prompt_en": "",
+          "options": [
+            "used",
+            "is used",
+            "are use",
+            "is using"
+          ],
+          "answer_index": 1,
+          "explanation_vi": "Silk không đếm được + is + V3 (used)."
+        },
+        {
+          "id": "e41_7",
+          "type": "mcq",
+          "skill": "grammar",
+          "lesson_id": "grade4_review_week14_eot1",
+          "difficulty": "medium",
+          "prompt_vi": "They ___ the classroom decorations right now.",
+          "prompt_en": "",
+          "options": [
+            "are makeing",
+            "is making",
+            "are making",
+            "make"
+          ],
+          "answer_index": 2,
+          "explanation_vi": "make -> making."
+        },
+        {
+          "id": "e41_8",
+          "type": "mcq",
+          "skill": "grammar",
+          "lesson_id": "grade4_reading_nature_culture",
+          "difficulty": "medium",
+          "prompt_vi": "Sugar gliders are nocturnal, ___ they are active at night.",
+          "prompt_en": "",
+          "options": [
+            "because",
+            "but",
+            "although",
+            "so"
+          ],
+          "answer_index": 3,
+          "explanation_vi": "Nêu kết quả dùng 'so'."
+        },
+        {
+          "id": "e41_9",
+          "type": "mcq",
+          "skill": "reading",
+          "lesson_id": "grade4_reading_nature_culture",
+          "difficulty": "medium",
+          "prompt_vi": "Which months are Summer in Australia?",
+          "prompt_en": "",
+          "options": [
+            "December to February",
+            "June to August",
+            "March to May",
+            "September to November"
+          ],
+          "answer_index": 0,
+          "explanation_vi": "summer lasts from December to February.",
+          "passage": {
+            "title": "Silkworms & Summer in Australia",
+            "text_en": "In Australia, summer lasts from December to February. Native animals adapt to the heat: koalas rest in tree shade, and nocturnal sugar gliders are active at night. Meanwhile, silkworm larvae eat only mulberry leaves and shed their skin four times before spinning a cocoon.",
+            "text_vi": "Ở Úc, mùa hè từ tháng 12 đến tháng 2. Sóc bay hoạt động ban đêm, còn sâu tằm chỉ ăn lá dâu và lột xác 4 lần trước khi kết kén."
+          }
+        },
+        {
+          "id": "e41_10",
+          "type": "mcq",
+          "skill": "reading",
+          "lesson_id": "grade4_reading_science_fun",
+          "difficulty": "medium",
+          "prompt_vi": "What do silkworm larvae eat?",
+          "prompt_en": "",
+          "options": [
+            "Eucalyptus leaves",
+            "Only mulberry leaves",
+            "Fruit seeds",
+            "Insects"
+          ],
+          "answer_index": 1,
+          "explanation_vi": "eat only mulberry leaves.",
+          "passage": {
+            "title": "Silkworms & Summer in Australia",
+            "text_en": "In Australia, summer lasts from December to February. Native animals adapt to the heat: koalas rest in tree shade, and nocturnal sugar gliders are active at night. Meanwhile, silkworm larvae eat only mulberry leaves and shed their skin four times before spinning a cocoon.",
+            "text_vi": "Ở Úc, mùa hè từ tháng 12 đến tháng 2. Sóc bay hoạt động ban đêm, còn sâu tằm chỉ ăn lá dâu và lột xác 4 lần trước khi kết kén."
+          }
+        },
+        {
+          "id": "e41_11",
+          "type": "mcq",
+          "skill": "reading",
+          "lesson_id": "grade4_reading_science_fun",
+          "difficulty": "medium",
+          "prompt_vi": "How many times do silkworms shed their skin before spinning a cocoon?",
+          "prompt_en": "",
+          "options": [
+            "Twice",
+            "Ten times",
+            "Four times",
+            "Once"
+          ],
+          "answer_index": 2,
+          "explanation_vi": "shed their skin four times.",
+          "passage": {
+            "title": "Silkworms & Summer in Australia",
+            "text_en": "In Australia, summer lasts from December to February. Native animals adapt to the heat: koalas rest in tree shade, and nocturnal sugar gliders are active at night. Meanwhile, silkworm larvae eat only mulberry leaves and shed their skin four times before spinning a cocoon.",
+            "text_vi": "Ở Úc, mùa hè từ tháng 12 đến tháng 2. Sóc bay hoạt động ban đêm, còn sâu tằm chỉ ăn lá dâu và lột xác 4 lần trước khi kết kén."
+          }
+        },
+        {
+          "id": "e41_12",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "lesson_id": "grade4_reading_science_fun",
+          "difficulty": "medium",
+          "prompt_vi": "Nghe và chọn thông tin đúng về con tằm:",
+          "audio_text": "It takes one hundred and fifty silkworm cocoons to make one silk tie.",
+          "options": [
+            "14 days to spin 1 tie",
+            "300 eggs in 1 tie",
+            "50 cocoons for 1 shirt",
+            "150 cocoons for 1 silk tie"
+          ],
+          "answer_index": 3,
+          "explanation_vi": "150 cocoons = one silk tie."
+        },
+        {
+          "id": "e41_13",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "lesson_id": "grade4_reading_nature_culture",
+          "difficulty": "medium",
+          "prompt_vi": "Nghe và chọn cách chuột túi làm mát vào mùa hè:",
+          "audio_text": "In summer, kangaroos lick themselves to keep cool.",
+          "options": [
+            "They lick themselves",
+            "They hibernate",
+            "They swim in ice",
+            "They shed fur"
+          ],
+          "answer_index": 0,
+          "explanation_vi": "Nghe 'lick themselves to keep cool'."
+        },
+        {
+          "id": "e41_14",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "lesson_id": "grade4_grammar_irregular_verbs",
+          "difficulty": "medium",
+          "prompt_vi": "Nghe và chọn 3 dạng đúng của động từ:",
+          "audio_text": "Begin, began, begun; choose, chose, chosen.",
+          "options": [
+            "swim-swam-swum",
+            "begin-began-begun & choose-chose-chosen",
+            "begin-begun-began & choose-chosed",
+            "bring-brought & buy-bought"
+          ],
+          "answer_index": 1,
+          "explanation_vi": "Nghe đúng cặp động từ bất quy tắc."
+        },
+        {
+          "id": "e41_15",
+          "type": "typing",
+          "skill": "writing",
+          "lesson_id": "grade4_grammar_irregular_verbs",
+          "difficulty": "medium",
+          "prompt_vi": "Viết quá khứ đơn của động từ 'buy':",
+          "prompt_en": "Past simple of buy:",
+          "accepted_answers": [
+            "bought"
+          ],
+          "placeholder": "Nhập đáp án tiếng Anh...",
+          "explanation_vi": "buy → bought."
+        },
+        {
+          "id": "e41_16",
+          "type": "typing",
+          "skill": "writing",
+          "lesson_id": "grade4_grammar_irregular_verbs",
+          "difficulty": "medium",
+          "prompt_vi": "Viết quá khứ đơn của động từ 'write':",
+          "prompt_en": "Past simple of write:",
+          "accepted_answers": [
+            "wrote"
+          ],
+          "placeholder": "Nhập đáp án tiếng Anh...",
+          "explanation_vi": "write → wrote."
+        },
+        {
+          "id": "e41_17",
+          "type": "typing",
+          "skill": "writing",
+          "lesson_id": "grade4_reading_nature_culture",
+          "difficulty": "medium",
+          "prompt_vi": "Điền từ tiếng Anh nghĩa là 'thích nghi':",
+          "prompt_en": "Verb meaning 'to change to survive':",
+          "accepted_answers": [
+            "adapt"
+          ],
+          "placeholder": "Nhập đáp án tiếng Anh...",
+          "explanation_vi": "adapt."
+        },
+        {
+          "id": "e41_18",
+          "type": "speaking",
+          "skill": "speaking",
+          "lesson_id": "grade4_reading_nature_culture",
+          "difficulty": "medium",
+          "prompt_vi": "Đọc to câu sau:",
+          "target_text": "Nocturnal animals adapt to survive the hot summer.",
+          "min_similarity": 0.6,
+          "skippable": true,
+          "explanation_vi": "Luyện phát âm nocturnal và adapt."
+        },
+        {
+          "id": "e41_19",
+          "type": "speaking",
+          "skill": "speaking",
+          "lesson_id": "grade4_reading_science_fun",
+          "difficulty": "medium",
+          "prompt_vi": "Đọc to câu sau:",
+          "target_text": "Silkworms shed their skin four times before spinning a cocoon.",
+          "min_similarity": 0.6,
+          "skippable": true,
+          "explanation_vi": "Luyện đọc thông tin khoa học."
+        },
+        {
+          "id": "e41_20",
+          "type": "speaking",
+          "skill": "speaking",
+          "lesson_id": "grade4_grammar_irregular_verbs",
+          "difficulty": "medium",
+          "prompt_vi": "Đọc to câu sau:",
+          "target_text": "Yesterday I bought a book and wrote a review.",
+          "min_similarity": 0.6,
+          "skippable": true,
+          "explanation_vi": "Luyện nói quá khứ bất quy tắc."
+        }
+      ]
+    },
+    {
+      "exam_id": "exam_eng_lv4_02",
+      "subject": "english",
+      "title": "English · Level 4 — Test 2 (Unit 5 Adventure & Past Continuous)",
+      "subtitle": "Vận dụng 6 kỹ năng Unit 5: Create a Superhero, Imperatives & Past Continuous (45 phút).",
+      "term": "Cấp 4 · 45 phút",
+      "duration_minutes": 45,
+      "pass_score_pct": 70,
+      "covered_lessons": [
+        "grade4_u5_week17_superhero",
+        "grade4_u5_week18_adventure",
+        "grade4_seasonal_christmas"
+      ],
+      "created_at": "2026-12-18",
+      "questions": [
+        {
+          "id": "e42_1",
+          "type": "mcq",
+          "skill": "vocabulary",
+          "lesson_id": "grade4_u5_week17_superhero",
+          "difficulty": "medium",
+          "prompt_vi": "Từ nào nghĩa là 'tẩy xóa nét phác thảo bằng gôm'?",
+          "prompt_en": "",
+          "options": [
+            "rub out",
+            "press hard",
+            "create",
+            "sniff"
+          ],
+          "answer_index": 0,
+          "explanation_vi": "rub out = tẩy xóa."
+        },
+        {
+          "id": "e42_2",
+          "type": "mcq",
+          "skill": "vocabulary",
+          "lesson_id": "grade4_u5_week17_superhero",
+          "difficulty": "medium",
+          "prompt_vi": "Một người bạn luôn 'trung thành' sát cánh bên bạn là:",
+          "prompt_en": "",
+          "options": [
+            "narrow",
+            "loyal",
+            "strange",
+            "wicked"
+          ],
+          "answer_index": 1,
+          "explanation_vi": "loyal = trung thành."
+        },
+        {
+          "id": "e42_3",
+          "type": "mcq",
+          "skill": "vocabulary",
+          "lesson_id": "grade4_u5_week18_adventure",
+          "difficulty": "medium",
+          "prompt_vi": "Động tác con gấu hít ngửi không khí bằng mũi là:",
+          "prompt_en": "",
+          "options": [
+            "escape",
+            "hide",
+            "sniff",
+            "stare"
+          ],
+          "answer_index": 2,
+          "explanation_vi": "sniff = đánh hơi, ngửi."
+        },
+        {
+          "id": "e42_4",
+          "type": "mcq",
+          "skill": "vocabulary",
+          "lesson_id": "grade4_u5_week18_adventure",
+          "difficulty": "medium",
+          "prompt_vi": "Tình huống tiến thoái lưỡng nan / rắc rối trong truyện phiêu lưu là:",
+          "prompt_en": "",
+          "options": [
+            "campsite",
+            "guideline",
+            "ornament",
+            "dilemma"
+          ],
+          "answer_index": 3,
+          "explanation_vi": "dilemma = tình huống khó xử."
+        },
+        {
+          "id": "e42_5",
+          "type": "mcq",
+          "skill": "grammar",
+          "lesson_id": "grade4_u5_week17_superhero",
+          "difficulty": "medium",
+          "prompt_vi": "Chọn câu mệnh lệnh phủ định đúng khi hướng dẫn vẽ:",
+          "prompt_en": "",
+          "options": [
+            "Don't press too hard!",
+            "Not press too hard!",
+            "Doesn't press too hard!",
+            "No pressing hard!"
+          ],
+          "answer_index": 0,
+          "explanation_vi": "Don't + V nguyên mẫu."
+        },
+        {
+          "id": "e42_6",
+          "type": "mcq",
+          "skill": "grammar",
+          "lesson_id": "grade4_u5_week18_adventure",
+          "difficulty": "medium",
+          "prompt_vi": "When the phone rang, Mom ___ gingerbread cookies.",
+          "prompt_en": "",
+          "options": [
+            "were baking",
+            "was baking",
+            "is baking",
+            "baked"
+          ],
+          "answer_index": 1,
+          "explanation_vi": "Mom + was + V-ing."
+        },
+        {
+          "id": "e42_7",
+          "type": "mcq",
+          "skill": "grammar",
+          "lesson_id": "grade4_u5_week18_adventure",
+          "difficulty": "medium",
+          "prompt_vi": "When it started to rain, we ___ football at the campsite.",
+          "prompt_en": "",
+          "options": [
+            "were play",
+            "was playing",
+            "were playing",
+            "played"
+          ],
+          "answer_index": 2,
+          "explanation_vi": "we + were + V-ing."
+        },
+        {
+          "id": "e42_8",
+          "type": "mcq",
+          "skill": "grammar",
+          "lesson_id": "grade4_u5_week18_adventure",
+          "difficulty": "medium",
+          "prompt_vi": "Why ___ your teacher absent last week?",
+          "prompt_en": "",
+          "options": [
+            "were",
+            "is",
+            "did",
+            "was"
+          ],
+          "answer_index": 3,
+          "explanation_vi": "your teacher (số ít) => was."
+        },
+        {
+          "id": "e42_9",
+          "type": "mcq",
+          "skill": "reading",
+          "lesson_id": "grade4_u5_week18_adventure",
+          "difficulty": "medium",
+          "prompt_vi": "What were the brothers doing when they saw the black shape?",
+          "prompt_en": "",
+          "options": [
+            "Walking back to their campsite",
+            "Sleeping in their tent",
+            "Swimming in the river",
+            "Baking cookies"
+          ],
+          "answer_index": 0,
+          "explanation_vi": "were walking back to our campsite.",
+          "passage": {
+            "title": "Camping Adventure in the Mountains",
+            "text_en": "One evening, my brother and I were walking back to our campsite when we saw a strange black shape near a bush. We stopped and stared quietly. A wild black bear stood up to sniff the air, then walked away into the forest.",
+            "text_vi": "Một buổi tối, hai anh em đang đi bộ về khu cắm trại thì thấy bóng đen kỳ lạ gần bụi cây. Một con gấu đen đứng dậy đánh hơi rồi bỏ đi."
+          }
+        },
+        {
+          "id": "e42_10",
+          "type": "mcq",
+          "skill": "reading",
+          "lesson_id": "grade4_u5_week18_adventure",
+          "difficulty": "medium",
+          "prompt_vi": "Where was the strange black shape?",
+          "prompt_en": "",
+          "options": [
+            "On a tree branch",
+            "Near a bush",
+            "In a cave",
+            "Inside the tent"
+          ],
+          "answer_index": 1,
+          "explanation_vi": "near a bush.",
+          "passage": {
+            "title": "Camping Adventure in the Mountains",
+            "text_en": "One evening, my brother and I were walking back to our campsite when we saw a strange black shape near a bush. We stopped and stared quietly. A wild black bear stood up to sniff the air, then walked away into the forest.",
+            "text_vi": "Một buổi tối, hai anh em đang đi bộ về khu cắm trại thì thấy bóng đen kỳ lạ gần bụi cây. Một con gấu đen đứng dậy đánh hơi rồi bỏ đi."
+          }
+        },
+        {
+          "id": "e42_11",
+          "type": "mcq",
+          "skill": "reading",
+          "lesson_id": "grade4_u5_week18_adventure",
+          "difficulty": "medium",
+          "prompt_vi": "What did the bear do before walking away?",
+          "prompt_en": "",
+          "options": [
+            "It chased them.",
+            "It climbed a tree.",
+            "It stood up to sniff the air.",
+            "It fell asleep."
+          ],
+          "answer_index": 2,
+          "explanation_vi": "stood up to sniff the air.",
+          "passage": {
+            "title": "Camping Adventure in the Mountains",
+            "text_en": "One evening, my brother and I were walking back to our campsite when we saw a strange black shape near a bush. We stopped and stared quietly. A wild black bear stood up to sniff the air, then walked away into the forest.",
+            "text_vi": "Một buổi tối, hai anh em đang đi bộ về khu cắm trại thì thấy bóng đen kỳ lạ gần bụi cây. Một con gấu đen đứng dậy đánh hơi rồi bỏ đi."
+          }
+        },
+        {
+          "id": "e42_12",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "lesson_id": "grade4_u5_week17_superhero",
+          "difficulty": "medium",
+          "prompt_vi": "Nghe và chọn các phẩm chất anh hùng được nhắc tới:",
+          "audio_text": "Our guardian is brave, honest, intelligent, and loyal.",
+          "options": [
+            "wicked, lazy, noisy, slow",
+            "tiny, icy, humid, dry",
+            "scared, proud, late, sad",
+            "brave, honest, intelligent, loyal"
+          ],
+          "answer_index": 3,
+          "explanation_vi": "Nghe 4 tính từ tích cực của Unit 5."
+        },
+        {
+          "id": "e42_13",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "lesson_id": "grade4_u5_week18_adventure",
+          "difficulty": "medium",
+          "prompt_vi": "Nghe và chọn câu đúng thì Quá khứ tiếp diễn:",
+          "audio_text": "We were hiding behind the bush while the bear was sniffing.",
+          "options": [
+            "were hiding / was sniffing",
+            "hid / sniffed",
+            "are hiding / is sniffing",
+            "will hide / will sniff"
+          ],
+          "answer_index": 0,
+          "explanation_vi": "Hai hành động cùng đang diễn ra trong quá khứ."
+        },
+        {
+          "id": "e42_14",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "lesson_id": "grade4_seasonal_christmas",
+          "difficulty": "medium",
+          "prompt_vi": "Nghe và chọn dụng cụ làm mô hình 3D:",
+          "audio_text": "First, cut out the diorama pieces with scissors and stick them with glue.",
+          "options": [
+            "compass and map",
+            "scissors and glue",
+            "telescope and rover",
+            "oven and flour"
+          ],
+          "answer_index": 1,
+          "explanation_vi": "Nghe scissors và glue."
+        },
+        {
+          "id": "e42_15",
+          "type": "typing",
+          "skill": "writing",
+          "lesson_id": "grade4_u5_week17_superhero",
+          "difficulty": "medium",
+          "prompt_vi": "Điền tính từ tiếng Anh nghĩa là 'trung thực' (chú ý chữ h đầu):",
+          "prompt_en": "Word for honest:",
+          "accepted_answers": [
+            "honest"
+          ],
+          "placeholder": "Nhập đáp án tiếng Anh...",
+          "explanation_vi": "honest."
+        },
+        {
+          "id": "e42_16",
+          "type": "typing",
+          "skill": "writing",
+          "lesson_id": "grade4_u5_week18_adventure",
+          "difficulty": "medium",
+          "prompt_vi": "Điền động từ đúng: 'Mike ___ (not do) any homework yesterday.'",
+          "prompt_en": "Negative Past Simple:",
+          "accepted_answers": [
+            "didn't do",
+            "did not do"
+          ],
+          "placeholder": "Nhập đáp án tiếng Anh...",
+          "explanation_vi": "didn't do."
+        },
+        {
+          "id": "e42_17",
+          "type": "typing",
+          "skill": "writing",
+          "lesson_id": "grade4_u5_week18_adventure",
+          "difficulty": "medium",
+          "prompt_vi": "Điền từ tiếng Anh nghĩa là 'nhìn chằm chằm':",
+          "prompt_en": "Word for stare:",
+          "accepted_answers": [
+            "stare"
+          ],
+          "placeholder": "Nhập đáp án tiếng Anh...",
+          "explanation_vi": "stare."
+        },
+        {
+          "id": "e42_18",
+          "type": "speaking",
+          "skill": "speaking",
+          "lesson_id": "grade4_u5_week17_superhero",
+          "difficulty": "medium",
+          "prompt_vi": "Đọc to câu sau:",
+          "target_text": "Draw light guidelines first, and don't press too hard.",
+          "min_similarity": 0.6,
+          "skippable": true,
+          "explanation_vi": "Luyện câu mệnh lệnh."
+        },
+        {
+          "id": "e42_19",
+          "type": "speaking",
+          "skill": "speaking",
+          "lesson_id": "grade4_u5_week18_adventure",
+          "difficulty": "medium",
+          "prompt_vi": "Đọc to câu sau:",
+          "target_text": "We were walking back to the campsite when we saw a bear.",
+          "min_similarity": 0.6,
+          "skippable": true,
+          "explanation_vi": "Luyện kết hợp Past Continuous + Past Simple."
+        },
+        {
+          "id": "e42_20",
+          "type": "speaking",
+          "skill": "speaking",
+          "lesson_id": "grade4_u5_week18_adventure",
+          "difficulty": "hard",
+          "prompt_vi": "Đọc to câu sau:",
+          "target_text": "The brave detective solved the dilemma and caught the wicked guy.",
+          "min_similarity": 0.6,
+          "skippable": true,
+          "explanation_vi": "Luyện phát âm từ vựng Unit 5."
+        }
+      ]
+    },
+    {
+      "exam_id": "exam_eng_lv5_01",
+      "subject": "english",
+      "title": "English · Level 5 — Comprehensive Challenge",
+      "subtitle": "Đề Cấp 5 gồm 60% câu Cấp 3–4 (12/20 câu) và 40% câu Nâng cao (8/20 câu) đủ 6 kỹ năng (45 phút).",
+      "term": "Cấp 5 · 45 phút",
+      "duration_minutes": 45,
+      "pass_score_pct": 70,
+      "covered_lessons": [
+        "grade4_u1_week01_community",
+        "grade4_review_week14_eot1",
+        "grade4_u5_week17_superhero",
+        "grade4_u5_week18_adventure",
+        "grade4_grammar_irregular_verbs",
+        "grade4_reading_nature_culture",
+        "grade4_reading_science_fun",
+        "grade4_seasonal_christmas"
+      ],
+      "created_at": "2026-12-18",
+      "questions": [
+        {
+          "id": "e51_1",
+          "type": "mcq",
+          "skill": "vocabulary",
+          "lesson_id": "grade4_u1_week01_community",
+          "difficulty": "easy",
+          "prompt_vi": "Ai là hiệu trưởng phụ trách toàn trường?",
+          "prompt_en": "",
+          "options": [
+            "headteacher",
+            "caretaker",
+            "nurse",
+            "cook"
+          ],
+          "answer_index": 0,
+          "explanation_vi": "headteacher = hiệu trưởng."
+        },
+        {
+          "id": "e51_2",
+          "type": "mcq",
+          "skill": "vocabulary",
+          "lesson_id": "grade4_seasonal_christmas",
+          "difficulty": "easy",
+          "prompt_vi": "Đồ trang trí treo lên cây thông Noel gọi là:",
+          "prompt_en": "",
+          "options": [
+            "larvae",
+            "ornaments",
+            "guidelines",
+            "dilemmas"
+          ],
+          "answer_index": 1,
+          "explanation_vi": "ornaments = đồ trang trí."
+        },
+        {
+          "id": "e51_3",
+          "type": "mcq",
+          "skill": "vocabulary",
+          "lesson_id": "grade4_reading_science_fun",
+          "difficulty": "medium",
+          "prompt_vi": "Điều khiến học sinh mất tập trung trong lớp là:",
+          "prompt_en": "",
+          "options": [
+            "treatment",
+            "concentration",
+            "distraction",
+            "vibration"
+          ],
+          "answer_index": 2,
+          "explanation_vi": "distraction = sự xao nhãng."
+        },
+        {
+          "id": "e51_4",
+          "type": "mcq",
+          "skill": "vocabulary",
+          "lesson_id": "grade4_u5_week17_superhero",
+          "difficulty": "medium",
+          "prompt_vi": "Hẻm núi sâu và hẹp trong truyện The Seekers là:",
+          "prompt_en": "",
+          "options": [
+            "orbit",
+            "meadow",
+            "campsite",
+            "ravine"
+          ],
+          "answer_index": 3,
+          "explanation_vi": "ravine = hẻm núi sâu."
+        },
+        {
+          "id": "e51_5",
+          "type": "mcq",
+          "skill": "vocabulary",
+          "lesson_id": "grade4_reading_nature_culture",
+          "difficulty": "hard",
+          "prompt_vi": "Từ nào đồng nghĩa với 'danger / risk' trong bài bảo vệ môi trường?",
+          "prompt_en": "",
+          "options": [
+            "hazard",
+            "habitat",
+            "isolation",
+            "adaptation"
+          ],
+          "answer_index": 0,
+          "explanation_vi": "hazard = mối nguy hiểm."
+        },
+        {
+          "id": "e51_6",
+          "type": "mcq",
+          "skill": "grammar",
+          "lesson_id": "grade4_u1_week03_review",
+          "difficulty": "easy",
+          "prompt_vi": "She hopes ___ all her exams this year.",
+          "prompt_en": "",
+          "options": [
+            "pass",
+            "to pass",
+            "passing",
+            "passed"
+          ],
+          "answer_index": 1,
+          "explanation_vi": "hope + to-V."
+        },
+        {
+          "id": "e51_7",
+          "type": "mcq",
+          "skill": "grammar",
+          "lesson_id": "grade4_u5_week18_adventure",
+          "difficulty": "medium",
+          "prompt_vi": "While we ___ in the tent, it suddenly started to rain.",
+          "prompt_en": "",
+          "options": [
+            "are sleeping",
+            "was sleeping",
+            "were sleeping",
+            "slept"
+          ],
+          "answer_index": 2,
+          "explanation_vi": "we + were + V-ing."
+        },
+        {
+          "id": "e51_8",
+          "type": "mcq",
+          "skill": "grammar",
+          "lesson_id": "grade4_grammar_irregular_verbs",
+          "difficulty": "medium",
+          "prompt_vi": "Chọn dòng chứa 3 dạng quá khứ đơn ĐÚNG của (bring, buy, catch):",
+          "prompt_en": "",
+          "options": [
+            "brang, buyed, caught",
+            "brought, buyed, caught",
+            "bought, brought, catched",
+            "brought, bought, caught"
+          ],
+          "answer_index": 3,
+          "explanation_vi": "bring-brought, buy-bought, catch-caught."
+        },
+        {
+          "id": "e51_9",
+          "type": "mcq",
+          "skill": "grammar",
+          "lesson_id": "grade4_reading_science_fun",
+          "difficulty": "hard",
+          "prompt_vi": "Chọn câu bị động đúng: 'Fidget spinners ___ by Catherine Hettinger in the 1990s.'",
+          "prompt_en": "",
+          "options": [
+            "were invented",
+            "was invented",
+            "invented",
+            "are inventing"
+          ],
+          "answer_index": 0,
+          "explanation_vi": "Chủ ngữ số nhiều + mốc quá khứ 1990s => were invented."
+        },
+        {
+          "id": "e51_10",
+          "type": "mcq",
+          "skill": "grammar",
+          "lesson_id": "grade4_review_week14_eot1",
+          "difficulty": "hard",
+          "prompt_vi": "Tìm câu ĐÚNG hoàn toàn về ngữ pháp:",
+          "prompt_en": "",
+          "options": [
+            "Saturn is more beautiful planet, is it?",
+            "Saturn is one of the most beautiful planets, isn't it?",
+            "Saturn is one of the most beautiful planet, isn't it?",
+            "Saturn are the most beautiful planets, isn't it?"
+          ],
+          "answer_index": 1,
+          "explanation_vi": "one of the + superlative + danh từ số nhiều (planets) + isn't it?"
+        },
+        {
+          "id": "e51_11",
+          "type": "mcq",
+          "skill": "reading",
+          "lesson_id": "grade4_reading_science_fun",
+          "difficulty": "easy",
+          "prompt_vi": "Who invented the fidget spinner?",
+          "prompt_en": "",
+          "options": [
+            "Missy",
+            "Mia",
+            "Catherine Hettinger",
+            "An old woman"
+          ],
+          "answer_index": 2,
+          "explanation_vi": "Catherine Hettinger invented the fidget spinner.",
+          "passage": {
+            "title": "Protecting Habitats & Young Inventors",
+            "text_en": "Catherine Hettinger invented the fidget spinner in the 1990s using materials like steel and plastic. Today, young students also care about nature: during Keep Australia Beautiful Week, communities reduce plastic litter because sea animals may mistake rubbish for food.",
+            "text_vi": "Catherine Hettinger phát minh fidget spinner vào thập niên 1990. Ngày nay học sinh cũng quan tâm bảo vệ thiên nhiên, giảm rác nhựa để bảo vệ động vật biển."
+          }
+        },
+        {
+          "id": "e51_12",
+          "type": "mcq",
+          "skill": "reading",
+          "lesson_id": "grade4_reading_nature_culture",
+          "difficulty": "medium",
+          "prompt_vi": "What do communities do during Keep Australia Beautiful Week?",
+          "prompt_en": "",
+          "options": [
+            "Ban fidget spinners",
+            "Build igloos",
+            "Burn coal",
+            "Reduce plastic litter"
+          ],
+          "answer_index": 3,
+          "explanation_vi": "reduce plastic litter.",
+          "passage": {
+            "title": "Protecting Habitats & Young Inventors",
+            "text_en": "Catherine Hettinger invented the fidget spinner in the 1990s using materials like steel and plastic. Today, young students also care about nature: during Keep Australia Beautiful Week, communities reduce plastic litter because sea animals may mistake rubbish for food.",
+            "text_vi": "Catherine Hettinger phát minh fidget spinner vào thập niên 1990. Ngày nay học sinh cũng quan tâm bảo vệ thiên nhiên, giảm rác nhựa để bảo vệ động vật biển."
+          }
+        },
+        {
+          "id": "e51_13",
+          "type": "mcq",
+          "skill": "reading",
+          "lesson_id": "grade4_reading_nature_culture",
+          "difficulty": "hard",
+          "prompt_vi": "Why is plastic litter especially dangerous to sea animals?",
+          "prompt_en": "",
+          "options": [
+            "They may mistake rubbish for food.",
+            "It makes the ocean freeze.",
+            "It turns into mulberry leaves.",
+            "It helps them swim faster."
+          ],
+          "answer_index": 0,
+          "explanation_vi": "sea animals may mistake rubbish for food.",
+          "passage": {
+            "title": "Protecting Habitats & Young Inventors",
+            "text_en": "Catherine Hettinger invented the fidget spinner in the 1990s using materials like steel and plastic. Today, young students also care about nature: during Keep Australia Beautiful Week, communities reduce plastic litter because sea animals may mistake rubbish for food.",
+            "text_vi": "Catherine Hettinger phát minh fidget spinner vào thập niên 1990. Ngày nay học sinh cũng quan tâm bảo vệ thiên nhiên, giảm rác nhựa để bảo vệ động vật biển."
+          }
+        },
+        {
+          "id": "e51_14",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "lesson_id": "grade4_u5_week18_adventure",
+          "difficulty": "easy",
+          "prompt_vi": "Nghe và chọn nơi hai anh em ngủ:",
+          "audio_text": "We slept in a tent at a mountain campsite.",
+          "options": [
+            "igloo",
+            "mountain campsite",
+            "wooden cabin",
+            "school library"
+          ],
+          "answer_index": 1,
+          "explanation_vi": "Nghe mountain campsite."
+        },
+        {
+          "id": "e51_15",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "lesson_id": "grade4_reading_nature_culture",
+          "difficulty": "hard",
+          "prompt_vi": "Nghe và chọn thông tin chính xác:",
+          "audio_text": "When Missy's immunity was compromised, she stayed in isolation for treatment.",
+          "options": [
+            "nocturnal animals -> desert",
+            "spinner -> distraction",
+            "compromised immunity -> isolation",
+            "silkworm eggs -> hibernate"
+          ],
+          "answer_index": 2,
+          "explanation_vi": "Nghe immunity compromised và isolation."
+        },
+        {
+          "id": "e51_16",
+          "type": "typing",
+          "skill": "writing",
+          "lesson_id": "grade4_grammar_irregular_verbs",
+          "difficulty": "easy",
+          "prompt_vi": "Viết quá khứ đơn của động từ 'go':",
+          "prompt_en": "Past simple of go:",
+          "accepted_answers": [
+            "went"
+          ],
+          "placeholder": "Nhập đáp án tiếng Anh...",
+          "explanation_vi": "go → went."
+        },
+        {
+          "id": "e51_17",
+          "type": "typing",
+          "skill": "writing",
+          "lesson_id": "grade4_grammar_irregular_verbs",
+          "difficulty": "medium",
+          "prompt_vi": "Viết quá khứ phân từ (V3) của động từ 'write':",
+          "prompt_en": "Past participle of write:",
+          "accepted_answers": [
+            "written"
+          ],
+          "placeholder": "Nhập đáp án tiếng Anh...",
+          "explanation_vi": "write → wrote → written."
+        },
+        {
+          "id": "e51_18",
+          "type": "typing",
+          "skill": "writing",
+          "lesson_id": "grade4_u5_week18_adventure",
+          "difficulty": "hard",
+          "prompt_vi": "Viết lại động từ đúng thì: 'They ___ (walk) home when they saw a bear.'",
+          "prompt_en": "Past continuous of walk for They:",
+          "accepted_answers": [
+            "were walking"
+          ],
+          "placeholder": "Nhập đáp án tiếng Anh...",
+          "explanation_vi": "They + were walking."
+        },
+        {
+          "id": "e51_19",
+          "type": "speaking",
+          "skill": "speaking",
+          "lesson_id": "grade4_reading_nature_culture",
+          "difficulty": "medium",
+          "prompt_vi": "Đọc to câu sau:",
+          "target_text": "We must reduce litter to protect animal habitats.",
+          "min_similarity": 0.6,
+          "skippable": true,
+          "explanation_vi": "Luyện nói thông điệp bảo vệ môi trường."
+        },
+        {
+          "id": "e51_20",
+          "type": "speaking",
+          "skill": "speaking",
+          "lesson_id": "grade4_u5_week17_superhero",
+          "difficulty": "hard",
+          "prompt_vi": "Đọc to câu sau:",
+          "target_text": "Intelligent and loyal guardians protect the peaceful kingdom from danger.",
+          "min_similarity": 0.6,
+          "skippable": true,
+          "explanation_vi": "Luyện phát âm câu dài Unit 5."
+        }
+      ]
+    },
+    {
+      "exam_id": "exam_sci_lv3_01",
+      "subject": "science",
+      "title": "Khoa học · Cấp 3 — Đề 1 (Tổng hợp Chương 1–3)",
+      "subtitle": "Đánh giá nền tảng Vật sống, Năng lượng, Vật chất & Phản ứng hóa học (45 phút).",
+      "term": "Cấp 3 · 45 phút",
+      "duration_minutes": 45,
+      "pass_score_pct": 70,
+      "covered_lessons": [
+        "grade3_sci_u1a_skeleton_muscles",
+        "grade3_sci_u1b_animals_medicine",
+        "grade3_sci_u2_energy",
+        "grade3_sci_u3_matter_states",
+        "grade3_sci_u3b_chemical_reactions"
+      ],
+      "created_at": "2026-12-18",
+      "questions": [
+        {
+          "id": "s31_1",
+          "type": "mcq",
+          "skill": "concept",
+          "lesson_id": "grade3_sci_u1a_skeleton_muscles",
+          "difficulty": "easy",
+          "prompt_vi": "Chức năng chính của hộp sọ trong bộ xương người là gì?",
+          "prompt_en": "",
+          "options": [
+            "Bảo vệ não bộ",
+            "Giúp tiêu hóa thức ăn",
+            "Bơm máu đi khắp cơ thể",
+            "Tạo ra năng lượng ánh sáng"
+          ],
+          "answer_index": 0,
+          "explanation_vi": "Hộp sọ bao bọc và bảo vệ não."
+        },
+        {
+          "id": "s31_2",
+          "type": "mcq",
+          "skill": "concept",
+          "lesson_id": "grade3_sci_u1b_animals_medicine",
+          "difficulty": "easy",
+          "prompt_vi": "Động vật có xương sống gồm 5 nhóm chính nào?",
+          "prompt_en": "",
+          "options": [
+            "Vi khuẩn, Nấm, Cây, Cá, Chim",
+            "Cá, Lưỡng cư, Bò sát, Chim, Thú",
+            "Côn trùng, Nhện, Sứa, Giun, Ốc",
+            "Thực vật, Nấm, Cá, Bò sát, Thú"
+          ],
+          "answer_index": 1,
+          "explanation_vi": "5 lớp động vật có xương sống."
+        },
+        {
+          "id": "s31_3",
+          "type": "mcq",
+          "skill": "concept",
+          "lesson_id": "grade3_sci_u2_energy",
+          "difficulty": "easy",
+          "prompt_vi": "Nguồn năng lượng chính cung cấp ánh sáng và nhiệt cho Trái Đất là:",
+          "prompt_en": "",
+          "options": [
+            "Ngọn nến",
+            "Quạt điện",
+            "Mặt Trời",
+            "Pin tiểu"
+          ],
+          "answer_index": 2,
+          "explanation_vi": "Mặt Trời là nguồn năng lượng tự nhiên lớn nhất."
+        },
+        {
+          "id": "s31_4",
+          "type": "mcq",
+          "skill": "concept",
+          "lesson_id": "grade3_sci_u3_matter_states",
+          "difficulty": "easy",
+          "prompt_vi": "Ở thể nào, các hạt xếp khít nhau, rung nhẹ tại chỗ và giữ hình dạng cố định?",
+          "prompt_en": "",
+          "options": [
+            "Chân không",
+            "Thể khí",
+            "Thể lỏng",
+            "Thể rắn"
+          ],
+          "answer_index": 3,
+          "explanation_vi": "Mô hình hạt của chất rắn."
+        },
+        {
+          "id": "s31_5",
+          "type": "mcq",
+          "skill": "concept",
+          "lesson_id": "grade3_sci_u3b_chemical_reactions",
+          "difficulty": "easy",
+          "prompt_vi": "Khi trộn các chất biến đổi tạo ra chất mới hoặc vật liệu mới, quá trình đó gọi là:",
+          "prompt_en": "",
+          "options": [
+            "Phản ứng hóa học",
+            "Sự đông đặc",
+            "Sự hòa tan",
+            "Sự bay hơi"
+          ],
+          "answer_index": 0,
+          "explanation_vi": "Định nghĩa phản ứng hóa học."
+        },
+        {
+          "id": "s31_6",
+          "type": "sort",
+          "skill": "classification",
+          "lesson_id": "grade3_sci_u1b_animals_medicine",
+          "difficulty": "easy",
+          "prompt_vi": "Phân loại động vật có xương sống và không xương sống:",
+          "categories": [
+            {
+              "id": "v",
+              "label_vi": "Có xương sống"
+            },
+            {
+              "id": "inv",
+              "label_vi": "Không xương sống"
+            }
+          ],
+          "items": [
+            {
+              "id": "i1",
+              "label_vi": "Cá chép",
+              "category_id": "v"
+            },
+            {
+              "id": "i2",
+              "label_vi": "Chim bồ câu",
+              "category_id": "v"
+            },
+            {
+              "id": "i3",
+              "label_vi": "Giun quế",
+              "category_id": "inv"
+            },
+            {
+              "id": "i4",
+              "label_vi": "Con bướm",
+              "category_id": "inv"
+            }
+          ],
+          "explanation_vi": "Cá và chim có xương sống; giun và bướm không có xương sống."
+        },
+        {
+          "id": "s31_7",
+          "type": "sort",
+          "skill": "classification",
+          "lesson_id": "grade3_sci_u3_matter_states",
+          "difficulty": "easy",
+          "prompt_vi": "Phân loại vật liệu theo trạng thái rắn – lỏng:",
+          "categories": [
+            {
+              "id": "s",
+              "label_vi": "Chất rắn"
+            },
+            {
+              "id": "l",
+              "label_vi": "Chất lỏng"
+            }
+          ],
+          "items": [
+            {
+              "id": "i1",
+              "label_vi": "Viên đá cuội",
+              "category_id": "s"
+            },
+            {
+              "id": "i2",
+              "label_vi": "Thanh sắt",
+              "category_id": "s"
+            },
+            {
+              "id": "i3",
+              "label_vi": "Nước suối",
+              "category_id": "l"
+            },
+            {
+              "id": "i4",
+              "label_vi": "Dầu ăn",
+              "category_id": "l"
+            }
+          ],
+          "explanation_vi": "Chất rắn giữ hình dạng; chất lỏng chảy được."
+        },
+        {
+          "id": "s31_8",
+          "type": "sort",
+          "skill": "classification",
+          "lesson_id": "grade3_sci_u2_energy",
+          "difficulty": "easy",
+          "prompt_vi": "Phân loại sinh vật sản xuất và sinh vật tiêu thụ:",
+          "categories": [
+            {
+              "id": "p",
+              "label_vi": "Sinh vật sản xuất"
+            },
+            {
+              "id": "c",
+              "label_vi": "Sinh vật tiêu thụ"
+            }
+          ],
+          "items": [
+            {
+              "id": "i1",
+              "label_vi": "Cỏ xanh",
+              "category_id": "p"
+            },
+            {
+              "id": "i2",
+              "label_vi": "Cây lúa",
+              "category_id": "p"
+            },
+            {
+              "id": "i3",
+              "label_vi": "Thỏ",
+              "category_id": "c"
+            },
+            {
+              "id": "i4",
+              "label_vi": "Đại bàng",
+              "category_id": "c"
+            }
+          ],
+          "explanation_vi": "Thực vật tự tạo thức ăn; động vật là sinh vật tiêu thụ."
+        },
+        {
+          "id": "s31_9",
+          "type": "sort",
+          "skill": "classification",
+          "lesson_id": "grade3_sci_u3b_chemical_reactions",
+          "difficulty": "easy",
+          "prompt_vi": "Phân loại hành động chống gỉ sét vs dễ gây gỉ sét:",
+          "categories": [
+            {
+              "id": "good",
+              "label_vi": "Chống gỉ sét"
+            },
+            {
+              "id": "bad",
+              "label_vi": "Dễ gây gỉ sét"
+            }
+          ],
+          "items": [
+            {
+              "id": "i1",
+              "label_vi": "Sơn chống gỉ cổng sắt",
+              "category_id": "good"
+            },
+            {
+              "id": "i2",
+              "label_vi": "Lau khô dao sau khi rửa",
+              "category_id": "good"
+            },
+            {
+              "id": "i3",
+              "label_vi": "Để xe đạp ngoài mưa",
+              "category_id": "bad"
+            },
+            {
+              "id": "i4",
+              "label_vi": "Đặt sắt ở nơi ẩm ướt",
+              "category_id": "bad"
+            }
+          ],
+          "explanation_vi": "Ngăn nước và không khí tiếp xúc sắt."
+        },
+        {
+          "id": "s31_10",
+          "type": "sequence",
+          "skill": "sequencing",
+          "lesson_id": "grade3_sci_u2_energy",
+          "difficulty": "easy",
+          "prompt_vi": "Sắp xếp chuỗi thức ăn đúng từ nguồn năng lượng đầu tiên:",
+          "steps": [
+            {
+              "id": "1",
+              "label_vi": "Ánh sáng Mặt Trời"
+            },
+            {
+              "id": "2",
+              "label_vi": "Cỏ xanh quang hợp"
+            },
+            {
+              "id": "3",
+              "label_vi": "Châu chấu ăn cỏ"
+            },
+            {
+              "id": "4",
+              "label_vi": "Chim sẻ ăn châu chấu"
+            }
+          ],
+          "explanation_vi": "Chuỗi thức ăn bắt đầu từ Mặt Trời → thực vật → động vật."
+        },
+        {
+          "id": "s31_11",
+          "type": "sequence",
+          "skill": "sequencing",
+          "lesson_id": "grade3_sci_u3_matter_states",
+          "difficulty": "easy",
+          "prompt_vi": "Sắp xếp quá trình nước đá nóng chảy rồi bay hơi:",
+          "steps": [
+            {
+              "id": "1",
+              "label_vi": "Cục nước đá ở thể rắn"
+            },
+            {
+              "id": "2",
+              "label_vi": "Gặp nhiệt nóng chảy thành nước lỏng"
+            },
+            {
+              "id": "3",
+              "label_vi": "Đun nóng tiếp nước sôi"
+            },
+            {
+              "id": "4",
+              "label_vi": "Chuyển thành hơi nước ở thể khí"
+            }
+          ],
+          "explanation_vi": "Rắn → Lỏng → Khí khi tăng nhiệt."
+        },
+        {
+          "id": "s31_12",
+          "type": "sequence",
+          "skill": "sequencing",
+          "lesson_id": "grade3_sci_u3b_chemical_reactions",
+          "difficulty": "easy",
+          "prompt_vi": "Sắp xếp quá trình tạo bê tông:",
+          "steps": [
+            {
+              "id": "1",
+              "label_vi": "Chuẩn bị xi-măng, cát, đá vôi, nước"
+            },
+            {
+              "id": "2",
+              "label_vi": "Trộn đều hỗn hợp"
+            },
+            {
+              "id": "3",
+              "label_vi": "Phản ứng hóa học xảy ra"
+            },
+            {
+              "id": "4",
+              "label_vi": "Tạo thành bê tông cứng chắc"
+            }
+          ],
+          "explanation_vi": "Trộn nguyên liệu tạo chất mới là bê tông."
+        },
+        {
+          "id": "s31_13",
+          "type": "sequence",
+          "skill": "sequencing",
+          "lesson_id": "grade3_sci_u1a_skeleton_muscles",
+          "difficulty": "easy",
+          "prompt_vi": "Sắp xếp trình tự co cơ gập cánh tay:",
+          "steps": [
+            {
+              "id": "1",
+              "label_vi": "Não gửi tín hiệu tới cơ tay"
+            },
+            {
+              "id": "2",
+              "label_vi": "Cơ nhị đầu phía trước co ngắn lại"
+            },
+            {
+              "id": "3",
+              "label_vi": "Cơ tam đầu phía sau giãn ra"
+            },
+            {
+              "id": "4",
+              "label_vi": "Xương cẳng tay được kéo gập lên"
+            }
+          ],
+          "explanation_vi": "Cơ hoạt động theo cặp đối kháng: một cơ co, cơ kia giãn."
+        },
+        {
+          "id": "s31_14",
+          "type": "mcq",
+          "skill": "reasoning",
+          "lesson_id": "grade3_sci_u1b_animals_medicine",
+          "difficulty": "easy",
+          "prompt_vi": "Vì sao trẻ em KHÔNG được tự ý uống thuốc của người lớn?",
+          "prompt_en": "",
+          "options": [
+            "Thuốc biến thành chất khí",
+            "Thuốc có liều lượng riêng theo tuổi/cân nặng, uống sai rất nguy hiểm",
+            "Thuốc người lớn có vị ngọt quá",
+            "Thuốc chỉ có tác dụng vào ban đêm"
+          ],
+          "answer_index": 1,
+          "explanation_vi": "An toàn thuốc: đúng người, đúng liều, có hướng dẫn người lớn/bác sĩ."
+        },
+        {
+          "id": "s31_15",
+          "type": "mcq",
+          "skill": "reasoning",
+          "lesson_id": "grade3_sci_u2_energy",
+          "difficulty": "easy",
+          "prompt_vi": "Khi bật quạt điện, điện năng đã biến đổi chủ yếu thành dạng năng lượng nào?",
+          "prompt_en": "",
+          "options": [
+            "Năng lượng hạt nhân",
+            "Ánh sáng mặt trời",
+            "Cơ năng (làm cánh quạt quay)",
+            "Hóa năng"
+          ],
+          "answer_index": 2,
+          "explanation_vi": "Điện năng → Cơ năng."
+        },
+        {
+          "id": "s31_16",
+          "type": "mcq",
+          "skill": "reasoning",
+          "lesson_id": "grade3_sci_u3_matter_states",
+          "difficulty": "easy",
+          "prompt_vi": "Khi lấy chai nước lạnh từ tủ lạnh ra bàn, các giọt nước đọng bên ngoài chai là do:",
+          "prompt_en": "",
+          "options": [
+            "Không khí đóng băng thành đá",
+            "Nước thấm xuyên qua nhựa ra ngoài",
+            "Phản ứng hóa học tạo gỉ",
+            "Hơi nước trong không khí gặp lạnh ngưng tụ thành nước lỏng"
+          ],
+          "answer_index": 3,
+          "explanation_vi": "Ngưng tụ (khí → lỏng)."
+        },
+        {
+          "id": "s31_17",
+          "type": "mcq",
+          "skill": "reasoning",
+          "lesson_id": "grade3_sci_u3b_chemical_reactions",
+          "difficulty": "easy",
+          "prompt_vi": "Lớp gỉ sét trên thanh sắt thường có màu gì?",
+          "prompt_en": "",
+          "options": [
+            "Màu nâu đỏ",
+            "Màu xanh ngọc",
+            "Màu trắng tuyết",
+            "Màu tím"
+          ],
+          "answer_index": 0,
+          "explanation_vi": "Gỉ sét tạo lớp phủ màu nâu đỏ."
+        },
+        {
+          "id": "s31_18",
+          "type": "mcq",
+          "skill": "reasoning",
+          "lesson_id": "grade3_sci_u1a_skeleton_muscles",
+          "difficulty": "easy",
+          "prompt_vi": "Nếu xương không có khớp nối giữa các xương thì điều gì xảy ra?",
+          "prompt_en": "",
+          "options": [
+            "Tim ngừng đập ngay",
+            "Cơ thể sẽ cứng đơ, không thể gập duỗi hay di chuyển linh hoạt",
+            "Xương sẽ tan chảy",
+            "Cơ thể bay lên không trung"
+          ],
+          "answer_index": 1,
+          "explanation_vi": "Khớp giúp các xương cử động linh hoạt."
+        }
+      ]
+    },
+    {
+      "exam_id": "exam_sci_lv4_01",
+      "subject": "science",
+      "title": "Khoa học · Cấp 4 — Đề 1 (Vận dụng Sinh học & Năng lượng)",
+      "subtitle": "Kiểm tra vận dụng Bộ xương–Cơ, Khóa lưỡng phân, An toàn thuốc & Chuỗi thức ăn (45 phút).",
+      "term": "Cấp 4 · 45 phút",
+      "duration_minutes": 45,
+      "pass_score_pct": 70,
+      "covered_lessons": [
+        "grade3_sci_u1a_skeleton_muscles",
+        "grade3_sci_u1b_animals_medicine",
+        "grade3_sci_u2_energy"
+      ],
+      "created_at": "2026-12-18",
+      "questions": [
+        {
+          "id": "s41_1",
+          "type": "mcq",
+          "skill": "concept",
+          "lesson_id": "grade3_sci_u1a_skeleton_muscles",
+          "difficulty": "medium",
+          "prompt_vi": "Cơ quan nào được bảo vệ trực tiếp bởi lồng ngực (xương sườn và xương ức)?",
+          "prompt_en": "",
+          "options": [
+            "Tim và phổi",
+            "Não bộ",
+            "Xương đùi",
+            "Dạ dày và thận"
+          ],
+          "answer_index": 0,
+          "explanation_vi": "Lồng ngực bảo vệ tim và hai lá phổi."
+        },
+        {
+          "id": "s41_2",
+          "type": "mcq",
+          "skill": "concept",
+          "lesson_id": "grade3_sci_u1b_animals_medicine",
+          "difficulty": "medium",
+          "prompt_vi": "Khóa lưỡng phân dùng để làm gì trong sinh học?",
+          "prompt_en": "",
+          "options": [
+            "Đo nhiệt độ cơ thể động vật",
+            "Phân loại sinh vật bằng chuỗi câu hỏi Có/Không dựa trên đặc điểm",
+            "Ngăn ngừa gỉ sét kim loại",
+            "Tính số lượng hạt trong chất rắn"
+          ],
+          "answer_index": 1,
+          "explanation_vi": "Khóa lưỡng phân chia nhóm theo từng cặp đặc điểm đối lập."
+        },
+        {
+          "id": "s41_3",
+          "type": "mcq",
+          "skill": "concept",
+          "lesson_id": "grade3_sci_u2_energy",
+          "difficulty": "medium",
+          "prompt_vi": "Trong chuỗi thức ăn, nếu vắng mặt sinh vật sản xuất (thực vật) thì điều gì xảy ra?",
+          "prompt_en": "",
+          "options": [
+            "Ánh sáng Mặt Trời biến mất",
+            "Động vật ăn thịt tăng nhanh gấp đôi",
+            "Các sinh vật tiêu thụ sẽ thiếu thức ăn và không thể tồn tại lâu dài",
+            "Năng lượng vẫn tự sinh ra vô hạn"
+          ],
+          "answer_index": 2,
+          "explanation_vi": "Thực vật chuyển năng lượng Mặt Trời thành thức ăn cho toàn chuỗi."
+        },
+        {
+          "id": "s41_4",
+          "type": "mcq",
+          "skill": "concept",
+          "lesson_id": "grade3_sci_u2_energy",
+          "difficulty": "medium",
+          "prompt_vi": "Khi một quả bóng lăn va chạm vào quả bóng đứng yên làm nó lăn theo, hiện tượng gì đã xảy ra?",
+          "prompt_en": "",
+          "options": [
+            "Đông đặc năng lượng",
+            "Biến đổi hóa học tạo chất mới",
+            "Oxy hóa quả bóng",
+            "Truyền năng lượng từ quả bóng thứ nhất sang quả bóng thứ hai"
+          ],
+          "answer_index": 3,
+          "explanation_vi": "Năng lượng truyền từ vật này sang vật khác."
+        },
+        {
+          "id": "s41_5",
+          "type": "mcq",
+          "skill": "concept",
+          "lesson_id": "grade3_sci_u1b_animals_medicine",
+          "difficulty": "medium",
+          "prompt_vi": "Cây giun quế (trùn quế) có vai trò gì khi ăn chất thải hữu cơ trong đất?",
+          "prompt_en": "",
+          "options": [
+            "Phân giải chất hữu cơ tạo phân bón giàu dinh dưỡng cho cây",
+            "Làm đất bị nhiễm mặn",
+            "Gây mưa axit",
+            "Biến cát thành bê tông"
+          ],
+          "answer_index": 0,
+          "explanation_vi": "Giun quế giúp cải tạo đất và tạo phân hữu cơ."
+        },
+        {
+          "id": "s41_6",
+          "type": "sort",
+          "skill": "classification",
+          "lesson_id": "grade3_sci_u1a_skeleton_muscles",
+          "difficulty": "medium",
+          "prompt_vi": "Phân loại bộ phận thuộc Hệ Xương hay Hệ Cơ:",
+          "categories": [
+            {
+              "id": "sk",
+              "label_vi": "Hệ Xương"
+            },
+            {
+              "id": "ms",
+              "label_vi": "Hệ Cơ"
+            }
+          ],
+          "items": [
+            {
+              "id": "i1",
+              "label_vi": "Hộp sọ & Xương sống",
+              "category_id": "sk"
+            },
+            {
+              "id": "i2",
+              "label_vi": "Xương sườn",
+              "category_id": "sk"
+            },
+            {
+              "id": "i3",
+              "label_vi": "Cơ nhị đầu cánh tay",
+              "category_id": "ms"
+            },
+            {
+              "id": "i4",
+              "label_vi": "Cơ đùi",
+              "category_id": "ms"
+            }
+          ],
+          "explanation_vi": "Xương tạo khung; cơ co giãn tạo chuyển động."
+        },
+        {
+          "id": "s41_7",
+          "type": "sort",
+          "skill": "classification",
+          "lesson_id": "grade3_sci_u1b_animals_medicine",
+          "difficulty": "medium",
+          "prompt_vi": "Phân loại đặc điểm của Lớp Chim và Lớp Bò sát:",
+          "categories": [
+            {
+              "id": "bird",
+              "label_vi": "Lớp Chim"
+            },
+            {
+              "id": "rep",
+              "label_vi": "Lớp Bò sát"
+            }
+          ],
+          "items": [
+            {
+              "id": "i1",
+              "label_vi": "Có lông vũ và mỏ",
+              "category_id": "bird"
+            },
+            {
+              "id": "i2",
+              "label_vi": "Đẻ trứng vỏ cứng, nuôi con bằng mớm mồi",
+              "category_id": "bird"
+            },
+            {
+              "id": "i3",
+              "label_vi": "Da khô có vảy sừng",
+              "category_id": "rep"
+            },
+            {
+              "id": "i4",
+              "label_vi": "Rắn, thằn lằn, rùa",
+              "category_id": "rep"
+            }
+          ],
+          "explanation_vi": "Chim có lông vũ; bò sát có vảy sừng khô."
+        },
+        {
+          "id": "s41_8",
+          "type": "sort",
+          "skill": "classification",
+          "lesson_id": "grade3_sci_u2_energy",
+          "difficulty": "medium",
+          "prompt_vi": "Phân loại dạng năng lượng đầu vào và đầu ra của Bếp điện:",
+          "categories": [
+            {
+              "id": "in",
+              "label_vi": "Năng lượng đầu vào"
+            },
+            {
+              "id": "out",
+              "label_vi": "Năng lượng đầu ra"
+            }
+          ],
+          "items": [
+            {
+              "id": "i1",
+              "label_vi": "Điện năng từ ổ cắm",
+              "category_id": "in"
+            },
+            {
+              "id": "i2",
+              "label_vi": "Nhiệt năng làm chín thức ăn",
+              "category_id": "out"
+            },
+            {
+              "id": "i3",
+              "label_vi": "Quang năng (đèn báo sáng)",
+              "category_id": "out"
+            },
+            {
+              "id": "i4",
+              "label_vi": "Dòng điện cung cấp",
+              "category_id": "in"
+            }
+          ],
+          "explanation_vi": "Bếp điện nhận điện năng và biến đổi thành nhiệt năng + quang năng."
+        },
+        {
+          "id": "s41_9",
+          "type": "sort",
+          "skill": "classification",
+          "lesson_id": "grade3_sci_u1b_animals_medicine",
+          "difficulty": "medium",
+          "prompt_vi": "Phân loại hành vi Dùng thuốc An toàn vs Nguy hiểm:",
+          "categories": [
+            {
+              "id": "safe",
+              "label_vi": "An toàn"
+            },
+            {
+              "id": "risk",
+              "label_vi": "Nguy hiểm"
+            }
+          ],
+          "items": [
+            {
+              "id": "i1",
+              "label_vi": "Uống đúng liều bác sĩ kê",
+              "category_id": "safe"
+            },
+            {
+              "id": "i2",
+              "label_vi": "Bảo quản thuốc xa tầm tay trẻ nhỏ",
+              "category_id": "safe"
+            },
+            {
+              "id": "i3",
+              "label_vi": "Uống thuốc đã hết hạn",
+              "category_id": "risk"
+            },
+            {
+              "id": "i4",
+              "label_vi": "Tự ý tăng gấp đôi liều cho mau khỏi",
+              "category_id": "risk"
+            }
+          ],
+          "explanation_vi": "Tuân thủ đơn bác sĩ và hạn sử dụng."
+        },
+        {
+          "id": "s41_10",
+          "type": "sequence",
+          "skill": "sequencing",
+          "lesson_id": "grade3_sci_u2_energy",
+          "difficulty": "medium",
+          "prompt_vi": "Sắp xếp chuỗi biến đổi năng lượng ở pin mặt trời thắp sáng đèn:",
+          "steps": [
+            {
+              "id": "1",
+              "label_vi": "Ánh sáng Mặt Trời chiếu vào tấm pin"
+            },
+            {
+              "id": "2",
+              "label_vi": "Tấm pin chuyển quang năng thành điện năng"
+            },
+            {
+              "id": "3",
+              "label_vi": "Dòng điện truyền qua dây dẫn tới bóng đèn"
+            },
+            {
+              "id": "4",
+              "label_vi": "Bóng đèn phát sáng (quang năng) và tỏa nhiệt"
+            }
+          ],
+          "explanation_vi": "Quang năng → Điện năng → Quang năng + Nhiệt năng."
+        },
+        {
+          "id": "s41_11",
+          "type": "sequence",
+          "skill": "sequencing",
+          "lesson_id": "grade3_sci_u1b_animals_medicine",
+          "difficulty": "medium",
+          "prompt_vi": "Sắp xếp các bước sử dụng khóa lưỡng phân xác định con cá chép:",
+          "steps": [
+            {
+              "id": "1",
+              "label_vi": "Hỏi: Động vật có xương sống không? -> Có"
+            },
+            {
+              "id": "2",
+              "label_vi": "Hỏi: Sống dưới nước và thở bằng mang không? -> Có"
+            },
+            {
+              "id": "3",
+              "label_vi": "Hỏi: Cơ thể có vảy và vây không? -> Có"
+            },
+            {
+              "id": "4",
+              "label_vi": "Kết luận: Thuộc nhóm Cá (Cá chép)"
+            }
+          ],
+          "explanation_vi": "Đi từ đặc điểm chung nhất đến đặc điểm riêng."
+        },
+        {
+          "id": "s41_12",
+          "type": "sequence",
+          "skill": "sequencing",
+          "lesson_id": "grade3_sci_u2_energy",
+          "difficulty": "medium",
+          "prompt_vi": "Sắp xếp dòng truyền năng lượng trong chuỗi thức ăn đồng cỏ:",
+          "steps": [
+            {
+              "id": "1",
+              "label_vi": "Cây cỏ hấp thụ năng lượng Mặt Trời"
+            },
+            {
+              "id": "2",
+              "label_vi": "Thỏ ăn cỏ nhận năng lượng từ thực vật"
+            },
+            {
+              "id": "3",
+              "label_vi": "Cáo săn thỏ nhận năng lượng từ thỏ"
+            },
+            {
+              "id": "4",
+              "label_vi": "Vi sinh vật phân giải xác sinh vật trả dinh dưỡng cho đất"
+            }
+          ],
+          "explanation_vi": "Năng lượng truyền qua các bậc dinh dưỡng."
+        },
+        {
+          "id": "s41_13",
+          "type": "sequence",
+          "skill": "sequencing",
+          "lesson_id": "grade3_sci_u1a_skeleton_muscles",
+          "difficulty": "medium",
+          "prompt_vi": "Sắp xếp trình tự duỗi thẳng cánh tay:",
+          "steps": [
+            {
+              "id": "1",
+              "label_vi": "Não phát tín hiệu duỗi tay"
+            },
+            {
+              "id": "2",
+              "label_vi": "Cơ tam đầu (mặt sau) co lại"
+            },
+            {
+              "id": "3",
+              "label_vi": "Cơ nhị đầu (mặt trước) giãn ra"
+            },
+            {
+              "id": "4",
+              "label_vi": "Cánh tay duỗi thẳng"
+            }
+          ],
+          "explanation_vi": "Khi duỗi tay, cơ sau co và cơ trước giãn."
+        },
+        {
+          "id": "s41_14",
+          "type": "mcq",
+          "skill": "reasoning",
+          "lesson_id": "grade3_sci_u1a_skeleton_muscles",
+          "difficulty": "medium",
+          "prompt_vi": "Tại sao vận động viên cần khởi động kỹ cơ và khớp trước khi chạy?",
+          "prompt_en": "",
+          "options": [
+            "Để giảm lượng oxy trong phổi",
+            "Giúp cơ ấm lên, dẻo dai hơn và tránh chấn thương bong gân/chuột rút",
+            "Để không cần uống nước nữa",
+            "Để làm xương mềm ra như nước"
+          ],
+          "answer_index": 1,
+          "explanation_vi": "Khởi động giúp tăng tuần hoàn máu tới cơ và bôi trơn khớp."
+        },
+        {
+          "id": "s41_15",
+          "type": "mcq",
+          "skill": "reasoning",
+          "lesson_id": "grade3_sci_u2_energy",
+          "difficulty": "medium",
+          "prompt_vi": "Nếu số lượng rắn trong đồng ruộng giảm mạnh, điều gì có thể xảy ra với số lượng chuột?",
+          "prompt_en": "",
+          "options": [
+            "Lúa mọc nhanh gấp đôi",
+            "Số lượng chuột giảm về 0",
+            "Số lượng chuột có thể tăng nhanh gây hại mùa màng",
+            "Mặt Trời tắt sáng"
+          ],
+          "answer_index": 2,
+          "explanation_vi": "Rắn ăn chuột; mất rắn làm mất cân bằng chuỗi thức ăn."
+        },
+        {
+          "id": "s41_16",
+          "type": "mcq",
+          "skill": "reasoning",
+          "lesson_id": "grade3_sci_u1b_animals_medicine",
+          "difficulty": "medium",
+          "prompt_vi": "Ếch có thể sống cả dưới nước và trên cạn (da ẩm, đẻ trứng trong nước). Ếch thuộc nhóm nào?",
+          "prompt_en": "",
+          "options": [
+            "Động vật không xương sống",
+            "Động vật bò sát",
+            "Động vật có vú",
+            "Động vật lưỡng cư"
+          ],
+          "answer_index": 3,
+          "explanation_vi": "Lưỡng cư sống cả hai môi trường nước và cạn."
+        },
+        {
+          "id": "s41_17",
+          "type": "mcq",
+          "skill": "reasoning",
+          "lesson_id": "grade3_sci_u2_energy",
+          "difficulty": "hard",
+          "prompt_vi": "Vì sao khi cọ xát hai bàn tay vào nhau thật nhanh ta thấy tay ấm lên?",
+          "prompt_en": "",
+          "options": [
+            "Cơ năng khi chuyển động cọ xát đã biến đổi thành nhiệt năng",
+            "Hai tay tự tạo ra phản ứng gỉ sét",
+            "Tay hấp thụ ánh sáng Mặt Trời",
+            "Nước trên tay đông đặc lại"
+          ],
+          "answer_index": 0,
+          "explanation_vi": "Ma sát chuyển cơ năng thành nhiệt năng."
+        },
+        {
+          "id": "s41_18",
+          "type": "mcq",
+          "skill": "reasoning",
+          "lesson_id": "grade3_sci_u1b_animals_medicine",
+          "difficulty": "medium",
+          "prompt_vi": "Giun quế ăn vỏ rau củ hoai mục nhưng người nuôi KHÔNG nên cho giun ăn gì?",
+          "prompt_en": "",
+          "options": [
+            "Rau xanh thừa không gia vị",
+            "Thức ăn quá mặn, nhiều dầu mỡ hoặc hóa chất tẩy rửa",
+            "Lá cây khô và bã cà phê",
+            "Vỏ chuối cắt nhỏ"
+          ],
+          "answer_index": 1,
+          "explanation_vi": "Muối, dầu mỡ và hóa chất gây hại cho giun quế."
+        }
+      ]
+    },
+    {
+      "exam_id": "exam_sci_lv4_02",
+      "subject": "science",
+      "title": "Khoa học · Cấp 4 — Đề 2 (Vận dụng Vật chất & Phản ứng hóa học)",
+      "subtitle": "Kiểm tra vận dụng Mô hình hạt, Chuyển thể & Phản ứng hóa học / Chống gỉ sét (45 phút).",
+      "term": "Cấp 4 · 45 phút",
+      "duration_minutes": 45,
+      "pass_score_pct": 70,
+      "covered_lessons": [
+        "grade3_sci_u3_matter_states",
+        "grade3_sci_u3b_chemical_reactions"
+      ],
+      "created_at": "2026-12-18",
+      "questions": [
+        {
+          "id": "s42_1",
+          "type": "mcq",
+          "skill": "concept",
+          "lesson_id": "grade3_sci_u3_matter_states",
+          "difficulty": "medium",
+          "prompt_vi": "Theo mô hình hạt, vì sao chất khí có thể nén lại dễ dàng còn chất rắn thì không?",
+          "prompt_en": "",
+          "options": [
+            "Các hạt chất khí ở rất xa nhau còn hạt chất rắn xếp khít sát nhau",
+            "Chất khí không có hạt nào",
+            "Hạt chất rắn chuyển động quá nhanh",
+            "Hạt chất khí nặng hơn hạt chất rắn"
+          ],
+          "answer_index": 0,
+          "explanation_vi": "Khoảng cách giữa các hạt chất khí rất lớn nên nén được."
+        },
+        {
+          "id": "s42_2",
+          "type": "mcq",
+          "skill": "concept",
+          "lesson_id": "grade3_sci_u3_matter_states",
+          "difficulty": "medium",
+          "prompt_vi": "Sự chuyển từ thể lỏng sang thể rắn khi làm lạnh gọi là gì?",
+          "prompt_en": "",
+          "options": [
+            "Sự ngưng tụ",
+            "Sự đông đặc",
+            "Sự bay hơi",
+            "Sự nóng chảy"
+          ],
+          "answer_index": 1,
+          "explanation_vi": "Lỏng → Rắn là đông đặc."
+        },
+        {
+          "id": "s42_3",
+          "type": "mcq",
+          "skill": "concept",
+          "lesson_id": "grade3_sci_u3_matter_states",
+          "difficulty": "medium",
+          "prompt_vi": "Đặc điểm nào giúp phân biệt 'chất rắn dạng bột' (như cát, muối) với chất lỏng?",
+          "prompt_en": "",
+          "options": [
+            "Cát luôn bay hơi ở nhiệt độ phòng",
+            "Cát được tạo từ phản ứng gỉ sét",
+            "Mỗi hạt cát riêng lẻ vẫn là chất rắn có hình dạng xác định, không chảy dính như nước",
+            "Cát không có khối lượng"
+          ],
+          "answer_index": 2,
+          "explanation_vi": "Bột/cát gồm rất nhiều hạt rắn nhỏ."
+        },
+        {
+          "id": "s42_4",
+          "type": "mcq",
+          "skill": "concept",
+          "lesson_id": "grade3_sci_u3b_chemical_reactions",
+          "difficulty": "medium",
+          "prompt_vi": "Hiện tượng gỉ sét thực chất là quá trình gì?",
+          "prompt_en": "",
+          "options": [
+            "Kim loại bị nóng chảy thành lỏng",
+            "Kim loại đông đặc ở 0°C",
+            "Kim loại tách thành từng hạt khí",
+            "Kim loại (đặc biệt là sắt) bị oxy hóa trong môi trường tự nhiên"
+          ],
+          "answer_index": 3,
+          "explanation_vi": "Gỉ sét là oxy hóa kim loại tạo lớp phủ màu nâu đỏ."
+        },
+        {
+          "id": "s42_5",
+          "type": "mcq",
+          "skill": "concept",
+          "lesson_id": "grade3_sci_u3b_chemical_reactions",
+          "difficulty": "medium",
+          "prompt_vi": "Những kim loại nào sau đây ít bị oxy hóa hơn sắt?",
+          "prompt_en": "",
+          "options": [
+            "Đồng, nhôm, titan",
+            "Sắt, thép không sơn",
+            "Giấy, nhựa",
+            "Xi-măng, đá vôi"
+          ],
+          "answer_index": 0,
+          "explanation_vi": "Bài 3.4 nêu đồng, nhôm, titan ít bị oxy hóa hơn sắt."
+        },
+        {
+          "id": "s42_6",
+          "type": "sort",
+          "skill": "classification",
+          "lesson_id": "grade3_sci_u3_matter_states",
+          "difficulty": "medium",
+          "prompt_vi": "Phân loại quá trình Thu nhiệt (nóng lên) vs Tỏa nhiệt (lạnh đi):",
+          "categories": [
+            {
+              "id": "heat",
+              "label_vi": "Cần làm nóng"
+            },
+            {
+              "id": "cool",
+              "label_vi": "Cần làm lạnh"
+            }
+          ],
+          "items": [
+            {
+              "id": "i1",
+              "label_vi": "Nóng chảy (nước đá -> nước)",
+              "category_id": "heat"
+            },
+            {
+              "id": "i2",
+              "label_vi": "Bay hơi (nước -> hơi)",
+              "category_id": "heat"
+            },
+            {
+              "id": "i3",
+              "label_vi": "Đông đặc (nước -> đá)",
+              "category_id": "cool"
+            },
+            {
+              "id": "i4",
+              "label_vi": "Ngưng tụ (hơi -> nước)",
+              "category_id": "cool"
+            }
+          ],
+          "explanation_vi": "Nóng chảy & bay hơi cần nhiệt; đông đặc & ngưng tụ cần làm lạnh."
+        },
+        {
+          "id": "s42_7",
+          "type": "sort",
+          "skill": "classification",
+          "lesson_id": "grade3_sci_u3b_chemical_reactions",
+          "difficulty": "medium",
+          "prompt_vi": "Phân loại: Phản ứng hóa học (tạo chất mới) vs Thay đổi vật lý:",
+          "categories": [
+            {
+              "id": "chem",
+              "label_vi": "Phản ứng hóa học"
+            },
+            {
+              "id": "phys",
+              "label_vi": "Thay đổi vật lý"
+            }
+          ],
+          "items": [
+            {
+              "id": "i1",
+              "label_vi": "Trộn xi-măng, cát, nước, đá vôi => bê tông",
+              "category_id": "chem"
+            },
+            {
+              "id": "i2",
+              "label_vi": "Đốt than => tro và chất khí",
+              "category_id": "chem"
+            },
+            {
+              "id": "i3",
+              "label_vi": "Sắt bị gỉ nâu đỏ",
+              "category_id": "chem"
+            },
+            {
+              "id": "i4",
+              "label_vi": "Nấu chảy sáp nến rồi để đông lại",
+              "category_id": "phys"
+            }
+          ],
+          "explanation_vi": "Nấu chảy sáp chỉ đổi thể, không tạo chất mới."
+        },
+        {
+          "id": "s42_8",
+          "type": "sort",
+          "skill": "classification",
+          "lesson_id": "grade3_sci_u3b_chemical_reactions",
+          "difficulty": "medium",
+          "prompt_vi": "Phân loại biện pháp chống gỉ: Bảo vệ bề mặt vs Kiểm soát môi trường:",
+          "categories": [
+            {
+              "id": "surf",
+              "label_vi": "Bảo vệ bề mặt / Vật liệu"
+            },
+            {
+              "id": "env",
+              "label_vi": "Kiểm soát môi trường"
+            }
+          ],
+          "items": [
+            {
+              "id": "i1",
+              "label_vi": "Phủ sơn chống gỉ",
+              "category_id": "surf"
+            },
+            {
+              "id": "i2",
+              "label_vi": "Dùng hợp kim nhôm hoặc titan",
+              "category_id": "surf"
+            },
+            {
+              "id": "i3",
+              "label_vi": "Lọc khí thải giảm mưa axit",
+              "category_id": "env"
+            },
+            {
+              "id": "i4",
+              "label_vi": "Tránh nơi có độ ẩm cao",
+              "category_id": "env"
+            }
+          ],
+          "explanation_vi": "Sơn/hợp kim tác động vật liệu; lọc khí/giữ khô kiểm soát môi trường."
+        },
+        {
+          "id": "s42_9",
+          "type": "sort",
+          "skill": "classification",
+          "lesson_id": "grade3_sci_u3_matter_states",
+          "difficulty": "medium",
+          "prompt_vi": "Phân loại đặc điểm hạt ở Thể lỏng và Thể khí:",
+          "categories": [
+            {
+              "id": "liq",
+              "label_vi": "Thể lỏng"
+            },
+            {
+              "id": "gas",
+              "label_vi": "Thể khí"
+            }
+          ],
+          "items": [
+            {
+              "id": "i1",
+              "label_vi": "Hạt trượt lên nhau, gần nhau",
+              "category_id": "liq"
+            },
+            {
+              "id": "i2",
+              "label_vi": "Có thể tích xác định, chảy theo bình",
+              "category_id": "liq"
+            },
+            {
+              "id": "i3",
+              "label_vi": "Hạt cách xa nhau, bay tự do mọi hướng",
+              "category_id": "gas"
+            },
+            {
+              "id": "i4",
+              "label_vi": "Dễ bị nén và lan tỏa khắp phòng",
+              "category_id": "gas"
+            }
+          ],
+          "explanation_vi": "Mô hình hạt lỏng vs khí."
+        },
+        {
+          "id": "s42_10",
+          "type": "sequence",
+          "skill": "sequencing",
+          "lesson_id": "grade3_sci_u3b_chemical_reactions",
+          "difficulty": "medium",
+          "prompt_vi": "Sắp xếp quá trình gỉ sét gây hư hại công trình sắt:",
+          "steps": [
+            {
+              "id": "1",
+              "label_vi": "Thanh sắt không sơn tiếp xúc nước và không khí"
+            },
+            {
+              "id": "2",
+              "label_vi": "Sắt bị oxy hóa trong môi trường tự nhiên"
+            },
+            {
+              "id": "3",
+              "label_vi": "Lớp gỉ màu nâu đỏ xuất hiện trên bề mặt"
+            },
+            {
+              "id": "4",
+              "label_vi": "Kết cấu kim loại bị ăn mòn, hư hại"
+            }
+          ],
+          "explanation_vi": "Chuỗi nguyên nhân – hậu quả của gỉ sét."
+        },
+        {
+          "id": "s42_11",
+          "type": "sequence",
+          "skill": "sequencing",
+          "lesson_id": "grade3_sci_u3b_chemical_reactions",
+          "difficulty": "medium",
+          "prompt_vi": "Sắp xếp quy trình bảo vệ cổng sắt bằng sơn chống gỉ:",
+          "steps": [
+            {
+              "id": "1",
+              "label_vi": "Làm sạch bụi và lau khô hoàn toàn bề mặt cổng"
+            },
+            {
+              "id": "2",
+              "label_vi": "Phủ đều lớp sơn chống gỉ lên toàn bộ thanh sắt"
+            },
+            {
+              "id": "3",
+              "label_vi": "Chờ sơn khô tạo lớp màng chắn kín"
+            },
+            {
+              "id": "4",
+              "label_vi": "Cổng sắt được ngăn tiếp xúc trực tiếp với không khí và nước"
+            }
+          ],
+          "explanation_vi": "Sơn chống gỉ tạo màng bảo vệ."
+        },
+        {
+          "id": "s42_12",
+          "type": "sequence",
+          "skill": "sequencing",
+          "lesson_id": "grade3_sci_u3_matter_states",
+          "difficulty": "medium",
+          "prompt_vi": "Sắp xếp sự thay đổi của các hạt sô-cô-la khi đun nóng chảy:",
+          "steps": [
+            {
+              "id": "1",
+              "label_vi": "Sô-cô-la rắn: các hạt xếp khít và rung tại chỗ"
+            },
+            {
+              "id": "2",
+              "label_vi": "Cung cấp nhiệt làm các hạt nhận thêm năng lượng"
+            },
+            {
+              "id": "3",
+              "label_vi": "Các hạt tách khỏi vị trí cố định và trượt lên nhau"
+            },
+            {
+              "id": "4",
+              "label_vi": "Sô-cô-la chuyển hoàn toàn sang thể lỏng"
+            }
+          ],
+          "explanation_vi": "Gia nhiệt làm tăng chuyển động hạt."
+        },
+        {
+          "id": "s42_13",
+          "type": "sequence",
+          "skill": "sequencing",
+          "lesson_id": "grade3_sci_u3b_chemical_reactions",
+          "difficulty": "medium",
+          "prompt_vi": "Sắp xếp giải pháp giảm mưa axit ăn mòn kim loại:",
+          "steps": [
+            {
+              "id": "1",
+              "label_vi": "Nhà máy thải khói khí gây ô nhiễm"
+            },
+            {
+              "id": "2",
+              "label_vi": "Lắp đặt hệ thống lọc khí công nghiệp"
+            },
+            {
+              "id": "3",
+              "label_vi": "Giảm lượng khí độc gây mưa axit trong không khí"
+            },
+            {
+              "id": "4",
+              "label_vi": "Giảm tốc độ gỉ sét trên xe cộ và tòa nhà"
+            }
+          ],
+          "explanation_vi": "Lọc khí giảm mưa axit."
+        },
+        {
+          "id": "s42_14",
+          "type": "mcq",
+          "skill": "reasoning",
+          "lesson_id": "grade3_sci_u3_matter_states",
+          "difficulty": "medium",
+          "prompt_vi": "Vì sao phơi quần áo ngoài trời nắng gió lại khô nhanh hơn trong phòng kín?",
+          "prompt_en": "",
+          "options": [
+            "Vải áo phản ứng hóa học thành bê tông",
+            "Nhiệt và gió giúp nước bay hơi từ thể lỏng sang thể khí nhanh hơn",
+            "Không khí hút hết sợi vải",
+            "Nước trên áo đóng băng rồi rơi xuống"
+          ],
+          "answer_index": 1,
+          "explanation_vi": "Nhiệt độ cao và gió tăng tốc độ bay hơi."
+        },
+        {
+          "id": "s42_15",
+          "type": "mcq",
+          "skill": "reasoning",
+          "lesson_id": "grade3_sci_u3b_chemical_reactions",
+          "difficulty": "medium",
+          "prompt_vi": "Vì sao người ta dùng nhôm hoặc hợp kim titan làm khung máy bay thay cho sắt thường?",
+          "prompt_en": "",
+          "options": [
+            "Vì sắt không dẫn điện",
+            "Vì titan rẻ hơn cát và đá vôi",
+            "Nhẹ, bền và ít bị oxy hóa (gỉ sét) hơn sắt",
+            "Vì nhôm dễ cháy thành tro hơn sắt"
+          ],
+          "answer_index": 2,
+          "explanation_vi": "Bài 3.4: đồng, nhôm, titan ít bị oxy hóa hơn sắt."
+        },
+        {
+          "id": "s42_16",
+          "type": "mcq",
+          "skill": "reasoning",
+          "lesson_id": "grade3_sci_u3b_chemical_reactions",
+          "difficulty": "medium",
+          "prompt_vi": "Một chiếc đinh sắt ngâm trong nước muối ngoài trời sẽ gỉ nhanh hơn đinh sắt cất trong hộp kín khô. Giải thích nào đúng?",
+          "prompt_en": "",
+          "options": [
+            "Vì đinh trong hộp không có khối lượng",
+            "Vì hộp kín làm sắt biến thành đồng",
+            "Vì nước muối là chất khí",
+            "Vì đinh ngoài trời tiếp xúc trực tiếp với nước và không khí ẩm nên bị oxy hóa mạnh"
+          ],
+          "answer_index": 3,
+          "explanation_vi": "Tiếp xúc trực tiếp nước + không khí gây oxy hóa."
+        },
+        {
+          "id": "s42_17",
+          "type": "mcq",
+          "skill": "reasoning",
+          "lesson_id": "grade3_sci_u3_matter_states",
+          "difficulty": "hard",
+          "prompt_vi": "Khi rót 100 ml nước từ cốc cao sang bát rộng, thể tích nước có thay đổi không?",
+          "prompt_en": "",
+          "options": [
+            "Không đổi (vẫn 100 ml), chỉ hình dạng thay đổi theo vật chứa",
+            "Tăng lên thành 200 ml",
+            "Giảm xuống 50 ml",
+            "Nước biến thành chất rắn"
+          ],
+          "answer_index": 0,
+          "explanation_vi": "Chất lỏng có thể tích xác định nhưng không có hình dạng cố định."
+        },
+        {
+          "id": "s42_18",
+          "type": "mcq",
+          "skill": "reasoning",
+          "lesson_id": "grade3_sci_u3b_chemical_reactions",
+          "difficulty": "hard",
+          "prompt_vi": "Trong thí nghiệm đốt cháy than, tại sao tổng khối lượng tro còn lại nhẹ hơn cục than ban đầu?",
+          "prompt_en": "",
+          "options": [
+            "Vì than tự đông đặc lại",
+            "Vì một phần chất đã phản ứng biến thành các chất khí bay vào không khí",
+            "Vì phản ứng không tạo chất mới",
+            "Vì tro nặng hơn đá vôi"
+          ],
+          "answer_index": 1,
+          "explanation_vi": "Đốt than tạo ra tro VÀ các chất khí khác bay đi."
         }
       ]
     }

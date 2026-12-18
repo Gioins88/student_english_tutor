@@ -475,6 +475,13 @@
           <p class="parent-card__sub">In danh sách từ vựng và các câu cần ôn để con luyện viết tay. Bản in dùng CSS tối ưu giấy trắng mực đen.</p>
           <button class="btn btn--outline" type="button" id="print-sheet">${icon("book")}In phiếu ôn tập</button>
         </section>
+        <section class="card parent-card">
+          <div class="eyebrow">Ôn tập từ đầu</div>
+          <h2 class="parent-card__title">Đặt lại trạng thái bài học</h2>
+          <p class="parent-card__sub">Đưa toàn bộ bài học, kho báu lỗi sai và lịch sử kiểm tra về trạng thái Chưa học để con ôn tập lại từ đầu — <strong>giữ nguyên Sao, XP, Sticker và Thú cưng</strong> (đồng bộ sang Google Drive nếu đã bật).</p>
+          <button class="btn btn--outline" type="button" id="reset-learning-btn">${icon("refresh")}Ôn tập lại từ đầu (Giữ Sao & XP)</button>
+          <p class="dev-note" id="reset-learning-status" role="status" aria-live="polite"></p>
+        </section>
       </div>
       <div class="hint-card">${icon("lock")}<div><strong>Quyền riêng tư:</strong> tệp sao lưu chỉ nằm trên máy của bố mẹ. Ứng dụng không có backend, không tài khoản, không quảng cáo.</div></div>`;
   }
@@ -504,6 +511,21 @@
     }
     var printButton = rootEl.querySelector("#print-sheet");
     if (printButton) printButton.addEventListener("click", printSheet);
+    var resetLearningBtn = rootEl.querySelector("#reset-learning-btn");
+    if (resetLearningBtn && typeof api.resetLearningKeepRewards === "function") {
+      resetLearningBtn.addEventListener("click", function () {
+        if (!window.confirm("Đặt lại toàn bộ trạng thái các bài đã học về Chưa học để con ôn tập từ đầu? (Sao, XP, Sticker và Thú cưng vẫn được giữ nguyên)")) return;
+        api.resetLearningKeepRewards();
+        var st = rootEl.querySelector("#reset-learning-status");
+        if (st) st.textContent = "Đã đặt lại trạng thái bài học (giữ nguyên Sao & XP). Đang đồng bộ…";
+        if (typeof api.syncNow === "function") {
+          Promise.resolve(api.syncNow()).then(function () {
+            if (st) st.textContent = "Đã đặt lại và đồng bộ xong (giữ nguyên Sao & XP).";
+          }).catch(function () {});
+        }
+        api.toast("Đã đặt lại bài học, giữ nguyên Sao & XP!");
+      });
+    }
     bindBackupImport();
     if (state.tab === "sync") bindSync();
     if (state.tab === "import") bindImport();

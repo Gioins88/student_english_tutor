@@ -100,7 +100,8 @@
       examHistory: [],
       lastLesson: null,
       activeSubject: "english",
-      bilingual: false
+      bilingual: false,
+      _resetAt: 0
     };
   }
 
@@ -932,6 +933,24 @@
     }
   }
 
+  function resetLearningKeepRewards() {
+    var fresh = defaultProgress();
+    fresh.xp = Number(progress.xp) || 0;
+    fresh.stars = Number(progress.stars) || 0;
+    fresh.streak = Number(progress.streak) || 0;
+    fresh.lastActiveDay = progress.lastActiveDay || null;
+    fresh.stickers = progress.stickers && typeof progress.stickers === "object" ? progress.stickers : {};
+    fresh.pet = progress.pet && typeof progress.pet === "object" ? progress.pet : { fed: 0, level: 1 };
+    fresh.shields = Number(progress.shields) || 0;
+    fresh.shieldGrantedFor = Number(progress.shieldGrantedFor) || 0;
+    fresh.activeSubject = progress.activeSubject || "english";
+    fresh.bilingual = Boolean(progress.bilingual);
+    fresh._resetAt = Date.now();
+    progress = fresh;
+    saveProgress();
+    return progress;
+  }
+
   function makeParentApi() {
     var parentApi = {
       esc: esc,
@@ -941,6 +960,7 @@
       addLesson: addLessonFromParent,
       exportBackup: exportBackup,
       restoreBackup: restoreBackup,
+      resetLearningKeepRewards: resetLearningKeepRewards,
       saveProgress: saveProgress,
       syncNow: runCloudSync,
       readCustomLessons: function () { return readCustomLessons().concat(MODEL.idbLessons || []); }
