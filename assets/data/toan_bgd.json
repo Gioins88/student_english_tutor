@@ -1,0 +1,4800 @@
+{
+  "schema_version": "1.0.0",
+  "subject": "toan_bgd",
+  "lessons": [
+    {
+      "schema_version": "1.0.0",
+      "lesson_id": "toan_bgd_c1_numbers",
+      "subject": "toan_bgd",
+      "content_lang": "vi",
+      "grade_level": "3",
+      "cefr": "A1",
+      "unit": "Tập 1 · Chủ đề 1–2",
+      "title": "Số đến 1 000, Bảng nhân chia 6–9 & Một phần mấy",
+      "subtitle_vi": "Ôn tập số đến 1 000, tìm thành phần phép tính, bảng nhân chia 3–9 và Một phần mấy.",
+      "source_pdf": "SGK - Toán 3 - Tập 1 - Chương trình mới.pdf",
+      "theme": "math",
+      "estimated_minutes": 25,
+      "learning_objectives": [
+        "Đọc, viết, cộng trừ các số đến 1 000 và tìm số hạng/số bị trừ/thừa số chưa biết.",
+        "Thuộc bảng nhân, bảng chia 3, 4, 6, 7, 8, 9.",
+        "Nhận biết một phần mấy (1/2, 1/3, ..., 1/9) của một hình hoặc nhóm đồ vật."
+      ],
+      "vocabulary": [],
+      "grammar_patterns": [],
+      "reading_dialogues": [
+        {
+          "id": "toan_bgd_c1_numbers_read",
+          "title": "Nhân vật Nam, Mai, Việt, Mi & Rô-bốt · Số đến 1 000, Bảng nhân chia 6–9 & Một phần mấy",
+          "lines": [
+            {
+              "speaker": "Rô-bốt",
+              "en": "Số đến 1 000, Bảng nhân chia 6–9 & Một phần mấy",
+              "vi": "Chào các bạn! Hôm nay chúng ta cùng khám phá Số đến 1 000, Bảng nhân chia 6–9 & Một phần mấy."
+            },
+            {
+              "speaker": "Nam & Mai",
+              "en": "Ôn tập số đến 1 000, tìm thành phần phép tính, bảng nhân chia 3–9 và Một phần mấy.",
+              "vi": "Ôn tập số đến 1 000, tìm thành phần phép tính, bảng nhân chia 3–9 và Một phần mấy."
+            },
+            {
+              "speaker": "Việt",
+              "en": "Đọc, viết, cộng trừ các số đến 1 000 và tìm số hạng/số bị trừ/thừa số chưa biết.",
+              "vi": "Mục tiêu quan trọng: Đọc, viết, cộng trừ các số đến 1 000 và tìm số hạng/số bị trừ/thừa số chưa biết."
+            }
+          ],
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Số đến 1 000, Bảng nhân chia 6–9 & Một phần mấy"
+        }
+      ],
+      "math_blocks": {
+        "worked_examples": [
+          {
+            "id": "toan_bgd_c1_numbers_ex1",
+            "title_vi": "Tìm số bị trừ: x − 125 = 340",
+            "title_en": "Tìm số bị trừ: x − 125 = 340",
+            "problem_vi": "Tìm số bị trừ: x − 125 = 340",
+            "problem_en": "Tìm số bị trừ: x − 125 = 340",
+            "steps": [
+              "Số bị trừ = Hiệu + Số trừ",
+              "x = 340 + 125 = 465"
+            ],
+            "final_answer": "465"
+          },
+          {
+            "id": "toan_bgd_c1_numbers_ex2",
+            "title_vi": "Tìm 1/6 của 48 quả cam",
+            "title_en": "Tìm 1/6 của 48 quả cam",
+            "problem_vi": "Tìm 1/6 của 48 quả cam",
+            "problem_en": "Tìm 1/6 của 48 quả cam",
+            "steps": [
+              "Chia 48 thành 6 phần bằng nhau",
+              "48 : 6 = 8 quả cam"
+            ],
+            "final_answer": "8 quả cam"
+          },
+          {
+            "id": "toan_bgd_c1_numbers_ex3",
+            "title_vi": "Tính: 8 × 9 + 28",
+            "title_en": "Tính: 8 × 9 + 28",
+            "problem_vi": "Tính: 8 × 9 + 28",
+            "problem_en": "Tính: 8 × 9 + 28",
+            "steps": [
+              "Thực hiện nhân trước: 8 × 9 = 72",
+              "72 + 28 = 100"
+            ],
+            "final_answer": "100"
+          }
+        ],
+        "math_problems": [
+          {
+            "id": "toan_bgd_c1_numbers_pr1",
+            "problem_type": "calc",
+            "prompt_vi": "Tìm x: x + 135 = 400",
+            "prompt_en": "Tìm x: x + 135 = 400",
+            "answer_num": 265,
+            "unit": "",
+            "tolerance": 0,
+            "steps_solution": [
+              "400 − 135 = 265"
+            ],
+            "hint_vi": "Tổng trừ số hạng đã biết."
+          },
+          {
+            "id": "toan_bgd_c1_numbers_pr2",
+            "problem_type": "calc",
+            "prompt_vi": "Tìm x: x − 240 = 315",
+            "prompt_en": "Tìm x: x − 240 = 315",
+            "answer_num": 555,
+            "unit": "",
+            "tolerance": 0,
+            "steps_solution": [
+              "315 + 240 = 555"
+            ],
+            "hint_vi": "Hiệu cộng số trừ."
+          },
+          {
+            "id": "toan_bgd_c1_numbers_pr3",
+            "problem_type": "calc",
+            "prompt_vi": "Tính: 6 × 9 = ?",
+            "prompt_en": "Tính: 6 × 9 = ?",
+            "answer_num": 54,
+            "unit": "",
+            "tolerance": 0,
+            "steps_solution": [
+              "6 × 9 = 54"
+            ],
+            "hint_vi": "Bảng nhân 6."
+          },
+          {
+            "id": "toan_bgd_c1_numbers_pr4",
+            "problem_type": "calc",
+            "prompt_vi": "Tính: 63 : 7 = ?",
+            "prompt_en": "Tính: 63 : 7 = ?",
+            "answer_num": 9,
+            "unit": "",
+            "tolerance": 0,
+            "steps_solution": [
+              "63 : 7 = 9"
+            ],
+            "hint_vi": "Bảng chia 7."
+          },
+          {
+            "id": "toan_bgd_c1_numbers_pr5",
+            "problem_type": "calc",
+            "prompt_vi": "Tính: 8 × 7 = ?",
+            "prompt_en": "Tính: 8 × 7 = ?",
+            "answer_num": 56,
+            "unit": "",
+            "tolerance": 0,
+            "steps_solution": [
+              "8 × 7 = 56"
+            ],
+            "hint_vi": "Bảng nhân 8."
+          },
+          {
+            "id": "toan_bgd_c1_numbers_pr6",
+            "problem_type": "calc",
+            "prompt_vi": "Tính: 81 : 9 = ?",
+            "prompt_en": "Tính: 81 : 9 = ?",
+            "answer_num": 9,
+            "unit": "",
+            "tolerance": 0,
+            "steps_solution": [
+              "81 : 9 = 9"
+            ],
+            "hint_vi": "Bảng chia 9."
+          },
+          {
+            "id": "toan_bgd_c1_numbers_pr7",
+            "problem_type": "calc",
+            "prompt_vi": "Tìm x: x × 6 = 48",
+            "prompt_en": "Tìm x: x × 6 = 48",
+            "answer_num": 8,
+            "unit": "",
+            "tolerance": 0,
+            "steps_solution": [
+              "48 : 6 = 8"
+            ],
+            "hint_vi": "Tích chia thừa số kia."
+          },
+          {
+            "id": "toan_bgd_c1_numbers_pr8",
+            "problem_type": "calc",
+            "prompt_vi": "Tìm x: x : 8 = 7",
+            "prompt_en": "Tìm x: x : 8 = 7",
+            "answer_num": 56,
+            "unit": "",
+            "tolerance": 0,
+            "steps_solution": [
+              "7 × 8 = 56"
+            ],
+            "hint_vi": "Thương nhân số chia."
+          },
+          {
+            "id": "toan_bgd_c1_numbers_pr9",
+            "problem_type": "word",
+            "prompt_vi": "Tính: 425 + 387 = ?",
+            "prompt_en": "Tính: 425 + 387 = ?",
+            "answer_num": 812,
+            "unit": "",
+            "tolerance": 0,
+            "steps_solution": [
+              "425 + 387 = 812"
+            ],
+            "hint_vi": "Đặt tính thẳng cột."
+          },
+          {
+            "id": "toan_bgd_c1_numbers_pr10",
+            "problem_type": "word",
+            "prompt_vi": "Tính: 912 − 458 = ?",
+            "prompt_en": "Tính: 912 − 458 = ?",
+            "answer_num": 454,
+            "unit": "",
+            "tolerance": 0,
+            "steps_solution": [
+              "912 − 458 = 454"
+            ],
+            "hint_vi": "Nhớ khi trừ."
+          },
+          {
+            "id": "toan_bgd_c1_numbers_pr11",
+            "problem_type": "word",
+            "prompt_vi": "Có 54 chiếc bút chia đều vào 6 hộp. Mỗi hộp có mấy chiếc?",
+            "prompt_en": "Có 54 chiếc bút chia đều vào 6 hộp. Mỗi hộp có mấy chiếc?",
+            "answer_num": 9,
+            "unit": "chiếc",
+            "tolerance": 0,
+            "steps_solution": [
+              "54 : 6 = 9"
+            ],
+            "hint_vi": "Chia 54 cho 6."
+          },
+          {
+            "id": "toan_bgd_c1_numbers_pr12",
+            "problem_type": "word",
+            "prompt_vi": "1/5 của 45 m vải là bao nhiêu mét?",
+            "prompt_en": "1/5 của 45 m vải là bao nhiêu mét?",
+            "answer_num": 9,
+            "unit": "m",
+            "tolerance": 0,
+            "steps_solution": [
+              "45 : 5 = 9"
+            ],
+            "hint_vi": "Chia 45 cho 5."
+          }
+        ],
+        "theory_puzzles": [
+          {
+            "id": "toan_bgd_c1_numbers_p1",
+            "puzzle_type": "theory",
+            "title_vi": "Tìm số hạng chưa biết",
+            "title_en": "Find missing addend",
+            "prompt_vi": "Muốn tìm một số hạng, ta lấy:",
+            "prompt_en": "",
+            "options": [
+              "Tổng trừ đi số hạng kia",
+              "Tổng cộng số hạng kia",
+              "Tổng nhân số hạng kia",
+              "Số hạng kia trừ tổng"
+            ],
+            "answer_index": 0,
+            "hints": [
+              "Ví dụ: x + 25 = 60 -> x = 60 - 25."
+            ],
+            "explanation_vi": "Số hạng = Tổng − Số hạng kia.",
+            "explanation_en": "Số hạng = Tổng − Số hạng kia."
+          },
+          {
+            "id": "toan_bgd_c1_numbers_p2",
+            "puzzle_type": "theory",
+            "title_vi": "Tìm số bị trừ",
+            "title_en": "Find minuend",
+            "prompt_vi": "Muốn tìm số bị trừ, ta lấy:",
+            "prompt_en": "",
+            "options": [
+              "Hiệu trừ số trừ",
+              "Hiệu cộng với số trừ",
+              "Số trừ trừ hiệu",
+              "Hiệu nhân số trừ"
+            ],
+            "answer_index": 1,
+            "hints": [
+              "Ví dụ: x - 15 = 40 -> x = 40 + 15."
+            ],
+            "explanation_vi": "Số bị trừ = Hiệu + Số trừ.",
+            "explanation_en": "Số bị trừ = Hiệu + Số trừ."
+          },
+          {
+            "id": "toan_bgd_c1_numbers_p3",
+            "puzzle_type": "theory",
+            "title_vi": "Tìm thừa số chưa biết",
+            "title_en": "Find missing factor",
+            "prompt_vi": "Muốn tìm một thừa số, ta lấy:",
+            "prompt_en": "",
+            "options": [
+              "Tích nhân thừa số kia",
+              "Tích cộng thừa số kia",
+              "Tích chia cho thừa số kia",
+              "Thừa số kia chia tích"
+            ],
+            "answer_index": 2,
+            "hints": [
+              "Ví dụ: x × 6 = 42 -> x = 42 : 6."
+            ],
+            "explanation_vi": "Thừa số = Tích : Thừa số kia.",
+            "explanation_en": "Thừa số = Tích : Thừa số kia."
+          },
+          {
+            "id": "toan_bgd_c1_numbers_p4",
+            "puzzle_type": "theory",
+            "title_vi": "Tìm số bị chia",
+            "title_en": "Find dividend",
+            "prompt_vi": "Muốn tìm số bị chia, ta lấy:",
+            "prompt_en": "",
+            "options": [
+              "Số chia chia thương",
+              "Thương chia số chia",
+              "Thương cộng số chia",
+              "Thương nhân với số chia"
+            ],
+            "answer_index": 3,
+            "hints": [
+              "Ví dụ: x : 7 = 8 -> x = 8 × 7."
+            ],
+            "explanation_vi": "Số bị chia = Thương × Số chia.",
+            "explanation_en": "Số bị chia = Thương × Số chia."
+          },
+          {
+            "id": "toan_bgd_c1_numbers_p5",
+            "puzzle_type": "calc",
+            "title_vi": "Bảng nhân 7",
+            "title_en": "7 times table",
+            "prompt_vi": "7 × 8 bằng bao nhiêu?",
+            "prompt_en": "",
+            "options": [
+              "56",
+              "54",
+              "48",
+              "63"
+            ],
+            "answer_index": 0,
+            "hints": [
+              "7 × 7 = 49, thêm 7 nữa."
+            ],
+            "explanation_vi": "7 × 8 = 56.",
+            "explanation_en": "7 × 8 = 56."
+          },
+          {
+            "id": "toan_bgd_c1_numbers_p6",
+            "puzzle_type": "calc",
+            "title_vi": "Bảng chia 9",
+            "title_en": "Divide by 9",
+            "prompt_vi": "72 : 9 bằng bao nhiêu?",
+            "prompt_en": "",
+            "options": [
+              "9",
+              "8",
+              "6",
+              "7"
+            ],
+            "answer_index": 1,
+            "hints": [
+              "9 × mấy bằng 72?"
+            ],
+            "explanation_vi": "72 : 9 = 8.",
+            "explanation_en": "72 : 9 = 8."
+          },
+          {
+            "id": "toan_bgd_c1_numbers_p7",
+            "puzzle_type": "frac",
+            "title_vi": "Một phần mấy",
+            "title_en": "Unit fractions",
+            "prompt_vi": "Chia cái bánh thành 6 phần bằng nhau, lấy 1 phần. Ta được:",
+            "prompt_en": "",
+            "options": [
+              "6/1 cái bánh",
+              "1/5 cái bánh",
+              "1/6 cái bánh",
+              "1/3 cái bánh"
+            ],
+            "answer_index": 2,
+            "hints": [
+              "Mẫu số là tổng số phần bằng nhau."
+            ],
+            "explanation_vi": "1 phần trên 6 phần = 1/6.",
+            "explanation_en": "1 phần trên 6 phần = 1/6."
+          },
+          {
+            "id": "toan_bgd_c1_numbers_p8",
+            "puzzle_type": "calc",
+            "title_vi": "Phép cộng có nhớ phạm vi 1 000",
+            "title_en": "Add within 1000",
+            "prompt_vi": "345 + 278 = ?",
+            "prompt_en": "",
+            "options": [
+              "613",
+              "523",
+              "633",
+              "623"
+            ],
+            "answer_index": 3,
+            "hints": [
+              "5+8=13 viết 3 nhớ 1."
+            ],
+            "explanation_vi": "345 + 278 = 623.",
+            "explanation_en": "345 + 278 = 623."
+          },
+          {
+            "id": "toan_bgd_c1_numbers_p9",
+            "puzzle_type": "calc",
+            "title_vi": "Phép trừ phạm vi 1 000",
+            "title_en": "Subtract within 1000",
+            "prompt_vi": "800 − 264 = ?",
+            "prompt_en": "",
+            "options": [
+              "536",
+              "546",
+              "636",
+              "526"
+            ],
+            "answer_index": 0,
+            "hints": [
+              "Trừ từ phải sang trái có nhớ."
+            ],
+            "explanation_vi": "800 − 264 = 536.",
+            "explanation_en": "800 − 264 = 536."
+          },
+          {
+            "id": "toan_bgd_c1_numbers_p10",
+            "puzzle_type": "word",
+            "title_vi": "Một phần mấy của số lượng",
+            "title_en": "Fraction of a group",
+            "prompt_vi": "1/4 của 32 bông hoa là mấy bông?",
+            "prompt_en": "",
+            "options": [
+              "4 bông hoa",
+              "8 bông hoa",
+              "12 bông hoa",
+              "6 bông hoa"
+            ],
+            "answer_index": 1,
+            "hints": [
+              "Lấy 32 chia 4."
+            ],
+            "explanation_vi": "32 : 4 = 8 bông hoa.",
+            "explanation_en": "32 : 4 = 8 bông hoa."
+          }
+        ]
+      },
+      "quiz_bank": [
+        {
+          "id": "toan_bgd_c1_numbers_q1",
+          "game_type": "quiz",
+          "skill": "math",
+          "prompt_en": "Muốn tìm một số hạng, ta lấy:",
+          "prompt_vi": "Muốn tìm một số hạng, ta lấy:",
+          "options": [
+            "Tổng trừ đi số hạng kia",
+            "Tổng cộng số hạng kia",
+            "Tổng nhân số hạng kia",
+            "Số hạng kia trừ tổng"
+          ],
+          "answer_index": 0,
+          "hint_vi": "Ví dụ: x + 25 = 60 -> x = 60 - 25.",
+          "explanation_vi": "Số hạng = Tổng − Số hạng kia.",
+          "audio_text": "Muốn tìm một số hạng, ta lấy:",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Số hạng = Tổng − Số hạng kia."
+        },
+        {
+          "id": "toan_bgd_c1_numbers_q2",
+          "game_type": "quiz",
+          "skill": "math",
+          "prompt_en": "Muốn tìm số bị trừ, ta lấy:",
+          "prompt_vi": "Muốn tìm số bị trừ, ta lấy:",
+          "options": [
+            "Hiệu trừ số trừ",
+            "Hiệu cộng với số trừ",
+            "Số trừ trừ hiệu",
+            "Hiệu nhân số trừ"
+          ],
+          "answer_index": 1,
+          "hint_vi": "Ví dụ: x - 15 = 40 -> x = 40 + 15.",
+          "explanation_vi": "Số bị trừ = Hiệu + Số trừ.",
+          "audio_text": "Muốn tìm số bị trừ, ta lấy:",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Số bị trừ = Hiệu + Số trừ."
+        },
+        {
+          "id": "toan_bgd_c1_numbers_q3",
+          "game_type": "quiz",
+          "skill": "math",
+          "prompt_en": "Muốn tìm một thừa số, ta lấy:",
+          "prompt_vi": "Muốn tìm một thừa số, ta lấy:",
+          "options": [
+            "Tích nhân thừa số kia",
+            "Tích cộng thừa số kia",
+            "Tích chia cho thừa số kia",
+            "Thừa số kia chia tích"
+          ],
+          "answer_index": 2,
+          "hint_vi": "Ví dụ: x × 6 = 42 -> x = 42 : 6.",
+          "explanation_vi": "Thừa số = Tích : Thừa số kia.",
+          "audio_text": "Muốn tìm một thừa số, ta lấy:",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Thừa số = Tích : Thừa số kia."
+        },
+        {
+          "id": "toan_bgd_c1_numbers_q4",
+          "game_type": "quiz",
+          "skill": "math",
+          "prompt_en": "Muốn tìm số bị chia, ta lấy:",
+          "prompt_vi": "Muốn tìm số bị chia, ta lấy:",
+          "options": [
+            "Số chia chia thương",
+            "Thương chia số chia",
+            "Thương cộng số chia",
+            "Thương nhân với số chia"
+          ],
+          "answer_index": 3,
+          "hint_vi": "Ví dụ: x : 7 = 8 -> x = 8 × 7.",
+          "explanation_vi": "Số bị chia = Thương × Số chia.",
+          "audio_text": "Muốn tìm số bị chia, ta lấy:",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Số bị chia = Thương × Số chia."
+        },
+        {
+          "id": "toan_bgd_c1_numbers_q5",
+          "game_type": "quiz",
+          "skill": "math",
+          "prompt_en": "7 × 8 bằng bao nhiêu?",
+          "prompt_vi": "7 × 8 bằng bao nhiêu?",
+          "options": [
+            "56",
+            "54",
+            "48",
+            "63"
+          ],
+          "answer_index": 0,
+          "hint_vi": "7 × 7 = 49, thêm 7 nữa.",
+          "explanation_vi": "7 × 8 = 56.",
+          "audio_text": "7 × 8 bằng bao nhiêu?",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "7 × 8 = 56."
+        },
+        {
+          "id": "toan_bgd_c1_numbers_q6",
+          "game_type": "quiz",
+          "skill": "math",
+          "prompt_en": "72 : 9 bằng bao nhiêu?",
+          "prompt_vi": "72 : 9 bằng bao nhiêu?",
+          "options": [
+            "9",
+            "8",
+            "6",
+            "7"
+          ],
+          "answer_index": 1,
+          "hint_vi": "9 × mấy bằng 72?",
+          "explanation_vi": "72 : 9 = 8.",
+          "audio_text": "72 : 9 bằng bao nhiêu?",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "72 : 9 = 8."
+        },
+        {
+          "id": "toan_bgd_c1_numbers_q7",
+          "game_type": "quiz",
+          "skill": "math",
+          "prompt_en": "Chia cái bánh thành 6 phần bằng nhau, lấy 1 phần. Ta được:",
+          "prompt_vi": "Chia cái bánh thành 6 phần bằng nhau, lấy 1 phần. Ta được:",
+          "options": [
+            "6/1 cái bánh",
+            "1/5 cái bánh",
+            "1/6 cái bánh",
+            "1/3 cái bánh"
+          ],
+          "answer_index": 2,
+          "hint_vi": "Mẫu số là tổng số phần bằng nhau.",
+          "explanation_vi": "1 phần trên 6 phần = 1/6.",
+          "audio_text": "Chia cái bánh thành 6 phần bằng nhau, lấy 1 phần. Ta được:",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "1 phần trên 6 phần = 1/6."
+        },
+        {
+          "id": "toan_bgd_c1_numbers_q8",
+          "game_type": "quiz",
+          "skill": "math",
+          "prompt_en": "345 + 278 = ?",
+          "prompt_vi": "345 + 278 = ?",
+          "options": [
+            "613",
+            "523",
+            "633",
+            "623"
+          ],
+          "answer_index": 3,
+          "hint_vi": "5+8=13 viết 3 nhớ 1.",
+          "explanation_vi": "345 + 278 = 623.",
+          "audio_text": "345 + 278 = ?",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "345 + 278 = 623."
+        },
+        {
+          "id": "toan_bgd_c1_numbers_q9",
+          "game_type": "quiz",
+          "skill": "math",
+          "prompt_en": "800 − 264 = ?",
+          "prompt_vi": "800 − 264 = ?",
+          "options": [
+            "536",
+            "546",
+            "636",
+            "526"
+          ],
+          "answer_index": 0,
+          "hint_vi": "Trừ từ phải sang trái có nhớ.",
+          "explanation_vi": "800 − 264 = 536.",
+          "audio_text": "800 − 264 = ?",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "800 − 264 = 536."
+        },
+        {
+          "id": "toan_bgd_c1_numbers_q10",
+          "game_type": "quiz",
+          "skill": "math",
+          "prompt_en": "1/4 của 32 bông hoa là mấy bông?",
+          "prompt_vi": "1/4 của 32 bông hoa là mấy bông?",
+          "options": [
+            "4 bông hoa",
+            "8 bông hoa",
+            "12 bông hoa",
+            "6 bông hoa"
+          ],
+          "answer_index": 1,
+          "hint_vi": "Lấy 32 chia 4.",
+          "explanation_vi": "32 : 4 = 8 bông hoa.",
+          "audio_text": "1/4 của 32 bông hoa là mấy bông?",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "32 : 4 = 8 bông hoa."
+        },
+        {
+          "id": "toan_bgd_c1_numbers_q11",
+          "game_type": "quiz",
+          "skill": "math",
+          "prompt_en": "Tìm x: x + 135 = 400",
+          "prompt_vi": "Tìm x: x + 135 = 400",
+          "options": [
+            "267",
+            "275",
+            "265",
+            "260"
+          ],
+          "answer_index": 2,
+          "hint_vi": "Tổng trừ số hạng đã biết.",
+          "explanation_vi": "400 − 135 = 265",
+          "audio_text": "Tìm x: x + 135 = 400",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "400 − 135 = 265"
+        },
+        {
+          "id": "toan_bgd_c1_numbers_q12",
+          "game_type": "quiz",
+          "skill": "math",
+          "prompt_en": "Tìm x: x − 240 = 315",
+          "prompt_vi": "Tìm x: x − 240 = 315",
+          "options": [
+            "557",
+            "550",
+            "565",
+            "555"
+          ],
+          "answer_index": 3,
+          "hint_vi": "Hiệu cộng số trừ.",
+          "explanation_vi": "315 + 240 = 555",
+          "audio_text": "Tìm x: x − 240 = 315",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "315 + 240 = 555"
+        },
+        {
+          "id": "toan_bgd_c1_numbers_q13",
+          "game_type": "quiz",
+          "skill": "math",
+          "prompt_en": "Tính: 6 × 9 = ?",
+          "prompt_vi": "Tính: 6 × 9 = ?",
+          "options": [
+            "54",
+            "64",
+            "49",
+            "56"
+          ],
+          "answer_index": 0,
+          "hint_vi": "Bảng nhân 6.",
+          "explanation_vi": "6 × 9 = 54",
+          "audio_text": "Tính: 6 × 9 = ?",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "6 × 9 = 54"
+        },
+        {
+          "id": "toan_bgd_c1_numbers_q14",
+          "game_type": "quiz",
+          "skill": "math",
+          "prompt_en": "Tính: 63 : 7 = ?",
+          "prompt_vi": "Tính: 63 : 7 = ?",
+          "options": [
+            "4",
+            "9",
+            "19",
+            "11"
+          ],
+          "answer_index": 1,
+          "hint_vi": "Bảng chia 7.",
+          "explanation_vi": "63 : 7 = 9",
+          "audio_text": "Tính: 63 : 7 = ?",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "63 : 7 = 9"
+        },
+        {
+          "id": "toan_bgd_c1_numbers_q15",
+          "game_type": "quiz",
+          "skill": "math",
+          "prompt_en": "Tính: 8 × 7 = ?",
+          "prompt_vi": "Tính: 8 × 7 = ?",
+          "options": [
+            "66",
+            "58",
+            "56",
+            "51"
+          ],
+          "answer_index": 2,
+          "hint_vi": "Bảng nhân 8.",
+          "explanation_vi": "8 × 7 = 56",
+          "audio_text": "Tính: 8 × 7 = ?",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "8 × 7 = 56"
+        }
+      ],
+      "metadata": {
+        "source_pdfs": [
+          "SGK - Toán 3 - Tập 1 - Chương trình mới.pdf"
+        ],
+        "curated_at": "2026-12-19"
+      }
+    },
+    {
+      "schema_version": "1.0.0",
+      "lesson_id": "toan_bgd_c2_geometry_t1",
+      "subject": "toan_bgd",
+      "content_lang": "vi",
+      "grade_level": "3",
+      "cefr": "A1",
+      "unit": "Tập 1 · Chủ đề 3 & 5",
+      "title": "Hình phẳng, Hình khối & Đơn vị đo (mm, g, ml, °C)",
+      "subtitle_vi": "Trung điểm đoạn thẳng, hình tròn (tâm, bán kính, đường kính), góc vuông, khối lập phương và mm, gam, ml, °C.",
+      "source_pdf": "SGK - Toán 3 - Tập 1 - Chương trình mới.pdf",
+      "theme": "math",
+      "estimated_minutes": 25,
+      "learning_objectives": [
+        "Nhận biết điểm ở giữa, trung điểm đoạn thẳng; tâm, bán kính, đường kính hình tròn.",
+        "Phân biệt góc vuông, góc không vuông; khối lập phương, khối hộp chữ nhật.",
+        "Đổi và tính với mi-li-mét (mm), gam (g), mi-li-lít (ml), độ C (°C)."
+      ],
+      "vocabulary": [],
+      "grammar_patterns": [],
+      "reading_dialogues": [
+        {
+          "id": "toan_bgd_c2_geometry_t1_read",
+          "title": "Nhân vật Nam, Mai, Việt, Mi & Rô-bốt · Hình phẳng, Hình khối & Đơn vị đo (mm, g, ml, °C)",
+          "lines": [
+            {
+              "speaker": "Rô-bốt",
+              "en": "Hình phẳng, Hình khối & Đơn vị đo (mm, g, ml, °C)",
+              "vi": "Chào các bạn! Hôm nay chúng ta cùng khám phá Hình phẳng, Hình khối & Đơn vị đo (mm, g, ml, °C)."
+            },
+            {
+              "speaker": "Nam & Mai",
+              "en": "Trung điểm đoạn thẳng, hình tròn (tâm, bán kính, đường kính), góc vuông, khối lập phương và mm, gam, ml, °C.",
+              "vi": "Trung điểm đoạn thẳng, hình tròn (tâm, bán kính, đường kính), góc vuông, khối lập phương và mm, gam, ml, °C."
+            },
+            {
+              "speaker": "Việt",
+              "en": "Nhận biết điểm ở giữa, trung điểm đoạn thẳng; tâm, bán kính, đường kính hình tròn.",
+              "vi": "Mục tiêu quan trọng: Nhận biết điểm ở giữa, trung điểm đoạn thẳng; tâm, bán kính, đường kính hình tròn."
+            }
+          ],
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Hình phẳng, Hình khối & Đơn vị đo (mm, g, ml, °C)"
+        }
+      ],
+      "math_blocks": {
+        "worked_examples": [
+          {
+            "id": "toan_bgd_c2_geometry_t1_ex1",
+            "title_vi": "Đường kính AB = 16 cm. Tính bán kính hình tròn.",
+            "title_en": "Đường kính AB = 16 cm. Tính bán kính hình tròn.",
+            "problem_vi": "Đường kính AB = 16 cm. Tính bán kính hình tròn.",
+            "problem_en": "Đường kính AB = 16 cm. Tính bán kính hình tròn.",
+            "steps": [
+              "Bán kính = Đường kính : 2",
+              "16 : 2 = 8 cm"
+            ],
+            "final_answer": "8 cm"
+          },
+          {
+            "id": "toan_bgd_c2_geometry_t1_ex2",
+            "title_vi": "Đổi: 3 l 250 ml = ? ml",
+            "title_en": "Đổi: 3 l 250 ml = ? ml",
+            "problem_vi": "Đổi: 3 l 250 ml = ? ml",
+            "problem_en": "Đổi: 3 l 250 ml = ? ml",
+            "steps": [
+              "1 l = 1 000 ml",
+              "3 000 + 250 = 3 250 ml"
+            ],
+            "final_answer": "3 250 ml"
+          },
+          {
+            "id": "toan_bgd_c2_geometry_t1_ex3",
+            "title_vi": "M là trung điểm đoạn thẳng CD dài 18 cm. Tính CM.",
+            "title_en": "M là trung điểm đoạn thẳng CD dài 18 cm. Tính CM.",
+            "problem_vi": "M là trung điểm đoạn thẳng CD dài 18 cm. Tính CM.",
+            "problem_en": "M là trung điểm đoạn thẳng CD dài 18 cm. Tính CM.",
+            "steps": [
+              "18 : 2 = 9 cm"
+            ],
+            "final_answer": "9 cm"
+          }
+        ],
+        "math_problems": [
+          {
+            "id": "toan_bgd_c2_geometry_t1_pr1",
+            "problem_type": "calc",
+            "prompt_vi": "Hình tròn có bán kính 7 cm. Đường kính dài mấy cm?",
+            "prompt_en": "Hình tròn có bán kính 7 cm. Đường kính dài mấy cm?",
+            "answer_num": 14,
+            "unit": "cm",
+            "tolerance": 0,
+            "steps_solution": [
+              "7 × 2 = 14"
+            ],
+            "hint_vi": "Nhân 2."
+          },
+          {
+            "id": "toan_bgd_c2_geometry_t1_pr2",
+            "problem_type": "calc",
+            "prompt_vi": "Hình tròn có đường kính 20 cm. Bán kính dài mấy cm?",
+            "prompt_en": "Hình tròn có đường kính 20 cm. Bán kính dài mấy cm?",
+            "answer_num": 10,
+            "unit": "cm",
+            "tolerance": 0,
+            "steps_solution": [
+              "20 : 2 = 10"
+            ],
+            "hint_vi": "Chia 2."
+          },
+          {
+            "id": "toan_bgd_c2_geometry_t1_pr3",
+            "problem_type": "calc",
+            "prompt_vi": "M là trung điểm đoạn AB = 24 cm. Độ dài AM là:",
+            "prompt_en": "M là trung điểm đoạn AB = 24 cm. Độ dài AM là:",
+            "answer_num": 12,
+            "unit": "cm",
+            "tolerance": 0,
+            "steps_solution": [
+              "24 : 2 = 12"
+            ],
+            "hint_vi": "Chia 2."
+          },
+          {
+            "id": "toan_bgd_c2_geometry_t1_pr4",
+            "problem_type": "calc",
+            "prompt_vi": "Đổi: 5 cm = ? mm",
+            "prompt_en": "Đổi: 5 cm = ? mm",
+            "answer_num": 50,
+            "unit": "mm",
+            "tolerance": 0,
+            "steps_solution": [
+              "5 × 10 = 50"
+            ],
+            "hint_vi": "1 cm = 10 mm."
+          },
+          {
+            "id": "toan_bgd_c2_geometry_t1_pr5",
+            "problem_type": "calc",
+            "prompt_vi": "Đổi: 300 mm = ? cm",
+            "prompt_en": "Đổi: 300 mm = ? cm",
+            "answer_num": 30,
+            "unit": "cm",
+            "tolerance": 0,
+            "steps_solution": [
+              "300 : 10 = 30"
+            ],
+            "hint_vi": "Chia 10."
+          },
+          {
+            "id": "toan_bgd_c2_geometry_t1_pr6",
+            "problem_type": "calc",
+            "prompt_vi": "Đổi: 2 kg 400 g = ? g",
+            "prompt_en": "Đổi: 2 kg 400 g = ? g",
+            "answer_num": 2400,
+            "unit": "g",
+            "tolerance": 0,
+            "steps_solution": [
+              "2000 + 400 = 2400"
+            ],
+            "hint_vi": "1 kg = 1000 g."
+          },
+          {
+            "id": "toan_bgd_c2_geometry_t1_pr7",
+            "problem_type": "calc",
+            "prompt_vi": "Đổi: 1 l − 350 ml = ? ml",
+            "prompt_en": "Đổi: 1 l − 350 ml = ? ml",
+            "answer_num": 650,
+            "unit": "ml",
+            "tolerance": 0,
+            "steps_solution": [
+              "1000 − 350 = 650"
+            ],
+            "hint_vi": "1 l = 1000 ml."
+          },
+          {
+            "id": "toan_bgd_c2_geometry_t1_pr8",
+            "problem_type": "calc",
+            "prompt_vi": "Khối lập phương có tổng cộng bao nhiêu đỉnh?",
+            "prompt_en": "Khối lập phương có tổng cộng bao nhiêu đỉnh?",
+            "answer_num": 8,
+            "unit": "đỉnh",
+            "tolerance": 0,
+            "steps_solution": [
+              "8 đỉnh"
+            ],
+            "hint_vi": "Đếm 4 đỉnh trên + 4 đỉnh dưới."
+          },
+          {
+            "id": "toan_bgd_c2_geometry_t1_pr9",
+            "problem_type": "word",
+            "prompt_vi": "Khối hộp chữ nhật có tổng cộng bao nhiêu cạnh?",
+            "prompt_en": "Khối hộp chữ nhật có tổng cộng bao nhiêu cạnh?",
+            "answer_num": 12,
+            "unit": "cạnh",
+            "tolerance": 0,
+            "steps_solution": [
+              "12 cạnh"
+            ],
+            "hint_vi": "4 dài + 4 rộng + 4 cao."
+          },
+          {
+            "id": "toan_bgd_c2_geometry_t1_pr10",
+            "problem_type": "word",
+            "prompt_vi": "Một gói kẹo nặng 250 g. Hỏi 4 gói kẹo như thế nặng bao nhiêu gam?",
+            "prompt_en": "Một gói kẹo nặng 250 g. Hỏi 4 gói kẹo như thế nặng bao nhiêu gam?",
+            "answer_num": 1000,
+            "unit": "g",
+            "tolerance": 0,
+            "steps_solution": [
+              "250 × 4 = 1000"
+            ],
+            "hint_vi": "Nhân 4."
+          },
+          {
+            "id": "toan_bgd_c2_geometry_t1_pr11",
+            "problem_type": "word",
+            "prompt_vi": "Nhiệt độ buổi sáng 22°C, buổi trưa tăng thêm 7°C. Trưa là bao nhiêu °C?",
+            "prompt_en": "Nhiệt độ buổi sáng 22°C, buổi trưa tăng thêm 7°C. Trưa là bao nhiêu °C?",
+            "answer_num": 29,
+            "unit": "°C",
+            "tolerance": 0,
+            "steps_solution": [
+              "22 + 7 = 29"
+            ],
+            "hint_vi": "Cộng thêm 7."
+          },
+          {
+            "id": "toan_bgd_c2_geometry_t1_pr12",
+            "problem_type": "word",
+            "prompt_vi": "Cắt sợi dây 1 m thành các đoạn dài 100 mm. Được mấy đoạn?",
+            "prompt_en": "Cắt sợi dây 1 m thành các đoạn dài 100 mm. Được mấy đoạn?",
+            "answer_num": 10,
+            "unit": "đoạn",
+            "tolerance": 0,
+            "steps_solution": [
+              "1 m = 1000 mm; 1000 : 100 = 10"
+            ],
+            "hint_vi": "Đổi 1 m = 1000 mm."
+          }
+        ],
+        "theory_puzzles": [
+          {
+            "id": "toan_bgd_c2_geometry_t1_p1",
+            "puzzle_type": "geo",
+            "title_vi": "Trung điểm đoạn thẳng",
+            "title_en": "Midpoint",
+            "prompt_vi": "M là trung điểm của đoạn thẳng AB = 12 cm. Độ dài AM là:",
+            "prompt_en": "",
+            "options": [
+              "6 cm",
+              "12 cm",
+              "4 cm",
+              "24 cm"
+            ],
+            "answer_index": 0,
+            "hints": [
+              "Trung điểm chia đôi đoạn thẳng."
+            ],
+            "explanation_vi": "12 : 2 = 6 cm.",
+            "explanation_en": "12 : 2 = 6 cm."
+          },
+          {
+            "id": "toan_bgd_c2_geometry_t1_p2",
+            "puzzle_type": "geo",
+            "title_vi": "Đường kính & Bán kính",
+            "title_en": "Diameter & Radius",
+            "prompt_vi": "Hình tròn có bán kính 5 cm thì đường kính dài:",
+            "prompt_en": "",
+            "options": [
+              "5 cm",
+              "10 cm",
+              "15 cm",
+              "2 cm"
+            ],
+            "answer_index": 1,
+            "hints": [
+              "Đường kính gấp 2 lần bán kính."
+            ],
+            "explanation_vi": "5 × 2 = 10 cm.",
+            "explanation_en": "5 × 2 = 10 cm."
+          },
+          {
+            "id": "toan_bgd_c2_geometry_t1_p3",
+            "puzzle_type": "geo",
+            "title_vi": "Góc vuông",
+            "title_en": "Right angle",
+            "prompt_vi": "Dụng cụ nào dùng để kiểm tra góc vuông?",
+            "prompt_en": "",
+            "options": [
+              "Cân đồng hồ",
+              "Nhiệt kế",
+              "Ê-ke",
+              "Com-pa"
+            ],
+            "answer_index": 2,
+            "hints": [
+              "Thước hình tam giác vuông."
+            ],
+            "explanation_vi": "Dùng ê-ke để kiểm tra và vẽ góc vuông.",
+            "explanation_en": "Dùng ê-ke để kiểm tra và vẽ góc vuông."
+          },
+          {
+            "id": "toan_bgd_c2_geometry_t1_p4",
+            "puzzle_type": "geo",
+            "title_vi": "Khối lập phương",
+            "title_en": "Cube",
+            "prompt_vi": "Khối lập phương có mấy mặt, mấy đỉnh và mấy cạnh?",
+            "prompt_en": "",
+            "options": [
+              "4 mặt, 6 đỉnh, 8 cạnh",
+              "6 mặt, 6 đỉnh, 6 cạnh",
+              "8 mặt, 12 đỉnh, 6 cạnh",
+              "6 mặt, 8 đỉnh, 12 cạnh"
+            ],
+            "answer_index": 3,
+            "hints": [
+              "Giống con xúc xắc vuông."
+            ],
+            "explanation_vi": "6 mặt hình vuông, 8 đỉnh, 12 cạnh.",
+            "explanation_en": "6 mặt hình vuông, 8 đỉnh, 12 cạnh."
+          },
+          {
+            "id": "toan_bgd_c2_geometry_t1_p5",
+            "puzzle_type": "unit",
+            "title_vi": "Đơn vị mi-li-mét",
+            "title_en": "Millimeter",
+            "prompt_vi": "1 cm bằng bao nhiêu mi-li-mét (mm)?",
+            "prompt_en": "",
+            "options": [
+              "10 mm",
+              "100 mm",
+              "1 000 mm",
+              "5 mm"
+            ],
+            "answer_index": 0,
+            "hints": [
+              "Đọc vạch nhỏ trên thước kẻ."
+            ],
+            "explanation_vi": "1 cm = 10 mm; 1 m = 1 000 mm.",
+            "explanation_en": "1 cm = 10 mm; 1 m = 1 000 mm."
+          },
+          {
+            "id": "toan_bgd_c2_geometry_t1_p6",
+            "puzzle_type": "unit",
+            "title_vi": "Đơn vị gam",
+            "title_en": "Gram",
+            "prompt_vi": "1 kg bằng bao nhiêu gam (g)?",
+            "prompt_en": "",
+            "options": [
+              "100 g",
+              "1 000 g",
+              "500 g",
+              "10 g"
+            ],
+            "answer_index": 1,
+            "hints": [
+              "Kí-lô-gam gấp 1000 lần gam."
+            ],
+            "explanation_vi": "1 kg = 1 000 g.",
+            "explanation_en": "1 kg = 1 000 g."
+          },
+          {
+            "id": "toan_bgd_c2_geometry_t1_p7",
+            "puzzle_type": "unit",
+            "title_vi": "Đơn vị mi-li-lít",
+            "title_en": "Milliliter",
+            "prompt_vi": "1 lít bằng bao nhiêu mi-li-lít (ml)?",
+            "prompt_en": "",
+            "options": [
+              "10 ml",
+              "500 ml",
+              "1 000 ml",
+              "100 ml"
+            ],
+            "answer_index": 2,
+            "hints": [
+              "Chai nước 1 lít = 1 000 ml."
+            ],
+            "explanation_vi": "1 l = 1 000 ml.",
+            "explanation_en": "1 l = 1 000 ml."
+          },
+          {
+            "id": "toan_bgd_c2_geometry_t1_p8",
+            "puzzle_type": "unit",
+            "title_vi": "Đo nhiệt độ",
+            "title_en": "Temperature",
+            "prompt_vi": "Nhiệt độ sôi của nước và nhiệt độ nước đá đang tan là:",
+            "prompt_en": "",
+            "options": [
+              "0°C và 100°C",
+              "50°C và 10°C",
+              "100°C và 37°C",
+              "100°C và 0°C"
+            ],
+            "answer_index": 3,
+            "hints": [
+              "Dùng nhiệt kế đo độ C."
+            ],
+            "explanation_vi": "Nước sôi 100°C, nước đá tan 0°C.",
+            "explanation_en": "Nước sôi 100°C, nước đá tan 0°C."
+          },
+          {
+            "id": "toan_bgd_c2_geometry_t1_p9",
+            "puzzle_type": "geo",
+            "title_vi": "Hình chữ nhật",
+            "title_en": "Rectangle",
+            "prompt_vi": "Hình chữ nhật có đặc điểm nào sau đây?",
+            "prompt_en": "",
+            "options": [
+              "4 góc vuông, 2 cạnh dài bằng nhau và 2 cạnh ngắn bằng nhau",
+              "4 cạnh bằng nhau và 4 góc nhọn",
+              "Chỉ có 2 góc vuông",
+              "3 đỉnh và 3 cạnh"
+            ],
+            "answer_index": 0,
+            "hints": [
+              "Góc vuông ở 4 đỉnh."
+            ],
+            "explanation_vi": "4 góc vuông, cặp cạnh đối bằng nhau.",
+            "explanation_en": "4 góc vuông, cặp cạnh đối bằng nhau."
+          },
+          {
+            "id": "toan_bgd_c2_geometry_t1_p10",
+            "puzzle_type": "geo",
+            "title_vi": "Vẽ đường tròn",
+            "title_en": "Drawing a circle",
+            "prompt_vi": "Dụng cụ dùng để vẽ hình tròn là:",
+            "prompt_en": "",
+            "options": [
+              "Cân đĩa",
+              "Com-pa",
+              "Ê-ke",
+              "Nhiệt kế"
+            ],
+            "answer_index": 1,
+            "hints": [
+              "Có đầu kim và đầu chì."
+            ],
+            "explanation_vi": "Com-pa dùng để vẽ đường tròn.",
+            "explanation_en": "Com-pa dùng để vẽ đường tròn."
+          }
+        ]
+      },
+      "quiz_bank": [
+        {
+          "id": "toan_bgd_c2_geometry_t1_q1",
+          "game_type": "quiz",
+          "skill": "math",
+          "prompt_en": "M là trung điểm của đoạn thẳng AB = 12 cm. Độ dài AM là:",
+          "prompt_vi": "M là trung điểm của đoạn thẳng AB = 12 cm. Độ dài AM là:",
+          "options": [
+            "6 cm",
+            "12 cm",
+            "4 cm",
+            "24 cm"
+          ],
+          "answer_index": 0,
+          "hint_vi": "Trung điểm chia đôi đoạn thẳng.",
+          "explanation_vi": "12 : 2 = 6 cm.",
+          "audio_text": "M là trung điểm của đoạn thẳng AB = 12 cm. Độ dài AM là:",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "12 : 2 = 6 cm."
+        },
+        {
+          "id": "toan_bgd_c2_geometry_t1_q2",
+          "game_type": "quiz",
+          "skill": "math",
+          "prompt_en": "Hình tròn có bán kính 5 cm thì đường kính dài:",
+          "prompt_vi": "Hình tròn có bán kính 5 cm thì đường kính dài:",
+          "options": [
+            "5 cm",
+            "10 cm",
+            "15 cm",
+            "2 cm"
+          ],
+          "answer_index": 1,
+          "hint_vi": "Đường kính gấp 2 lần bán kính.",
+          "explanation_vi": "5 × 2 = 10 cm.",
+          "audio_text": "Hình tròn có bán kính 5 cm thì đường kính dài:",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "5 × 2 = 10 cm."
+        },
+        {
+          "id": "toan_bgd_c2_geometry_t1_q3",
+          "game_type": "quiz",
+          "skill": "math",
+          "prompt_en": "Dụng cụ nào dùng để kiểm tra góc vuông?",
+          "prompt_vi": "Dụng cụ nào dùng để kiểm tra góc vuông?",
+          "options": [
+            "Cân đồng hồ",
+            "Nhiệt kế",
+            "Ê-ke",
+            "Com-pa"
+          ],
+          "answer_index": 2,
+          "hint_vi": "Thước hình tam giác vuông.",
+          "explanation_vi": "Dùng ê-ke để kiểm tra và vẽ góc vuông.",
+          "audio_text": "Dụng cụ nào dùng để kiểm tra góc vuông?",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Dùng ê-ke để kiểm tra và vẽ góc vuông."
+        },
+        {
+          "id": "toan_bgd_c2_geometry_t1_q4",
+          "game_type": "quiz",
+          "skill": "math",
+          "prompt_en": "Khối lập phương có mấy mặt, mấy đỉnh và mấy cạnh?",
+          "prompt_vi": "Khối lập phương có mấy mặt, mấy đỉnh và mấy cạnh?",
+          "options": [
+            "4 mặt, 6 đỉnh, 8 cạnh",
+            "6 mặt, 6 đỉnh, 6 cạnh",
+            "8 mặt, 12 đỉnh, 6 cạnh",
+            "6 mặt, 8 đỉnh, 12 cạnh"
+          ],
+          "answer_index": 3,
+          "hint_vi": "Giống con xúc xắc vuông.",
+          "explanation_vi": "6 mặt hình vuông, 8 đỉnh, 12 cạnh.",
+          "audio_text": "Khối lập phương có mấy mặt, mấy đỉnh và mấy cạnh?",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "6 mặt hình vuông, 8 đỉnh, 12 cạnh."
+        },
+        {
+          "id": "toan_bgd_c2_geometry_t1_q5",
+          "game_type": "quiz",
+          "skill": "math",
+          "prompt_en": "1 cm bằng bao nhiêu mi-li-mét (mm)?",
+          "prompt_vi": "1 cm bằng bao nhiêu mi-li-mét (mm)?",
+          "options": [
+            "10 mm",
+            "100 mm",
+            "1 000 mm",
+            "5 mm"
+          ],
+          "answer_index": 0,
+          "hint_vi": "Đọc vạch nhỏ trên thước kẻ.",
+          "explanation_vi": "1 cm = 10 mm; 1 m = 1 000 mm.",
+          "audio_text": "1 cm bằng bao nhiêu mi-li-mét (mm)?",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "1 cm = 10 mm; 1 m = 1 000 mm."
+        },
+        {
+          "id": "toan_bgd_c2_geometry_t1_q6",
+          "game_type": "quiz",
+          "skill": "math",
+          "prompt_en": "1 kg bằng bao nhiêu gam (g)?",
+          "prompt_vi": "1 kg bằng bao nhiêu gam (g)?",
+          "options": [
+            "100 g",
+            "1 000 g",
+            "500 g",
+            "10 g"
+          ],
+          "answer_index": 1,
+          "hint_vi": "Kí-lô-gam gấp 1000 lần gam.",
+          "explanation_vi": "1 kg = 1 000 g.",
+          "audio_text": "1 kg bằng bao nhiêu gam (g)?",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "1 kg = 1 000 g."
+        },
+        {
+          "id": "toan_bgd_c2_geometry_t1_q7",
+          "game_type": "quiz",
+          "skill": "math",
+          "prompt_en": "1 lít bằng bao nhiêu mi-li-lít (ml)?",
+          "prompt_vi": "1 lít bằng bao nhiêu mi-li-lít (ml)?",
+          "options": [
+            "10 ml",
+            "500 ml",
+            "1 000 ml",
+            "100 ml"
+          ],
+          "answer_index": 2,
+          "hint_vi": "Chai nước 1 lít = 1 000 ml.",
+          "explanation_vi": "1 l = 1 000 ml.",
+          "audio_text": "1 lít bằng bao nhiêu mi-li-lít (ml)?",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "1 l = 1 000 ml."
+        },
+        {
+          "id": "toan_bgd_c2_geometry_t1_q8",
+          "game_type": "quiz",
+          "skill": "math",
+          "prompt_en": "Nhiệt độ sôi của nước và nhiệt độ nước đá đang tan là:",
+          "prompt_vi": "Nhiệt độ sôi của nước và nhiệt độ nước đá đang tan là:",
+          "options": [
+            "0°C và 100°C",
+            "50°C và 10°C",
+            "100°C và 37°C",
+            "100°C và 0°C"
+          ],
+          "answer_index": 3,
+          "hint_vi": "Dùng nhiệt kế đo độ C.",
+          "explanation_vi": "Nước sôi 100°C, nước đá tan 0°C.",
+          "audio_text": "Nhiệt độ sôi của nước và nhiệt độ nước đá đang tan là:",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Nước sôi 100°C, nước đá tan 0°C."
+        },
+        {
+          "id": "toan_bgd_c2_geometry_t1_q9",
+          "game_type": "quiz",
+          "skill": "math",
+          "prompt_en": "Hình chữ nhật có đặc điểm nào sau đây?",
+          "prompt_vi": "Hình chữ nhật có đặc điểm nào sau đây?",
+          "options": [
+            "4 góc vuông, 2 cạnh dài bằng nhau và 2 cạnh ngắn bằng nhau",
+            "4 cạnh bằng nhau và 4 góc nhọn",
+            "Chỉ có 2 góc vuông",
+            "3 đỉnh và 3 cạnh"
+          ],
+          "answer_index": 0,
+          "hint_vi": "Góc vuông ở 4 đỉnh.",
+          "explanation_vi": "4 góc vuông, cặp cạnh đối bằng nhau.",
+          "audio_text": "Hình chữ nhật có đặc điểm nào sau đây?",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "4 góc vuông, cặp cạnh đối bằng nhau."
+        },
+        {
+          "id": "toan_bgd_c2_geometry_t1_q10",
+          "game_type": "quiz",
+          "skill": "math",
+          "prompt_en": "Dụng cụ dùng để vẽ hình tròn là:",
+          "prompt_vi": "Dụng cụ dùng để vẽ hình tròn là:",
+          "options": [
+            "Cân đĩa",
+            "Com-pa",
+            "Ê-ke",
+            "Nhiệt kế"
+          ],
+          "answer_index": 1,
+          "hint_vi": "Có đầu kim và đầu chì.",
+          "explanation_vi": "Com-pa dùng để vẽ đường tròn.",
+          "audio_text": "Dụng cụ dùng để vẽ hình tròn là:",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Com-pa dùng để vẽ đường tròn."
+        },
+        {
+          "id": "toan_bgd_c2_geometry_t1_q11",
+          "game_type": "quiz",
+          "skill": "math",
+          "prompt_en": "Hình tròn có bán kính 7 cm. Đường kính dài mấy cm?",
+          "prompt_vi": "Hình tròn có bán kính 7 cm. Đường kính dài mấy cm?",
+          "options": [
+            "9 cm",
+            "16 cm",
+            "14 cm",
+            "24 cm"
+          ],
+          "answer_index": 2,
+          "hint_vi": "Nhân 2.",
+          "explanation_vi": "7 × 2 = 14",
+          "audio_text": "Hình tròn có bán kính 7 cm. Đường kính dài mấy cm?",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "7 × 2 = 14"
+        },
+        {
+          "id": "toan_bgd_c2_geometry_t1_q12",
+          "game_type": "quiz",
+          "skill": "math",
+          "prompt_en": "Hình tròn có đường kính 20 cm. Bán kính dài mấy cm?",
+          "prompt_vi": "Hình tròn có đường kính 20 cm. Bán kính dài mấy cm?",
+          "options": [
+            "5 cm",
+            "20 cm",
+            "12 cm",
+            "10 cm"
+          ],
+          "answer_index": 3,
+          "hint_vi": "Chia 2.",
+          "explanation_vi": "20 : 2 = 10",
+          "audio_text": "Hình tròn có đường kính 20 cm. Bán kính dài mấy cm?",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "20 : 2 = 10"
+        },
+        {
+          "id": "toan_bgd_c2_geometry_t1_q13",
+          "game_type": "quiz",
+          "skill": "math",
+          "prompt_en": "M là trung điểm đoạn AB = 24 cm. Độ dài AM là:",
+          "prompt_vi": "M là trung điểm đoạn AB = 24 cm. Độ dài AM là:",
+          "options": [
+            "12 cm",
+            "22 cm",
+            "7 cm",
+            "14 cm"
+          ],
+          "answer_index": 0,
+          "hint_vi": "Chia 2.",
+          "explanation_vi": "24 : 2 = 12",
+          "audio_text": "M là trung điểm đoạn AB = 24 cm. Độ dài AM là:",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "24 : 2 = 12"
+        },
+        {
+          "id": "toan_bgd_c2_geometry_t1_q14",
+          "game_type": "quiz",
+          "skill": "math",
+          "prompt_en": "Đổi: 5 cm = ? mm",
+          "prompt_vi": "Đổi: 5 cm = ? mm",
+          "options": [
+            "60 mm",
+            "50 mm",
+            "45 mm",
+            "52 mm"
+          ],
+          "answer_index": 1,
+          "hint_vi": "1 cm = 10 mm.",
+          "explanation_vi": "5 × 10 = 50",
+          "audio_text": "Đổi: 5 cm = ? mm",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "5 × 10 = 50"
+        },
+        {
+          "id": "toan_bgd_c2_geometry_t1_q15",
+          "game_type": "quiz",
+          "skill": "math",
+          "prompt_en": "Đổi: 300 mm = ? cm",
+          "prompt_vi": "Đổi: 300 mm = ? cm",
+          "options": [
+            "32 cm",
+            "40 cm",
+            "30 cm",
+            "25 cm"
+          ],
+          "answer_index": 2,
+          "hint_vi": "Chia 10.",
+          "explanation_vi": "300 : 10 = 30",
+          "audio_text": "Đổi: 300 mm = ? cm",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "300 : 10 = 30"
+        }
+      ],
+      "metadata": {
+        "source_pdfs": [
+          "SGK - Toán 3 - Tập 1 - Chương trình mới.pdf"
+        ],
+        "curated_at": "2026-12-19"
+      }
+    },
+    {
+      "schema_version": "1.0.0",
+      "lesson_id": "toan_bgd_c3_calc_1000",
+      "subject": "toan_bgd",
+      "content_lang": "vi",
+      "grade_level": "3",
+      "cefr": "A1",
+      "unit": "Tập 1 · Chủ đề 4, 6 & 7",
+      "title": "Nhân chia phạm vi 100–1 000 & Biểu thức số",
+      "subtitle_vi": "Gấp/giảm một số lần, chia có dư, nhân chia số có 2–3 chữ số và tính giá trị biểu thức.",
+      "source_pdf": "SGK - Toán 3 - Tập 1 - Chương trình mới.pdf",
+      "theme": "math",
+      "estimated_minutes": 25,
+      "learning_objectives": [
+        "Thực hiện nhân chia số có hai, ba chữ số với số có một chữ số (kể cả phép chia có dư).",
+        "Giải bài toán bằng hai bước tính; gấp lên / giảm đi một số lần.",
+        "Tính đúng giá trị biểu thức số theo quy tắc thứ tự phép tính."
+      ],
+      "vocabulary": [],
+      "grammar_patterns": [],
+      "reading_dialogues": [
+        {
+          "id": "toan_bgd_c3_calc_1000_read",
+          "title": "Nhân vật Nam, Mai, Việt, Mi & Rô-bốt · Nhân chia phạm vi 100–1 000 & Biểu thức số",
+          "lines": [
+            {
+              "speaker": "Rô-bốt",
+              "en": "Nhân chia phạm vi 100–1 000 & Biểu thức số",
+              "vi": "Chào các bạn! Hôm nay chúng ta cùng khám phá Nhân chia phạm vi 100–1 000 & Biểu thức số."
+            },
+            {
+              "speaker": "Nam & Mai",
+              "en": "Gấp/giảm một số lần, chia có dư, nhân chia số có 2–3 chữ số và tính giá trị biểu thức.",
+              "vi": "Gấp/giảm một số lần, chia có dư, nhân chia số có 2–3 chữ số và tính giá trị biểu thức."
+            },
+            {
+              "speaker": "Việt",
+              "en": "Thực hiện nhân chia số có hai, ba chữ số với số có một chữ số (kể cả phép chia có dư).",
+              "vi": "Mục tiêu quan trọng: Thực hiện nhân chia số có hai, ba chữ số với số có một chữ số (kể cả phép chia có dư)."
+            }
+          ],
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Nhân chia phạm vi 100–1 000 & Biểu thức số"
+        }
+      ],
+      "math_blocks": {
+        "worked_examples": [
+          {
+            "id": "toan_bgd_c3_calc_1000_ex1",
+            "title_vi": "Tính giá trị biểu thức: 120 − (35 + 25)",
+            "title_en": "Tính giá trị biểu thức: 120 − (35 + 25)",
+            "problem_vi": "Tính giá trị biểu thức: 120 − (35 + 25)",
+            "problem_en": "Tính giá trị biểu thức: 120 − (35 + 25)",
+            "steps": [
+              "Trong ngoặc trước: 35 + 25 = 60",
+              "120 − 60 = 60"
+            ],
+            "final_answer": "60"
+          },
+          {
+            "id": "toan_bgd_c3_calc_1000_ex2",
+            "title_vi": "Chia 58 cho 7 được thương và số dư là bao nhiêu?",
+            "title_en": "Chia 58 cho 7 được thương và số dư là bao nhiêu?",
+            "problem_vi": "Chia 58 cho 7 được thương và số dư là bao nhiêu?",
+            "problem_en": "Chia 58 cho 7 được thương và số dư là bao nhiêu?",
+            "steps": [
+              "7 × 8 = 56",
+              "58 − 56 = 2 (dư 2 < 7)"
+            ],
+            "final_answer": "8 dư 2"
+          },
+          {
+            "id": "toan_bgd_c3_calc_1000_ex3",
+            "title_vi": "Bao gạo nặng 24 kg, bao ngô nhẹ hơn 4 lần. Cả 2 bao nặng:",
+            "title_en": "Bao gạo nặng 24 kg, bao ngô nhẹ hơn 4 lần. Cả 2 bao nặng:",
+            "problem_vi": "Bao gạo nặng 24 kg, bao ngô nhẹ hơn 4 lần. Cả 2 bao nặng:",
+            "problem_en": "Bao gạo nặng 24 kg, bao ngô nhẹ hơn 4 lần. Cả 2 bao nặng:",
+            "steps": [
+              "Bao ngô: 24 : 4 = 6 kg",
+              "Tổng: 24 + 6 = 30 kg"
+            ],
+            "final_answer": "30 kg"
+          }
+        ],
+        "math_problems": [
+          {
+            "id": "toan_bgd_c3_calc_1000_pr1",
+            "problem_type": "calc",
+            "prompt_vi": "Tính: 27 × 3 = ?",
+            "prompt_en": "Tính: 27 × 3 = ?",
+            "answer_num": 81,
+            "unit": "",
+            "tolerance": 0,
+            "steps_solution": [
+              "27 × 3 = 81"
+            ],
+            "hint_vi": "Nhân từ hàng đơn vị."
+          },
+          {
+            "id": "toan_bgd_c3_calc_1000_pr2",
+            "problem_type": "calc",
+            "prompt_vi": "Tính: 124 × 4 = ?",
+            "prompt_en": "Tính: 124 × 4 = ?",
+            "answer_num": 496,
+            "unit": "",
+            "tolerance": 0,
+            "steps_solution": [
+              "124 × 4 = 496"
+            ],
+            "hint_vi": "100×4 + 24×4."
+          },
+          {
+            "id": "toan_bgd_c3_calc_1000_pr3",
+            "problem_type": "calc",
+            "prompt_vi": "Tính: 84 : 3 = ?",
+            "prompt_en": "Tính: 84 : 3 = ?",
+            "answer_num": 28,
+            "unit": "",
+            "tolerance": 0,
+            "steps_solution": [
+              "84 : 3 = 28"
+            ],
+            "hint_vi": "8:3=2 dư 2, 24:3=8."
+          },
+          {
+            "id": "toan_bgd_c3_calc_1000_pr4",
+            "problem_type": "calc",
+            "prompt_vi": "Tính: 648 : 6 = ?",
+            "prompt_en": "Tính: 648 : 6 = ?",
+            "answer_num": 108,
+            "unit": "",
+            "tolerance": 0,
+            "steps_solution": [
+              "648 : 6 = 108"
+            ],
+            "hint_vi": "Chú ý số 0 ở hàng chục."
+          },
+          {
+            "id": "toan_bgd_c3_calc_1000_pr5",
+            "problem_type": "calc",
+            "prompt_vi": "Phép chia 47 : 5 có số dư là:",
+            "prompt_en": "Phép chia 47 : 5 có số dư là:",
+            "answer_num": 2,
+            "unit": "",
+            "tolerance": 0,
+            "steps_solution": [
+              "5×9=45, dư 2"
+            ],
+            "hint_vi": "47 − 45 = 2."
+          },
+          {
+            "id": "toan_bgd_c3_calc_1000_pr6",
+            "problem_type": "calc",
+            "prompt_vi": "Số dư lớn nhất có thể khi chia cho 8 là:",
+            "prompt_en": "Số dư lớn nhất có thể khi chia cho 8 là:",
+            "answer_num": 7,
+            "unit": "",
+            "tolerance": 0,
+            "steps_solution": [
+              "Số dư < 8 nên lớn nhất là 7"
+            ],
+            "hint_vi": "8 − 1 = 7."
+          },
+          {
+            "id": "toan_bgd_c3_calc_1000_pr7",
+            "problem_type": "calc",
+            "prompt_vi": "Tính: 15 + 25 × 4 = ?",
+            "prompt_en": "Tính: 15 + 25 × 4 = ?",
+            "answer_num": 115,
+            "unit": "",
+            "tolerance": 0,
+            "steps_solution": [
+              "25×4=100, 15+100=115"
+            ],
+            "hint_vi": "Nhân trước cộng sau."
+          },
+          {
+            "id": "toan_bgd_c3_calc_1000_pr8",
+            "problem_type": "calc",
+            "prompt_vi": "Tính: (15 + 25) × 4 = ?",
+            "prompt_en": "Tính: (15 + 25) × 4 = ?",
+            "answer_num": 160,
+            "unit": "",
+            "tolerance": 0,
+            "steps_solution": [
+              "40 × 4 = 160"
+            ],
+            "hint_vi": "Trong ngoặc trước."
+          },
+          {
+            "id": "toan_bgd_c3_calc_1000_pr9",
+            "problem_type": "word",
+            "prompt_vi": "Gấp 18 lên 5 lần được:",
+            "prompt_en": "Gấp 18 lên 5 lần được:",
+            "answer_num": 90,
+            "unit": "",
+            "tolerance": 0,
+            "steps_solution": [
+              "18 × 5 = 90"
+            ],
+            "hint_vi": "Phép nhân."
+          },
+          {
+            "id": "toan_bgd_c3_calc_1000_pr10",
+            "problem_type": "word",
+            "prompt_vi": "Giảm 63 đi 9 lần được:",
+            "prompt_en": "Giảm 63 đi 9 lần được:",
+            "answer_num": 7,
+            "unit": "",
+            "tolerance": 0,
+            "steps_solution": [
+              "63 : 9 = 7"
+            ],
+            "hint_vi": "Phép chia."
+          },
+          {
+            "id": "toan_bgd_c3_calc_1000_pr11",
+            "problem_type": "word",
+            "prompt_vi": "Số 42 gấp số 7 mấy lần?",
+            "prompt_en": "Số 42 gấp số 7 mấy lần?",
+            "answer_num": 6,
+            "unit": "lần",
+            "tolerance": 0,
+            "steps_solution": [
+              "42 : 7 = 6"
+            ],
+            "hint_vi": "Số lớn : số bé."
+          },
+          {
+            "id": "toan_bgd_c3_calc_1000_pr12",
+            "problem_type": "word",
+            "prompt_vi": "Hộp 1 có 14 cái kẹo, hộp 2 gấp đôi hộp 1. Tổng số kẹo 2 hộp là:",
+            "prompt_en": "Hộp 1 có 14 cái kẹo, hộp 2 gấp đôi hộp 1. Tổng số kẹo 2 hộp là:",
+            "answer_num": 42,
+            "unit": "cái",
+            "tolerance": 0,
+            "steps_solution": [
+              "14×2 = 28; 14+28 = 42"
+            ],
+            "hint_vi": "2 bước tính."
+          }
+        ],
+        "theory_puzzles": [
+          {
+            "id": "toan_bgd_c3_calc_1000_p1",
+            "puzzle_type": "rule",
+            "title_vi": "Thứ tự tính biểu thức không ngoặc",
+            "title_en": "Order of operations",
+            "prompt_vi": "Trong biểu thức chỉ có cộng và trừ (hoặc chỉ nhân và chia), ta tính:",
+            "prompt_en": "",
+            "options": [
+              "Từ trái sang phải",
+              "Từ phải sang trái",
+              "Nhân trước cộng sau",
+              "Tùy ý"
+            ],
+            "answer_index": 0,
+            "hints": [
+              "Làm tuần tự từ đầu đến cuối."
+            ],
+            "explanation_vi": "Tính từ trái sang phải.",
+            "explanation_en": "Tính từ trái sang phải."
+          },
+          {
+            "id": "toan_bgd_c3_calc_1000_p2",
+            "puzzle_type": "rule",
+            "title_vi": "Biểu thức có cộng/trừ và nhân/chia",
+            "title_en": "Mixed operations",
+            "prompt_vi": "Trong biểu thức có cả cộng, trừ, nhân, chia (không ngoặc), ta làm:",
+            "prompt_en": "",
+            "options": [
+              "Chia trước nhân sau",
+              "Nhân, chia trước; cộng, trừ sau",
+              "Từ trái sang phải bất kể dấu",
+              "Cộng, trừ trước; nhân, chia sau"
+            ],
+            "answer_index": 1,
+            "hints": [
+              "Ưu tiên × và :."
+            ],
+            "explanation_vi": "Nhân chia trước, cộng trừ sau.",
+            "explanation_en": "Nhân chia trước, cộng trừ sau."
+          },
+          {
+            "id": "toan_bgd_c3_calc_1000_p3",
+            "puzzle_type": "rule",
+            "title_vi": "Biểu thức có dấu ngoặc ( )",
+            "title_en": "Parentheses",
+            "prompt_vi": "Trong biểu thức có dấu ngoặc ( ), ta thực hiện:",
+            "prompt_en": "",
+            "options": [
+              "Ngoài ngoặc trước",
+              "Từ phải sang trái",
+              "Trong ngoặc trước, ngoài ngoặc sau",
+              "Nhân chia trước ngoặc"
+            ],
+            "answer_index": 2,
+            "hints": [
+              "Dấu ngoặc luôn được ưu tiên số 1."
+            ],
+            "explanation_vi": "Thực hiện phép tính trong dấu ngoặc trước.",
+            "explanation_en": "Thực hiện phép tính trong dấu ngoặc trước."
+          },
+          {
+            "id": "toan_bgd_c3_calc_1000_p4",
+            "puzzle_type": "theory",
+            "title_vi": "Phép chia có dư",
+            "title_en": "Division with remainder",
+            "prompt_vi": "Trong phép chia có dư, số dư luôn phải:",
+            "prompt_en": "",
+            "options": [
+              "Lớn hơn số chia",
+              "Bằng số chia",
+              "Lớn hơn thương",
+              "Nhỏ hơn số chia"
+            ],
+            "answer_index": 3,
+            "hints": [
+              "Ví dụ chia cho 5 thì dư lớn nhất là 4."
+            ],
+            "explanation_vi": "Số dư luôn < số chia.",
+            "explanation_en": "Số dư luôn < số chia."
+          },
+          {
+            "id": "toan_bgd_c3_calc_1000_p5",
+            "puzzle_type": "theory",
+            "title_vi": "Gấp lên một số lần",
+            "title_en": "Multiply by times",
+            "prompt_vi": "Muốn gấp một số lên một số lần, ta:",
+            "prompt_en": "",
+            "options": [
+              "Lấy số đó nhân với số lần",
+              "Lấy số đó cộng với số lần",
+              "Lấy số đó chia cho số lần",
+              "Lấy số lần trừ số đó"
+            ],
+            "answer_index": 0,
+            "hints": [
+              "Ví dụ gấp 6 lên 4 lần: 6 × 4."
+            ],
+            "explanation_vi": "Gấp lên -> Phép nhân.",
+            "explanation_en": "Gấp lên -> Phép nhân."
+          },
+          {
+            "id": "toan_bgd_c3_calc_1000_p6",
+            "puzzle_type": "theory",
+            "title_vi": "Giảm đi một số lần",
+            "title_en": "Divide by times",
+            "prompt_vi": "Muốn giảm một số đi một số lần, ta:",
+            "prompt_en": "",
+            "options": [
+              "Lấy số đó trừ đi số lần",
+              "Lấy số đó chia cho số lần",
+              "Lấy số đó nhân số lần",
+              "Cộng thêm số lần"
+            ],
+            "answer_index": 1,
+            "hints": [
+              "Ví dụ giảm 24 đi 3 lần: 24 : 3."
+            ],
+            "explanation_vi": "Giảm đi -> Phép chia.",
+            "explanation_en": "Giảm đi -> Phép chia."
+          },
+          {
+            "id": "toan_bgd_c3_calc_1000_p7",
+            "puzzle_type": "calc",
+            "title_vi": "So sánh số lớn gấp mấy lần số bé",
+            "title_en": "How many times larger",
+            "prompt_vi": "Số 36 gấp số 9 mấy lần?",
+            "prompt_en": "",
+            "options": [
+              "27 lần",
+              "3 lần",
+              "4 lần",
+              "5 lần"
+            ],
+            "answer_index": 2,
+            "hints": [
+              "Lấy số lớn chia số bé."
+            ],
+            "explanation_vi": "36 : 9 = 4 lần.",
+            "explanation_en": "36 : 9 = 4 lần."
+          },
+          {
+            "id": "toan_bgd_c3_calc_1000_p8",
+            "puzzle_type": "calc",
+            "title_vi": "Giá trị biểu thức",
+            "title_en": "Expression value",
+            "prompt_vi": "Giá trị của biểu thức 20 + 15 × 2 là:",
+            "prompt_en": "",
+            "options": [
+              "35",
+              "37",
+              "70",
+              "50"
+            ],
+            "answer_index": 3,
+            "hints": [
+              "Nhân trước: 15×2 = 30."
+            ],
+            "explanation_vi": "20 + 30 = 50.",
+            "explanation_en": "20 + 30 = 50."
+          },
+          {
+            "id": "toan_bgd_c3_calc_1000_p9",
+            "puzzle_type": "calc",
+            "title_vi": "Biểu thức có ngoặc",
+            "title_en": "With parentheses",
+            "prompt_vi": "Giá trị của biểu thức (20 + 15) × 2 là:",
+            "prompt_en": "",
+            "options": [
+              "70",
+              "50",
+              "40",
+              "55"
+            ],
+            "answer_index": 0,
+            "hints": [
+              "Tính trong ngoặc trước: 35 × 2."
+            ],
+            "explanation_vi": "35 × 2 = 70.",
+            "explanation_en": "35 × 2 = 70."
+          },
+          {
+            "id": "toan_bgd_c3_calc_1000_p10",
+            "puzzle_type": "word",
+            "title_vi": "Bài toán 2 bước tính",
+            "title_en": "Two-step problem",
+            "prompt_vi": "Thùng 1 có 18 lít dầu, thùng 2 gấp 3 lần thùng 1. Cả 2 thùng có:",
+            "prompt_en": "",
+            "options": [
+              "54 lít",
+              "72 lít",
+              "21 lít",
+              "36 lít"
+            ],
+            "answer_index": 1,
+            "hints": [
+              "Bước 1 tìm thùng 2 (54), bước 2 cộng lại."
+            ],
+            "explanation_vi": "18 + 54 = 72 lít.",
+            "explanation_en": "18 + 54 = 72 lít."
+          }
+        ]
+      },
+      "quiz_bank": [
+        {
+          "id": "toan_bgd_c3_calc_1000_q1",
+          "game_type": "quiz",
+          "skill": "math",
+          "prompt_en": "Trong biểu thức chỉ có cộng và trừ (hoặc chỉ nhân và chia), ta tính:",
+          "prompt_vi": "Trong biểu thức chỉ có cộng và trừ (hoặc chỉ nhân và chia), ta tính:",
+          "options": [
+            "Từ trái sang phải",
+            "Từ phải sang trái",
+            "Nhân trước cộng sau",
+            "Tùy ý"
+          ],
+          "answer_index": 0,
+          "hint_vi": "Làm tuần tự từ đầu đến cuối.",
+          "explanation_vi": "Tính từ trái sang phải.",
+          "audio_text": "Trong biểu thức chỉ có cộng và trừ (hoặc chỉ nhân và chia), ta tính:",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Tính từ trái sang phải."
+        },
+        {
+          "id": "toan_bgd_c3_calc_1000_q2",
+          "game_type": "quiz",
+          "skill": "math",
+          "prompt_en": "Trong biểu thức có cả cộng, trừ, nhân, chia (không ngoặc), ta làm:",
+          "prompt_vi": "Trong biểu thức có cả cộng, trừ, nhân, chia (không ngoặc), ta làm:",
+          "options": [
+            "Chia trước nhân sau",
+            "Nhân, chia trước; cộng, trừ sau",
+            "Từ trái sang phải bất kể dấu",
+            "Cộng, trừ trước; nhân, chia sau"
+          ],
+          "answer_index": 1,
+          "hint_vi": "Ưu tiên × và :.",
+          "explanation_vi": "Nhân chia trước, cộng trừ sau.",
+          "audio_text": "Trong biểu thức có cả cộng, trừ, nhân, chia (không ngoặc), ta làm:",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Nhân chia trước, cộng trừ sau."
+        },
+        {
+          "id": "toan_bgd_c3_calc_1000_q3",
+          "game_type": "quiz",
+          "skill": "math",
+          "prompt_en": "Trong biểu thức có dấu ngoặc ( ), ta thực hiện:",
+          "prompt_vi": "Trong biểu thức có dấu ngoặc ( ), ta thực hiện:",
+          "options": [
+            "Ngoài ngoặc trước",
+            "Từ phải sang trái",
+            "Trong ngoặc trước, ngoài ngoặc sau",
+            "Nhân chia trước ngoặc"
+          ],
+          "answer_index": 2,
+          "hint_vi": "Dấu ngoặc luôn được ưu tiên số 1.",
+          "explanation_vi": "Thực hiện phép tính trong dấu ngoặc trước.",
+          "audio_text": "Trong biểu thức có dấu ngoặc ( ), ta thực hiện:",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Thực hiện phép tính trong dấu ngoặc trước."
+        },
+        {
+          "id": "toan_bgd_c3_calc_1000_q4",
+          "game_type": "quiz",
+          "skill": "math",
+          "prompt_en": "Trong phép chia có dư, số dư luôn phải:",
+          "prompt_vi": "Trong phép chia có dư, số dư luôn phải:",
+          "options": [
+            "Lớn hơn số chia",
+            "Bằng số chia",
+            "Lớn hơn thương",
+            "Nhỏ hơn số chia"
+          ],
+          "answer_index": 3,
+          "hint_vi": "Ví dụ chia cho 5 thì dư lớn nhất là 4.",
+          "explanation_vi": "Số dư luôn < số chia.",
+          "audio_text": "Trong phép chia có dư, số dư luôn phải:",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Số dư luôn < số chia."
+        },
+        {
+          "id": "toan_bgd_c3_calc_1000_q5",
+          "game_type": "quiz",
+          "skill": "math",
+          "prompt_en": "Muốn gấp một số lên một số lần, ta:",
+          "prompt_vi": "Muốn gấp một số lên một số lần, ta:",
+          "options": [
+            "Lấy số đó nhân với số lần",
+            "Lấy số đó cộng với số lần",
+            "Lấy số đó chia cho số lần",
+            "Lấy số lần trừ số đó"
+          ],
+          "answer_index": 0,
+          "hint_vi": "Ví dụ gấp 6 lên 4 lần: 6 × 4.",
+          "explanation_vi": "Gấp lên -> Phép nhân.",
+          "audio_text": "Muốn gấp một số lên một số lần, ta:",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Gấp lên -> Phép nhân."
+        },
+        {
+          "id": "toan_bgd_c3_calc_1000_q6",
+          "game_type": "quiz",
+          "skill": "math",
+          "prompt_en": "Muốn giảm một số đi một số lần, ta:",
+          "prompt_vi": "Muốn giảm một số đi một số lần, ta:",
+          "options": [
+            "Lấy số đó trừ đi số lần",
+            "Lấy số đó chia cho số lần",
+            "Lấy số đó nhân số lần",
+            "Cộng thêm số lần"
+          ],
+          "answer_index": 1,
+          "hint_vi": "Ví dụ giảm 24 đi 3 lần: 24 : 3.",
+          "explanation_vi": "Giảm đi -> Phép chia.",
+          "audio_text": "Muốn giảm một số đi một số lần, ta:",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Giảm đi -> Phép chia."
+        },
+        {
+          "id": "toan_bgd_c3_calc_1000_q7",
+          "game_type": "quiz",
+          "skill": "math",
+          "prompt_en": "Số 36 gấp số 9 mấy lần?",
+          "prompt_vi": "Số 36 gấp số 9 mấy lần?",
+          "options": [
+            "27 lần",
+            "3 lần",
+            "4 lần",
+            "5 lần"
+          ],
+          "answer_index": 2,
+          "hint_vi": "Lấy số lớn chia số bé.",
+          "explanation_vi": "36 : 9 = 4 lần.",
+          "audio_text": "Số 36 gấp số 9 mấy lần?",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "36 : 9 = 4 lần."
+        },
+        {
+          "id": "toan_bgd_c3_calc_1000_q8",
+          "game_type": "quiz",
+          "skill": "math",
+          "prompt_en": "Giá trị của biểu thức 20 + 15 × 2 là:",
+          "prompt_vi": "Giá trị của biểu thức 20 + 15 × 2 là:",
+          "options": [
+            "35",
+            "37",
+            "70",
+            "50"
+          ],
+          "answer_index": 3,
+          "hint_vi": "Nhân trước: 15×2 = 30.",
+          "explanation_vi": "20 + 30 = 50.",
+          "audio_text": "Giá trị của biểu thức 20 + 15 × 2 là:",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "20 + 30 = 50."
+        },
+        {
+          "id": "toan_bgd_c3_calc_1000_q9",
+          "game_type": "quiz",
+          "skill": "math",
+          "prompt_en": "Giá trị của biểu thức (20 + 15) × 2 là:",
+          "prompt_vi": "Giá trị của biểu thức (20 + 15) × 2 là:",
+          "options": [
+            "70",
+            "50",
+            "40",
+            "55"
+          ],
+          "answer_index": 0,
+          "hint_vi": "Tính trong ngoặc trước: 35 × 2.",
+          "explanation_vi": "35 × 2 = 70.",
+          "audio_text": "Giá trị của biểu thức (20 + 15) × 2 là:",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "35 × 2 = 70."
+        },
+        {
+          "id": "toan_bgd_c3_calc_1000_q10",
+          "game_type": "quiz",
+          "skill": "math",
+          "prompt_en": "Thùng 1 có 18 lít dầu, thùng 2 gấp 3 lần thùng 1. Cả 2 thùng có:",
+          "prompt_vi": "Thùng 1 có 18 lít dầu, thùng 2 gấp 3 lần thùng 1. Cả 2 thùng có:",
+          "options": [
+            "54 lít",
+            "72 lít",
+            "21 lít",
+            "36 lít"
+          ],
+          "answer_index": 1,
+          "hint_vi": "Bước 1 tìm thùng 2 (54), bước 2 cộng lại.",
+          "explanation_vi": "18 + 54 = 72 lít.",
+          "audio_text": "Thùng 1 có 18 lít dầu, thùng 2 gấp 3 lần thùng 1. Cả 2 thùng có:",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "18 + 54 = 72 lít."
+        },
+        {
+          "id": "toan_bgd_c3_calc_1000_q11",
+          "game_type": "quiz",
+          "skill": "math",
+          "prompt_en": "Tính: 27 × 3 = ?",
+          "prompt_vi": "Tính: 27 × 3 = ?",
+          "options": [
+            "91",
+            "83",
+            "81",
+            "76"
+          ],
+          "answer_index": 2,
+          "hint_vi": "Nhân từ hàng đơn vị.",
+          "explanation_vi": "27 × 3 = 81",
+          "audio_text": "Tính: 27 × 3 = ?",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "27 × 3 = 81"
+        },
+        {
+          "id": "toan_bgd_c3_calc_1000_q12",
+          "game_type": "quiz",
+          "skill": "math",
+          "prompt_en": "Tính: 124 × 4 = ?",
+          "prompt_vi": "Tính: 124 × 4 = ?",
+          "options": [
+            "506",
+            "491",
+            "498",
+            "496"
+          ],
+          "answer_index": 3,
+          "hint_vi": "100×4 + 24×4.",
+          "explanation_vi": "124 × 4 = 496",
+          "audio_text": "Tính: 124 × 4 = ?",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "124 × 4 = 496"
+        },
+        {
+          "id": "toan_bgd_c3_calc_1000_q13",
+          "game_type": "quiz",
+          "skill": "math",
+          "prompt_en": "Tính: 84 : 3 = ?",
+          "prompt_vi": "Tính: 84 : 3 = ?",
+          "options": [
+            "28",
+            "38",
+            "23",
+            "30"
+          ],
+          "answer_index": 0,
+          "hint_vi": "8:3=2 dư 2, 24:3=8.",
+          "explanation_vi": "84 : 3 = 28",
+          "audio_text": "Tính: 84 : 3 = ?",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "84 : 3 = 28"
+        },
+        {
+          "id": "toan_bgd_c3_calc_1000_q14",
+          "game_type": "quiz",
+          "skill": "math",
+          "prompt_en": "Tính: 648 : 6 = ?",
+          "prompt_vi": "Tính: 648 : 6 = ?",
+          "options": [
+            "110",
+            "108",
+            "103",
+            "118"
+          ],
+          "answer_index": 1,
+          "hint_vi": "Chú ý số 0 ở hàng chục.",
+          "explanation_vi": "648 : 6 = 108",
+          "audio_text": "Tính: 648 : 6 = ?",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "648 : 6 = 108"
+        },
+        {
+          "id": "toan_bgd_c3_calc_1000_q15",
+          "game_type": "quiz",
+          "skill": "math",
+          "prompt_en": "Phép chia 47 : 5 có số dư là:",
+          "prompt_vi": "Phép chia 47 : 5 có số dư là:",
+          "options": [
+            "12",
+            "4",
+            "2",
+            "0"
+          ],
+          "answer_index": 2,
+          "hint_vi": "47 − 45 = 2.",
+          "explanation_vi": "5×9=45, dư 2",
+          "audio_text": "Phép chia 47 : 5 có số dư là:",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "5×9=45, dư 2"
+        }
+      ],
+      "metadata": {
+        "source_pdfs": [
+          "SGK - Toán 3 - Tập 1 - Chương trình mới.pdf"
+        ],
+        "curated_at": "2026-12-19"
+      }
+    },
+    {
+      "schema_version": "1.0.0",
+      "lesson_id": "toan_bgd_c4_10000_area",
+      "subject": "toan_bgd",
+      "content_lang": "vi",
+      "grade_level": "3",
+      "cefr": "A1",
+      "unit": "Tập 2 · Chủ đề 8–10",
+      "title": "Số đến 10 000, La Mã, Chu vi & Diện tích (cm²)",
+      "subtitle_vi": "Các số đến 10 000, chữ số La Mã, làm tròn, chu vi – diện tích hình chữ nhật, hình vuông và nhân chia 10 000.",
+      "source_pdf": "SGK - Toán 3 - Tập 2 - Chương trình mới.pdf",
+      "theme": "math",
+      "estimated_minutes": 25,
+      "learning_objectives": [
+        "Đọc viết, so sánh, làm tròn số đến 10 000 và đọc chữ số La Mã (I đến XX).",
+        "Tính chu vi hình tam giác, tứ giác, hình chữ nhật, hình vuông.",
+        "Tính diện tích hình chữ nhật, hình vuông theo đơn vị xăng-ti-mét vuông (cm²)."
+      ],
+      "vocabulary": [],
+      "grammar_patterns": [],
+      "reading_dialogues": [
+        {
+          "id": "toan_bgd_c4_10000_area_read",
+          "title": "Nhân vật Nam, Mai, Việt, Mi & Rô-bốt · Số đến 10 000, La Mã, Chu vi & Diện tích (cm²)",
+          "lines": [
+            {
+              "speaker": "Rô-bốt",
+              "en": "Số đến 10 000, La Mã, Chu vi & Diện tích (cm²)",
+              "vi": "Chào các bạn! Hôm nay chúng ta cùng khám phá Số đến 10 000, La Mã, Chu vi & Diện tích (cm²)."
+            },
+            {
+              "speaker": "Nam & Mai",
+              "en": "Các số đến 10 000, chữ số La Mã, làm tròn, chu vi – diện tích hình chữ nhật, hình vuông và nhân chia 10 000.",
+              "vi": "Các số đến 10 000, chữ số La Mã, làm tròn, chu vi – diện tích hình chữ nhật, hình vuông và nhân chia 10 000."
+            },
+            {
+              "speaker": "Việt",
+              "en": "Đọc viết, so sánh, làm tròn số đến 10 000 và đọc chữ số La Mã (I đến XX).",
+              "vi": "Mục tiêu quan trọng: Đọc viết, so sánh, làm tròn số đến 10 000 và đọc chữ số La Mã (I đến XX)."
+            }
+          ],
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Số đến 10 000, La Mã, Chu vi & Diện tích (cm²)"
+        }
+      ],
+      "math_blocks": {
+        "worked_examples": [
+          {
+            "id": "toan_bgd_c4_10000_area_ex1",
+            "title_vi": "Hình chữ nhật dài 12 cm, rộng 5 cm. Tính chu vi và diện tích.",
+            "title_en": "Hình chữ nhật dài 12 cm, rộng 5 cm. Tính chu vi và diện tích.",
+            "problem_vi": "Hình chữ nhật dài 12 cm, rộng 5 cm. Tính chu vi và diện tích.",
+            "problem_en": "Hình chữ nhật dài 12 cm, rộng 5 cm. Tính chu vi và diện tích.",
+            "steps": [
+              "Chu vi: (12 + 5) × 2 = 34 cm",
+              "Diện tích: 12 × 5 = 60 cm²"
+            ],
+            "final_answer": "34 cm và 60 cm²"
+          },
+          {
+            "id": "toan_bgd_c4_10000_area_ex2",
+            "title_vi": "Tính: 1 425 × 3",
+            "title_en": "Tính: 1 425 × 3",
+            "problem_vi": "Tính: 1 425 × 3",
+            "problem_en": "Tính: 1 425 × 3",
+            "steps": [
+              "Nhân lần lượt từ phải sang trái: 4 275"
+            ],
+            "final_answer": "4 275"
+          },
+          {
+            "id": "toan_bgd_c4_10000_area_ex3",
+            "title_vi": "Tính: 4 824 : 4",
+            "title_en": "Tính: 4 824 : 4",
+            "problem_vi": "Tính: 4 824 : 4",
+            "problem_en": "Tính: 4 824 : 4",
+            "steps": [
+              "Chia lần lượt từ trái sang phải: 1 206"
+            ],
+            "final_answer": "1 206"
+          }
+        ],
+        "math_problems": [
+          {
+            "id": "toan_bgd_c4_10000_area_pr1",
+            "problem_type": "calc",
+            "prompt_vi": "Viết số La Mã XVI sang số tự nhiên:",
+            "prompt_en": "Viết số La Mã XVI sang số tự nhiên:",
+            "answer_num": 16,
+            "unit": "",
+            "tolerance": 0,
+            "steps_solution": [
+              "10 + 5 + 1 = 16"
+            ],
+            "hint_vi": "X=10, VI=6."
+          },
+          {
+            "id": "toan_bgd_c4_10000_area_pr2",
+            "problem_type": "calc",
+            "prompt_vi": "Viết số La Mã XIX sang số tự nhiên:",
+            "prompt_en": "Viết số La Mã XIX sang số tự nhiên:",
+            "answer_num": 19,
+            "unit": "",
+            "tolerance": 0,
+            "steps_solution": [
+              "10 + 9 = 19"
+            ],
+            "hint_vi": "X=10, IX=9."
+          },
+          {
+            "id": "toan_bgd_c4_10000_area_pr3",
+            "problem_type": "calc",
+            "prompt_vi": "Tính: 3 450 + 2 180 = ?",
+            "prompt_en": "Tính: 3 450 + 2 180 = ?",
+            "answer_num": 5630,
+            "unit": "",
+            "tolerance": 0,
+            "steps_solution": [
+              "3450 + 2180 = 5630"
+            ],
+            "hint_vi": "Cộng theo cột."
+          },
+          {
+            "id": "toan_bgd_c4_10000_area_pr4",
+            "problem_type": "calc",
+            "prompt_vi": "Tính: 8 500 − 2 750 = ?",
+            "prompt_en": "Tính: 8 500 − 2 750 = ?",
+            "answer_num": 5750,
+            "unit": "",
+            "tolerance": 0,
+            "steps_solution": [
+              "8500 − 2750 = 5750"
+            ],
+            "hint_vi": "Trừ theo cột."
+          },
+          {
+            "id": "toan_bgd_c4_10000_area_pr5",
+            "problem_type": "calc",
+            "prompt_vi": "Tính: 1 205 × 4 = ?",
+            "prompt_en": "Tính: 1 205 × 4 = ?",
+            "answer_num": 4820,
+            "unit": "",
+            "tolerance": 0,
+            "steps_solution": [
+              "1205 × 4 = 4820"
+            ],
+            "hint_vi": "Nhân 4."
+          },
+          {
+            "id": "toan_bgd_c4_10000_area_pr6",
+            "problem_type": "calc",
+            "prompt_vi": "Tính: 6 318 : 3 = ?",
+            "prompt_en": "Tính: 6 318 : 3 = ?",
+            "answer_num": 2106,
+            "unit": "",
+            "tolerance": 0,
+            "steps_solution": [
+              "6318 : 3 = 2106"
+            ],
+            "hint_vi": "Chú ý chữ số 0."
+          },
+          {
+            "id": "toan_bgd_c4_10000_area_pr7",
+            "problem_type": "calc",
+            "prompt_vi": "Hình chữ nhật dài 9 cm, rộng 6 cm. Chu vi bằng mấy cm?",
+            "prompt_en": "Hình chữ nhật dài 9 cm, rộng 6 cm. Chu vi bằng mấy cm?",
+            "answer_num": 30,
+            "unit": "cm",
+            "tolerance": 0,
+            "steps_solution": [
+              "(9 + 6) × 2 = 30"
+            ],
+            "hint_vi": "Cộng dài rộng rồi nhân 2."
+          },
+          {
+            "id": "toan_bgd_c4_10000_area_pr8",
+            "problem_type": "calc",
+            "prompt_vi": "Hình chữ nhật dài 9 cm, rộng 6 cm. Diện tích bằng mấy cm²?",
+            "prompt_en": "Hình chữ nhật dài 9 cm, rộng 6 cm. Diện tích bằng mấy cm²?",
+            "answer_num": 54,
+            "unit": "cm²",
+            "tolerance": 0,
+            "steps_solution": [
+              "9 × 6 = 54"
+            ],
+            "hint_vi": "Dài × Rộng."
+          },
+          {
+            "id": "toan_bgd_c4_10000_area_pr9",
+            "problem_type": "word",
+            "prompt_vi": "Hình vuông có cạnh 8 cm. Chu vi bằng mấy cm?",
+            "prompt_en": "Hình vuông có cạnh 8 cm. Chu vi bằng mấy cm?",
+            "answer_num": 32,
+            "unit": "cm",
+            "tolerance": 0,
+            "steps_solution": [
+              "8 × 4 = 32"
+            ],
+            "hint_vi": "Cạnh × 4."
+          },
+          {
+            "id": "toan_bgd_c4_10000_area_pr10",
+            "problem_type": "word",
+            "prompt_vi": "Hình vuông có cạnh 8 cm. Diện tích bằng mấy cm²?",
+            "prompt_en": "Hình vuông có cạnh 8 cm. Diện tích bằng mấy cm²?",
+            "answer_num": 64,
+            "unit": "cm²",
+            "tolerance": 0,
+            "steps_solution": [
+              "8 × 8 = 64"
+            ],
+            "hint_vi": "Cạnh × Cạnh."
+          },
+          {
+            "id": "toan_bgd_c4_10000_area_pr11",
+            "problem_type": "word",
+            "prompt_vi": "Hình vuông có chu vi 28 cm. Diện tích bằng mấy cm²?",
+            "prompt_en": "Hình vuông có chu vi 28 cm. Diện tích bằng mấy cm²?",
+            "answer_num": 49,
+            "unit": "cm²",
+            "tolerance": 0,
+            "steps_solution": [
+              "Cạnh = 28:4 = 7; S = 7×7 = 49"
+            ],
+            "hint_vi": "Tìm cạnh trước."
+          },
+          {
+            "id": "toan_bgd_c4_10000_area_pr12",
+            "problem_type": "word",
+            "prompt_vi": "Hình chữ nhật có diện tích 48 cm², chiều rộng 6 cm. Chiều dài là mấy cm?",
+            "prompt_en": "Hình chữ nhật có diện tích 48 cm², chiều rộng 6 cm. Chiều dài là mấy cm?",
+            "answer_num": 8,
+            "unit": "cm",
+            "tolerance": 0,
+            "steps_solution": [
+              "48 : 6 = 8"
+            ],
+            "hint_vi": "Diện tích : Chiều rộng."
+          }
+        ],
+        "theory_puzzles": [
+          {
+            "id": "toan_bgd_c4_10000_area_p1",
+            "puzzle_type": "roman",
+            "title_vi": "Chữ số La Mã cơ bản",
+            "title_en": "Roman numerals",
+            "prompt_vi": "Các kí hiệu I, V, X trong chữ số La Mã lần lượt là:",
+            "prompt_en": "",
+            "options": [
+              "1, 5, 10",
+              "1, 10, 5",
+              "5, 10, 100",
+              "1, 4, 9"
+            ],
+            "answer_index": 0,
+            "hints": [
+              "Xem mặt đồng hồ La Mã."
+            ],
+            "explanation_vi": "I = 1, V = 5, X = 10.",
+            "explanation_en": "I = 1, V = 5, X = 10."
+          },
+          {
+            "id": "toan_bgd_c4_10000_area_p2",
+            "puzzle_type": "roman",
+            "title_vi": "Số IV và IX",
+            "title_en": "IV and IX",
+            "prompt_vi": "Số IV và IX trong hệ thập phân là:",
+            "prompt_en": "",
+            "options": [
+              "6 và 11",
+              "4 và 9",
+              "3 và 8",
+              "5 và 10"
+            ],
+            "answer_index": 1,
+            "hints": [
+              "I đứng trước V/X thì trừ đi 1."
+            ],
+            "explanation_vi": "IV = 5−1 = 4; IX = 10−1 = 9.",
+            "explanation_en": "IV = 5−1 = 4; IX = 10−1 = 9."
+          },
+          {
+            "id": "toan_bgd_c4_10000_area_p3",
+            "puzzle_type": "roman",
+            "title_vi": "Số XIV",
+            "title_en": "Roman XIV",
+            "prompt_vi": "Số XIV đọc là:",
+            "prompt_en": "",
+            "options": [
+              "9",
+              "16",
+              "14",
+              "15"
+            ],
+            "answer_index": 2,
+            "hints": [
+              "X (10) + IV (4)."
+            ],
+            "explanation_vi": "XIV = 14.",
+            "explanation_en": "XIV = 14."
+          },
+          {
+            "id": "toan_bgd_c4_10000_area_p4",
+            "puzzle_type": "round",
+            "title_vi": "Làm tròn đến hàng trăm",
+            "title_en": "Round to hundred",
+            "prompt_vi": "Làm tròn 3 472 đến hàng trăm gần nhất:",
+            "prompt_en": "",
+            "options": [
+              "3 400",
+              "4 000",
+              "3 000",
+              "3 500"
+            ],
+            "answer_index": 3,
+            "hints": [
+              "Chữ số hàng chục là 7 ≥ 5."
+            ],
+            "explanation_vi": "3 472 -> 3 500.",
+            "explanation_en": "3 472 -> 3 500."
+          },
+          {
+            "id": "toan_bgd_c4_10000_area_p5",
+            "puzzle_type": "geo",
+            "title_vi": "Chu vi hình chữ nhật",
+            "title_en": "Rectangle perimeter",
+            "prompt_vi": "Công thức tính chu vi hình chữ nhật (cùng đơn vị đo) là:",
+            "prompt_en": "",
+            "options": [
+              "(Chiều dài + Chiều rộng) × 2",
+              "Chiều dài × Chiều rộng",
+              "Chiều dài + Chiều rộng",
+              "Cạnh × 4"
+            ],
+            "answer_index": 0,
+            "hints": [
+              "Tổng 4 cạnh."
+            ],
+            "explanation_vi": "P = (a + b) × 2.",
+            "explanation_en": "P = (a + b) × 2."
+          },
+          {
+            "id": "toan_bgd_c4_10000_area_p6",
+            "puzzle_type": "geo",
+            "title_vi": "Diện tích hình chữ nhật",
+            "title_en": "Rectangle area",
+            "prompt_vi": "Công thức tính diện tích hình chữ nhật (cùng đơn vị đo) là:",
+            "prompt_en": "",
+            "options": [
+              "Chiều dài + Chiều rộng",
+              "Chiều dài × Chiều rộng",
+              "Cạnh × Cạnh",
+              "(Chiều dài + Chiều rộng) × 2"
+            ],
+            "answer_index": 1,
+            "hints": [
+              "Đơn vị diện tích là cm²."
+            ],
+            "explanation_vi": "S = a × b.",
+            "explanation_en": "S = a × b."
+          },
+          {
+            "id": "toan_bgd_c4_10000_area_p7",
+            "puzzle_type": "geo",
+            "title_vi": "Chu vi & Diện tích hình vuông",
+            "title_en": "Square P & A",
+            "prompt_vi": "Hình vuông cạnh a có chu vi và diện tích là:",
+            "prompt_en": "",
+            "options": [
+              "Chu vi = a + 4; Diện tích = a × 2",
+              "Chu vi = a × a; Diện tích = a × 4",
+              "Chu vi = a × 4; Diện tích = a × a",
+              "Chu vi = a × 2; Diện tích = a × 4"
+            ],
+            "answer_index": 2,
+            "hints": [
+              "4 cạnh bằng nhau."
+            ],
+            "explanation_vi": "P = a × 4; S = a × a.",
+            "explanation_en": "P = a × 4; S = a × a."
+          },
+          {
+            "id": "toan_bgd_c4_10000_area_p8",
+            "puzzle_type": "unit",
+            "title_vi": "Đơn vị cm²",
+            "title_en": "Square cm",
+            "prompt_vi": "Xăng-ti-mét vuông (cm²) là diện tích của hình vuông có cạnh dài:",
+            "prompt_en": "",
+            "options": [
+              "1 m",
+              "1 mm",
+              "10 cm",
+              "1 cm"
+            ],
+            "answer_index": 3,
+            "hints": [
+              "Ô vuông 1 cm × 1 cm."
+            ],
+            "explanation_vi": "1 cm² là diện tích hình vuông cạnh 1 cm.",
+            "explanation_en": "1 cm² là diện tích hình vuông cạnh 1 cm."
+          },
+          {
+            "id": "toan_bgd_c4_10000_area_p9",
+            "puzzle_type": "calc",
+            "title_vi": "Số liền sau của 9 999",
+            "title_en": "Successor of 9999",
+            "prompt_vi": "Số liền sau của 9 999 là:",
+            "prompt_en": "",
+            "options": [
+              "10 000",
+              "9 998",
+              "10 001",
+              "9 900"
+            ],
+            "answer_index": 0,
+            "hints": [
+              "9 999 + 1."
+            ],
+            "explanation_vi": "10 000 (mười nghìn).",
+            "explanation_en": "10 000 (mười nghìn)."
+          },
+          {
+            "id": "toan_bgd_c4_10000_area_p10",
+            "puzzle_type": "geo",
+            "title_vi": "Chu vi hình tam giác",
+            "title_en": "Triangle perimeter",
+            "prompt_vi": "Chu vi hình tam giác có 3 cạnh 5 cm, 7 cm, 8 cm là:",
+            "prompt_en": "",
+            "options": [
+              "12 cm",
+              "20 cm",
+              "40 cm",
+              "15 cm"
+            ],
+            "answer_index": 1,
+            "hints": [
+              "Cộng độ dài 3 cạnh."
+            ],
+            "explanation_vi": "5 + 7 + 8 = 20 cm.",
+            "explanation_en": "5 + 7 + 8 = 20 cm."
+          }
+        ]
+      },
+      "quiz_bank": [
+        {
+          "id": "toan_bgd_c4_10000_area_q1",
+          "game_type": "quiz",
+          "skill": "math",
+          "prompt_en": "Các kí hiệu I, V, X trong chữ số La Mã lần lượt là:",
+          "prompt_vi": "Các kí hiệu I, V, X trong chữ số La Mã lần lượt là:",
+          "options": [
+            "1, 5, 10",
+            "1, 10, 5",
+            "5, 10, 100",
+            "1, 4, 9"
+          ],
+          "answer_index": 0,
+          "hint_vi": "Xem mặt đồng hồ La Mã.",
+          "explanation_vi": "I = 1, V = 5, X = 10.",
+          "audio_text": "Các kí hiệu I, V, X trong chữ số La Mã lần lượt là:",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "I = 1, V = 5, X = 10."
+        },
+        {
+          "id": "toan_bgd_c4_10000_area_q2",
+          "game_type": "quiz",
+          "skill": "math",
+          "prompt_en": "Số IV và IX trong hệ thập phân là:",
+          "prompt_vi": "Số IV và IX trong hệ thập phân là:",
+          "options": [
+            "6 và 11",
+            "4 và 9",
+            "3 và 8",
+            "5 và 10"
+          ],
+          "answer_index": 1,
+          "hint_vi": "I đứng trước V/X thì trừ đi 1.",
+          "explanation_vi": "IV = 5−1 = 4; IX = 10−1 = 9.",
+          "audio_text": "Số IV và IX trong hệ thập phân là:",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "IV = 5−1 = 4; IX = 10−1 = 9."
+        },
+        {
+          "id": "toan_bgd_c4_10000_area_q3",
+          "game_type": "quiz",
+          "skill": "math",
+          "prompt_en": "Số XIV đọc là:",
+          "prompt_vi": "Số XIV đọc là:",
+          "options": [
+            "9",
+            "16",
+            "14",
+            "15"
+          ],
+          "answer_index": 2,
+          "hint_vi": "X (10) + IV (4).",
+          "explanation_vi": "XIV = 14.",
+          "audio_text": "Số XIV đọc là:",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "XIV = 14."
+        },
+        {
+          "id": "toan_bgd_c4_10000_area_q4",
+          "game_type": "quiz",
+          "skill": "math",
+          "prompt_en": "Làm tròn 3 472 đến hàng trăm gần nhất:",
+          "prompt_vi": "Làm tròn 3 472 đến hàng trăm gần nhất:",
+          "options": [
+            "3 400",
+            "4 000",
+            "3 000",
+            "3 500"
+          ],
+          "answer_index": 3,
+          "hint_vi": "Chữ số hàng chục là 7 ≥ 5.",
+          "explanation_vi": "3 472 -> 3 500.",
+          "audio_text": "Làm tròn 3 472 đến hàng trăm gần nhất:",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "3 472 -> 3 500."
+        },
+        {
+          "id": "toan_bgd_c4_10000_area_q5",
+          "game_type": "quiz",
+          "skill": "math",
+          "prompt_en": "Công thức tính chu vi hình chữ nhật (cùng đơn vị đo) là:",
+          "prompt_vi": "Công thức tính chu vi hình chữ nhật (cùng đơn vị đo) là:",
+          "options": [
+            "(Chiều dài + Chiều rộng) × 2",
+            "Chiều dài × Chiều rộng",
+            "Chiều dài + Chiều rộng",
+            "Cạnh × 4"
+          ],
+          "answer_index": 0,
+          "hint_vi": "Tổng 4 cạnh.",
+          "explanation_vi": "P = (a + b) × 2.",
+          "audio_text": "Công thức tính chu vi hình chữ nhật (cùng đơn vị đo) là:",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "P = (a + b) × 2."
+        },
+        {
+          "id": "toan_bgd_c4_10000_area_q6",
+          "game_type": "quiz",
+          "skill": "math",
+          "prompt_en": "Công thức tính diện tích hình chữ nhật (cùng đơn vị đo) là:",
+          "prompt_vi": "Công thức tính diện tích hình chữ nhật (cùng đơn vị đo) là:",
+          "options": [
+            "Chiều dài + Chiều rộng",
+            "Chiều dài × Chiều rộng",
+            "Cạnh × Cạnh",
+            "(Chiều dài + Chiều rộng) × 2"
+          ],
+          "answer_index": 1,
+          "hint_vi": "Đơn vị diện tích là cm².",
+          "explanation_vi": "S = a × b.",
+          "audio_text": "Công thức tính diện tích hình chữ nhật (cùng đơn vị đo) là:",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "S = a × b."
+        },
+        {
+          "id": "toan_bgd_c4_10000_area_q7",
+          "game_type": "quiz",
+          "skill": "math",
+          "prompt_en": "Hình vuông cạnh a có chu vi và diện tích là:",
+          "prompt_vi": "Hình vuông cạnh a có chu vi và diện tích là:",
+          "options": [
+            "Chu vi = a + 4; Diện tích = a × 2",
+            "Chu vi = a × a; Diện tích = a × 4",
+            "Chu vi = a × 4; Diện tích = a × a",
+            "Chu vi = a × 2; Diện tích = a × 4"
+          ],
+          "answer_index": 2,
+          "hint_vi": "4 cạnh bằng nhau.",
+          "explanation_vi": "P = a × 4; S = a × a.",
+          "audio_text": "Hình vuông cạnh a có chu vi và diện tích là:",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "P = a × 4; S = a × a."
+        },
+        {
+          "id": "toan_bgd_c4_10000_area_q8",
+          "game_type": "quiz",
+          "skill": "math",
+          "prompt_en": "Xăng-ti-mét vuông (cm²) là diện tích của hình vuông có cạnh dài:",
+          "prompt_vi": "Xăng-ti-mét vuông (cm²) là diện tích của hình vuông có cạnh dài:",
+          "options": [
+            "1 m",
+            "1 mm",
+            "10 cm",
+            "1 cm"
+          ],
+          "answer_index": 3,
+          "hint_vi": "Ô vuông 1 cm × 1 cm.",
+          "explanation_vi": "1 cm² là diện tích hình vuông cạnh 1 cm.",
+          "audio_text": "Xăng-ti-mét vuông (cm²) là diện tích của hình vuông có cạnh dài:",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "1 cm² là diện tích hình vuông cạnh 1 cm."
+        },
+        {
+          "id": "toan_bgd_c4_10000_area_q9",
+          "game_type": "quiz",
+          "skill": "math",
+          "prompt_en": "Số liền sau của 9 999 là:",
+          "prompt_vi": "Số liền sau của 9 999 là:",
+          "options": [
+            "10 000",
+            "9 998",
+            "10 001",
+            "9 900"
+          ],
+          "answer_index": 0,
+          "hint_vi": "9 999 + 1.",
+          "explanation_vi": "10 000 (mười nghìn).",
+          "audio_text": "Số liền sau của 9 999 là:",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "10 000 (mười nghìn)."
+        },
+        {
+          "id": "toan_bgd_c4_10000_area_q10",
+          "game_type": "quiz",
+          "skill": "math",
+          "prompt_en": "Chu vi hình tam giác có 3 cạnh 5 cm, 7 cm, 8 cm là:",
+          "prompt_vi": "Chu vi hình tam giác có 3 cạnh 5 cm, 7 cm, 8 cm là:",
+          "options": [
+            "12 cm",
+            "20 cm",
+            "40 cm",
+            "15 cm"
+          ],
+          "answer_index": 1,
+          "hint_vi": "Cộng độ dài 3 cạnh.",
+          "explanation_vi": "5 + 7 + 8 = 20 cm.",
+          "audio_text": "Chu vi hình tam giác có 3 cạnh 5 cm, 7 cm, 8 cm là:",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "5 + 7 + 8 = 20 cm."
+        },
+        {
+          "id": "toan_bgd_c4_10000_area_q11",
+          "game_type": "quiz",
+          "skill": "math",
+          "prompt_en": "Viết số La Mã XVI sang số tự nhiên:",
+          "prompt_vi": "Viết số La Mã XVI sang số tự nhiên:",
+          "options": [
+            "26",
+            "11",
+            "16",
+            "18"
+          ],
+          "answer_index": 2,
+          "hint_vi": "X=10, VI=6.",
+          "explanation_vi": "10 + 5 + 1 = 16",
+          "audio_text": "Viết số La Mã XVI sang số tự nhiên:",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "10 + 5 + 1 = 16"
+        },
+        {
+          "id": "toan_bgd_c4_10000_area_q12",
+          "game_type": "quiz",
+          "skill": "math",
+          "prompt_en": "Viết số La Mã XIX sang số tự nhiên:",
+          "prompt_vi": "Viết số La Mã XIX sang số tự nhiên:",
+          "options": [
+            "29",
+            "21",
+            "14",
+            "19"
+          ],
+          "answer_index": 3,
+          "hint_vi": "X=10, IX=9.",
+          "explanation_vi": "10 + 9 = 19",
+          "audio_text": "Viết số La Mã XIX sang số tự nhiên:",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "10 + 9 = 19"
+        },
+        {
+          "id": "toan_bgd_c4_10000_area_q13",
+          "game_type": "quiz",
+          "skill": "math",
+          "prompt_en": "Tính: 3 450 + 2 180 = ?",
+          "prompt_vi": "Tính: 3 450 + 2 180 = ?",
+          "options": [
+            "5630",
+            "5640",
+            "5625",
+            "5632"
+          ],
+          "answer_index": 0,
+          "hint_vi": "Cộng theo cột.",
+          "explanation_vi": "3450 + 2180 = 5630",
+          "audio_text": "Tính: 3 450 + 2 180 = ?",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "3450 + 2180 = 5630"
+        },
+        {
+          "id": "toan_bgd_c4_10000_area_q14",
+          "game_type": "quiz",
+          "skill": "math",
+          "prompt_en": "Tính: 8 500 − 2 750 = ?",
+          "prompt_vi": "Tính: 8 500 − 2 750 = ?",
+          "options": [
+            "5760",
+            "5750",
+            "5752",
+            "5745"
+          ],
+          "answer_index": 1,
+          "hint_vi": "Trừ theo cột.",
+          "explanation_vi": "8500 − 2750 = 5750",
+          "audio_text": "Tính: 8 500 − 2 750 = ?",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "8500 − 2750 = 5750"
+        },
+        {
+          "id": "toan_bgd_c4_10000_area_q15",
+          "game_type": "quiz",
+          "skill": "math",
+          "prompt_en": "Tính: 1 205 × 4 = ?",
+          "prompt_vi": "Tính: 1 205 × 4 = ?",
+          "options": [
+            "4822",
+            "4830",
+            "4820",
+            "4815"
+          ],
+          "answer_index": 2,
+          "hint_vi": "Nhân 4.",
+          "explanation_vi": "1205 × 4 = 4820",
+          "audio_text": "Tính: 1 205 × 4 = ?",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "1205 × 4 = 4820"
+        }
+      ],
+      "metadata": {
+        "source_pdfs": [
+          "SGK - Toán 3 - Tập 2 - Chương trình mới.pdf"
+        ],
+        "curated_at": "2026-12-19"
+      }
+    },
+    {
+      "schema_version": "1.0.0",
+      "lesson_id": "toan_bgd_c5_100000_time",
+      "subject": "toan_bgd",
+      "content_lang": "vi",
+      "grade_level": "3",
+      "cefr": "A1",
+      "unit": "Tập 2 · Chủ đề 11–13",
+      "title": "Số đến 100 000, Đồng hồ – Tháng năm & Tiền Việt Nam",
+      "subtitle_vi": "Các số có năm chữ số đến 100 000, cộng trừ 100 000, xem đồng hồ, lịch tháng năm và tiền Việt Nam.",
+      "source_pdf": "SGK - Toán 3 - Tập 2 - Chương trình mới.pdf",
+      "theme": "math",
+      "estimated_minutes": 25,
+      "learning_objectives": [
+        "Đọc viết, so sánh, làm tròn đến hàng nghìn/chục nghìn và cộng trừ phạm vi 100 000.",
+        "Xem đồng hồ chính xác đến từng phút; nắm số ngày trong từng tháng.",
+        "Nhận biết mệnh giá tiền Việt Nam và giải bài toán mua bán, trả lại tiền."
+      ],
+      "vocabulary": [],
+      "grammar_patterns": [],
+      "reading_dialogues": [
+        {
+          "id": "toan_bgd_c5_100000_time_read",
+          "title": "Nhân vật Nam, Mai, Việt, Mi & Rô-bốt · Số đến 100 000, Đồng hồ – Tháng năm & Tiền Việt Nam",
+          "lines": [
+            {
+              "speaker": "Rô-bốt",
+              "en": "Số đến 100 000, Đồng hồ – Tháng năm & Tiền Việt Nam",
+              "vi": "Chào các bạn! Hôm nay chúng ta cùng khám phá Số đến 100 000, Đồng hồ – Tháng năm & Tiền Việt Nam."
+            },
+            {
+              "speaker": "Nam & Mai",
+              "en": "Các số có năm chữ số đến 100 000, cộng trừ 100 000, xem đồng hồ, lịch tháng năm và tiền Việt Nam.",
+              "vi": "Các số có năm chữ số đến 100 000, cộng trừ 100 000, xem đồng hồ, lịch tháng năm và tiền Việt Nam."
+            },
+            {
+              "speaker": "Việt",
+              "en": "Đọc viết, so sánh, làm tròn đến hàng nghìn/chục nghìn và cộng trừ phạm vi 100 000.",
+              "vi": "Mục tiêu quan trọng: Đọc viết, so sánh, làm tròn đến hàng nghìn/chục nghìn và cộng trừ phạm vi 100 000."
+            }
+          ],
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Số đến 100 000, Đồng hồ – Tháng năm & Tiền Việt Nam"
+        }
+      ],
+      "math_blocks": {
+        "worked_examples": [
+          {
+            "id": "toan_bgd_c5_100000_time_ex1",
+            "title_vi": "Cộng trừ: 46 250 + 18 750 − 10 000",
+            "title_en": "Cộng trừ: 46 250 + 18 750 − 10 000",
+            "problem_vi": "Cộng trừ: 46 250 + 18 750 − 10 000",
+            "problem_en": "Cộng trừ: 46 250 + 18 750 − 10 000",
+            "steps": [
+              "46 250 + 18 750 = 65 000",
+              "65 000 − 10 000 = 55 000"
+            ],
+            "final_answer": "55 000"
+          },
+          {
+            "id": "toan_bgd_c5_100000_time_ex2",
+            "title_vi": "Mua 2 quyển truyện giá 24 000 đồng/quyển, đưa 50 000 đồng. Còn thừa:",
+            "title_en": "Mua 2 quyển truyện giá 24 000 đồng/quyển, đưa 50 000 đồng. Còn thừa:",
+            "problem_vi": "Mua 2 quyển truyện giá 24 000 đồng/quyển, đưa 50 000 đồng. Còn thừa:",
+            "problem_en": "Mua 2 quyển truyện giá 24 000 đồng/quyển, đưa 50 000 đồng. Còn thừa:",
+            "steps": [
+              "Tiền truyện: 24 000 × 2 = 48 000 đồng",
+              "Tiền thừa: 50 000 − 48 000 = 2 000 đồng"
+            ],
+            "final_answer": "2 000 đồng"
+          },
+          {
+            "id": "toan_bgd_c5_100000_time_ex3",
+            "title_vi": "Tháng 4 và tháng 5 có tất cả bao nhiêu ngày?",
+            "title_en": "Tháng 4 và tháng 5 có tất cả bao nhiêu ngày?",
+            "problem_vi": "Tháng 4 và tháng 5 có tất cả bao nhiêu ngày?",
+            "problem_en": "Tháng 4 và tháng 5 có tất cả bao nhiêu ngày?",
+            "steps": [
+              "Tháng 4 có 30 ngày, tháng 5 có 31 ngày",
+              "30 + 31 = 61 ngày"
+            ],
+            "final_answer": "61 ngày"
+          }
+        ],
+        "math_problems": [
+          {
+            "id": "toan_bgd_c5_100000_time_pr1",
+            "problem_type": "calc",
+            "prompt_vi": "Tính: 32 400 + 15 600 = ?",
+            "prompt_en": "Tính: 32 400 + 15 600 = ?",
+            "answer_num": 48000,
+            "unit": "",
+            "tolerance": 0,
+            "steps_solution": [
+              "32400 + 15600 = 48000"
+            ],
+            "hint_vi": "Cộng theo cột."
+          },
+          {
+            "id": "toan_bgd_c5_100000_time_pr2",
+            "problem_type": "calc",
+            "prompt_vi": "Tính: 75 000 − 28 500 = ?",
+            "prompt_en": "Tính: 75 000 − 28 500 = ?",
+            "answer_num": 46500,
+            "unit": "",
+            "tolerance": 0,
+            "steps_solution": [
+              "75000 − 28500 = 46500"
+            ],
+            "hint_vi": "Trừ theo cột."
+          },
+          {
+            "id": "toan_bgd_c5_100000_time_pr3",
+            "problem_type": "calc",
+            "prompt_vi": "Số nhỏ nhất có 5 chữ số khác nhau là:",
+            "prompt_en": "Số nhỏ nhất có 5 chữ số khác nhau là:",
+            "answer_num": 10234,
+            "unit": "",
+            "tolerance": 0,
+            "steps_solution": [
+              "1, 0, 2, 3, 4"
+            ],
+            "hint_vi": "Chữ số đầu khác 0."
+          },
+          {
+            "id": "toan_bgd_c5_100000_time_pr4",
+            "problem_type": "calc",
+            "prompt_vi": "Làm tròn 47 200 đến hàng chục nghìn gần nhất:",
+            "prompt_en": "Làm tròn 47 200 đến hàng chục nghìn gần nhất:",
+            "answer_num": 50000,
+            "unit": "",
+            "tolerance": 0,
+            "steps_solution": [
+              "7 ≥ 5 => 50 000"
+            ],
+            "hint_vi": "Xem hàng nghìn."
+          },
+          {
+            "id": "toan_bgd_c5_100000_time_pr5",
+            "problem_type": "calc",
+            "prompt_vi": "Tháng 6 và tháng 7 có tổng cộng bao nhiêu ngày?",
+            "prompt_en": "Tháng 6 và tháng 7 có tổng cộng bao nhiêu ngày?",
+            "answer_num": 61,
+            "unit": "ngày",
+            "tolerance": 0,
+            "steps_solution": [
+              "30 + 31 = 61"
+            ],
+            "hint_vi": "Tháng 6: 30; Tháng 7: 31."
+          },
+          {
+            "id": "toan_bgd_c5_100000_time_pr6",
+            "problem_type": "calc",
+            "prompt_vi": "Một tờ 100 000 đồng đổi được mấy tờ 20 000 đồng?",
+            "prompt_en": "Một tờ 100 000 đồng đổi được mấy tờ 20 000 đồng?",
+            "answer_num": 5,
+            "unit": "tờ",
+            "tolerance": 0,
+            "steps_solution": [
+              "100 000 : 20 000 = 5"
+            ],
+            "hint_vi": "Chia 100 cho 20."
+          },
+          {
+            "id": "toan_bgd_c5_100000_time_pr7",
+            "problem_type": "calc",
+            "prompt_vi": "An mua bút 12 000 đồng và thước 8 000 đồng, đưa tờ 50 000 đồng. An được trả lại mấy nghìn đồng?",
+            "prompt_en": "An mua bút 12 000 đồng và thước 8 000 đồng, đưa tờ 50 000 đồng. An được trả lại mấy nghìn đồng?",
+            "answer_num": 30,
+            "unit": "nghìn đồng",
+            "tolerance": 0,
+            "steps_solution": [
+              "50 − (12+8) = 30"
+            ],
+            "hint_vi": "50 − 20 = 30."
+          },
+          {
+            "id": "toan_bgd_c5_100000_time_pr8",
+            "problem_type": "calc",
+            "prompt_vi": "Từ 7:20 đến 8:05 là bao nhiêu phút?",
+            "prompt_en": "Từ 7:20 đến 8:05 là bao nhiêu phút?",
+            "answer_num": 45,
+            "unit": "phút",
+            "tolerance": 0,
+            "steps_solution": [
+              "40 + 5 = 45"
+            ],
+            "hint_vi": "7:20->8:00 là 40p."
+          },
+          {
+            "id": "toan_bgd_c5_100000_time_pr9",
+            "problem_type": "word",
+            "prompt_vi": "3 tờ 20 000 đồng và 1 tờ 10 000 đồng bằng tổng cộng mấy nghìn đồng?",
+            "prompt_en": "3 tờ 20 000 đồng và 1 tờ 10 000 đồng bằng tổng cộng mấy nghìn đồng?",
+            "answer_num": 70,
+            "unit": "nghìn đồng",
+            "tolerance": 0,
+            "steps_solution": [
+              "60 + 10 = 70"
+            ],
+            "hint_vi": "3×20 + 10 = 70."
+          },
+          {
+            "id": "toan_bgd_c5_100000_time_pr10",
+            "problem_type": "word",
+            "prompt_vi": "Năm không nhuận có 365 ngày. Tháng 2 năm đó có mấy ngày?",
+            "prompt_en": "Năm không nhuận có 365 ngày. Tháng 2 năm đó có mấy ngày?",
+            "answer_num": 28,
+            "unit": "ngày",
+            "tolerance": 0,
+            "steps_solution": [
+              "28 ngày"
+            ],
+            "hint_vi": "Năm nhuận mới có 29 ngày."
+          },
+          {
+            "id": "toan_bgd_c5_100000_time_pr11",
+            "problem_type": "word",
+            "prompt_vi": "Ngày 10 tháng 3 là thứ Hai. Ngày 17 tháng 3 là thứ mấy? (Nhập số 2..7 hoặc 8 cho CN)",
+            "prompt_en": "Ngày 10 tháng 3 là thứ Hai. Ngày 17 tháng 3 là thứ mấy? (Nhập số 2..7 hoặc 8 cho CN)",
+            "answer_num": 2,
+            "unit": "",
+            "tolerance": 0,
+            "steps_solution": [
+              "Sau đúng 1 tuần (7 ngày) vẫn là thứ Hai"
+            ],
+            "hint_vi": "Cộng 7 ngày."
+          },
+          {
+            "id": "toan_bgd_c5_100000_time_pr12",
+            "problem_type": "word",
+            "prompt_vi": "Tính: 99 999 − 90 000 = ?",
+            "prompt_en": "Tính: 99 999 − 90 000 = ?",
+            "answer_num": 9999,
+            "unit": "",
+            "tolerance": 0,
+            "steps_solution": [
+              "9 999"
+            ],
+            "hint_vi": "Trừ hàng chục nghìn."
+          }
+        ],
+        "theory_puzzles": [
+          {
+            "id": "toan_bgd_c5_100000_time_p1",
+            "puzzle_type": "num",
+            "title_vi": "Số 100 000",
+            "title_en": "100,000",
+            "prompt_vi": "Số liền sau của 99 999 là:",
+            "prompt_en": "",
+            "options": [
+              "100 000",
+              "10 000",
+              "99 998",
+              "1 000 000"
+            ],
+            "answer_index": 0,
+            "hints": [
+              "99 999 + 1."
+            ],
+            "explanation_vi": "100 000 (một trăm nghìn).",
+            "explanation_en": "100 000 (một trăm nghìn)."
+          },
+          {
+            "id": "toan_bgd_c5_100000_time_p2",
+            "puzzle_type": "round",
+            "title_vi": "Làm tròn đến hàng chục nghìn",
+            "title_en": "Round to 10,000",
+            "prompt_vi": "Làm tròn 63 800 đến hàng chục nghìn gần nhất:",
+            "prompt_en": "",
+            "options": [
+              "64 000",
+              "60 000",
+              "63 000",
+              "70 000"
+            ],
+            "answer_index": 1,
+            "hints": [
+              "Chữ số hàng nghìn là 3 < 5."
+            ],
+            "explanation_vi": "63 800 -> 60 000.",
+            "explanation_en": "63 800 -> 60 000."
+          },
+          {
+            "id": "toan_bgd_c5_100000_time_p3",
+            "puzzle_type": "cal",
+            "title_vi": "Số ngày trong tháng",
+            "title_en": "Days in months",
+            "prompt_vi": "Những tháng nào sau đây đều có 31 ngày?",
+            "prompt_en": "",
+            "options": [
+              "Tháng 2, 4, 6, 8",
+              "Tháng 1, 2, 3, 4",
+              "Tháng 1, 3, 5, 7, 8, 10, 12",
+              "Tháng 4, 6, 9, 11"
+            ],
+            "answer_index": 2,
+            "hints": [
+              "Đếm trên khớp ngón tay."
+            ],
+            "explanation_vi": "7 tháng 31 ngày: 1, 3, 5, 7, 8, 10, 12.",
+            "explanation_en": "7 tháng 31 ngày: 1, 3, 5, 7, 8, 10, 12."
+          },
+          {
+            "id": "toan_bgd_c5_100000_time_p4",
+            "puzzle_type": "cal",
+            "title_vi": "Tháng có 30 ngày",
+            "title_en": "30-day months",
+            "prompt_vi": "Những tháng nào có đúng 30 ngày?",
+            "prompt_en": "",
+            "options": [
+              "Tháng 1, 3, 5, 7",
+              "Tháng 8, 10, 12",
+              "Tháng 2, 4, 6, 9",
+              "Tháng 4, 6, 9, 11"
+            ],
+            "answer_index": 3,
+            "hints": [
+              "Tháng 2 có 28 hoặc 29 ngày."
+            ],
+            "explanation_vi": "4 tháng có 30 ngày: 4, 6, 9, 11.",
+            "explanation_en": "4 tháng có 30 ngày: 4, 6, 9, 11."
+          },
+          {
+            "id": "toan_bgd_c5_100000_time_p5",
+            "puzzle_type": "clock",
+            "title_vi": "Đọc giờ trên đồng hồ",
+            "title_en": "Reading clock",
+            "prompt_vi": "Kim giờ chỉ gần số 9, kim phút chỉ số 11. Đồng hồ chỉ:",
+            "prompt_en": "",
+            "options": [
+              "8 giờ 55 phút (9 giờ kém 5 phút)",
+              "9 giờ 55 phút",
+              "9 giờ 11 phút",
+              "11 giờ 45 phút"
+            ],
+            "answer_index": 0,
+            "hints": [
+              "Chưa tới 9 giờ đúng."
+            ],
+            "explanation_vi": "8 giờ 55 phút (9 giờ kém 5 phút).",
+            "explanation_en": "8 giờ 55 phút (9 giờ kém 5 phút)."
+          },
+          {
+            "id": "toan_bgd_c5_100000_time_p6",
+            "puzzle_type": "money",
+            "title_vi": "Tiền Việt Nam",
+            "title_en": "Vietnamese Dong",
+            "prompt_vi": "Một tờ 50 000 đồng đổi được mấy tờ 10 000 đồng?",
+            "prompt_en": "",
+            "options": [
+              "10 tờ",
+              "5 tờ",
+              "50 tờ",
+              "2 tờ"
+            ],
+            "answer_index": 1,
+            "hints": [
+              "50 000 : 10 000."
+            ],
+            "explanation_vi": "5 tờ 10 000 đồng.",
+            "explanation_en": "5 tờ 10 000 đồng."
+          },
+          {
+            "id": "toan_bgd_c5_100000_time_p7",
+            "puzzle_type": "money",
+            "title_vi": "Đổi tiền 100 000 đồng",
+            "title_en": "Change 100k",
+            "prompt_vi": "Mua vở hết 35 000 đồng, đưa tờ 100 000 đồng. Tiền thừa nhận lại là:",
+            "prompt_en": "",
+            "options": [
+              "55 000 đồng",
+              "135 000 đồng",
+              "65 000 đồng",
+              "75 000 đồng"
+            ],
+            "answer_index": 2,
+            "hints": [
+              "100 000 − 35 000."
+            ],
+            "explanation_vi": "65 000 đồng.",
+            "explanation_en": "65 000 đồng."
+          },
+          {
+            "id": "toan_bgd_c5_100000_time_p8",
+            "puzzle_type": "calc",
+            "title_vi": "Cộng phạm vi 100 000",
+            "title_en": "Add within 100k",
+            "prompt_vi": "25 400 + 34 600 = ?",
+            "prompt_en": "",
+            "options": [
+              "61 000",
+              "50 000",
+              "59 000",
+              "60 000"
+            ],
+            "answer_index": 3,
+            "hints": [
+              "400 + 600 = 1 000."
+            ],
+            "explanation_vi": "60 000.",
+            "explanation_en": "60 000."
+          },
+          {
+            "id": "toan_bgd_c5_100000_time_p9",
+            "puzzle_type": "calc",
+            "title_vi": "Trừ phạm vi 100 000",
+            "title_en": "Sub within 100k",
+            "prompt_vi": "80 000 − 15 500 = ?",
+            "prompt_en": "",
+            "options": [
+              "64 500",
+              "65 500",
+              "74 500",
+              "64 000"
+            ],
+            "answer_index": 0,
+            "hints": [
+              "Nhớ sang hàng nghìn."
+            ],
+            "explanation_vi": "64 500.",
+            "explanation_en": "64 500."
+          },
+          {
+            "id": "toan_bgd_c5_100000_time_p10",
+            "puzzle_type": "cal",
+            "title_vi": "Xem lịch",
+            "title_en": "Calendar",
+            "prompt_vi": "Ngày 28 tháng 5 là thứ Ba. Ngày 1 tháng 6 cùng năm là thứ mấy?",
+            "prompt_en": "",
+            "options": [
+              "Chủ nhật",
+              "Thứ Bảy",
+              "Thứ Sáu",
+              "Thứ Năm"
+            ],
+            "answer_index": 1,
+            "hints": [
+              "Tháng 5 có 31 ngày: 29(T4), 30(T5), 31(T6), 1/6(T7)."
+            ],
+            "explanation_vi": "Thứ Bảy.",
+            "explanation_en": "Thứ Bảy."
+          }
+        ]
+      },
+      "quiz_bank": [
+        {
+          "id": "toan_bgd_c5_100000_time_q1",
+          "game_type": "quiz",
+          "skill": "math",
+          "prompt_en": "Số liền sau của 99 999 là:",
+          "prompt_vi": "Số liền sau của 99 999 là:",
+          "options": [
+            "100 000",
+            "10 000",
+            "99 998",
+            "1 000 000"
+          ],
+          "answer_index": 0,
+          "hint_vi": "99 999 + 1.",
+          "explanation_vi": "100 000 (một trăm nghìn).",
+          "audio_text": "Số liền sau của 99 999 là:",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "100 000 (một trăm nghìn)."
+        },
+        {
+          "id": "toan_bgd_c5_100000_time_q2",
+          "game_type": "quiz",
+          "skill": "math",
+          "prompt_en": "Làm tròn 63 800 đến hàng chục nghìn gần nhất:",
+          "prompt_vi": "Làm tròn 63 800 đến hàng chục nghìn gần nhất:",
+          "options": [
+            "64 000",
+            "60 000",
+            "63 000",
+            "70 000"
+          ],
+          "answer_index": 1,
+          "hint_vi": "Chữ số hàng nghìn là 3 < 5.",
+          "explanation_vi": "63 800 -> 60 000.",
+          "audio_text": "Làm tròn 63 800 đến hàng chục nghìn gần nhất:",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "63 800 -> 60 000."
+        },
+        {
+          "id": "toan_bgd_c5_100000_time_q3",
+          "game_type": "quiz",
+          "skill": "math",
+          "prompt_en": "Những tháng nào sau đây đều có 31 ngày?",
+          "prompt_vi": "Những tháng nào sau đây đều có 31 ngày?",
+          "options": [
+            "Tháng 2, 4, 6, 8",
+            "Tháng 1, 2, 3, 4",
+            "Tháng 1, 3, 5, 7, 8, 10, 12",
+            "Tháng 4, 6, 9, 11"
+          ],
+          "answer_index": 2,
+          "hint_vi": "Đếm trên khớp ngón tay.",
+          "explanation_vi": "7 tháng 31 ngày: 1, 3, 5, 7, 8, 10, 12.",
+          "audio_text": "Những tháng nào sau đây đều có 31 ngày?",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "7 tháng 31 ngày: 1, 3, 5, 7, 8, 10, 12."
+        },
+        {
+          "id": "toan_bgd_c5_100000_time_q4",
+          "game_type": "quiz",
+          "skill": "math",
+          "prompt_en": "Những tháng nào có đúng 30 ngày?",
+          "prompt_vi": "Những tháng nào có đúng 30 ngày?",
+          "options": [
+            "Tháng 1, 3, 5, 7",
+            "Tháng 8, 10, 12",
+            "Tháng 2, 4, 6, 9",
+            "Tháng 4, 6, 9, 11"
+          ],
+          "answer_index": 3,
+          "hint_vi": "Tháng 2 có 28 hoặc 29 ngày.",
+          "explanation_vi": "4 tháng có 30 ngày: 4, 6, 9, 11.",
+          "audio_text": "Những tháng nào có đúng 30 ngày?",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "4 tháng có 30 ngày: 4, 6, 9, 11."
+        },
+        {
+          "id": "toan_bgd_c5_100000_time_q5",
+          "game_type": "quiz",
+          "skill": "math",
+          "prompt_en": "Kim giờ chỉ gần số 9, kim phút chỉ số 11. Đồng hồ chỉ:",
+          "prompt_vi": "Kim giờ chỉ gần số 9, kim phút chỉ số 11. Đồng hồ chỉ:",
+          "options": [
+            "8 giờ 55 phút (9 giờ kém 5 phút)",
+            "9 giờ 55 phút",
+            "9 giờ 11 phút",
+            "11 giờ 45 phút"
+          ],
+          "answer_index": 0,
+          "hint_vi": "Chưa tới 9 giờ đúng.",
+          "explanation_vi": "8 giờ 55 phút (9 giờ kém 5 phút).",
+          "audio_text": "Kim giờ chỉ gần số 9, kim phút chỉ số 11. Đồng hồ chỉ:",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "8 giờ 55 phút (9 giờ kém 5 phút)."
+        },
+        {
+          "id": "toan_bgd_c5_100000_time_q6",
+          "game_type": "quiz",
+          "skill": "math",
+          "prompt_en": "Một tờ 50 000 đồng đổi được mấy tờ 10 000 đồng?",
+          "prompt_vi": "Một tờ 50 000 đồng đổi được mấy tờ 10 000 đồng?",
+          "options": [
+            "10 tờ",
+            "5 tờ",
+            "50 tờ",
+            "2 tờ"
+          ],
+          "answer_index": 1,
+          "hint_vi": "50 000 : 10 000.",
+          "explanation_vi": "5 tờ 10 000 đồng.",
+          "audio_text": "Một tờ 50 000 đồng đổi được mấy tờ 10 000 đồng?",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "5 tờ 10 000 đồng."
+        },
+        {
+          "id": "toan_bgd_c5_100000_time_q7",
+          "game_type": "quiz",
+          "skill": "math",
+          "prompt_en": "Mua vở hết 35 000 đồng, đưa tờ 100 000 đồng. Tiền thừa nhận lại là:",
+          "prompt_vi": "Mua vở hết 35 000 đồng, đưa tờ 100 000 đồng. Tiền thừa nhận lại là:",
+          "options": [
+            "55 000 đồng",
+            "135 000 đồng",
+            "65 000 đồng",
+            "75 000 đồng"
+          ],
+          "answer_index": 2,
+          "hint_vi": "100 000 − 35 000.",
+          "explanation_vi": "65 000 đồng.",
+          "audio_text": "Mua vở hết 35 000 đồng, đưa tờ 100 000 đồng. Tiền thừa nhận lại là:",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "65 000 đồng."
+        },
+        {
+          "id": "toan_bgd_c5_100000_time_q8",
+          "game_type": "quiz",
+          "skill": "math",
+          "prompt_en": "25 400 + 34 600 = ?",
+          "prompt_vi": "25 400 + 34 600 = ?",
+          "options": [
+            "61 000",
+            "50 000",
+            "59 000",
+            "60 000"
+          ],
+          "answer_index": 3,
+          "hint_vi": "400 + 600 = 1 000.",
+          "explanation_vi": "60 000.",
+          "audio_text": "25 400 + 34 600 = ?",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "60 000."
+        },
+        {
+          "id": "toan_bgd_c5_100000_time_q9",
+          "game_type": "quiz",
+          "skill": "math",
+          "prompt_en": "80 000 − 15 500 = ?",
+          "prompt_vi": "80 000 − 15 500 = ?",
+          "options": [
+            "64 500",
+            "65 500",
+            "74 500",
+            "64 000"
+          ],
+          "answer_index": 0,
+          "hint_vi": "Nhớ sang hàng nghìn.",
+          "explanation_vi": "64 500.",
+          "audio_text": "80 000 − 15 500 = ?",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "64 500."
+        },
+        {
+          "id": "toan_bgd_c5_100000_time_q10",
+          "game_type": "quiz",
+          "skill": "math",
+          "prompt_en": "Ngày 28 tháng 5 là thứ Ba. Ngày 1 tháng 6 cùng năm là thứ mấy?",
+          "prompt_vi": "Ngày 28 tháng 5 là thứ Ba. Ngày 1 tháng 6 cùng năm là thứ mấy?",
+          "options": [
+            "Chủ nhật",
+            "Thứ Bảy",
+            "Thứ Sáu",
+            "Thứ Năm"
+          ],
+          "answer_index": 1,
+          "hint_vi": "Tháng 5 có 31 ngày: 29(T4), 30(T5), 31(T6), 1/6(T7).",
+          "explanation_vi": "Thứ Bảy.",
+          "audio_text": "Ngày 28 tháng 5 là thứ Ba. Ngày 1 tháng 6 cùng năm là thứ mấy?",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Thứ Bảy."
+        },
+        {
+          "id": "toan_bgd_c5_100000_time_q11",
+          "game_type": "quiz",
+          "skill": "math",
+          "prompt_en": "Tính: 32 400 + 15 600 = ?",
+          "prompt_vi": "Tính: 32 400 + 15 600 = ?",
+          "options": [
+            "48002",
+            "47995",
+            "48000",
+            "48010"
+          ],
+          "answer_index": 2,
+          "hint_vi": "Cộng theo cột.",
+          "explanation_vi": "32400 + 15600 = 48000",
+          "audio_text": "Tính: 32 400 + 15 600 = ?",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "32400 + 15600 = 48000"
+        },
+        {
+          "id": "toan_bgd_c5_100000_time_q12",
+          "game_type": "quiz",
+          "skill": "math",
+          "prompt_en": "Tính: 75 000 − 28 500 = ?",
+          "prompt_vi": "Tính: 75 000 − 28 500 = ?",
+          "options": [
+            "46510",
+            "46502",
+            "46495",
+            "46500"
+          ],
+          "answer_index": 3,
+          "hint_vi": "Trừ theo cột.",
+          "explanation_vi": "75000 − 28500 = 46500",
+          "audio_text": "Tính: 75 000 − 28 500 = ?",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "75000 − 28500 = 46500"
+        },
+        {
+          "id": "toan_bgd_c5_100000_time_q13",
+          "game_type": "quiz",
+          "skill": "math",
+          "prompt_en": "Số nhỏ nhất có 5 chữ số khác nhau là:",
+          "prompt_vi": "Số nhỏ nhất có 5 chữ số khác nhau là:",
+          "options": [
+            "10234",
+            "10244",
+            "10229",
+            "10236"
+          ],
+          "answer_index": 0,
+          "hint_vi": "Chữ số đầu khác 0.",
+          "explanation_vi": "1, 0, 2, 3, 4",
+          "audio_text": "Số nhỏ nhất có 5 chữ số khác nhau là:",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "1, 0, 2, 3, 4"
+        },
+        {
+          "id": "toan_bgd_c5_100000_time_q14",
+          "game_type": "quiz",
+          "skill": "math",
+          "prompt_en": "Làm tròn 47 200 đến hàng chục nghìn gần nhất:",
+          "prompt_vi": "Làm tròn 47 200 đến hàng chục nghìn gần nhất:",
+          "options": [
+            "49995",
+            "50000",
+            "50002",
+            "50010"
+          ],
+          "answer_index": 1,
+          "hint_vi": "Xem hàng nghìn.",
+          "explanation_vi": "7 ≥ 5 => 50 000",
+          "audio_text": "Làm tròn 47 200 đến hàng chục nghìn gần nhất:",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "7 ≥ 5 => 50 000"
+        },
+        {
+          "id": "toan_bgd_c5_100000_time_q15",
+          "game_type": "quiz",
+          "skill": "math",
+          "prompt_en": "Tháng 6 và tháng 7 có tổng cộng bao nhiêu ngày?",
+          "prompt_vi": "Tháng 6 và tháng 7 có tổng cộng bao nhiêu ngày?",
+          "options": [
+            "71 ngày",
+            "56 ngày",
+            "61 ngày",
+            "63 ngày"
+          ],
+          "answer_index": 2,
+          "hint_vi": "Tháng 6: 30; Tháng 7: 31.",
+          "explanation_vi": "30 + 31 = 61",
+          "audio_text": "Tháng 6 và tháng 7 có tổng cộng bao nhiêu ngày?",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "30 + 31 = 61"
+        }
+      ],
+      "metadata": {
+        "source_pdfs": [
+          "SGK - Toán 3 - Tập 2 - Chương trình mới.pdf"
+        ],
+        "curated_at": "2026-12-19"
+      }
+    },
+    {
+      "schema_version": "1.0.0",
+      "lesson_id": "toan_bgd_c6_stats_prob",
+      "subject": "toan_bgd",
+      "content_lang": "vi",
+      "grade_level": "3",
+      "cefr": "A1",
+      "unit": "Tập 2 · Chủ đề 14–16",
+      "title": "Nhân chia 100 000, Bảng số liệu & Xác suất",
+      "subtitle_vi": "Nhân chia số có năm chữ số, thu thập – đọc bảng số liệu, khả năng xảy ra sự kiện và Ôn tập cuối năm.",
+      "source_pdf": "SGK - Toán 3 - Tập 2 - Chương trình mới.pdf",
+      "theme": "math",
+      "estimated_minutes": 25,
+      "learning_objectives": [
+        "Nhân chia số có năm chữ số với số có một chữ số.",
+        "Thu thập, phân loại, ghi chép và đọc bảng số liệu thống kê.",
+        "Mô tả khả năng xảy ra của sự kiện: Chắc chắn, Có thể, Không thể."
+      ],
+      "vocabulary": [],
+      "grammar_patterns": [],
+      "reading_dialogues": [
+        {
+          "id": "toan_bgd_c6_stats_prob_read",
+          "title": "Nhân vật Nam, Mai, Việt, Mi & Rô-bốt · Nhân chia 100 000, Bảng số liệu & Xác suất",
+          "lines": [
+            {
+              "speaker": "Rô-bốt",
+              "en": "Nhân chia 100 000, Bảng số liệu & Xác suất",
+              "vi": "Chào các bạn! Hôm nay chúng ta cùng khám phá Nhân chia 100 000, Bảng số liệu & Xác suất."
+            },
+            {
+              "speaker": "Nam & Mai",
+              "en": "Nhân chia số có năm chữ số, thu thập – đọc bảng số liệu, khả năng xảy ra sự kiện và Ôn tập cuối năm.",
+              "vi": "Nhân chia số có năm chữ số, thu thập – đọc bảng số liệu, khả năng xảy ra sự kiện và Ôn tập cuối năm."
+            },
+            {
+              "speaker": "Việt",
+              "en": "Nhân chia số có năm chữ số với số có một chữ số.",
+              "vi": "Mục tiêu quan trọng: Nhân chia số có năm chữ số với số có một chữ số."
+            }
+          ],
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Nhân chia 100 000, Bảng số liệu & Xác suất"
+        }
+      ],
+      "math_blocks": {
+        "worked_examples": [
+          {
+            "id": "toan_bgd_c6_stats_prob_ex1",
+            "title_vi": "Tính: 14 215 × 3",
+            "title_en": "Tính: 14 215 × 3",
+            "problem_vi": "Tính: 14 215 × 3",
+            "problem_en": "Tính: 14 215 × 3",
+            "steps": [
+              "Nhân lần lượt từ hàng đơn vị: 42 645"
+            ],
+            "final_answer": "42 645"
+          },
+          {
+            "id": "toan_bgd_c6_stats_prob_ex2",
+            "title_vi": "Tính: 84 024 : 4",
+            "title_en": "Tính: 84 024 : 4",
+            "problem_vi": "Tính: 84 024 : 4",
+            "problem_en": "Tính: 84 024 : 4",
+            "steps": [
+              "Chia lần lượt từ trái sang phải: 21 006"
+            ],
+            "final_answer": "21 006"
+          },
+          {
+            "id": "toan_bgd_c6_stats_prob_ex3",
+            "title_vi": "Bảng số liệu sách: Tổ 1 (18 quyển), Tổ 2 (22 quyển), Tổ 3 (20 quyển). Trung bình hoặc Tổng?",
+            "title_en": "Bảng số liệu sách: Tổ 1 (18 quyển), Tổ 2 (22 quyển), Tổ 3 (20 quyển). Trung bình hoặc Tổng?",
+            "problem_vi": "Bảng số liệu sách: Tổ 1 (18 quyển), Tổ 2 (22 quyển), Tổ 3 (20 quyển). Trung bình hoặc Tổng?",
+            "problem_en": "Bảng số liệu sách: Tổ 1 (18 quyển), Tổ 2 (22 quyển), Tổ 3 (20 quyển). Trung bình hoặc Tổng?",
+            "steps": [
+              "Tổng số sách 3 tổ = 18 + 22 + 20 = 60 quyển"
+            ],
+            "final_answer": "60 quyển"
+          }
+        ],
+        "math_problems": [
+          {
+            "id": "toan_bgd_c6_stats_prob_pr1",
+            "problem_type": "calc",
+            "prompt_vi": "Tính: 12 300 × 3 = ?",
+            "prompt_en": "Tính: 12 300 × 3 = ?",
+            "answer_num": 36900,
+            "unit": "",
+            "tolerance": 0,
+            "steps_solution": [
+              "12300 × 3 = 36900"
+            ],
+            "hint_vi": "Nhân 3."
+          },
+          {
+            "id": "toan_bgd_c6_stats_prob_pr2",
+            "problem_type": "calc",
+            "prompt_vi": "Tính: 21 050 × 4 = ?",
+            "prompt_en": "Tính: 21 050 × 4 = ?",
+            "answer_num": 84200,
+            "unit": "",
+            "tolerance": 0,
+            "steps_solution": [
+              "21050 × 4 = 84200"
+            ],
+            "hint_vi": "Nhân 4."
+          },
+          {
+            "id": "toan_bgd_c6_stats_prob_pr3",
+            "problem_type": "calc",
+            "prompt_vi": "Tính: 96 000 : 3 = ?",
+            "prompt_en": "Tính: 96 000 : 3 = ?",
+            "answer_num": 32000,
+            "unit": "",
+            "tolerance": 0,
+            "steps_solution": [
+              "96 : 3 = 32"
+            ],
+            "hint_vi": "32 000."
+          },
+          {
+            "id": "toan_bgd_c6_stats_prob_pr4",
+            "problem_type": "calc",
+            "prompt_vi": "Tính: 45 015 : 5 = ?",
+            "prompt_en": "Tính: 45 015 : 5 = ?",
+            "answer_num": 9003,
+            "unit": "",
+            "tolerance": 0,
+            "steps_solution": [
+              "45:5=9, 0, 15:5=3"
+            ],
+            "hint_vi": "9 003."
+          },
+          {
+            "id": "toan_bgd_c6_stats_prob_pr5",
+            "problem_type": "calc",
+            "prompt_vi": "Lớp 3A: 25 cây, 3B: 30 cây, 3C: 20 cây. Tổng số cây cả 3 lớp:",
+            "prompt_en": "Lớp 3A: 25 cây, 3B: 30 cây, 3C: 20 cây. Tổng số cây cả 3 lớp:",
+            "answer_num": 75,
+            "unit": "cây",
+            "tolerance": 0,
+            "steps_solution": [
+              "25 + 30 + 20 = 75"
+            ],
+            "hint_vi": "Cộng 3 lớp."
+          },
+          {
+            "id": "toan_bgd_c6_stats_prob_pr6",
+            "problem_type": "calc",
+            "prompt_vi": "Tổ 1 góp 18 quyển, Tổ 2 góp 22 quyển, Tổ 3 góp 20 quyển. Tổng số sách là:",
+            "prompt_en": "Tổ 1 góp 18 quyển, Tổ 2 góp 22 quyển, Tổ 3 góp 20 quyển. Tổng số sách là:",
+            "answer_num": 60,
+            "unit": "quyển",
+            "tolerance": 0,
+            "steps_solution": [
+              "18 + 22 + 20 = 60"
+            ],
+            "hint_vi": "Cộng 3 tổ."
+          },
+          {
+            "id": "toan_bgd_c6_stats_prob_pr7",
+            "problem_type": "calc",
+            "prompt_vi": "Tính: 10 000 + 2 500 × 4 = ?",
+            "prompt_en": "Tính: 10 000 + 2 500 × 4 = ?",
+            "answer_num": 20000,
+            "unit": "",
+            "tolerance": 0,
+            "steps_solution": [
+              "10000 + 10000 = 20000"
+            ],
+            "hint_vi": "Nhân trước."
+          },
+          {
+            "id": "toan_bgd_c6_stats_prob_pr8",
+            "problem_type": "calc",
+            "prompt_vi": "Tính: (50 000 − 14 000) : 6 = ?",
+            "prompt_en": "Tính: (50 000 − 14 000) : 6 = ?",
+            "answer_num": 6000,
+            "unit": "",
+            "tolerance": 0,
+            "steps_solution": [
+              "36000 : 6 = 6000"
+            ],
+            "hint_vi": "Trong ngoặc trước."
+          },
+          {
+            "id": "toan_bgd_c6_stats_prob_pr9",
+            "problem_type": "word",
+            "prompt_vi": "Một xưởng may 5 ngày được 10 500 chiếc áo. Mỗi ngày may được mấy chiếc?",
+            "prompt_en": "Một xưởng may 5 ngày được 10 500 chiếc áo. Mỗi ngày may được mấy chiếc?",
+            "answer_num": 2100,
+            "unit": "chiếc",
+            "tolerance": 0,
+            "steps_solution": [
+              "10500 : 5 = 2100"
+            ],
+            "hint_vi": "Chia 5."
+          },
+          {
+            "id": "toan_bgd_c6_stats_prob_pr10",
+            "problem_type": "word",
+            "prompt_vi": "Một xe chở 12 500 kg gạo. Hỏi 4 xe như thế chở bao nhiêu kg gạo?",
+            "prompt_en": "Một xe chở 12 500 kg gạo. Hỏi 4 xe như thế chở bao nhiêu kg gạo?",
+            "answer_num": 50000,
+            "unit": "kg",
+            "tolerance": 0,
+            "steps_solution": [
+              "12500 × 4 = 50000"
+            ],
+            "hint_vi": "Nhân 4."
+          },
+          {
+            "id": "toan_bgd_c6_stats_prob_pr11",
+            "problem_type": "word",
+            "prompt_vi": "Hộp có 6 bi xanh, 4 bi đỏ. Tổng số bi là:",
+            "prompt_en": "Hộp có 6 bi xanh, 4 bi đỏ. Tổng số bi là:",
+            "answer_num": 10,
+            "unit": "viên",
+            "tolerance": 0,
+            "steps_solution": [
+              "6 + 4 = 10"
+            ],
+            "hint_vi": "6 + 4 = 10."
+          },
+          {
+            "id": "toan_bgd_c6_stats_prob_pr12",
+            "problem_type": "word",
+            "prompt_vi": "Tìm x biết: x × 4 = 48 000",
+            "prompt_en": "Tìm x biết: x × 4 = 48 000",
+            "answer_num": 12000,
+            "unit": "",
+            "tolerance": 0,
+            "steps_solution": [
+              "48000 : 4 = 12000"
+            ],
+            "hint_vi": "Chia 4."
+          }
+        ],
+        "theory_puzzles": [
+          {
+            "id": "toan_bgd_c6_stats_prob_p1",
+            "puzzle_type": "prob",
+            "title_vi": "3 mức khả năng trong SGK Toán 3 KNTT",
+            "title_en": "3 event levels",
+            "prompt_vi": "Khi mô tả khả năng xảy ra một sự kiện, Toán 3 KNTT dùng 3 cụm từ:",
+            "prompt_en": "",
+            "options": [
+              "Chắc chắn, Có thể, Không thể",
+              "Luôn luôn, Thỉnh thoảng, Chưa bao giờ",
+              "Rất nhiều, Trung bình, Ít",
+              "Đúng, Sai, Có lẽ"
+            ],
+            "answer_index": 0,
+            "hints": [
+              "Xem Bài 74 SGK Toán 3 Tập 2."
+            ],
+            "explanation_vi": "3 mức: Chắc chắn – Có thể – Không thể.",
+            "explanation_en": "3 mức: Chắc chắn – Có thể – Không thể."
+          },
+          {
+            "id": "toan_bgd_c6_stats_prob_p2",
+            "puzzle_type": "prob",
+            "title_vi": "Bốc bóng trong hộp kín",
+            "title_en": "Drawing balls",
+            "prompt_vi": "Hộp chỉ có toàn bóng màu xanh. Rút được bóng màu đỏ là:",
+            "prompt_en": "",
+            "options": [
+              "Chắc chắn xảy ra",
+              "Không thể xảy ra",
+              "50-50",
+              "Có thể xảy ra"
+            ],
+            "answer_index": 1,
+            "hints": [
+              "Trong hộp không có bóng đỏ."
+            ],
+            "explanation_vi": "Không thể xảy ra.",
+            "explanation_en": "Không thể xảy ra."
+          },
+          {
+            "id": "toan_bgd_c6_stats_prob_p3",
+            "puzzle_type": "prob",
+            "title_vi": "Hộp toàn bóng vàng",
+            "title_en": "All yellow box",
+            "prompt_vi": "Hộp chỉ có toàn bóng màu vàng. Rút 1 quả được bóng vàng là:",
+            "prompt_en": "",
+            "options": [
+              "Không thể xảy ra",
+              "Ít khả năng",
+              "Chắc chắn xảy ra",
+              "Có thể xảy ra"
+            ],
+            "answer_index": 2,
+            "hints": [
+              "Mọi quả trong hộp đều màu vàng."
+            ],
+            "explanation_vi": "Chắc chắn xảy ra.",
+            "explanation_en": "Chắc chắn xảy ra."
+          },
+          {
+            "id": "toan_bgd_c6_stats_prob_p4",
+            "puzzle_type": "prob",
+            "title_vi": "Hộp có bóng xanh và đỏ",
+            "title_en": "Mixed box",
+            "prompt_vi": "Hộp có 3 bóng xanh và 2 bóng đỏ. Rút 1 quả được bóng đỏ là:",
+            "prompt_en": "",
+            "options": [
+              "Chắc chắn không",
+              "Không thể xảy ra",
+              "Chắc chắn xảy ra",
+              "Có thể xảy ra"
+            ],
+            "answer_index": 3,
+            "hints": [
+              "Có thể ra xanh hoặc ra đỏ."
+            ],
+            "explanation_vi": "Có thể xảy ra.",
+            "explanation_en": "Có thể xảy ra."
+          },
+          {
+            "id": "toan_bgd_c6_stats_prob_p5",
+            "puzzle_type": "stat",
+            "title_vi": "Bảng số liệu thống kê",
+            "title_en": "Data table",
+            "prompt_vi": "Bảng số liệu thống kê giúp chúng ta:",
+            "prompt_en": "",
+            "options": [
+              "Nhanh chóng so sánh, tìm số lớn nhất, nhỏ nhất và tính tổng",
+              "Chỉ dùng để vẽ tranh",
+              "Đo nhiệt độ nước sôi",
+              "Vẽ hình tròn"
+            ],
+            "answer_index": 0,
+            "hints": [
+              "Xem Bài 73 SGK Toán 3."
+            ],
+            "explanation_vi": "Đọc, so sánh và xử lý số liệu nhanh chóng.",
+            "explanation_en": "Đọc, so sánh và xử lý số liệu nhanh chóng."
+          },
+          {
+            "id": "toan_bgd_c6_stats_prob_p6",
+            "puzzle_type": "calc",
+            "title_vi": "Nhân số có 5 chữ số",
+            "title_en": "5-digit mult",
+            "prompt_vi": "12 000 × 4 = ?",
+            "prompt_en": "",
+            "options": [
+              "42 000",
+              "48 000",
+              "36 000",
+              "52 000"
+            ],
+            "answer_index": 1,
+            "hints": [
+              "12 × 4 = 48."
+            ],
+            "explanation_vi": "48 000.",
+            "explanation_en": "48 000."
+          },
+          {
+            "id": "toan_bgd_c6_stats_prob_p7",
+            "puzzle_type": "calc",
+            "title_vi": "Chia số có 5 chữ số",
+            "title_en": "5-digit div",
+            "prompt_vi": "64 000 : 8 = ?",
+            "prompt_en": "",
+            "options": [
+              "9 000",
+              "6 000",
+              "8 000",
+              "800"
+            ],
+            "answer_index": 2,
+            "hints": [
+              "64 : 8 = 8."
+            ],
+            "explanation_vi": "8 000.",
+            "explanation_en": "8 000."
+          },
+          {
+            "id": "toan_bgd_c6_stats_prob_p8",
+            "puzzle_type": "stat",
+            "title_vi": "Đọc bảng số liệu cây trồng",
+            "title_en": "Reading tree table",
+            "prompt_vi": "Lớp 3A trồng 25 cây, 3B: 30 cây, 3C: 20 cây. Lớp trồng nhiều nhất hơn lớp ít nhất:",
+            "prompt_en": "",
+            "options": [
+              "50 cây",
+              "15 cây",
+              "5 cây",
+              "10 cây"
+            ],
+            "answer_index": 3,
+            "hints": [
+              "30 − 20."
+            ],
+            "explanation_vi": "30 − 20 = 10 cây.",
+            "explanation_en": "30 − 20 = 10 cây."
+          },
+          {
+            "id": "toan_bgd_c6_stats_prob_p9",
+            "puzzle_type": "prob",
+            "title_vi": "Tung xúc xắc 6 mặt",
+            "title_en": "Rolling a die",
+            "prompt_vi": "Tung 1 con xúc xắc (mặt 1 đến 6 chấm). Xuất hiện mặt 7 chấm là:",
+            "prompt_en": "",
+            "options": [
+              "Không thể xảy ra",
+              "Có thể xảy ra",
+              "Chắc chắn xảy ra",
+              "Nhiều khả năng"
+            ],
+            "answer_index": 0,
+            "hints": [
+              "Xúc xắc chỉ có mặt 1..6."
+            ],
+            "explanation_vi": "Không thể xảy ra.",
+            "explanation_en": "Không thể xảy ra."
+          },
+          {
+            "id": "toan_bgd_c6_stats_prob_p10",
+            "puzzle_type": "calc",
+            "title_vi": "Ôn tập biểu thức cuối năm",
+            "title_en": "Year-end review",
+            "prompt_vi": "Tính giá trị biểu thức: 10 000 + 2 500 × 4 = ?",
+            "prompt_en": "",
+            "options": [
+              "40 000",
+              "20 000",
+              "50 000",
+              "12 500"
+            ],
+            "answer_index": 1,
+            "hints": [
+              "Nhân trước: 2500×4 = 10000."
+            ],
+            "explanation_vi": "10 000 + 10 000 = 20 000.",
+            "explanation_en": "10 000 + 10 000 = 20 000."
+          }
+        ]
+      },
+      "quiz_bank": [
+        {
+          "id": "toan_bgd_c6_stats_prob_q1",
+          "game_type": "quiz",
+          "skill": "math",
+          "prompt_en": "Khi mô tả khả năng xảy ra một sự kiện, Toán 3 KNTT dùng 3 cụm từ:",
+          "prompt_vi": "Khi mô tả khả năng xảy ra một sự kiện, Toán 3 KNTT dùng 3 cụm từ:",
+          "options": [
+            "Chắc chắn, Có thể, Không thể",
+            "Luôn luôn, Thỉnh thoảng, Chưa bao giờ",
+            "Rất nhiều, Trung bình, Ít",
+            "Đúng, Sai, Có lẽ"
+          ],
+          "answer_index": 0,
+          "hint_vi": "Xem Bài 74 SGK Toán 3 Tập 2.",
+          "explanation_vi": "3 mức: Chắc chắn – Có thể – Không thể.",
+          "audio_text": "Khi mô tả khả năng xảy ra một sự kiện, Toán 3 KNTT dùng 3 cụm từ:",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "3 mức: Chắc chắn – Có thể – Không thể."
+        },
+        {
+          "id": "toan_bgd_c6_stats_prob_q2",
+          "game_type": "quiz",
+          "skill": "math",
+          "prompt_en": "Hộp chỉ có toàn bóng màu xanh. Rút được bóng màu đỏ là:",
+          "prompt_vi": "Hộp chỉ có toàn bóng màu xanh. Rút được bóng màu đỏ là:",
+          "options": [
+            "Chắc chắn xảy ra",
+            "Không thể xảy ra",
+            "50-50",
+            "Có thể xảy ra"
+          ],
+          "answer_index": 1,
+          "hint_vi": "Trong hộp không có bóng đỏ.",
+          "explanation_vi": "Không thể xảy ra.",
+          "audio_text": "Hộp chỉ có toàn bóng màu xanh. Rút được bóng màu đỏ là:",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Không thể xảy ra."
+        },
+        {
+          "id": "toan_bgd_c6_stats_prob_q3",
+          "game_type": "quiz",
+          "skill": "math",
+          "prompt_en": "Hộp chỉ có toàn bóng màu vàng. Rút 1 quả được bóng vàng là:",
+          "prompt_vi": "Hộp chỉ có toàn bóng màu vàng. Rút 1 quả được bóng vàng là:",
+          "options": [
+            "Không thể xảy ra",
+            "Ít khả năng",
+            "Chắc chắn xảy ra",
+            "Có thể xảy ra"
+          ],
+          "answer_index": 2,
+          "hint_vi": "Mọi quả trong hộp đều màu vàng.",
+          "explanation_vi": "Chắc chắn xảy ra.",
+          "audio_text": "Hộp chỉ có toàn bóng màu vàng. Rút 1 quả được bóng vàng là:",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Chắc chắn xảy ra."
+        },
+        {
+          "id": "toan_bgd_c6_stats_prob_q4",
+          "game_type": "quiz",
+          "skill": "math",
+          "prompt_en": "Hộp có 3 bóng xanh và 2 bóng đỏ. Rút 1 quả được bóng đỏ là:",
+          "prompt_vi": "Hộp có 3 bóng xanh và 2 bóng đỏ. Rút 1 quả được bóng đỏ là:",
+          "options": [
+            "Chắc chắn không",
+            "Không thể xảy ra",
+            "Chắc chắn xảy ra",
+            "Có thể xảy ra"
+          ],
+          "answer_index": 3,
+          "hint_vi": "Có thể ra xanh hoặc ra đỏ.",
+          "explanation_vi": "Có thể xảy ra.",
+          "audio_text": "Hộp có 3 bóng xanh và 2 bóng đỏ. Rút 1 quả được bóng đỏ là:",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Có thể xảy ra."
+        },
+        {
+          "id": "toan_bgd_c6_stats_prob_q5",
+          "game_type": "quiz",
+          "skill": "math",
+          "prompt_en": "Bảng số liệu thống kê giúp chúng ta:",
+          "prompt_vi": "Bảng số liệu thống kê giúp chúng ta:",
+          "options": [
+            "Nhanh chóng so sánh, tìm số lớn nhất, nhỏ nhất và tính tổng",
+            "Chỉ dùng để vẽ tranh",
+            "Đo nhiệt độ nước sôi",
+            "Vẽ hình tròn"
+          ],
+          "answer_index": 0,
+          "hint_vi": "Xem Bài 73 SGK Toán 3.",
+          "explanation_vi": "Đọc, so sánh và xử lý số liệu nhanh chóng.",
+          "audio_text": "Bảng số liệu thống kê giúp chúng ta:",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Đọc, so sánh và xử lý số liệu nhanh chóng."
+        },
+        {
+          "id": "toan_bgd_c6_stats_prob_q6",
+          "game_type": "quiz",
+          "skill": "math",
+          "prompt_en": "12 000 × 4 = ?",
+          "prompt_vi": "12 000 × 4 = ?",
+          "options": [
+            "42 000",
+            "48 000",
+            "36 000",
+            "52 000"
+          ],
+          "answer_index": 1,
+          "hint_vi": "12 × 4 = 48.",
+          "explanation_vi": "48 000.",
+          "audio_text": "12 000 × 4 = ?",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "48 000."
+        },
+        {
+          "id": "toan_bgd_c6_stats_prob_q7",
+          "game_type": "quiz",
+          "skill": "math",
+          "prompt_en": "64 000 : 8 = ?",
+          "prompt_vi": "64 000 : 8 = ?",
+          "options": [
+            "9 000",
+            "6 000",
+            "8 000",
+            "800"
+          ],
+          "answer_index": 2,
+          "hint_vi": "64 : 8 = 8.",
+          "explanation_vi": "8 000.",
+          "audio_text": "64 000 : 8 = ?",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "8 000."
+        },
+        {
+          "id": "toan_bgd_c6_stats_prob_q8",
+          "game_type": "quiz",
+          "skill": "math",
+          "prompt_en": "Lớp 3A trồng 25 cây, 3B: 30 cây, 3C: 20 cây. Lớp trồng nhiều nhất hơn lớp ít nhất:",
+          "prompt_vi": "Lớp 3A trồng 25 cây, 3B: 30 cây, 3C: 20 cây. Lớp trồng nhiều nhất hơn lớp ít nhất:",
+          "options": [
+            "50 cây",
+            "15 cây",
+            "5 cây",
+            "10 cây"
+          ],
+          "answer_index": 3,
+          "hint_vi": "30 − 20.",
+          "explanation_vi": "30 − 20 = 10 cây.",
+          "audio_text": "Lớp 3A trồng 25 cây, 3B: 30 cây, 3C: 20 cây. Lớp trồng nhiều nhất hơn lớp ít nhất:",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "30 − 20 = 10 cây."
+        },
+        {
+          "id": "toan_bgd_c6_stats_prob_q9",
+          "game_type": "quiz",
+          "skill": "math",
+          "prompt_en": "Tung 1 con xúc xắc (mặt 1 đến 6 chấm). Xuất hiện mặt 7 chấm là:",
+          "prompt_vi": "Tung 1 con xúc xắc (mặt 1 đến 6 chấm). Xuất hiện mặt 7 chấm là:",
+          "options": [
+            "Không thể xảy ra",
+            "Có thể xảy ra",
+            "Chắc chắn xảy ra",
+            "Nhiều khả năng"
+          ],
+          "answer_index": 0,
+          "hint_vi": "Xúc xắc chỉ có mặt 1..6.",
+          "explanation_vi": "Không thể xảy ra.",
+          "audio_text": "Tung 1 con xúc xắc (mặt 1 đến 6 chấm). Xuất hiện mặt 7 chấm là:",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Không thể xảy ra."
+        },
+        {
+          "id": "toan_bgd_c6_stats_prob_q10",
+          "game_type": "quiz",
+          "skill": "math",
+          "prompt_en": "Tính giá trị biểu thức: 10 000 + 2 500 × 4 = ?",
+          "prompt_vi": "Tính giá trị biểu thức: 10 000 + 2 500 × 4 = ?",
+          "options": [
+            "40 000",
+            "20 000",
+            "50 000",
+            "12 500"
+          ],
+          "answer_index": 1,
+          "hint_vi": "Nhân trước: 2500×4 = 10000.",
+          "explanation_vi": "10 000 + 10 000 = 20 000.",
+          "audio_text": "Tính giá trị biểu thức: 10 000 + 2 500 × 4 = ?",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "10 000 + 10 000 = 20 000."
+        },
+        {
+          "id": "toan_bgd_c6_stats_prob_q11",
+          "game_type": "quiz",
+          "skill": "math",
+          "prompt_en": "Tính: 12 300 × 3 = ?",
+          "prompt_vi": "Tính: 12 300 × 3 = ?",
+          "options": [
+            "36895",
+            "36902",
+            "36900",
+            "36910"
+          ],
+          "answer_index": 2,
+          "hint_vi": "Nhân 3.",
+          "explanation_vi": "12300 × 3 = 36900",
+          "audio_text": "Tính: 12 300 × 3 = ?",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "12300 × 3 = 36900"
+        },
+        {
+          "id": "toan_bgd_c6_stats_prob_q12",
+          "game_type": "quiz",
+          "skill": "math",
+          "prompt_en": "Tính: 21 050 × 4 = ?",
+          "prompt_vi": "Tính: 21 050 × 4 = ?",
+          "options": [
+            "84202",
+            "84210",
+            "84195",
+            "84200"
+          ],
+          "answer_index": 3,
+          "hint_vi": "Nhân 4.",
+          "explanation_vi": "21050 × 4 = 84200",
+          "audio_text": "Tính: 21 050 × 4 = ?",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "21050 × 4 = 84200"
+        },
+        {
+          "id": "toan_bgd_c6_stats_prob_q13",
+          "game_type": "quiz",
+          "skill": "math",
+          "prompt_en": "Tính: 96 000 : 3 = ?",
+          "prompt_vi": "Tính: 96 000 : 3 = ?",
+          "options": [
+            "32000",
+            "32010",
+            "31995",
+            "32002"
+          ],
+          "answer_index": 0,
+          "hint_vi": "32 000.",
+          "explanation_vi": "96 : 3 = 32",
+          "audio_text": "Tính: 96 000 : 3 = ?",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "96 : 3 = 32"
+        },
+        {
+          "id": "toan_bgd_c6_stats_prob_q14",
+          "game_type": "quiz",
+          "skill": "math",
+          "prompt_en": "Tính: 45 015 : 5 = ?",
+          "prompt_vi": "Tính: 45 015 : 5 = ?",
+          "options": [
+            "8998",
+            "9003",
+            "9005",
+            "9013"
+          ],
+          "answer_index": 1,
+          "hint_vi": "9 003.",
+          "explanation_vi": "45:5=9, 0, 15:5=3",
+          "audio_text": "Tính: 45 015 : 5 = ?",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "45:5=9, 0, 15:5=3"
+        },
+        {
+          "id": "toan_bgd_c6_stats_prob_q15",
+          "game_type": "quiz",
+          "skill": "math",
+          "prompt_en": "Lớp 3A: 25 cây, 3B: 30 cây, 3C: 20 cây. Tổng số cây cả 3 lớp:",
+          "prompt_vi": "Lớp 3A: 25 cây, 3B: 30 cây, 3C: 20 cây. Tổng số cây cả 3 lớp:",
+          "options": [
+            "85 cây",
+            "77 cây",
+            "75 cây",
+            "70 cây"
+          ],
+          "answer_index": 2,
+          "hint_vi": "Cộng 3 lớp.",
+          "explanation_vi": "25 + 30 + 20 = 75",
+          "audio_text": "Lớp 3A: 25 cây, 3B: 30 cây, 3C: 20 cây. Tổng số cây cả 3 lớp:",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "25 + 30 + 20 = 75"
+        }
+      ],
+      "metadata": {
+        "source_pdfs": [
+          "SGK - Toán 3 - Tập 2 - Chương trình mới.pdf"
+        ],
+        "curated_at": "2026-12-19"
+      }
+    }
+  ]
+}

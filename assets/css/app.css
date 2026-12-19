@@ -1944,6 +1944,39 @@ a {
   box-shadow: 0 14px 30px -16px rgba(251, 191, 36, 0.5);
 }
 
+.planet-card--ta_bgd .planet-card__orb {
+  background: rgba(99, 102, 241, 0.2);
+  color: #a5b4fc;
+}
+
+.planet-card--toan_bgd .planet-card__orb {
+  background: rgba(249, 115, 22, 0.2);
+  color: #fdba74;
+}
+
+.planet-card--tn_cn_bgd .planet-card__orb {
+  background: rgba(20, 184, 166, 0.2);
+  color: #5eead4;
+}
+
+.planet-card--ta_bgd.is-active {
+  background: linear-gradient(145deg, rgba(99, 102, 241, 0.24), rgba(17, 28, 51, 0.95));
+  border-color: #818cf8;
+  box-shadow: 0 14px 30px -16px rgba(99, 102, 241, 0.5);
+}
+
+.planet-card--toan_bgd.is-active {
+  background: linear-gradient(145deg, rgba(249, 115, 22, 0.24), rgba(17, 28, 51, 0.95));
+  border-color: #fb923c;
+  box-shadow: 0 14px 30px -16px rgba(249, 115, 22, 0.5);
+}
+
+.planet-card--tn_cn_bgd.is-active {
+  background: linear-gradient(145deg, rgba(20, 184, 166, 0.24), rgba(17, 28, 51, 0.95));
+  border-color: #2dd4bf;
+  box-shadow: 0 14px 30px -16px rgba(20, 184, 166, 0.5);
+}
+
 .planet-card__meta {
   display: flex;
   flex-direction: column;

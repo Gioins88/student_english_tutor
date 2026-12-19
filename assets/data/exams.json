@@ -7526,6 +7526,1500 @@
           "explanation_vi": "Đốt than tạo ra tro VÀ các chất khí khác bay đi."
         }
       ]
+    },
+    {
+      "exam_id": "exam_toan_bgd_01",
+      "subject": "toan_bgd",
+      "title": "Toan_BGD · Đề Tổng hợp Chương trình mới (30 câu)",
+      "subtitle": "30 câu phủ trọn SGK Toán 3 KNTT Tập 1 & 2 (100 000, Chu vi–Diện tích, Tiền VN, Xác suất) + bài toán liên hoàn.",
+      "term": "Toán 3 KNTT · 45 phút",
+      "duration_minutes": 45,
+      "pass_score_pct": 70,
+      "covered_lessons": [
+        "toan_bgd_c1_numbers",
+        "toan_bgd_c2_geometry_t1",
+        "toan_bgd_c3_calc_1000",
+        "toan_bgd_c4_10000_area",
+        "toan_bgd_c5_100000_time",
+        "toan_bgd_c6_stats_prob"
+      ],
+      "created_at": "2026-12-19",
+      "questions": [
+        {
+          "id": "tb1",
+          "type": "mcq",
+          "skill": "theory",
+          "lesson_id": "toan_bgd_c1_numbers",
+          "difficulty": "easy",
+          "prompt_vi": "Muốn tìm số bị trừ, ta lấy:",
+          "prompt_en": "",
+          "options": [
+            "Hiệu cộng với số trừ",
+            "Hiệu trừ số trừ",
+            "Số trừ trừ hiệu",
+            "Tổng trừ số hạng"
+          ],
+          "answer_index": 0,
+          "explanation_vi": "Số bị trừ = Hiệu + Số trừ."
+        },
+        {
+          "id": "tb2",
+          "type": "mcq",
+          "skill": "theory",
+          "lesson_id": "toan_bgd_c3_calc_1000",
+          "difficulty": "easy",
+          "prompt_vi": "Trong phép chia có dư, số dư luôn phải:",
+          "prompt_en": "",
+          "options": [
+            "Lớn hơn thương",
+            "Nhỏ hơn số chia",
+            "Bằng số chia",
+            "Lớn hơn số chia"
+          ],
+          "answer_index": 1,
+          "explanation_vi": "Số dư < Số chia."
+        },
+        {
+          "id": "tb3",
+          "type": "mcq",
+          "skill": "theory",
+          "lesson_id": "toan_bgd_c3_calc_1000",
+          "difficulty": "medium",
+          "prompt_vi": "Thứ tự tính biểu thức có cả cộng, trừ, nhân, chia (không ngoặc) là:",
+          "prompt_en": "",
+          "options": [
+            "Tùy ý",
+            "Cộng, trừ trước",
+            "Nhân, chia trước; cộng, trừ sau",
+            "Từ phải sang trái"
+          ],
+          "answer_index": 2,
+          "explanation_vi": "Nhân chia trước, cộng trừ sau."
+        },
+        {
+          "id": "tb4",
+          "type": "mcq",
+          "skill": "theory",
+          "lesson_id": "toan_bgd_c4_10000_area",
+          "difficulty": "easy",
+          "prompt_vi": "Số La Mã XIV viết bằng số tự nhiên là:",
+          "prompt_en": "",
+          "options": [
+            "16",
+            "15",
+            "9",
+            "14"
+          ],
+          "answer_index": 3,
+          "explanation_vi": "X (10) + IV (4) = 14."
+        },
+        {
+          "id": "tb5",
+          "type": "mcq",
+          "skill": "theory",
+          "lesson_id": "toan_bgd_c5_100000_time",
+          "difficulty": "medium",
+          "prompt_vi": "Những tháng nào sau đây đều có đúng 30 ngày?",
+          "prompt_en": "",
+          "options": [
+            "Tháng 4, 6, 9, 11",
+            "Tháng 1, 3, 5, 7",
+            "Tháng 2, 4, 6, 8",
+            "Tháng 8, 10, 12"
+          ],
+          "answer_index": 0,
+          "explanation_vi": "4 tháng có 30 ngày: 4, 6, 9, 11."
+        },
+        {
+          "id": "tb6",
+          "type": "mcq",
+          "skill": "theory",
+          "lesson_id": "toan_bgd_c6_stats_prob",
+          "difficulty": "easy",
+          "prompt_vi": "Hộp chỉ có toàn bóng xanh. Rút 1 quả được bóng đỏ là biến cố:",
+          "prompt_en": "",
+          "options": [
+            "Chắc chắn xảy ra",
+            "Không thể xảy ra",
+            "Có thể xảy ra",
+            "50-50"
+          ],
+          "answer_index": 1,
+          "explanation_vi": "Không có bóng đỏ nên không thể xảy ra."
+        },
+        {
+          "id": "tb7",
+          "type": "mcq",
+          "skill": "theory",
+          "lesson_id": "toan_bgd_c4_10000_area",
+          "difficulty": "medium",
+          "prompt_vi": "Làm tròn số 3 472 đến hàng trăm gần nhất:",
+          "prompt_en": "",
+          "options": [
+            "3 400",
+            "3 000",
+            "3 500",
+            "4 000"
+          ],
+          "answer_index": 2,
+          "explanation_vi": "7 ≥ 5 => 3 500."
+        },
+        {
+          "id": "tb8",
+          "type": "math_input",
+          "skill": "computation",
+          "lesson_id": "toan_bgd_c1_numbers",
+          "difficulty": "easy",
+          "prompt_vi": "Tìm x: x + 135 = 400",
+          "input_mode": "number",
+          "answer_num": 265,
+          "tolerance": 0,
+          "unit_vi": "",
+          "explanation_vi": "400 − 135 = 265."
+        },
+        {
+          "id": "tb9",
+          "type": "math_input",
+          "skill": "computation",
+          "lesson_id": "toan_bgd_c1_numbers",
+          "difficulty": "easy",
+          "prompt_vi": "Tính: 7 × 8 = ?",
+          "input_mode": "number",
+          "answer_num": 56,
+          "tolerance": 0,
+          "unit_vi": "",
+          "explanation_vi": "7 × 8 = 56."
+        },
+        {
+          "id": "tb10",
+          "type": "math_input",
+          "skill": "computation",
+          "lesson_id": "toan_bgd_c2_geometry_t1",
+          "difficulty": "easy",
+          "prompt_vi": "Đổi: 2 kg 400 g = ? g",
+          "input_mode": "number",
+          "answer_num": 2400,
+          "tolerance": 0,
+          "unit_vi": "g",
+          "explanation_vi": "2000 + 400 = 2400."
+        },
+        {
+          "id": "tb11",
+          "type": "math_input",
+          "skill": "computation",
+          "lesson_id": "toan_bgd_c3_calc_1000",
+          "difficulty": "medium",
+          "prompt_vi": "Tính giá trị biểu thức: 15 + 25 × 4 = ?",
+          "input_mode": "number",
+          "answer_num": 115,
+          "tolerance": 0,
+          "unit_vi": "",
+          "explanation_vi": "25×4=100; 15+100 = 115."
+        },
+        {
+          "id": "tb12",
+          "type": "math_input",
+          "skill": "computation",
+          "lesson_id": "toan_bgd_c3_calc_1000",
+          "difficulty": "medium",
+          "prompt_vi": "Tính: 648 : 6 = ?",
+          "input_mode": "number",
+          "answer_num": 108,
+          "tolerance": 0,
+          "unit_vi": "",
+          "explanation_vi": "648 : 6 = 108."
+        },
+        {
+          "id": "tb13",
+          "type": "math_input",
+          "skill": "computation",
+          "lesson_id": "toan_bgd_c4_10000_area",
+          "difficulty": "medium",
+          "prompt_vi": "Tính: 1 205 × 4 = ?",
+          "input_mode": "number",
+          "answer_num": 4820,
+          "tolerance": 0,
+          "unit_vi": "",
+          "explanation_vi": "1205 × 4 = 4820."
+        },
+        {
+          "id": "tb14",
+          "type": "math_input",
+          "skill": "computation",
+          "lesson_id": "toan_bgd_c5_100000_time",
+          "difficulty": "medium",
+          "prompt_vi": "Tính: 32 400 + 15 600 = ?",
+          "input_mode": "number",
+          "answer_num": 48000,
+          "tolerance": 0,
+          "unit_vi": "",
+          "explanation_vi": "32 400 + 15 600 = 48 000."
+        },
+        {
+          "id": "tb15",
+          "type": "math_input",
+          "skill": "computation",
+          "lesson_id": "toan_bgd_c1_numbers",
+          "difficulty": "easy",
+          "prompt_vi": "Một chiếc bánh chia 6 phần bằng nhau, ăn 1 phần. Phân số chỉ phần đã ăn:",
+          "input_mode": "fraction",
+          "answer_fraction": {
+            "num": 1,
+            "den": 6
+          },
+          "explanation_vi": "1/6."
+        },
+        {
+          "id": "tb16",
+          "type": "mcq",
+          "skill": "geometry",
+          "lesson_id": "toan_bgd_c2_geometry_t1",
+          "difficulty": "easy",
+          "prompt_vi": "Hình tròn có bán kính 5 cm thì đường kính dài:",
+          "prompt_en": "",
+          "options": [
+            "5 cm",
+            "15 cm",
+            "2 cm",
+            "10 cm"
+          ],
+          "answer_index": 3,
+          "explanation_vi": "Đường kính = 2 × bán kính."
+        },
+        {
+          "id": "tb17",
+          "type": "mcq",
+          "skill": "geometry",
+          "lesson_id": "toan_bgd_c2_geometry_t1",
+          "difficulty": "easy",
+          "prompt_vi": "M là trung điểm đoạn thẳng AB = 12 cm. Độ dài AM là:",
+          "prompt_en": "",
+          "options": [
+            "6 cm",
+            "12 cm",
+            "4 cm",
+            "24 cm"
+          ],
+          "answer_index": 0,
+          "explanation_vi": "12 : 2 = 6 cm."
+        },
+        {
+          "id": "tb18",
+          "type": "mcq",
+          "skill": "geometry",
+          "lesson_id": "toan_bgd_c2_geometry_t1",
+          "difficulty": "easy",
+          "prompt_vi": "Khối lập phương có mấy mặt, mấy đỉnh, mấy cạnh?",
+          "prompt_en": "",
+          "options": [
+            "8 mặt, 12 đỉnh, 6 cạnh",
+            "6 mặt, 8 đỉnh, 12 cạnh",
+            "4 mặt, 6 đỉnh, 8 cạnh",
+            "6 mặt, 6 đỉnh, 6 cạnh"
+          ],
+          "answer_index": 1,
+          "explanation_vi": "6 mặt, 8 đỉnh, 12 cạnh."
+        },
+        {
+          "id": "tb19",
+          "type": "mcq",
+          "skill": "geometry",
+          "lesson_id": "toan_bgd_c2_geometry_t1",
+          "difficulty": "easy",
+          "prompt_vi": "Dụng cụ dùng để kiểm tra góc vuông là:",
+          "prompt_en": "",
+          "options": [
+            "Com-pa",
+            "Thước dây",
+            "Ê-ke",
+            "Nhiệt kế"
+          ],
+          "answer_index": 2,
+          "explanation_vi": "Ê-ke."
+        },
+        {
+          "id": "tb20",
+          "type": "mcq",
+          "skill": "geometry",
+          "lesson_id": "toan_bgd_c4_10000_area",
+          "difficulty": "medium",
+          "prompt_vi": "Hình vuông có chu vi 28 cm thì diện tích là:",
+          "prompt_en": "",
+          "options": [
+            "14 cm²",
+            "28 cm²",
+            "56 cm²",
+            "49 cm²"
+          ],
+          "answer_index": 3,
+          "explanation_vi": "Cạnh = 28:4 = 7; S = 7×7 = 49 cm²."
+        },
+        {
+          "id": "tb21",
+          "type": "mcq",
+          "skill": "geometry",
+          "lesson_id": "toan_bgd_c4_10000_area",
+          "difficulty": "medium",
+          "prompt_vi": "Hình chữ nhật có diện tích 48 cm², chiều rộng 6 cm. Chiều dài là:",
+          "prompt_en": "",
+          "options": [
+            "8 cm",
+            "6 cm",
+            "12 cm",
+            "24 cm"
+          ],
+          "answer_index": 0,
+          "explanation_vi": "48 : 6 = 8 cm."
+        },
+        {
+          "id": "tb22",
+          "type": "math_input",
+          "skill": "word_problem",
+          "lesson_id": "toan_bgd_c4_10000_area",
+          "difficulty": "easy",
+          "prompt_vi": "Ý a) Chu vi tấm bìa hình chữ nhật là bao nhiêu cm?",
+          "input_mode": "number",
+          "answer_num": 34,
+          "tolerance": 0,
+          "unit_vi": "cm",
+          "explanation_vi": "(12 + 5) × 2 = 34 cm.",
+          "passage": {
+            "title": "Bài toán liên hoàn · Tấm bìa hình chữ nhật",
+            "text_en": "",
+            "text_vi": "Rô-bốt có một tấm bìa hình chữ nhật dài 12 cm và rộng 5 cm."
+          }
+        },
+        {
+          "id": "tb23",
+          "type": "math_input",
+          "skill": "word_problem",
+          "lesson_id": "toan_bgd_c4_10000_area",
+          "difficulty": "medium",
+          "prompt_vi": "Ý b) Diện tích tấm bìa hình chữ nhật là bao nhiêu cm²?",
+          "input_mode": "number",
+          "answer_num": 60,
+          "tolerance": 0,
+          "unit_vi": "cm²",
+          "explanation_vi": "12 × 5 = 60 cm².",
+          "passage": {
+            "title": "Bài toán liên hoàn · Tấm bìa hình chữ nhật",
+            "text_en": "",
+            "text_vi": "Rô-bốt có một tấm bìa hình chữ nhật dài 12 cm và rộng 5 cm."
+          }
+        },
+        {
+          "id": "tb24",
+          "type": "math_input",
+          "skill": "word_problem",
+          "lesson_id": "toan_bgd_c5_100000_time",
+          "difficulty": "medium",
+          "prompt_vi": "Ý a) Tiền mua 2 quyển vở là bao nhiêu đồng?",
+          "input_mode": "number",
+          "answer_num": 24000,
+          "tolerance": 0,
+          "unit_vi": "đồng",
+          "explanation_vi": "12 000 × 2 = 24 000 đồng.",
+          "passage": {
+            "title": "Bài toán liên hoàn · Mua đồ dùng học tập",
+            "text_en": "",
+            "text_vi": "Mai mua 2 quyển vở giá 12 000 đồng/quyển và 1 hộp bút giá 26 000 đồng. Mai đưa cô bán hàng tờ 100 000 đồng."
+          }
+        },
+        {
+          "id": "tb25",
+          "type": "math_input",
+          "skill": "word_problem",
+          "lesson_id": "toan_bgd_c5_100000_time",
+          "difficulty": "medium",
+          "prompt_vi": "Ý b) Tổng số tiền Mai phải trả (vở + hộp bút) là bao nhiêu đồng?",
+          "input_mode": "number",
+          "answer_num": 50000,
+          "tolerance": 0,
+          "unit_vi": "đồng",
+          "explanation_vi": "24 000 + 26 000 = 50 000 đồng.",
+          "passage": {
+            "title": "Bài toán liên hoàn · Mua đồ dùng học tập",
+            "text_en": "",
+            "text_vi": "Mai mua 2 quyển vở giá 12 000 đồng/quyển và 1 hộp bút giá 26 000 đồng. Mai đưa cô bán hàng tờ 100 000 đồng."
+          }
+        },
+        {
+          "id": "tb26",
+          "type": "math_input",
+          "skill": "word_problem",
+          "lesson_id": "toan_bgd_c5_100000_time",
+          "difficulty": "medium",
+          "prompt_vi": "Ý c) Cô bán hàng trả lại Mai bao nhiêu tiền thừa?",
+          "input_mode": "number",
+          "answer_num": 50000,
+          "tolerance": 0,
+          "unit_vi": "đồng",
+          "explanation_vi": "100 000 − 50 000 = 50 000 đồng.",
+          "passage": {
+            "title": "Bài toán liên hoàn · Mua đồ dùng học tập",
+            "text_en": "",
+            "text_vi": "Mai mua 2 quyển vở giá 12 000 đồng/quyển và 1 hộp bút giá 26 000 đồng. Mai đưa cô bán hàng tờ 100 000 đồng."
+          }
+        },
+        {
+          "id": "tb27",
+          "type": "math_input",
+          "skill": "word_problem",
+          "lesson_id": "toan_bgd_c6_stats_prob",
+          "difficulty": "easy",
+          "prompt_vi": "Ý a) Tổng số cây cả 3 lớp trồng được là bao nhiêu cây?",
+          "input_mode": "number",
+          "answer_num": 85,
+          "tolerance": 0,
+          "unit_vi": "cây",
+          "explanation_vi": "25 + 32 + 28 = 85 cây.",
+          "passage": {
+            "title": "Bài toán liên hoàn · Bảng số liệu trồng cây",
+            "text_en": "",
+            "text_vi": "Số cây xanh các lớp khối 3 trồng được: Lớp 3A (25 cây), Lớp 3B (32 cây), Lớp 3C (28 cây)."
+          }
+        },
+        {
+          "id": "tb28",
+          "type": "math_input",
+          "skill": "word_problem",
+          "lesson_id": "toan_bgd_c6_stats_prob",
+          "difficulty": "medium",
+          "prompt_vi": "Ý b) Lớp trồng nhiều nhất hơn lớp trồng ít nhất bao nhiêu cây?",
+          "input_mode": "number",
+          "answer_num": 7,
+          "tolerance": 0,
+          "unit_vi": "cây",
+          "explanation_vi": "32 − 25 = 7 cây.",
+          "passage": {
+            "title": "Bài toán liên hoàn · Bảng số liệu trồng cây",
+            "text_en": "",
+            "text_vi": "Số cây xanh các lớp khối 3 trồng được: Lớp 3A (25 cây), Lớp 3B (32 cây), Lớp 3C (28 cây)."
+          }
+        },
+        {
+          "id": "tb29",
+          "type": "math_input",
+          "skill": "word_problem",
+          "lesson_id": "toan_bgd_c3_calc_1000",
+          "difficulty": "medium",
+          "prompt_vi": "Thùng 1 có 18 lít dầu, thùng 2 gấp 3 lần thùng 1. Cả hai thùng có bao nhiêu lít?",
+          "input_mode": "number",
+          "answer_num": 72,
+          "tolerance": 0,
+          "unit_vi": "lít",
+          "explanation_vi": "18 + 54 = 72 lít."
+        },
+        {
+          "id": "tb30",
+          "type": "math_input",
+          "skill": "word_problem",
+          "lesson_id": "toan_bgd_c6_stats_prob",
+          "difficulty": "hard",
+          "prompt_vi": "Một xưởng 5 ngày may được 10 500 chiếc áo. Mỗi ngày may được mấy chiếc?",
+          "input_mode": "number",
+          "answer_num": 2100,
+          "tolerance": 0,
+          "unit_vi": "chiếc",
+          "explanation_vi": "10 500 : 5 = 2 100 chiếc."
+        }
+      ]
+    },
+    {
+      "exam_id": "exam_ta_bgd_01",
+      "subject": "ta_bgd",
+      "title": "TA_BGD · Đề Tổng hợp Global Success 3 (30 câu)",
+      "subtitle": "30 câu đủ 6 kỹ năng từ SGK Tiếng Anh 3 Tập 1–2 & 5 đề thi HK2 (Cloze 5 chỗ trống, Đọc, Nghe, Nói).",
+      "term": "Global Success 3 · 45 phút",
+      "duration_minutes": 45,
+      "pass_score_pct": 70,
+      "covered_lessons": [
+        "ta_bgd_u1_friends",
+        "ta_bgd_u2_school",
+        "ta_bgd_u3_family",
+        "ta_bgd_u4_world",
+        "ta_bgd_u5_hk2_review"
+      ],
+      "created_at": "2026-12-19",
+      "questions": [
+        {
+          "id": "eb1",
+          "type": "typing",
+          "skill": "writing",
+          "lesson_id": "ta_bgd_u5_hk2_review",
+          "difficulty": "easy",
+          "prompt_vi": "Điền từ vào chỗ trống (1):",
+          "prompt_en": "Blank (1):",
+          "accepted_answers": [
+            "is"
+          ],
+          "placeholder": "Nhập đáp án tiếng Anh...",
+          "explanation_vi": "My name is Mai.",
+          "passage": {
+            "title": "Cloze Passage (Câu 1–5) · Mai and Her Friends in the Park (Đề 1 HK2)",
+            "text_en": "Word bank: [ is | skipping | skating | playing | having ]\n\nMy name (1) ___ Mai. I have three friends: Tom, Phong and Linh. We like sports and games. We are in the park now. I am (2) ___. Tom is (3) ___. Phong and Linh are (4) ___ football. We are (5) ___ a good time."
+          }
+        },
+        {
+          "id": "eb2",
+          "type": "typing",
+          "skill": "writing",
+          "lesson_id": "ta_bgd_u5_hk2_review",
+          "difficulty": "easy",
+          "prompt_vi": "Điền từ vào chỗ trống (2):",
+          "prompt_en": "Blank (2):",
+          "accepted_answers": [
+            "skipping"
+          ],
+          "placeholder": "Nhập đáp án tiếng Anh...",
+          "explanation_vi": "I am skipping.",
+          "passage": {
+            "title": "Cloze Passage (Câu 1–5) · Mai and Her Friends in the Park (Đề 1 HK2)",
+            "text_en": "Word bank: [ is | skipping | skating | playing | having ]\n\nMy name (1) ___ Mai. I have three friends: Tom, Phong and Linh. We like sports and games. We are in the park now. I am (2) ___. Tom is (3) ___. Phong and Linh are (4) ___ football. We are (5) ___ a good time."
+          }
+        },
+        {
+          "id": "eb3",
+          "type": "typing",
+          "skill": "writing",
+          "lesson_id": "ta_bgd_u5_hk2_review",
+          "difficulty": "easy",
+          "prompt_vi": "Điền từ vào chỗ trống (3):",
+          "prompt_en": "Blank (3):",
+          "accepted_answers": [
+            "skating"
+          ],
+          "placeholder": "Nhập đáp án tiếng Anh...",
+          "explanation_vi": "Tom is skating.",
+          "passage": {
+            "title": "Cloze Passage (Câu 1–5) · Mai and Her Friends in the Park (Đề 1 HK2)",
+            "text_en": "Word bank: [ is | skipping | skating | playing | having ]\n\nMy name (1) ___ Mai. I have three friends: Tom, Phong and Linh. We like sports and games. We are in the park now. I am (2) ___. Tom is (3) ___. Phong and Linh are (4) ___ football. We are (5) ___ a good time."
+          }
+        },
+        {
+          "id": "eb4",
+          "type": "typing",
+          "skill": "writing",
+          "lesson_id": "ta_bgd_u5_hk2_review",
+          "difficulty": "easy",
+          "prompt_vi": "Điền từ vào chỗ trống (4):",
+          "prompt_en": "Blank (4):",
+          "accepted_answers": [
+            "playing"
+          ],
+          "placeholder": "Nhập đáp án tiếng Anh...",
+          "explanation_vi": "are playing football.",
+          "passage": {
+            "title": "Cloze Passage (Câu 1–5) · Mai and Her Friends in the Park (Đề 1 HK2)",
+            "text_en": "Word bank: [ is | skipping | skating | playing | having ]\n\nMy name (1) ___ Mai. I have three friends: Tom, Phong and Linh. We like sports and games. We are in the park now. I am (2) ___. Tom is (3) ___. Phong and Linh are (4) ___ football. We are (5) ___ a good time."
+          }
+        },
+        {
+          "id": "eb5",
+          "type": "typing",
+          "skill": "writing",
+          "lesson_id": "ta_bgd_u5_hk2_review",
+          "difficulty": "easy",
+          "prompt_vi": "Điền từ vào chỗ trống (5):",
+          "prompt_en": "Blank (5):",
+          "accepted_answers": [
+            "having"
+          ],
+          "placeholder": "Nhập đáp án tiếng Anh...",
+          "explanation_vi": "having a good time.",
+          "passage": {
+            "title": "Cloze Passage (Câu 1–5) · Mai and Her Friends in the Park (Đề 1 HK2)",
+            "text_en": "Word bank: [ is | skipping | skating | playing | having ]\n\nMy name (1) ___ Mai. I have three friends: Tom, Phong and Linh. We like sports and games. We are in the park now. I am (2) ___. Tom is (3) ___. Phong and Linh are (4) ___ football. We are (5) ___ a good time."
+          }
+        },
+        {
+          "id": "eb6",
+          "type": "mcq",
+          "skill": "reading",
+          "lesson_id": "ta_bgd_u1_friends",
+          "difficulty": "easy",
+          "prompt_vi": "How old is Nam?",
+          "prompt_en": "",
+          "options": [
+            "Eight years old",
+            "Ten years old",
+            "Twelve years old",
+            "Seven years old"
+          ],
+          "answer_index": 0,
+          "explanation_vi": "I'm eight years old.",
+          "passage": {
+            "title": "Reading Comprehension · Nam's Family & Pets",
+            "text_en": "Hi, I'm Nam. I'm eight years old. There are four people in my family. My father is a driver and my mother is a teacher. In my bedroom, there's a new desk and two chairs. I have two parrots and a goldfish. At break time, I play badminton."
+          }
+        },
+        {
+          "id": "eb7",
+          "type": "mcq",
+          "skill": "reading",
+          "lesson_id": "ta_bgd_u3_family",
+          "difficulty": "easy",
+          "prompt_vi": "What is Nam's father's job?",
+          "prompt_en": "",
+          "options": [
+            "A teacher",
+            "A driver",
+            "A doctor",
+            "A worker"
+          ],
+          "answer_index": 1,
+          "explanation_vi": "My father is a driver.",
+          "passage": {
+            "title": "Reading Comprehension · Nam's Family & Pets",
+            "text_en": "Hi, I'm Nam. I'm eight years old. There are four people in my family. My father is a driver and my mother is a teacher. In my bedroom, there's a new desk and two chairs. I have two parrots and a goldfish. At break time, I play badminton."
+          }
+        },
+        {
+          "id": "eb8",
+          "type": "mcq",
+          "skill": "reading",
+          "lesson_id": "ta_bgd_u4_world",
+          "difficulty": "easy",
+          "prompt_vi": "How many parrots does Nam have?",
+          "prompt_en": "",
+          "options": [
+            "One parrot",
+            "Three parrots",
+            "Two parrots",
+            "Four parrots"
+          ],
+          "answer_index": 2,
+          "explanation_vi": "I have two parrots.",
+          "passage": {
+            "title": "Reading Comprehension · Nam's Family & Pets",
+            "text_en": "Hi, I'm Nam. I'm eight years old. There are four people in my family. My father is a driver and my mother is a teacher. In my bedroom, there's a new desk and two chairs. I have two parrots and a goldfish. At break time, I play badminton."
+          }
+        },
+        {
+          "id": "eb9",
+          "type": "mcq",
+          "skill": "reading",
+          "lesson_id": "ta_bgd_u2_school",
+          "difficulty": "easy",
+          "prompt_vi": "What does Nam do at break time?",
+          "prompt_en": "",
+          "options": [
+            "He skips rope.",
+            "He cooks.",
+            "He swims.",
+            "He plays badminton."
+          ],
+          "answer_index": 3,
+          "explanation_vi": "play badminton.",
+          "passage": {
+            "title": "Reading Comprehension · Nam's Family & Pets",
+            "text_en": "Hi, I'm Nam. I'm eight years old. There are four people in my family. My father is a driver and my mother is a teacher. In my bedroom, there's a new desk and two chairs. I have two parrots and a goldfish. At break time, I play badminton."
+          }
+        },
+        {
+          "id": "eb10",
+          "type": "mcq",
+          "skill": "vocabulary",
+          "lesson_id": "ta_bgd_u1_friends",
+          "difficulty": "easy",
+          "prompt_vi": "Từ nào nghĩa là 'vẽ tranh màu'?",
+          "prompt_en": "",
+          "options": [
+            "painting",
+            "cooking",
+            "singing",
+            "running"
+          ],
+          "answer_index": 0,
+          "explanation_vi": "painting."
+        },
+        {
+          "id": "eb11",
+          "type": "mcq",
+          "skill": "vocabulary",
+          "lesson_id": "ta_bgd_u2_school",
+          "difficulty": "easy",
+          "prompt_vi": "Cục tẩy tiếng Anh là:",
+          "prompt_en": "",
+          "options": [
+            "notebook",
+            "eraser",
+            "ruler",
+            "pencil case"
+          ],
+          "answer_index": 1,
+          "explanation_vi": "eraser."
+        },
+        {
+          "id": "eb12",
+          "type": "mcq",
+          "skill": "vocabulary",
+          "lesson_id": "ta_bgd_u2_school",
+          "difficulty": "easy",
+          "prompt_vi": "Sân chơi ở trường tiếng Anh là:",
+          "prompt_en": "",
+          "options": [
+            "art room",
+            "gym",
+            "playground",
+            "library"
+          ],
+          "answer_index": 2,
+          "explanation_vi": "playground."
+        },
+        {
+          "id": "eb13",
+          "type": "mcq",
+          "skill": "vocabulary",
+          "lesson_id": "ta_bgd_u3_family",
+          "difficulty": "easy",
+          "prompt_vi": "Nghề 'công nhân' tiếng Anh là:",
+          "prompt_en": "",
+          "options": [
+            "farmer",
+            "nurse",
+            "singer",
+            "worker"
+          ],
+          "answer_index": 3,
+          "explanation_vi": "worker."
+        },
+        {
+          "id": "eb14",
+          "type": "mcq",
+          "skill": "vocabulary",
+          "lesson_id": "ta_bgd_u4_world",
+          "difficulty": "easy",
+          "prompt_vi": "Con công ở sở thú tiếng Anh là:",
+          "prompt_en": "",
+          "options": [
+            "peacock",
+            "parrot",
+            "goldfish",
+            "rabbit"
+          ],
+          "answer_index": 0,
+          "explanation_vi": "peacock."
+        },
+        {
+          "id": "eb15",
+          "type": "mcq",
+          "skill": "vocabulary",
+          "lesson_id": "ta_bgd_u4_world",
+          "difficulty": "medium",
+          "prompt_vi": "Con khỉ đang đu cành tiếng Anh là:",
+          "prompt_en": "",
+          "options": [
+            "flying",
+            "swinging",
+            "cycling",
+            "skating"
+          ],
+          "answer_index": 1,
+          "explanation_vi": "swinging."
+        },
+        {
+          "id": "eb16",
+          "type": "mcq",
+          "skill": "grammar",
+          "lesson_id": "ta_bgd_u1_friends",
+          "difficulty": "easy",
+          "prompt_vi": "What's your hobby? – I like ___.",
+          "prompt_en": "",
+          "options": [
+            "swims",
+            "swim",
+            "swimming",
+            "to swim"
+          ],
+          "answer_index": 2,
+          "explanation_vi": "like + V-ing."
+        },
+        {
+          "id": "eb17",
+          "type": "mcq",
+          "skill": "grammar",
+          "lesson_id": "ta_bgd_u2_school",
+          "difficulty": "easy",
+          "prompt_vi": "___ I come in, Ms Hoa? – Yes, you can.",
+          "prompt_en": "",
+          "options": [
+            "Am",
+            "Is",
+            "Do",
+            "May"
+          ],
+          "answer_index": 3,
+          "explanation_vi": "May I come in?"
+        },
+        {
+          "id": "eb18",
+          "type": "mcq",
+          "skill": "grammar",
+          "lesson_id": "ta_bgd_u2_school",
+          "difficulty": "easy",
+          "prompt_vi": "What colour ___ your pens? – They're blue.",
+          "prompt_en": "",
+          "options": [
+            "are",
+            "is",
+            "am",
+            "do"
+          ],
+          "answer_index": 0,
+          "explanation_vi": "your pens số nhiều => are."
+        },
+        {
+          "id": "eb19",
+          "type": "mcq",
+          "skill": "grammar",
+          "lesson_id": "ta_bgd_u3_family",
+          "difficulty": "easy",
+          "prompt_vi": "There ___ two rooms in the house.",
+          "prompt_en": "",
+          "options": [
+            "am",
+            "are",
+            "is",
+            "has"
+          ],
+          "answer_index": 1,
+          "explanation_vi": "There are."
+        },
+        {
+          "id": "eb20",
+          "type": "mcq",
+          "skill": "grammar",
+          "lesson_id": "ta_bgd_u3_family",
+          "difficulty": "easy",
+          "prompt_vi": "Would you like some milk? – ___, please.",
+          "prompt_en": "",
+          "options": [
+            "No",
+            "Not",
+            "Yes",
+            "Thanks"
+          ],
+          "answer_index": 2,
+          "explanation_vi": "Yes, please."
+        },
+        {
+          "id": "eb21",
+          "type": "mcq",
+          "skill": "grammar",
+          "lesson_id": "ta_bgd_u4_world",
+          "difficulty": "easy",
+          "prompt_vi": "She ___ three rabbits.",
+          "prompt_en": "",
+          "options": [
+            "have",
+            "having",
+            "is",
+            "has"
+          ],
+          "answer_index": 3,
+          "explanation_vi": "She has."
+        },
+        {
+          "id": "eb22",
+          "type": "mcq",
+          "skill": "grammar",
+          "lesson_id": "ta_bgd_u4_world",
+          "difficulty": "medium",
+          "prompt_vi": "What's he doing? – He's ___ a kite.",
+          "prompt_en": "",
+          "options": [
+            "flying",
+            "fly",
+            "flies",
+            "flew"
+          ],
+          "answer_index": 0,
+          "explanation_vi": "He's + V-ing."
+        },
+        {
+          "id": "eb23",
+          "type": "mcq",
+          "skill": "grammar",
+          "lesson_id": "ta_bgd_u5_hk2_review",
+          "difficulty": "medium",
+          "prompt_vi": "What's the elephant doing? – It's ___.",
+          "prompt_en": "",
+          "options": [
+            "to dance",
+            "dancing",
+            "dances",
+            "dance"
+          ],
+          "answer_index": 1,
+          "explanation_vi": "It's dancing."
+        },
+        {
+          "id": "eb24",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "lesson_id": "ta_bgd_u5_hk2_review",
+          "difficulty": "easy",
+          "prompt_vi": "Nghe và chọn món ăn (Đề 1 HK2):",
+          "audio_text": "I'd like some bread, please.",
+          "options": [
+            "some milk",
+            "some fish",
+            "some bread",
+            "some rice"
+          ],
+          "answer_index": 2,
+          "explanation_vi": "some bread."
+        },
+        {
+          "id": "eb25",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "lesson_id": "ta_bgd_u5_hk2_review",
+          "difficulty": "easy",
+          "prompt_vi": "Nghe và chọn số tuổi (Đề 1 HK2):",
+          "audio_text": "How old is he? He's twelve years old.",
+          "options": [
+            "15 years old",
+            "8 years old",
+            "10 years old",
+            "12 years old"
+          ],
+          "answer_index": 3,
+          "explanation_vi": "twelve = 12."
+        },
+        {
+          "id": "eb26",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "lesson_id": "ta_bgd_u5_hk2_review",
+          "difficulty": "easy",
+          "prompt_vi": "Nghe và chọn thú cưng (Đề 1 HK2):",
+          "audio_text": "She has three rabbits.",
+          "options": [
+            "three rabbits",
+            "two parrots",
+            "four cats",
+            "one dog"
+          ],
+          "answer_index": 0,
+          "explanation_vi": "three rabbits."
+        },
+        {
+          "id": "eb27",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "lesson_id": "ta_bgd_u5_hk2_review",
+          "difficulty": "medium",
+          "prompt_vi": "Nghe và chọn hoạt động (Đề 1 HK2):",
+          "audio_text": "What can you see? I can see a peacock.",
+          "options": [
+            "a horse",
+            "a peacock",
+            "a tiger",
+            "a monkey"
+          ],
+          "answer_index": 1,
+          "explanation_vi": "a peacock."
+        },
+        {
+          "id": "eb28",
+          "type": "speaking",
+          "skill": "speaking",
+          "lesson_id": "ta_bgd_u1_friends",
+          "difficulty": "easy",
+          "prompt_vi": "Đọc to câu sau:",
+          "target_text": "Hello, my name is Mai and I am eight years old.",
+          "min_similarity": 0.6,
+          "skippable": true,
+          "explanation_vi": "Luyện giới thiệu tên tuổi."
+        },
+        {
+          "id": "eb29",
+          "type": "speaking",
+          "skill": "speaking",
+          "lesson_id": "ta_bgd_u3_family",
+          "difficulty": "easy",
+          "prompt_vi": "Đọc to câu sau:",
+          "target_text": "I would like some bread and milk, please.",
+          "min_similarity": 0.6,
+          "skippable": true,
+          "explanation_vi": "Luyện Unit 15."
+        },
+        {
+          "id": "eb30",
+          "type": "speaking",
+          "skill": "speaking",
+          "lesson_id": "ta_bgd_u5_hk2_review",
+          "difficulty": "medium",
+          "prompt_vi": "Đọc to câu sau:",
+          "target_text": "Phong and Linh are playing football in the park.",
+          "min_similarity": 0.6,
+          "skippable": true,
+          "explanation_vi": "Luyện thì hiện tại tiếp diễn."
+        }
+      ]
+    },
+    {
+      "exam_id": "exam_tn_cn_bgd_01",
+      "subject": "tn_cn_bgd",
+      "title": "TN_CN_BGD · Đề Tổng hợp TNXH 3 & Công nghệ 3 (18 câu)",
+      "subtitle": "18 câu đủ 4 kỹ năng: Khái niệm, Phân loại, Quy trình & Suy luận (TNXH 3 CTST + Công nghệ 3 KNTT).",
+      "term": "TNXH & CN 3 · 45 phút",
+      "duration_minutes": 45,
+      "pass_score_pct": 70,
+      "covered_lessons": [
+        "tn_cn_bgd_c1_family_school",
+        "tn_cn_bgd_c2_community",
+        "tn_cn_bgd_c3_body_earth",
+        "tn_cn_bgd_c4_tech_life",
+        "tn_cn_bgd_c5_craft"
+      ],
+      "created_at": "2026-12-19",
+      "questions": [
+        {
+          "id": "tn1",
+          "type": "mcq",
+          "skill": "concept",
+          "lesson_id": "tn_cn_bgd_c1_family_school",
+          "difficulty": "easy",
+          "prompt_vi": "Những người thân bên phía mẹ (ông bà ngoại, cậu, dì) thuộc:",
+          "prompt_en": "",
+          "options": [
+            "Họ ngoại",
+            "Họ nội",
+            "Họ hàng xa",
+            "Bạn học"
+          ],
+          "answer_index": 0,
+          "explanation_vi": "Bên mẹ là họ ngoại."
+        },
+        {
+          "id": "tn2",
+          "type": "mcq",
+          "skill": "concept",
+          "lesson_id": "tn_cn_bgd_c2_community",
+          "difficulty": "easy",
+          "prompt_vi": "Bộ phận nào của cây hút nước và muối khoáng từ đất?",
+          "prompt_en": "",
+          "options": [
+            "Hoa",
+            "Rễ cây",
+            "Lá cây",
+            "Quả"
+          ],
+          "answer_index": 1,
+          "explanation_vi": "Rễ cây hút nước và muối khoáng."
+        },
+        {
+          "id": "tn3",
+          "type": "mcq",
+          "skill": "concept",
+          "lesson_id": "tn_cn_bgd_c3_body_earth",
+          "difficulty": "easy",
+          "prompt_vi": "Cơ quan nào gồm tim và mạch máu, bơm máu đi nuôi cơ thể?",
+          "prompt_en": "",
+          "options": [
+            "Cơ quan hô hấp",
+            "Cơ quan thần kinh",
+            "Cơ quan tuần hoàn",
+            "Cơ quan tiêu hóa"
+          ],
+          "answer_index": 2,
+          "explanation_vi": "Cơ quan tuần hoàn."
+        },
+        {
+          "id": "tn4",
+          "type": "mcq",
+          "skill": "concept",
+          "lesson_id": "tn_cn_bgd_c4_tech_life",
+          "difficulty": "easy",
+          "prompt_vi": "Đâu là ĐỐI TƯỢNG TỰ NHIÊN (không do con người tạo ra)?",
+          "prompt_en": "",
+          "options": [
+            "Quạt điện",
+            "Đèn học",
+            "Ti vi",
+            "Cây xanh và dòng sông"
+          ],
+          "answer_index": 3,
+          "explanation_vi": "Cây xanh và sông là đối tượng tự nhiên."
+        },
+        {
+          "id": "tn5",
+          "type": "mcq",
+          "skill": "concept",
+          "lesson_id": "tn_cn_bgd_c5_craft",
+          "difficulty": "medium",
+          "prompt_vi": "Biển báo giao thông hình tam giác đều, viền đỏ, nền vàng là:",
+          "prompt_en": "",
+          "options": [
+            "Biển báo nguy hiểm",
+            "Biển báo cấm",
+            "Biển hiệu lệnh",
+            "Biển chỉ dẫn"
+          ],
+          "answer_index": 0,
+          "explanation_vi": "Tam giác nền vàng = Biển báo nguy hiểm."
+        },
+        {
+          "id": "tn6",
+          "type": "sort",
+          "skill": "classification",
+          "lesson_id": "tn_cn_bgd_c1_family_school",
+          "difficulty": "easy",
+          "prompt_vi": "Phân loại người thân theo Họ nội hay Họ ngoại:",
+          "categories": [
+            {
+              "id": "noi",
+              "label_vi": "Họ nội"
+            },
+            {
+              "id": "ngoai",
+              "label_vi": "Họ ngoại"
+            }
+          ],
+          "items": [
+            {
+              "id": "i1",
+              "label_vi": "Ông bà nội",
+              "category_id": "noi"
+            },
+            {
+              "id": "i2",
+              "label_vi": "Cô, chú (em bố)",
+              "category_id": "noi"
+            },
+            {
+              "id": "i3",
+              "label_vi": "Ông bà ngoại",
+              "category_id": "ngoai"
+            },
+            {
+              "id": "i4",
+              "label_vi": "Cậu, dì (em mẹ)",
+              "category_id": "ngoai"
+            }
+          ],
+          "explanation_vi": "Bên bố là họ nội; bên mẹ là họ ngoại."
+        },
+        {
+          "id": "tn7",
+          "type": "sort",
+          "skill": "classification",
+          "lesson_id": "tn_cn_bgd_c3_body_earth",
+          "difficulty": "medium",
+          "prompt_vi": "Phân loại bộ phận theo Cơ quan Tiêu hóa vs Tuần hoàn/Thần kinh:",
+          "categories": [
+            {
+              "id": "th",
+              "label_vi": "Tiêu hóa"
+            },
+            {
+              "id": "thtk",
+              "label_vi": "Tuần hoàn & Thần kinh"
+            }
+          ],
+          "items": [
+            {
+              "id": "i1",
+              "label_vi": "Dạ dày",
+              "category_id": "th"
+            },
+            {
+              "id": "i2",
+              "label_vi": "Ruột non",
+              "category_id": "th"
+            },
+            {
+              "id": "i3",
+              "label_vi": "Tim",
+              "category_id": "thtk"
+            },
+            {
+              "id": "i4",
+              "label_vi": "Não bộ",
+              "category_id": "thtk"
+            }
+          ],
+          "explanation_vi": "Dạ dày/ruột non tiêu hóa thức ăn; tim tuần hoàn; não thần kinh."
+        },
+        {
+          "id": "tn8",
+          "type": "sort",
+          "skill": "classification",
+          "lesson_id": "tn_cn_bgd_c4_tech_life",
+          "difficulty": "easy",
+          "prompt_vi": "Phân loại Tự nhiên và Sản phẩm công nghệ:",
+          "categories": [
+            {
+              "id": "nat",
+              "label_vi": "Tự nhiên"
+            },
+            {
+              "id": "tech",
+              "label_vi": "Sản phẩm công nghệ"
+            }
+          ],
+          "items": [
+            {
+              "id": "i1",
+              "label_vi": "Mặt Trời",
+              "category_id": "nat"
+            },
+            {
+              "id": "i2",
+              "label_vi": "Con suối",
+              "category_id": "nat"
+            },
+            {
+              "id": "i3",
+              "label_vi": "Đèn học",
+              "category_id": "tech"
+            },
+            {
+              "id": "i4",
+              "label_vi": "Máy thu thanh",
+              "category_id": "tech"
+            }
+          ],
+          "explanation_vi": "Con người chế tạo là sản phẩm công nghệ."
+        },
+        {
+          "id": "tn9",
+          "type": "sort",
+          "skill": "classification",
+          "lesson_id": "tn_cn_bgd_c5_craft",
+          "difficulty": "medium",
+          "prompt_vi": "Phân loại Biển báo Cấm và Biển báo Nguy hiểm:",
+          "categories": [
+            {
+              "id": "cam",
+              "label_vi": "Biển báo Cấm (Tròn đỏ)"
+            },
+            {
+              "id": "nh",
+              "label_vi": "Biển Nguy hiểm (Tam giác vàng)"
+            }
+          ],
+          "items": [
+            {
+              "id": "i1",
+              "label_vi": "Cấm đi ngược chiều",
+              "category_id": "cam"
+            },
+            {
+              "id": "i2",
+              "label_vi": "Cấm rẽ trái",
+              "category_id": "cam"
+            },
+            {
+              "id": "i3",
+              "label_vi": "Trẻ em qua đường",
+              "category_id": "nh"
+            },
+            {
+              "id": "i4",
+              "label_vi": "Đường trơn trượt",
+              "category_id": "nh"
+            }
+          ],
+          "explanation_vi": "Cấm = tròn đỏ; Nguy hiểm = tam giác vàng."
+        },
+        {
+          "id": "tn10",
+          "type": "sequence",
+          "skill": "sequencing",
+          "lesson_id": "tn_cn_bgd_c1_family_school",
+          "difficulty": "easy",
+          "prompt_vi": "Sắp xếp xử lý an toàn khi phát hiện cháy ở nhà:",
+          "steps": [
+            {
+              "id": "1",
+              "label_vi": "Hô hoán báo cho người lớn"
+            },
+            {
+              "id": "2",
+              "label_vi": "Di chuyển ra lối thoát hiểm an toàn"
+            },
+            {
+              "id": "3",
+              "label_vi": "Che mũi miệng bằng khăn ướt nếu có khói"
+            },
+            {
+              "id": "4",
+              "label_vi": "Gọi số cứu hỏa 114 khi đã an toàn"
+            }
+          ],
+          "explanation_vi": "Thoát hiểm trước rồi gọi 114."
+        },
+        {
+          "id": "tn11",
+          "type": "sequence",
+          "skill": "sequencing",
+          "lesson_id": "tn_cn_bgd_c2_community",
+          "difficulty": "easy",
+          "prompt_vi": "Sắp xếp đường đi của nước trong cây:",
+          "steps": [
+            {
+              "id": "1",
+              "label_vi": "Rễ hút nước từ đất"
+            },
+            {
+              "id": "2",
+              "label_vi": "Nước đi qua thân cây"
+            },
+            {
+              "id": "3",
+              "label_vi": "Nước lên cành và lá"
+            },
+            {
+              "id": "4",
+              "label_vi": "Lá quang hợp và thoát hơi nước"
+            }
+          ],
+          "explanation_vi": "Rễ → Thân → Cành → Lá."
+        },
+        {
+          "id": "tn12",
+          "type": "sequence",
+          "skill": "sequencing",
+          "lesson_id": "tn_cn_bgd_c3_body_earth",
+          "difficulty": "medium",
+          "prompt_vi": "Sắp xếp đường đi thức ăn trong cơ quan tiêu hóa:",
+          "steps": [
+            {
+              "id": "1",
+              "label_vi": "Miệng nhai nhỏ thức ăn"
+            },
+            {
+              "id": "2",
+              "label_vi": "Thực quản đưa xuống dưới"
+            },
+            {
+              "id": "3",
+              "label_vi": "Dạ dày co bóp tiêu hóa"
+            },
+            {
+              "id": "4",
+              "label_vi": "Ruột non hấp thụ dinh dưỡng"
+            }
+          ],
+          "explanation_vi": "Miệng → Thực quản → Dạ dày → Ruột non."
+        },
+        {
+          "id": "tn13",
+          "type": "sequence",
+          "skill": "sequencing",
+          "lesson_id": "tn_cn_bgd_c5_craft",
+          "difficulty": "easy",
+          "prompt_vi": "Sắp xếp 4 bước chung làm sản phẩm thủ công:",
+          "steps": [
+            {
+              "id": "1",
+              "label_vi": "Chuẩn bị vật liệu và dụng cụ"
+            },
+            {
+              "id": "2",
+              "label_vi": "Đo và vẽ hình lên giấy/bìa"
+            },
+            {
+              "id": "3",
+              "label_vi": "Cắt rời các bộ phận"
+            },
+            {
+              "id": "4",
+              "label_vi": "Lắp ghép, dán và trang trí"
+            }
+          ],
+          "explanation_vi": "Chuẩn bị → Đo vẽ → Cắt → Lắp dán."
+        },
+        {
+          "id": "tn14",
+          "type": "mcq",
+          "skill": "reasoning",
+          "lesson_id": "tn_cn_bgd_c3_body_earth",
+          "difficulty": "medium",
+          "prompt_vi": "Đứng mặt quay về hướng Mặt Trời mọc (Đông). Vậy bên tay trái của em là hướng nào?",
+          "prompt_en": "",
+          "options": [
+            "Hướng Tây",
+            "Hướng Bắc",
+            "Hướng Nam",
+            "Hướng Đông"
+          ],
+          "answer_index": 1,
+          "explanation_vi": "Mặt Đông → Lưng Tây → Trái Bắc → Phải Nam."
+        },
+        {
+          "id": "tn15",
+          "type": "mcq",
+          "skill": "reasoning",
+          "lesson_id": "tn_cn_bgd_c4_tech_life",
+          "difficulty": "easy",
+          "prompt_vi": "Khi viết bằng tay phải, ta nên đặt đèn học ở phía nào để không bị bóng tay che chữ?",
+          "prompt_en": "",
+          "options": [
+            "Phía bên tay phải",
+            "Dưới gầm bàn",
+            "Phía bên tay trái",
+            "Ngay sau lưng"
+          ],
+          "answer_index": 2,
+          "explanation_vi": "Đặt đèn bên trái để ánh sáng không bị tay phải che."
+        },
+        {
+          "id": "tn16",
+          "type": "mcq",
+          "skill": "reasoning",
+          "lesson_id": "tn_cn_bgd_c4_tech_life",
+          "difficulty": "easy",
+          "prompt_vi": "Vì sao KHÔNG được dùng tay ướt chạm vào công tắc hay ổ điện?",
+          "prompt_en": "",
+          "options": [
+            "Sẽ làm ướt bàn học",
+            "Làm đèn sáng quá mức",
+            "Làm quạt quay ngược",
+            "Nước dẫn điện nên rất dễ bị điện giật nguy hiểm"
+          ],
+          "answer_index": 3,
+          "explanation_vi": "Nước dẫn điện rất nguy hiểm."
+        },
+        {
+          "id": "tn17",
+          "type": "mcq",
+          "skill": "reasoning",
+          "lesson_id": "tn_cn_bgd_c4_tech_life",
+          "difficulty": "medium",
+          "prompt_vi": "Khoảng cách an toàn tối thiểu khi ngồi xem ti vi để bảo vệ mắt là:",
+          "prompt_en": "",
+          "options": [
+            "Khoảng 2 đến 3 mét",
+            "Khoảng 20 cm",
+            "Khoảng 50 cm",
+            "Càng sát càng tốt"
+          ],
+          "answer_index": 0,
+          "explanation_vi": "Ngồi cách màn hình 2–3 mét."
+        },
+        {
+          "id": "tn18",
+          "type": "mcq",
+          "skill": "reasoning",
+          "lesson_id": "tn_cn_bgd_c5_craft",
+          "difficulty": "medium",
+          "prompt_vi": "Khi đưa kéo cho bạn trong giờ thủ công, cách làm nào an toàn nhất?",
+          "prompt_en": "",
+          "options": [
+            "Mở rộng lưỡi kéo ném sang",
+            "Khép lưỡi kéo lại, cầm phần lưỡi và hướng tay cầm về phía bạn",
+            "Chạy thật nhanh khi cầm kéo",
+            "Chĩa mũi kéo về phía bạn"
+          ],
+          "answer_index": 1,
+          "explanation_vi": "Khép lưỡi kéo, đưa phần tay cầm cho bạn."
+        }
+      ]
     }
   ]
 }

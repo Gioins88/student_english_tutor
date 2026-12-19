@@ -1,0 +1,2847 @@
+{
+  "schema_version": "1.0.0",
+  "lesson_count": 5,
+  "subject": "ta_bgd",
+  "lessons": [
+    {
+      "schema_version": "1.0.0",
+      "lesson_id": "ta_bgd_u1_friends",
+      "subject": "ta_bgd",
+      "grade_level": "3",
+      "cefr": "A1",
+      "unit": "Tập 1 · Units 1–5",
+      "title": "Me and My Friends (Hello, Names, Bodies, Hobbies)",
+      "subtitle_vi": "Chào hỏi, hỏi tên & tuổi, giới thiệu bạn bè, bộ phận cơ thể và sở thích (Global Success 3).",
+      "source_pdf": "SGK – Tiếng Anh 3 – Tập 1 - Chương trình mới.pdf",
+      "theme": "space_academy",
+      "estimated_minutes": 25,
+      "learning_objectives": [
+        "Chào hỏi, hỏi thăm sức khỏe và giới thiệu tên, tuổi.",
+        "Nhận biết bộ phận cơ thể (ear, eye, nose, mouth, hair) và sở thích (cooking, painting, swimming)."
+      ],
+      "vocabulary": [
+        {
+          "id": "ta1_v1",
+          "word": "hello / hi",
+          "ipa": "/həˈləʊ/",
+          "pos": "interjection",
+          "meaning_vi": "xin chào",
+          "example_en": "Hello! I'm Minh. Hi, how are you?",
+          "example_vi": "Xin chào! Mình là Minh. Bạn khỏe không?",
+          "mnemonic_vi": "Lời chào thân thiện.",
+          "icon": "📘",
+          "source_page": 4,
+          "source_type": "pdf_text",
+          "source_quote": "hello / hi"
+        },
+        {
+          "id": "ta1_v2",
+          "word": "goodbye / bye",
+          "ipa": "/ˌɡʊdˈbaɪ/",
+          "pos": "interjection",
+          "meaning_vi": "tạm biệt",
+          "example_en": "Goodbye, Ms Hoa! Bye!",
+          "example_vi": "Tạm biệt cô Hoa!",
+          "mnemonic_vi": "Chào tạm biệt.",
+          "icon": "📘",
+          "source_page": 4,
+          "source_type": "pdf_text",
+          "source_quote": "goodbye / bye"
+        },
+        {
+          "id": "ta1_v3",
+          "word": "name",
+          "ipa": "/neɪm/",
+          "pos": "noun",
+          "meaning_vi": "tên",
+          "example_en": "What's your name? My name's Mary.",
+          "example_vi": "Tên bạn là gì? Tên mình là Mary.",
+          "mnemonic_vi": "Unit 2 Our names.",
+          "icon": "📘",
+          "source_page": 4,
+          "source_type": "pdf_text",
+          "source_quote": "name"
+        },
+        {
+          "id": "ta1_v4",
+          "word": "years old",
+          "ipa": "/jɪəz əʊld/",
+          "pos": "phrase",
+          "meaning_vi": "tuổi",
+          "example_en": "How old are you? I'm eight years old.",
+          "example_vi": "Bạn mấy tuổi? Mình 8 tuổi.",
+          "mnemonic_vi": "Nói số tuổi.",
+          "icon": "📘",
+          "source_page": 4,
+          "source_type": "pdf_text",
+          "source_quote": "years old"
+        },
+        {
+          "id": "ta1_v5",
+          "word": "friend",
+          "ipa": "/frend/",
+          "pos": "noun",
+          "meaning_vi": "người bạn",
+          "example_en": "This is my friend, Ben.",
+          "example_vi": "Đây là bạn của mình, Ben.",
+          "mnemonic_vi": "Unit 3 Our friends.",
+          "icon": "📘",
+          "source_page": 4,
+          "source_type": "pdf_text",
+          "source_quote": "friend"
+        },
+        {
+          "id": "ta1_v6",
+          "word": "face / hair",
+          "ipa": "/feɪs/ /heə/",
+          "pos": "noun",
+          "meaning_vi": "khuôn mặt / tóc",
+          "example_en": "Touch your hair and open your eyes!",
+          "example_vi": "Chạm vào tóc và mở mắt ra!",
+          "mnemonic_vi": "Unit 4 Our bodies.",
+          "icon": "📘",
+          "source_page": 4,
+          "source_type": "pdf_text",
+          "source_quote": "face / hair"
+        },
+        {
+          "id": "ta1_v7",
+          "word": "nose / mouth",
+          "ipa": "/nəʊz/ /maʊθ/",
+          "pos": "noun",
+          "meaning_vi": "mũi / miệng",
+          "example_en": "What's this? It's a nose.",
+          "example_vi": "Đây là gì? Đây là cái mũi.",
+          "mnemonic_vi": "Bộ phận khuôn mặt.",
+          "icon": "📘",
+          "source_page": 4,
+          "source_type": "pdf_text",
+          "source_quote": "nose / mouth"
+        },
+        {
+          "id": "ta1_v8",
+          "word": "painting",
+          "ipa": "/ˈpeɪntɪŋ/",
+          "pos": "noun",
+          "meaning_vi": "vẽ tranh màu",
+          "example_en": "What's your hobby? I like painting.",
+          "example_vi": "Sở thích của bạn là gì? Mình thích tô vẽ.",
+          "mnemonic_vi": "Unit 5 My hobbies.",
+          "icon": "📘",
+          "source_page": 4,
+          "source_type": "pdf_text",
+          "source_quote": "painting"
+        },
+        {
+          "id": "ta1_v9",
+          "word": "swimming",
+          "ipa": "/ˈswɪmɪŋ/",
+          "pos": "noun",
+          "meaning_vi": "bơi lội",
+          "example_en": "I like swimming and running.",
+          "example_vi": "Mình thích bơi lội và chạy bộ.",
+          "mnemonic_vi": "Sở thích vận động.",
+          "icon": "📘",
+          "source_page": 4,
+          "source_type": "pdf_text",
+          "source_quote": "swimming"
+        },
+        {
+          "id": "ta1_v10",
+          "word": "singing / dancing",
+          "ipa": "/ˈsɪŋɪŋ/",
+          "pos": "noun",
+          "meaning_vi": "ca hát / nhảy múa",
+          "example_en": "My hobby is singing and dancing.",
+          "example_vi": "Sở thích của mình là hát và múa.",
+          "mnemonic_vi": "Hoạt động nghệ thuật.",
+          "icon": "📘",
+          "source_page": 4,
+          "source_type": "pdf_text",
+          "source_quote": "singing / dancing"
+        }
+      ],
+      "grammar_patterns": [
+        {
+          "id": "ta_bgd_u1_friends_g1",
+          "pattern": "How old are you? – I'm ___ years old.",
+          "explanation_vi": "Hỏi đáp tên và tuổi: What's your name? -> My name's...; How old are you? -> I'm ... years old.",
+          "lego_blocks": [
+            "What's your name?",
+            "How old are you?",
+            "I'm eight years old."
+          ],
+          "source_page": 4,
+          "source_type": "pdf_text",
+          "source_quote": "How old are you? – I'm ___ years old."
+        },
+        {
+          "id": "ta_bgd_u1_friends_g2",
+          "pattern": "What's your hobby? – I like + V-ing.",
+          "explanation_vi": "Hỏi đáp sở thích: What's your hobby? -> It's ... / I like swimming, cooking, painting.",
+          "lego_blocks": [
+            "What's your hobby?",
+            "It's painting.",
+            "I like swimming."
+          ],
+          "source_page": 4,
+          "source_type": "pdf_text",
+          "source_quote": "What's your hobby? – I like + V-ing."
+        }
+      ],
+      "reading_dialogues": [
+        {
+          "id": "ta_bgd_u1_friends_read",
+          "title": "Me and My Friends (Hello, Names, Bodies, Hobbies)",
+          "lines": [
+            {
+              "speaker": "Mai",
+              "en": "Hello! I'm Mai. What's your name?",
+              "vi": "Xin chào! Mình là Mai. Tên bạn là gì?"
+            },
+            {
+              "speaker": "Lucy",
+              "en": "Hi Mai! My name's Lucy. I'm eight years old.",
+              "vi": "Chào Mai! Tên mình là Lucy. Mình 8 tuổi."
+            },
+            {
+              "speaker": "Mai",
+              "en": "What's your hobby, Lucy?",
+              "vi": "Sở thích của bạn là gì thế Lucy?"
+            },
+            {
+              "speaker": "Lucy",
+              "en": "I like painting and swimming! Look, this is our teacher, Ms Hoa.",
+              "vi": "Mình thích vẽ và bơi lội! Nhìn kìa, đây là cô giáo của chúng ta, cô Hoa."
+            }
+          ],
+          "source_page": 4,
+          "source_type": "pdf_text",
+          "source_quote": "Me and My Friends (Hello, Names, Bodies, Hobbies)"
+        }
+      ],
+      "quiz_bank": [
+        {
+          "id": "ta_bgd_u1_friends_q1",
+          "game_type": "quiz",
+          "skill": "vocabulary",
+          "prompt_en": "How do you ask someone's name?",
+          "prompt_vi": "Hỏi tên ai đó bằng tiếng Anh:",
+          "options": [
+            "What's your name?",
+            "How old are you?",
+            "What's your hobby?",
+            "What's this?"
+          ],
+          "answer_index": 0,
+          "hint_vi": "Xem lại Book Map & cấu trúc bài.",
+          "explanation_vi": "Dùng What's your name?",
+          "audio_text": "How do you ask someone's name?",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Dùng What's your name?"
+        },
+        {
+          "id": "ta_bgd_u1_friends_q2",
+          "game_type": "quiz",
+          "skill": "grammar",
+          "prompt_en": "Answer: 'How old are you?'",
+          "prompt_vi": "Trả lời câu hỏi 'How old are you?':",
+          "options": [
+            "I like running.",
+            "I'm eight years old.",
+            "Fine, thank you.",
+            "My name's Nam."
+          ],
+          "answer_index": 1,
+          "hint_vi": "Xem lại Book Map & cấu trúc bài.",
+          "explanation_vi": "Nêu số tuổi + years old.",
+          "audio_text": "Answer: 'How old are you?'",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Nêu số tuổi + years old."
+        },
+        {
+          "id": "ta_bgd_u1_friends_q3",
+          "game_type": "quiz",
+          "skill": "vocabulary",
+          "prompt_en": "Hi, how are you? – ___",
+          "prompt_vi": "Đáp lại câu hỏi sức khỏe:",
+          "options": [
+            "I'm eight.",
+            "It's a nose.",
+            "Fine, thank you.",
+            "Yes, it is."
+          ],
+          "answer_index": 2,
+          "hint_vi": "Xem lại Book Map & cấu trúc bài.",
+          "explanation_vi": "Fine, thank you.",
+          "audio_text": "Hi, how are you? – ___",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Fine, thank you."
+        },
+        {
+          "id": "ta_bgd_u1_friends_q4",
+          "game_type": "quiz",
+          "skill": "grammar",
+          "prompt_en": "This is ___ friend, Ben.",
+          "prompt_vi": "Giới thiệu bạn gần mình:",
+          "options": [
+            "he",
+            "you",
+            "they",
+            "my"
+          ],
+          "answer_index": 3,
+          "hint_vi": "Xem lại Book Map & cấu trúc bài.",
+          "explanation_vi": "This is my friend.",
+          "audio_text": "This is ___ friend, Ben.",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "This is my friend."
+        },
+        {
+          "id": "ta_bgd_u1_friends_q5",
+          "game_type": "quiz",
+          "skill": "vocabulary",
+          "prompt_en": "Is that Mr Long? – No, ___.",
+          "prompt_vi": "Trả lời phủ định với Is that:",
+          "options": [
+            "it isn't",
+            "it is",
+            "I'm not",
+            "he isn't"
+          ],
+          "answer_index": 0,
+          "hint_vi": "Xem lại Book Map & cấu trúc bài.",
+          "explanation_vi": "No, it isn't.",
+          "audio_text": "Is that Mr Long? – No, ___.",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "No, it isn't."
+        },
+        {
+          "id": "ta_bgd_u1_friends_q6",
+          "game_type": "quiz",
+          "skill": "grammar",
+          "prompt_en": "Touch your ___!",
+          "prompt_vi": "Chạm vào đôi mắt của bạn:",
+          "options": [
+            "hobby",
+            "eyes",
+            "name",
+            "teacher"
+          ],
+          "answer_index": 1,
+          "hint_vi": "Xem lại Book Map & cấu trúc bài.",
+          "explanation_vi": "eyes = đôi mắt.",
+          "audio_text": "Touch your ___!",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "eyes = đôi mắt."
+        },
+        {
+          "id": "ta_bgd_u1_friends_q7",
+          "game_type": "quiz",
+          "skill": "vocabulary",
+          "prompt_en": "Open your ___!",
+          "prompt_vi": "Mở miệng ra:",
+          "options": [
+            "hair",
+            "ear",
+            "mouth",
+            "friend"
+          ],
+          "answer_index": 2,
+          "hint_vi": "Xem lại Book Map & cấu trúc bài.",
+          "explanation_vi": "mouth = miệng.",
+          "audio_text": "Open your ___!",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "mouth = miệng."
+        },
+        {
+          "id": "ta_bgd_u1_friends_q8",
+          "game_type": "quiz",
+          "skill": "grammar",
+          "prompt_en": "What's your hobby? – I like ___.",
+          "prompt_vi": "Chọn sở thích đúng (bơi lội):",
+          "options": [
+            "eight",
+            "mouth",
+            "Ms Hoa",
+            "swimming"
+          ],
+          "answer_index": 3,
+          "hint_vi": "Xem lại Book Map & cấu trúc bài.",
+          "explanation_vi": "swimming.",
+          "audio_text": "What's your hobby? – I like ___.",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "swimming."
+        },
+        {
+          "id": "ta_bgd_u1_friends_q9",
+          "game_type": "quiz",
+          "skill": "vocabulary",
+          "prompt_en": "What's this? – It's ___ ear.",
+          "prompt_vi": "Điền mạo từ trước 'ear':",
+          "options": [
+            "an",
+            "a",
+            "two",
+            "some"
+          ],
+          "answer_index": 0,
+          "hint_vi": "Xem lại Book Map & cấu trúc bài.",
+          "explanation_vi": "ear bắt đầu nguyên âm e => an ear.",
+          "audio_text": "What's this? – It's ___ ear.",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "ear bắt đầu nguyên âm e => an ear."
+        },
+        {
+          "id": "ta_bgd_u1_friends_q10",
+          "game_type": "quiz",
+          "skill": "grammar",
+          "prompt_en": "Which word means 'vẽ tranh màu'?",
+          "prompt_vi": "Từ nào nghĩa là vẽ tranh?",
+          "options": [
+            "cooking",
+            "painting",
+            "walking",
+            "running"
+          ],
+          "answer_index": 1,
+          "hint_vi": "Xem lại Book Map & cấu trúc bài.",
+          "explanation_vi": "painting.",
+          "audio_text": "Which word means 'vẽ tranh màu'?",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "painting."
+        },
+        {
+          "id": "ta_bgd_u1_friends_q11",
+          "game_type": "quiz",
+          "skill": "vocabulary",
+          "prompt_en": "Which word means 'nấu ăn'?",
+          "prompt_vi": "Từ nào nghĩa là nấu ăn?",
+          "options": [
+            "drawing",
+            "swimming",
+            "cooking",
+            "singing"
+          ],
+          "answer_index": 2,
+          "hint_vi": "Xem lại Book Map & cấu trúc bài.",
+          "explanation_vi": "cooking.",
+          "audio_text": "Which word means 'nấu ăn'?",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "cooking."
+        },
+        {
+          "id": "ta_bgd_u1_friends_q12",
+          "game_type": "quiz",
+          "skill": "grammar",
+          "prompt_en": "Who is a teacher in the book?",
+          "prompt_vi": "Ai là giáo viên trong sách?",
+          "options": [
+            "Bill",
+            "Ben",
+            "Lucy",
+            "Ms Hoa"
+          ],
+          "answer_index": 3,
+          "hint_vi": "Xem lại Book Map & cấu trúc bài.",
+          "explanation_vi": "Ms Hoa và Mr Long.",
+          "audio_text": "Who is a teacher in the book?",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Ms Hoa và Mr Long."
+        },
+        {
+          "id": "ta_bgd_u1_friends_q13",
+          "game_type": "quiz",
+          "skill": "vocabulary",
+          "prompt_en": "Goodbye! – ___",
+          "prompt_vi": "Đáp lại lời chào tạm biệt:",
+          "options": [
+            "Bye!",
+            "Hello!",
+            "Fine, thank you!",
+            "I'm Nam."
+          ],
+          "answer_index": 0,
+          "hint_vi": "Xem lại Book Map & cấu trúc bài.",
+          "explanation_vi": "Bye!",
+          "audio_text": "Goodbye! – ___",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Bye!"
+        },
+        {
+          "id": "ta_bgd_u1_friends_q14",
+          "game_type": "quiz",
+          "skill": "grammar",
+          "prompt_en": "Numbers one to ten: which comes after seven?",
+          "prompt_vi": "Số nào đứng sau seven?",
+          "options": [
+            "six",
+            "eight",
+            "ten",
+            "nine"
+          ],
+          "answer_index": 1,
+          "hint_vi": "Xem lại Book Map & cấu trúc bài.",
+          "explanation_vi": "7 -> 8 (eight).",
+          "audio_text": "Numbers one to ten: which comes after seven?",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "7 -> 8 (eight)."
+        },
+        {
+          "id": "ta_bgd_u1_friends_q15",
+          "game_type": "quiz",
+          "skill": "vocabulary",
+          "prompt_en": "I like ___ and singing.",
+          "prompt_vi": "Chọn động từ đuôi -ing (nhảy múa):",
+          "options": [
+            "dances",
+            "dance",
+            "dancing",
+            "to dance"
+          ],
+          "answer_index": 2,
+          "hint_vi": "Xem lại Book Map & cấu trúc bài.",
+          "explanation_vi": "like + V-ing.",
+          "audio_text": "I like ___ and singing.",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "like + V-ing."
+        }
+      ],
+      "metadata": {
+        "source_pdfs": [
+          "SGK – Tiếng Anh 3 – Tập 1 - Chương trình mới.pdf"
+        ],
+        "curated_at": "2026-12-19"
+      }
+    },
+    {
+      "schema_version": "1.0.0",
+      "lesson_id": "ta_bgd_u2_school",
+      "subject": "ta_bgd",
+      "grade_level": "3",
+      "cefr": "A1",
+      "unit": "Tập 1 · Units 6–10",
+      "title": "Me and My School (School, Things, Colours, Break Time)",
+      "subtitle_vi": "Phòng học, mệnh lệnh lớp học, đồ dùng học tập, màu sắc và hoạt động giờ ra chơi.",
+      "source_pdf": "SGK – Tiếng Anh 3 – Tập 1 - Chương trình mới.pdf",
+      "theme": "space_academy",
+      "estimated_minutes": 25,
+      "learning_objectives": [
+        "Hỏi đáp về các phòng ở trường và xin phép (May I ...?).",
+        "Nói về đồ dùng học tập, màu sắc và trò chơi giờ ra chơi."
+      ],
+      "vocabulary": [
+        {
+          "id": "ta2_v1",
+          "word": "playground",
+          "ipa": "/ˈpleɪɡraʊnd/",
+          "pos": "noun",
+          "meaning_vi": "sân chơi",
+          "example_en": "Let's go to the playground!",
+          "example_vi": "Chúng ta hãy ra sân chơi đi!",
+          "mnemonic_vi": "Play + ground.",
+          "icon": "📘",
+          "source_page": 4,
+          "source_type": "pdf_text",
+          "source_quote": "playground"
+        },
+        {
+          "id": "ta2_v2",
+          "word": "library",
+          "ipa": "/ˈlaɪbrəri/",
+          "pos": "noun",
+          "meaning_vi": "thư viện",
+          "example_en": "Is this our library? Yes, it is.",
+          "example_vi": "Đây có phải thư viện trường mình không?",
+          "mnemonic_vi": "Unit 6 Our school.",
+          "icon": "📘",
+          "source_page": 4,
+          "source_type": "pdf_text",
+          "source_quote": "library"
+        },
+        {
+          "id": "ta2_v3",
+          "word": "stand up / sit down",
+          "ipa": "/stænd ʌp/",
+          "pos": "verb",
+          "meaning_vi": "đứng lên / ngồi xuống",
+          "example_en": "Stand up, please! May I sit down?",
+          "example_vi": "Mời đứng dậy! Em ngồi xuống được không ạ?",
+          "mnemonic_vi": "Unit 7 Classroom instructions.",
+          "icon": "📘",
+          "source_page": 4,
+          "source_type": "pdf_text",
+          "source_quote": "stand up / sit down"
+        },
+        {
+          "id": "ta2_v4",
+          "word": "come in / go out",
+          "ipa": "/kʌm ɪn/",
+          "pos": "verb",
+          "meaning_vi": "vào lớp / ra ngoài",
+          "example_en": "May I come in? Yes, you can.",
+          "example_vi": "Em vào lớp được không ạ? Được.",
+          "mnemonic_vi": "Xin phép trong lớp.",
+          "icon": "📘",
+          "source_page": 4,
+          "source_type": "pdf_text",
+          "source_quote": "come in / go out"
+        },
+        {
+          "id": "ta2_v5",
+          "word": "eraser",
+          "ipa": "/ɪˈreɪzə(r)/",
+          "pos": "noun",
+          "meaning_vi": "cục tẩy",
+          "example_en": "Do you have an eraser? Yes, I do.",
+          "example_vi": "Bạn có cục tẩy không? Có.",
+          "mnemonic_vi": "Unit 8 My school things.",
+          "icon": "📘",
+          "source_page": 4,
+          "source_type": "pdf_text",
+          "source_quote": "eraser"
+        },
+        {
+          "id": "ta2_v6",
+          "word": "pencil case",
+          "ipa": "/ˈpensl keɪs/",
+          "pos": "noun",
+          "meaning_vi": "hộp bút",
+          "example_en": "I have a blue pencil case and a ruler.",
+          "example_vi": "Mình có hộp bút xanh và thước kẻ.",
+          "mnemonic_vi": "Đồ dùng học tập.",
+          "icon": "📘",
+          "source_page": 4,
+          "source_type": "pdf_text",
+          "source_quote": "pencil case"
+        },
+        {
+          "id": "ta2_v7",
+          "word": "school bag",
+          "ipa": "/skuːl bæɡ/",
+          "pos": "noun",
+          "meaning_vi": "cặp sách",
+          "example_en": "My school bag is orange and white.",
+          "example_vi": "Cặp sách của mình màu cam và trắng.",
+          "mnemonic_vi": "Cặp đi học.",
+          "icon": "📘",
+          "source_page": 4,
+          "source_type": "pdf_text",
+          "source_quote": "school bag"
+        },
+        {
+          "id": "ta2_v8",
+          "word": "colour",
+          "ipa": "/ˈkʌlə(r)/",
+          "pos": "noun",
+          "meaning_vi": "màu sắc",
+          "example_en": "What colour is it? It's green.",
+          "example_vi": "Nó màu gì? Màu xanh lá.",
+          "mnemonic_vi": "Unit 9 Colours.",
+          "icon": "📘",
+          "source_page": 4,
+          "source_type": "pdf_text",
+          "source_quote": "colour"
+        },
+        {
+          "id": "ta2_v9",
+          "word": "break time",
+          "ipa": "/breɪk taɪm/",
+          "pos": "noun",
+          "meaning_vi": "giờ ra chơi",
+          "example_en": "What do you do at break time?",
+          "example_vi": "Bạn làm gì vào giờ ra chơi?",
+          "mnemonic_vi": "Unit 10 Break time.",
+          "icon": "📘",
+          "source_page": 4,
+          "source_type": "pdf_text",
+          "source_quote": "break time"
+        },
+        {
+          "id": "ta2_v10",
+          "word": "badminton / chess",
+          "ipa": "/ˈbædmɪntən/",
+          "pos": "noun",
+          "meaning_vi": "cầu lông / cờ vua",
+          "example_en": "I play badminton and chess at break time.",
+          "example_vi": "Mình chơi cầu lông và cờ vua giờ ra chơi.",
+          "mnemonic_vi": "Thể thao giờ ra chơi.",
+          "icon": "📘",
+          "source_page": 4,
+          "source_type": "pdf_text",
+          "source_quote": "badminton / chess"
+        }
+      ],
+      "grammar_patterns": [
+        {
+          "id": "ta_bgd_u2_school_g1",
+          "pattern": "May I + V ...? – Yes, you can. / No, you can't.",
+          "explanation_vi": "Xin phép thầy cô: May I come in / go out / sit down / speak? -> Yes, you can. / No, you can't.",
+          "lego_blocks": [
+            "May I come in?",
+            "Yes, you can.",
+            "No, you can't."
+          ],
+          "source_page": 4,
+          "source_type": "pdf_text",
+          "source_quote": "May I + V ...? – Yes, you can. / No, you can't."
+        },
+        {
+          "id": "ta_bgd_u2_school_g2",
+          "pattern": "What colour is it? (số ít) vs What colour are they? (số nhiều)",
+          "explanation_vi": "Hỏi màu sắc: It's + colour (1 vật); They're + colour (nhiều vật).",
+          "lego_blocks": [
+            "What colour is it? It's red.",
+            "What colour are they? They're blue."
+          ],
+          "source_page": 4,
+          "source_type": "pdf_text",
+          "source_quote": "What colour is it? (số ít) vs What colour are they? (số nhiều)"
+        }
+      ],
+      "reading_dialogues": [
+        {
+          "id": "ta_bgd_u2_school_read",
+          "title": "Me and My School (School, Things, Colours, Break Time)",
+          "lines": [
+            {
+              "speaker": "Bill",
+              "en": "Is this our music room, Linh?",
+              "vi": "Đây có phải phòng âm nhạc của trường mình không Linh?"
+            },
+            {
+              "speaker": "Linh",
+              "en": "No, it isn't. That's our library. Let's go to the playground!",
+              "vi": "Không phải. Kia là thư viện. Chúng ta ra sân chơi đi!"
+            },
+            {
+              "speaker": "Bill",
+              "en": "Great! At break time I play table tennis and do word puzzles. Do you have a ruler?",
+              "vi": "Tuyệt! Giờ ra chơi mình chơi bóng bàn và giải ô chữ. Bạn có thước kẻ không?"
+            },
+            {
+              "speaker": "Linh",
+              "en": "Yes, I do. It's yellow in my school bag.",
+              "vi": "Có chứ. Nó màu vàng trong cặp sách của mình."
+            }
+          ],
+          "source_page": 4,
+          "source_type": "pdf_text",
+          "source_quote": "Me and My School (School, Things, Colours, Break Time)"
+        }
+      ],
+      "quiz_bank": [
+        {
+          "id": "ta_bgd_u2_school_q1",
+          "game_type": "quiz",
+          "skill": "vocabulary",
+          "prompt_en": "Let's go ___ the art room!",
+          "prompt_vi": "Rủ bạn đến phòng mỹ thuật:",
+          "options": [
+            "to",
+            "in",
+            "on",
+            "at"
+          ],
+          "answer_index": 0,
+          "hint_vi": "Xem lại Book Map & cấu trúc bài.",
+          "explanation_vi": "Let's go to the...",
+          "audio_text": "Let's go ___ the art room!",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Let's go to the..."
+        },
+        {
+          "id": "ta_bgd_u2_school_q2",
+          "game_type": "quiz",
+          "skill": "grammar",
+          "prompt_en": "___ I go out, Ms Hoa? – Yes, you can.",
+          "prompt_vi": "Xin phép ra ngoài:",
+          "options": [
+            "Am",
+            "May",
+            "Do",
+            "Is"
+          ],
+          "answer_index": 1,
+          "hint_vi": "Xem lại Book Map & cấu trúc bài.",
+          "explanation_vi": "May I...?",
+          "audio_text": "___ I go out, Ms Hoa? – Yes, you can.",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "May I...?"
+        },
+        {
+          "id": "ta_bgd_u2_school_q3",
+          "game_type": "quiz",
+          "skill": "vocabulary",
+          "prompt_en": "Do you have a notebook? – Yes, ___.",
+          "prompt_vi": "Trả lời khẳng định với Do you:",
+          "options": [
+            "you can",
+            "it is",
+            "I do",
+            "I don't"
+          ],
+          "answer_index": 2,
+          "hint_vi": "Xem lại Book Map & cấu trúc bài.",
+          "explanation_vi": "Yes, I do.",
+          "audio_text": "Do you have a notebook? – Yes, ___.",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Yes, I do."
+        },
+        {
+          "id": "ta_bgd_u2_school_q4",
+          "game_type": "quiz",
+          "skill": "grammar",
+          "prompt_en": "What colour ___ your pens? – They're black.",
+          "prompt_vi": "Số nhiều 'your pens' dùng:",
+          "options": [
+            "do",
+            "is",
+            "am",
+            "are"
+          ],
+          "answer_index": 3,
+          "hint_vi": "Xem lại Book Map & cấu trúc bài.",
+          "explanation_vi": "What colour are they?",
+          "audio_text": "What colour ___ your pens? – They're black.",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "What colour are they?"
+        },
+        {
+          "id": "ta_bgd_u2_school_q5",
+          "game_type": "quiz",
+          "skill": "vocabulary",
+          "prompt_en": "What do you do ___ break time?",
+          "prompt_vi": "Giới từ đi với break time:",
+          "options": [
+            "at",
+            "in",
+            "to",
+            "under"
+          ],
+          "answer_index": 0,
+          "hint_vi": "Xem lại Book Map & cấu trúc bài.",
+          "explanation_vi": "at break time.",
+          "audio_text": "What do you do ___ break time?",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "at break time."
+        },
+        {
+          "id": "ta_bgd_u2_school_q6",
+          "game_type": "quiz",
+          "skill": "grammar",
+          "prompt_en": "I play ___ with my friends.",
+          "prompt_vi": "Môn bóng chuyền tiếng Anh là:",
+          "options": [
+            "ruler",
+            "volleyball",
+            "library",
+            "eraser"
+          ],
+          "answer_index": 1,
+          "hint_vi": "Xem lại Book Map & cấu trúc bài.",
+          "explanation_vi": "volleyball.",
+          "audio_text": "I play ___ with my friends.",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "volleyball."
+        },
+        {
+          "id": "ta_bgd_u2_school_q7",
+          "game_type": "quiz",
+          "skill": "vocabulary",
+          "prompt_en": "Which room has books for reading?",
+          "prompt_vi": "Phòng có nhiều sách để đọc:",
+          "options": [
+            "playground",
+            "music room",
+            "library",
+            "gym"
+          ],
+          "answer_index": 2,
+          "hint_vi": "Xem lại Book Map & cấu trúc bài.",
+          "explanation_vi": "library = thư viện.",
+          "audio_text": "Which room has books for reading?",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "library = thư viện."
+        },
+        {
+          "id": "ta_bgd_u2_school_q8",
+          "game_type": "quiz",
+          "skill": "grammar",
+          "prompt_en": "Which school thing do you use to draw straight lines?",
+          "prompt_vi": "Đồ dùng kẻ đường thẳng:",
+          "options": [
+            "eraser",
+            "school bag",
+            "pencil case",
+            "ruler"
+          ],
+          "answer_index": 3,
+          "hint_vi": "Xem lại Book Map & cấu trúc bài.",
+          "explanation_vi": "ruler = thước kẻ.",
+          "audio_text": "Which school thing do you use to draw straight lines?",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "ruler = thước kẻ."
+        },
+        {
+          "id": "ta_bgd_u2_school_q9",
+          "game_type": "quiz",
+          "skill": "vocabulary",
+          "prompt_en": "Close your book, ___!",
+          "prompt_vi": "Câu yêu cầu lịch sự:",
+          "options": [
+            "please",
+            "sorry",
+            "thank",
+            "yes"
+          ],
+          "answer_index": 0,
+          "hint_vi": "Xem lại Book Map & cấu trúc bài.",
+          "explanation_vi": "..., please!",
+          "audio_text": "Close your book, ___!",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "..., please!"
+        },
+        {
+          "id": "ta_bgd_u2_school_q10",
+          "game_type": "quiz",
+          "skill": "grammar",
+          "prompt_en": "What colour is it? – ___ orange.",
+          "prompt_vi": "Trả lời 1 vật màu cam:",
+          "options": [
+            "They're",
+            "It's",
+            "We're",
+            "I'm"
+          ],
+          "answer_index": 1,
+          "hint_vi": "Xem lại Book Map & cấu trúc bài.",
+          "explanation_vi": "It's + màu.",
+          "audio_text": "What colour is it? – ___ orange.",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "It's + màu."
+        },
+        {
+          "id": "ta_bgd_u2_school_q11",
+          "game_type": "quiz",
+          "skill": "vocabulary",
+          "prompt_en": "I do word ___ at break time.",
+          "prompt_vi": "Giải ô chữ tiếng Anh là:",
+          "options": [
+            "colours",
+            "gyms",
+            "puzzles",
+            "erasers"
+          ],
+          "answer_index": 2,
+          "hint_vi": "Xem lại Book Map & cấu trúc bài.",
+          "explanation_vi": "do word puzzles.",
+          "audio_text": "I do word ___ at break time.",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "do word puzzles."
+        },
+        {
+          "id": "ta_bgd_u2_school_q12",
+          "game_type": "quiz",
+          "skill": "grammar",
+          "prompt_en": "Which is a colour?",
+          "prompt_vi": "Từ nào là màu sắc?",
+          "options": [
+            "chess",
+            "desk",
+            "speak",
+            "brown"
+          ],
+          "answer_index": 3,
+          "hint_vi": "Xem lại Book Map & cấu trúc bài.",
+          "explanation_vi": "brown = màu nâu.",
+          "audio_text": "Which is a colour?",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "brown = màu nâu."
+        },
+        {
+          "id": "ta_bgd_u2_school_q13",
+          "game_type": "quiz",
+          "skill": "vocabulary",
+          "prompt_en": "May I speak Vietnamese? – No, you ___.",
+          "prompt_vi": "Từ chối lời xin phép:",
+          "options": [
+            "can't",
+            "don't",
+            "aren't",
+            "isn't"
+          ],
+          "answer_index": 0,
+          "hint_vi": "Xem lại Book Map & cấu trúc bài.",
+          "explanation_vi": "No, you can't.",
+          "audio_text": "May I speak Vietnamese? – No, you ___.",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "No, you can't."
+        },
+        {
+          "id": "ta_bgd_u2_school_q14",
+          "game_type": "quiz",
+          "skill": "grammar",
+          "prompt_en": "I have ___ eraser and two pencils.",
+          "prompt_vi": "Trước 'eraser' dùng:",
+          "options": [
+            "many",
+            "an",
+            "some",
+            "a"
+          ],
+          "answer_index": 1,
+          "hint_vi": "Xem lại Book Map & cấu trúc bài.",
+          "explanation_vi": "an eraser.",
+          "audio_text": "I have ___ eraser and two pencils.",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "an eraser."
+        },
+        {
+          "id": "ta_bgd_u2_school_q15",
+          "game_type": "quiz",
+          "skill": "vocabulary",
+          "prompt_en": "Where do we do sports indoors?",
+          "prompt_vi": "Phòng thể chất ở trường:",
+          "options": [
+            "art room",
+            "computer room",
+            "gym",
+            "kitchen"
+          ],
+          "answer_index": 2,
+          "hint_vi": "Xem lại Book Map & cấu trúc bài.",
+          "explanation_vi": "gym.",
+          "audio_text": "Where do we do sports indoors?",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "gym."
+        }
+      ],
+      "metadata": {
+        "source_pdfs": [
+          "SGK – Tiếng Anh 3 – Tập 1 - Chương trình mới.pdf"
+        ],
+        "curated_at": "2026-12-19"
+      }
+    },
+    {
+      "schema_version": "1.0.0",
+      "lesson_id": "ta_bgd_u3_family",
+      "subject": "ta_bgd",
+      "grade_level": "3",
+      "cefr": "A1",
+      "unit": "Tập 2 · Units 11–15",
+      "title": "Me and My Family (Family, Jobs, House, Dining Table)",
+      "subtitle_vi": "Thành viên gia đình, nghề nghiệp, phòng trong nhà, đồ đạc phòng ngủ và mời đồ ăn thức uống.",
+      "source_pdf": "SGK – Tiếng Anh 3 – Tập 2 - Chương trình mới.pdf",
+      "theme": "space_academy",
+      "estimated_minutes": 25,
+      "learning_objectives": [
+        "Hỏi đáp thành viên gia đình, tuổi (11–20) và nghề nghiệp.",
+        "Miêu tả phòng trong nhà, số lượng đồ đạc (There's/There are) và mời ăn uống (Would you like some...?)."
+      ],
+      "vocabulary": [
+        {
+          "id": "ta3_v1",
+          "word": "father / mother",
+          "ipa": "/ˈfɑːðə/ /ˈmʌðə/",
+          "pos": "noun",
+          "meaning_vi": "bố / mẹ",
+          "example_en": "Who's that? It's my mother.",
+          "example_vi": "Kia là ai? Đó là mẹ mình.",
+          "mnemonic_vi": "Unit 11 My family.",
+          "icon": "📘",
+          "source_page": 4,
+          "source_type": "pdf_text",
+          "source_quote": "father / mother"
+        },
+        {
+          "id": "ta3_v2",
+          "word": "doctor / nurse",
+          "ipa": "/ˈdɒktə(r)/",
+          "pos": "noun",
+          "meaning_vi": "bác sĩ / y tá",
+          "example_en": "What's his job? He's a doctor.",
+          "example_vi": "Nghề của chú ấy là gì? Chú là bác sĩ.",
+          "mnemonic_vi": "Unit 12 Jobs.",
+          "icon": "📘",
+          "source_page": 4,
+          "source_type": "pdf_text",
+          "source_quote": "doctor / nurse"
+        },
+        {
+          "id": "ta3_v3",
+          "word": "driver / worker",
+          "ipa": "/ˈdraɪvə(r)/",
+          "pos": "noun",
+          "meaning_vi": "tài xế / công nhân",
+          "example_en": "Is she a worker? Yes, she is.",
+          "example_vi": "Cô ấy là công nhân phải không? Phải.",
+          "mnemonic_vi": "Nghề nghiệp quen thuộc.",
+          "icon": "📘",
+          "source_page": 4,
+          "source_type": "pdf_text",
+          "source_quote": "driver / worker"
+        },
+        {
+          "id": "ta3_v4",
+          "word": "living room / kitchen",
+          "ipa": "/ˈlɪvɪŋ ruːm/",
+          "pos": "noun",
+          "meaning_vi": "phòng khách / nhà bếp",
+          "example_en": "Where's the lamp? It's in the living room.",
+          "example_vi": "Cái đèn ở đâu? Ở phòng khách.",
+          "mnemonic_vi": "Unit 13 My house.",
+          "icon": "📘",
+          "source_page": 4,
+          "source_type": "pdf_text",
+          "source_quote": "living room / kitchen"
+        },
+        {
+          "id": "ta3_v5",
+          "word": "bathroom / bedroom",
+          "ipa": "/ˈbɑːθruːm/",
+          "pos": "noun",
+          "meaning_vi": "phòng tắm / phòng ngủ",
+          "example_en": "There are two bedrooms in my house.",
+          "example_vi": "Nhà mình có hai phòng ngủ.",
+          "mnemonic_vi": "Các phòng trong nhà.",
+          "icon": "📘",
+          "source_page": 4,
+          "source_type": "pdf_text",
+          "source_quote": "bathroom / bedroom"
+        },
+        {
+          "id": "ta3_v6",
+          "word": "desk / bed",
+          "ipa": "/desk/ /bed/",
+          "pos": "noun",
+          "meaning_vi": "bàn học / cái giường",
+          "example_en": "There's a big bed and a small desk.",
+          "example_vi": "Có một cái giường lớn và bàn nhỏ.",
+          "mnemonic_vi": "Unit 14 My bedroom.",
+          "icon": "📘",
+          "source_page": 4,
+          "source_type": "pdf_text",
+          "source_quote": "desk / bed"
+        },
+        {
+          "id": "ta3_v7",
+          "word": "window / door",
+          "ipa": "/ˈwɪndəʊ/ /dɔː/",
+          "pos": "noun",
+          "meaning_vi": "cửa sổ / cửa ra vào",
+          "example_en": "The windows are new, and the door is old.",
+          "example_vi": "Các cửa sổ còn mới, còn cửa ra vào cũ.",
+          "mnemonic_vi": "Đồ vật trong phòng.",
+          "icon": "📘",
+          "source_page": 4,
+          "source_type": "pdf_text",
+          "source_quote": "window / door"
+        },
+        {
+          "id": "ta3_v8",
+          "word": "bread / rice",
+          "ipa": "/bred/ /raɪs/",
+          "pos": "noun",
+          "meaning_vi": "bánh mì / cơm",
+          "example_en": "I'd like some bread and rice, please.",
+          "example_vi": "Làm ơn cho mình ít bánh mì và cơm.",
+          "mnemonic_vi": "Unit 15 At the dining table.",
+          "icon": "📘",
+          "source_page": 4,
+          "source_type": "pdf_text",
+          "source_quote": "bread / rice"
+        },
+        {
+          "id": "ta3_v9",
+          "word": "chicken / fish",
+          "ipa": "/ˈtʃɪkɪn/ /fɪʃ/",
+          "pos": "noun",
+          "meaning_vi": "thịt gà / cá",
+          "example_en": "Would you like some chicken or fish?",
+          "example_vi": "Bạn muốn dùng chút gà hay cá không?",
+          "mnemonic_vi": "Đồ ăn bữa cơm.",
+          "icon": "📘",
+          "source_page": 4,
+          "source_type": "pdf_text",
+          "source_quote": "chicken / fish"
+        },
+        {
+          "id": "ta3_v10",
+          "word": "milk / juice",
+          "ipa": "/mɪlk/ /dʒuːs/",
+          "pos": "noun",
+          "meaning_vi": "sữa / nước ép",
+          "example_en": "What would you like to drink? I'd like some milk.",
+          "example_vi": "Bạn muốn uống gì? Mình muốn uống sữa.",
+          "mnemonic_vi": "Đồ uống.",
+          "icon": "📘",
+          "source_page": 4,
+          "source_type": "pdf_text",
+          "source_quote": "milk / juice"
+        }
+      ],
+      "grammar_patterns": [
+        {
+          "id": "ta_bgd_u3_family_g1",
+          "pattern": "There's a + N (số ít) / There are + N-s (số nhiều).",
+          "explanation_vi": "Miêu tả có gì trong phòng: There's a desk in the room. There are two chairs.",
+          "lego_blocks": [
+            "There's a bed.",
+            "There are two windows."
+          ],
+          "source_page": 4,
+          "source_type": "pdf_text",
+          "source_quote": "There's a + N (số ít) / There are + N-s (số nhiều)."
+        },
+        {
+          "id": "ta_bgd_u3_family_g2",
+          "pattern": "Would you like some ...? – Yes, please. / No, thanks.",
+          "explanation_vi": "Mời đồ ăn thức uống lịch sự: Would you like some milk? -> Yes, please. / I'd like some..., please.",
+          "lego_blocks": [
+            "Would you like some bread?",
+            "Yes, please.",
+            "I'd like some juice, please."
+          ],
+          "source_page": 4,
+          "source_type": "pdf_text",
+          "source_quote": "Would you like some ...? – Yes, please. / No, thanks."
+        }
+      ],
+      "reading_dialogues": [
+        {
+          "id": "ta_bgd_u3_family_read",
+          "title": "Me and My Family (Family, Jobs, House, Dining Table)",
+          "lines": [
+            {
+              "speaker": "Minh",
+              "en": "Who's that in the photo, Mary?",
+              "vi": "Ai trong ảnh thế Mary?"
+            },
+            {
+              "speaker": "Mary",
+              "en": "It's my brother. He's fifteen years old. And my father is a driver.",
+              "vi": "Đó là anh trai mình. Anh ấy 15 tuổi. Còn bố mình là tài xế."
+            },
+            {
+              "speaker": "Minh",
+              "en": "Look at your bedroom! There's a new desk and two small chairs. Would you like some juice?",
+              "vi": "Nhìn phòng ngủ của bạn kìa! Có cái bàn mới và hai chiếc ghế nhỏ. Bạn uống chút nước ép nhé?"
+            },
+            {
+              "speaker": "Mary",
+              "en": "Yes, please! Thank you, Minh.",
+              "vi": "Vâng, cho mình xin nhé! Cảm ơn Minh."
+            }
+          ],
+          "source_page": 4,
+          "source_type": "pdf_text",
+          "source_quote": "Me and My Family (Family, Jobs, House, Dining Table)"
+        }
+      ],
+      "quiz_bank": [
+        {
+          "id": "ta_bgd_u3_family_q1",
+          "game_type": "quiz",
+          "skill": "vocabulary",
+          "prompt_en": "Who's ___? – It's my sister.",
+          "prompt_vi": "Hỏi người ở xa:",
+          "options": [
+            "that",
+            "these",
+            "those",
+            "here"
+          ],
+          "answer_index": 0,
+          "hint_vi": "Xem lại Book Map & cấu trúc bài.",
+          "explanation_vi": "Who's that?",
+          "audio_text": "Who's ___? – It's my sister.",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Who's that?"
+        },
+        {
+          "id": "ta_bgd_u3_family_q2",
+          "game_type": "quiz",
+          "skill": "grammar",
+          "prompt_en": "How old is he? – ___ twelve years old.",
+          "prompt_vi": "Trả lời tuổi cho nam giới:",
+          "options": [
+            "It's",
+            "He's",
+            "She's",
+            "They're"
+          ],
+          "answer_index": 1,
+          "hint_vi": "Xem lại Book Map & cấu trúc bài.",
+          "explanation_vi": "He's.",
+          "audio_text": "How old is he? – ___ twelve years old.",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "He's."
+        },
+        {
+          "id": "ta_bgd_u3_family_q3",
+          "game_type": "quiz",
+          "skill": "vocabulary",
+          "prompt_en": "What's her job? – She's a ___.",
+          "prompt_vi": "Chọn nghề nghiệp (ca sĩ):",
+          "options": [
+            "kitchen",
+            "lamp",
+            "singer",
+            "bean"
+          ],
+          "answer_index": 2,
+          "hint_vi": "Xem lại Book Map & cấu trúc bài.",
+          "explanation_vi": "singer.",
+          "audio_text": "What's her job? – She's a ___.",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "singer."
+        },
+        {
+          "id": "ta_bgd_u3_family_q4",
+          "game_type": "quiz",
+          "skill": "grammar",
+          "prompt_en": "Where ___ the chairs? – They're in the dining room.",
+          "prompt_vi": "Số nhiều 'the chairs' dùng:",
+          "options": [
+            "do",
+            "am",
+            "is",
+            "are"
+          ],
+          "answer_index": 3,
+          "hint_vi": "Xem lại Book Map & cấu trúc bài.",
+          "explanation_vi": "Where are...?",
+          "audio_text": "Where ___ the chairs? – They're in the dining room.",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Where are...?"
+        },
+        {
+          "id": "ta_bgd_u3_family_q5",
+          "game_type": "quiz",
+          "skill": "vocabulary",
+          "prompt_en": "There ___ two lamps on the table.",
+          "prompt_vi": "Số nhiều 'two lamps' dùng:",
+          "options": [
+            "are",
+            "is",
+            "am",
+            "has"
+          ],
+          "answer_index": 0,
+          "hint_vi": "Xem lại Book Map & cấu trúc bài.",
+          "explanation_vi": "There are.",
+          "audio_text": "There ___ two lamps on the table.",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "There are."
+        },
+        {
+          "id": "ta_bgd_u3_family_q6",
+          "game_type": "quiz",
+          "skill": "grammar",
+          "prompt_en": "The ___ is big, and the chairs are small.",
+          "prompt_vi": "Điền từ số ít (cái bàn):",
+          "options": [
+            "tables",
+            "table",
+            "doors",
+            "chairs"
+          ],
+          "answer_index": 1,
+          "hint_vi": "Xem lại Book Map & cấu trúc bài.",
+          "explanation_vi": "is đi với danh từ số ít.",
+          "audio_text": "The ___ is big, and the chairs are small.",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "is đi với danh từ số ít."
+        },
+        {
+          "id": "ta_bgd_u3_family_q7",
+          "game_type": "quiz",
+          "skill": "vocabulary",
+          "prompt_en": "Would you like some milk? – ___, please.",
+          "prompt_vi": "Nhận lời mời lịch sự:",
+          "options": [
+            "Not",
+            "Thanks",
+            "Yes",
+            "No"
+          ],
+          "answer_index": 2,
+          "hint_vi": "Xem lại Book Map & cấu trúc bài.",
+          "explanation_vi": "Yes, please.",
+          "audio_text": "Would you like some milk? – ___, please.",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Yes, please."
+        },
+        {
+          "id": "ta_bgd_u3_family_q8",
+          "game_type": "quiz",
+          "skill": "grammar",
+          "prompt_en": "What would you like to ___? – I'd like some water.",
+          "prompt_vi": "Hỏi muốn UỐNG gì:",
+          "options": [
+            "cook",
+            "eat",
+            "sing",
+            "drink"
+          ],
+          "answer_index": 3,
+          "hint_vi": "Xem lại Book Map & cấu trúc bài.",
+          "explanation_vi": "drink.",
+          "audio_text": "What would you like to ___? – I'd like some water.",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "drink."
+        },
+        {
+          "id": "ta_bgd_u3_family_q9",
+          "game_type": "quiz",
+          "skill": "vocabulary",
+          "prompt_en": "Which number is '18' in English?",
+          "prompt_vi": "Số 18 tiếng Anh là:",
+          "options": [
+            "eighteen",
+            "eighty",
+            "eight",
+            "fifteen"
+          ],
+          "answer_index": 0,
+          "hint_vi": "Xem lại Book Map & cấu trúc bài.",
+          "explanation_vi": "eighteen.",
+          "audio_text": "Which number is '18' in English?",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "eighteen."
+        },
+        {
+          "id": "ta_bgd_u3_family_q10",
+          "game_type": "quiz",
+          "skill": "grammar",
+          "prompt_en": "A person who grows rice and vegetables is a ___.",
+          "prompt_vi": "Nghề nông dân tiếng Anh là:",
+          "options": [
+            "singer",
+            "farmer",
+            "driver",
+            "doctor"
+          ],
+          "answer_index": 1,
+          "hint_vi": "Xem lại Book Map & cấu trúc bài.",
+          "explanation_vi": "farmer.",
+          "audio_text": "A person who grows rice and vegetables is a ___.",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "farmer."
+        },
+        {
+          "id": "ta_bgd_u3_family_q11",
+          "game_type": "quiz",
+          "skill": "vocabulary",
+          "prompt_en": "Where do we cook meals?",
+          "prompt_vi": "Nơi nấu ăn trong nhà:",
+          "options": [
+            "bathroom",
+            "bedroom",
+            "kitchen",
+            "garden"
+          ],
+          "answer_index": 2,
+          "hint_vi": "Xem lại Book Map & cấu trúc bài.",
+          "explanation_vi": "kitchen.",
+          "audio_text": "Where do we cook meals?",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "kitchen."
+        },
+        {
+          "id": "ta_bgd_u3_family_q12",
+          "game_type": "quiz",
+          "skill": "grammar",
+          "prompt_en": "I'd like some ___ and eggs, please.",
+          "prompt_vi": "Chọn món ăn (thịt):",
+          "options": [
+            "lamp",
+            "desk",
+            "door",
+            "meat"
+          ],
+          "answer_index": 3,
+          "hint_vi": "Xem lại Book Map & cấu trúc bài.",
+          "explanation_vi": "meat.",
+          "audio_text": "I'd like some ___ and eggs, please.",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "meat."
+        },
+        {
+          "id": "ta_bgd_u3_family_q13",
+          "game_type": "quiz",
+          "skill": "vocabulary",
+          "prompt_en": "Is he a doctor? – No, he ___. He's a nurse.",
+          "prompt_vi": "Phủ định với Is he:",
+          "options": [
+            "isn't",
+            "is",
+            "aren't",
+            "doesn't"
+          ],
+          "answer_index": 0,
+          "hint_vi": "Xem lại Book Map & cấu trúc bài.",
+          "explanation_vi": "No, he isn't.",
+          "audio_text": "Is he a doctor? – No, he ___. He's a nurse.",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "No, he isn't."
+        },
+        {
+          "id": "ta_bgd_u3_family_q14",
+          "game_type": "quiz",
+          "skill": "grammar",
+          "prompt_en": "Where's the bed? – It's ___ the bedroom.",
+          "prompt_vi": "Giới từ chỉ bên trong phòng:",
+          "options": [
+            "on",
+            "in",
+            "at",
+            "to"
+          ],
+          "answer_index": 1,
+          "hint_vi": "Xem lại Book Map & cấu trúc bài.",
+          "explanation_vi": "in the bedroom.",
+          "audio_text": "Where's the bed? – It's ___ the bedroom.",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "in the bedroom."
+        },
+        {
+          "id": "ta_bgd_u3_family_q15",
+          "game_type": "quiz",
+          "skill": "vocabulary",
+          "prompt_en": "The opposite of 'big' is ___.",
+          "prompt_vi": "Trái nghĩa với big:",
+          "options": [
+            "tall",
+            "new",
+            "small",
+            "old"
+          ],
+          "answer_index": 2,
+          "hint_vi": "Xem lại Book Map & cấu trúc bài.",
+          "explanation_vi": "small.",
+          "audio_text": "The opposite of 'big' is ___.",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "small."
+        }
+      ],
+      "metadata": {
+        "source_pdfs": [
+          "SGK – Tiếng Anh 3 – Tập 2 - Chương trình mới.pdf"
+        ],
+        "curated_at": "2026-12-19"
+      }
+    },
+    {
+      "schema_version": "1.0.0",
+      "lesson_id": "ta_bgd_u4_world",
+      "subject": "ta_bgd",
+      "grade_level": "3",
+      "cefr": "A1",
+      "unit": "Tập 2 · Units 16–20",
+      "title": "Me and The World Around (Pets, Toys, Activities, Zoo)",
+      "subtitle_vi": "Thú cưng, đồ chơi, hành động đang diễn ra (I'm / He's / She's + V-ing) và động vật ở sở thú.",
+      "source_pdf": "SGK – Tiếng Anh 3 – Tập 2 - Chương trình mới.pdf",
+      "theme": "space_academy",
+      "estimated_minutes": 25,
+      "learning_objectives": [
+        "Hỏi đáp số lượng thú cưng (How many...?) và đồ chơi (has/have).",
+        "Miêu tả hành động đang diễn ra trong nhà, ngoài trời và con vật ở sở thú."
+      ],
+      "vocabulary": [
+        {
+          "id": "ta4_v1",
+          "word": "goldfish / parrot",
+          "ipa": "/ˈɡəʊldfɪʃ/",
+          "pos": "noun",
+          "meaning_vi": "cá vàng / con vẹt",
+          "example_en": "How many parrots do you have? I have two.",
+          "example_vi": "Bạn có mấy con vẹt? Mình có hai con.",
+          "mnemonic_vi": "Unit 16 My pets.",
+          "icon": "📘",
+          "source_page": 4,
+          "source_type": "pdf_text",
+          "source_quote": "goldfish / parrot"
+        },
+        {
+          "id": "ta4_v2",
+          "word": "rabbit",
+          "ipa": "/ˈræbɪt/",
+          "pos": "noun",
+          "meaning_vi": "con thỏ",
+          "example_en": "Do you have any rabbits? Yes, I do.",
+          "example_vi": "Bạn có con thỏ nào không? Có.",
+          "mnemonic_vi": "Thú cưng dễ thương.",
+          "icon": "📘",
+          "source_page": 4,
+          "source_type": "pdf_text",
+          "source_quote": "rabbit"
+        },
+        {
+          "id": "ta4_v3",
+          "word": "plane / truck",
+          "ipa": "/pleɪn/ /trʌk/",
+          "pos": "noun",
+          "meaning_vi": "máy bay / xe tải đồ chơi",
+          "example_en": "He has a plane and two trucks.",
+          "example_vi": "Cậu ấy có một máy bay và hai xe tải.",
+          "mnemonic_vi": "Unit 17 Our toys.",
+          "icon": "📘",
+          "source_page": 4,
+          "source_type": "pdf_text",
+          "source_quote": "plane / truck"
+        },
+        {
+          "id": "ta4_v4",
+          "word": "teddy bear",
+          "ipa": "/ˈtedi beə/",
+          "pos": "noun",
+          "meaning_vi": "gấu bông",
+          "example_en": "She has a cute teddy bear.",
+          "example_vi": "Cô ấy có một chú gấu bông xinh.",
+          "mnemonic_vi": "Đồ chơi quen thuộc.",
+          "icon": "📘",
+          "source_page": 4,
+          "source_type": "pdf_text",
+          "source_quote": "teddy bear"
+        },
+        {
+          "id": "ta4_v5",
+          "word": "listening to music",
+          "ipa": "/ˈlɪsnɪŋ/",
+          "pos": "phrase",
+          "meaning_vi": "đang nghe nhạc",
+          "example_en": "What are you doing? I'm listening to music.",
+          "example_vi": "Bạn đang làm gì? Mình đang nghe nhạc.",
+          "mnemonic_vi": "Unit 18 Playing & doing.",
+          "icon": "📘",
+          "source_page": 4,
+          "source_type": "pdf_text",
+          "source_quote": "listening to music"
+        },
+        {
+          "id": "ta4_v6",
+          "word": "watching TV",
+          "ipa": "/ˈwɒtʃɪŋ/",
+          "pos": "phrase",
+          "meaning_vi": "đang xem ti vi",
+          "example_en": "I'm watching TV in the living room.",
+          "example_vi": "Mình đang xem ti vi ở phòng khách.",
+          "mnemonic_vi": "Hành động trong nhà.",
+          "icon": "📘",
+          "source_page": 4,
+          "source_type": "pdf_text",
+          "source_quote": "watching TV"
+        },
+        {
+          "id": "ta4_v7",
+          "word": "cycling",
+          "ipa": "/ˈsaɪklɪŋ/",
+          "pos": "noun",
+          "meaning_vi": "đang đạp xe",
+          "example_en": "What's he doing? He's cycling in the park.",
+          "example_vi": "Cậu ấy đang làm gì? Đang đạp xe trong công viên.",
+          "mnemonic_vi": "Unit 19 Outdoor.",
+          "icon": "📘",
+          "source_page": 4,
+          "source_type": "pdf_text",
+          "source_quote": "cycling"
+        },
+        {
+          "id": "ta4_v8",
+          "word": "flying a kite",
+          "ipa": "/ˈflaɪɪŋ/",
+          "pos": "phrase",
+          "meaning_vi": "đang thả diều",
+          "example_en": "She's flying a kite with her friends.",
+          "example_vi": "Cô ấy đang thả diều cùng bạn.",
+          "mnemonic_vi": "Hoạt động ngoài trời.",
+          "icon": "📘",
+          "source_page": 4,
+          "source_type": "pdf_text",
+          "source_quote": "flying a kite"
+        },
+        {
+          "id": "ta4_v9",
+          "word": "peacock",
+          "ipa": "/ˈpiːkɒk/",
+          "pos": "noun",
+          "meaning_vi": "con công",
+          "example_en": "What can you see? I can see a peacock.",
+          "example_vi": "Bạn thấy gì? Mình thấy một con công.",
+          "mnemonic_vi": "Unit 20 At the zoo.",
+          "icon": "📘",
+          "source_page": 4,
+          "source_type": "pdf_text",
+          "source_quote": "peacock"
+        },
+        {
+          "id": "ta4_v10",
+          "word": "swinging / climbing",
+          "ipa": "/ˈswɪŋɪŋ/",
+          "pos": "verb",
+          "meaning_vi": "đang đu dây / đang trèo",
+          "example_en": "The monkey is swinging; the elephant is dancing.",
+          "example_vi": "Con khỉ đang đu dây; con voi đang nhảy.",
+          "mnemonic_vi": "Hành động động vật.",
+          "icon": "📘",
+          "source_page": 4,
+          "source_type": "pdf_text",
+          "source_quote": "swinging / climbing"
+        }
+      ],
+      "grammar_patterns": [
+        {
+          "id": "ta_bgd_u4_world_g1",
+          "pattern": "How many + N(s) + do you have? – I have + số.",
+          "explanation_vi": "Hỏi số lượng: How many pets do you have? -> I have two parrots. (Lưu ý: goldfish số nhiều vẫn là goldfish).",
+          "lego_blocks": [
+            "How many dogs do you have?",
+            "I have two dogs."
+          ],
+          "source_page": 4,
+          "source_type": "pdf_text",
+          "source_quote": "How many + N(s) + do you have? – I have + số."
+        },
+        {
+          "id": "ta_bgd_u4_world_g2",
+          "pattern": "Present Continuous: What's he/she doing? – He's / She's + V-ing.",
+          "explanation_vi": "Hỏi đáp việc đang làm: I'm + V-ing; He's / She's + V-ing; The monkey is swinging.",
+          "lego_blocks": [
+            "What are you doing? I'm reading.",
+            "What's she doing? She's skating."
+          ],
+          "source_page": 4,
+          "source_type": "pdf_text",
+          "source_quote": "Present Continuous: What's he/she doing? – He's / She's + V-ing."
+        }
+      ],
+      "reading_dialogues": [
+        {
+          "id": "ta_bgd_u4_world_read",
+          "title": "Me and The World Around (Pets, Toys, Activities, Zoo)",
+          "lines": [
+            {
+              "speaker": "Mai",
+              "en": "Do you have any pets, Nam?",
+              "vi": "Nam ơi bạn có nuôi thú cưng nào không?"
+            },
+            {
+              "speaker": "Nam",
+              "en": "Yes! I have three rabbits and a parrot. Look at the park: Tom is skating and Phong is flying a kite.",
+              "vi": "Có chứ! Mình có 3 con thỏ và 1 con vẹt. Nhìn ra công viên kìa: Tom đang trượt patin còn Phong đang thả diều."
+            },
+            {
+              "speaker": "Mai",
+              "en": "What can you see at the zoo?",
+              "vi": "Ở sở thú bạn nhìn thấy gì?"
+            },
+            {
+              "speaker": "Nam",
+              "en": "I can see a monkey swinging and a peacock dancing!",
+              "vi": "Mình thấy một con khỉ đang đu cành và một con công đang múa!"
+            }
+          ],
+          "source_page": 4,
+          "source_type": "pdf_text",
+          "source_quote": "Me and The World Around (Pets, Toys, Activities, Zoo)"
+        }
+      ],
+      "quiz_bank": [
+        {
+          "id": "ta_bgd_u4_world_q1",
+          "game_type": "quiz",
+          "skill": "vocabulary",
+          "prompt_en": "Do you have ___ birds? – No, I don't.",
+          "prompt_vi": "Câu hỏi số nhiều dùng:",
+          "options": [
+            "any",
+            "a",
+            "an",
+            "much"
+          ],
+          "answer_index": 0,
+          "hint_vi": "Xem lại Book Map & cấu trúc bài.",
+          "explanation_vi": "Do you have any...?",
+          "audio_text": "Do you have ___ birds? – No, I don't.",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Do you have any...?"
+        },
+        {
+          "id": "ta_bgd_u4_world_q2",
+          "game_type": "quiz",
+          "skill": "grammar",
+          "prompt_en": "How many ___ do you have? – I have four.",
+          "prompt_vi": "Chọn danh từ thú cưng:",
+          "options": [
+            "planes",
+            "cats",
+            "kites",
+            "toys"
+          ],
+          "answer_index": 1,
+          "hint_vi": "Xem lại Book Map & cấu trúc bài.",
+          "explanation_vi": "cats.",
+          "audio_text": "How many ___ do you have? – I have four.",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "cats."
+        },
+        {
+          "id": "ta_bgd_u4_world_q3",
+          "game_type": "quiz",
+          "skill": "vocabulary",
+          "prompt_en": "She ___ a teddy bear and two ships.",
+          "prompt_vi": "Chủ ngữ 'She' dùng:",
+          "options": [
+            "having",
+            "is",
+            "has",
+            "have"
+          ],
+          "answer_index": 2,
+          "hint_vi": "Xem lại Book Map & cấu trúc bài.",
+          "explanation_vi": "He/She has...",
+          "audio_text": "She ___ a teddy bear and two ships.",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "He/She has..."
+        },
+        {
+          "id": "ta_bgd_u4_world_q4",
+          "game_type": "quiz",
+          "skill": "grammar",
+          "prompt_en": "They ___ three trains and a truck.",
+          "prompt_vi": "Chủ ngữ 'They' dùng:",
+          "options": [
+            "is",
+            "having",
+            "has",
+            "have"
+          ],
+          "answer_index": 3,
+          "hint_vi": "Xem lại Book Map & cấu trúc bài.",
+          "explanation_vi": "They have...",
+          "audio_text": "They ___ three trains and a truck.",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "They have..."
+        },
+        {
+          "id": "ta_bgd_u4_world_q5",
+          "game_type": "quiz",
+          "skill": "vocabulary",
+          "prompt_en": "What are you doing? – I'm ___ a picture.",
+          "prompt_vi": "Đang vẽ tranh:",
+          "options": [
+            "drawing",
+            "draw",
+            "draws",
+            "drew"
+          ],
+          "answer_index": 0,
+          "hint_vi": "Xem lại Book Map & cấu trúc bài.",
+          "explanation_vi": "I'm + V-ing.",
+          "audio_text": "What are you doing? – I'm ___ a picture.",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "I'm + V-ing."
+        },
+        {
+          "id": "ta_bgd_u4_world_q6",
+          "game_type": "quiz",
+          "skill": "grammar",
+          "prompt_en": "What's she doing? – She's ___ to music.",
+          "prompt_vi": "Đang nghe nhạc:",
+          "options": [
+            "writing",
+            "listening",
+            "reading",
+            "watching"
+          ],
+          "answer_index": 1,
+          "hint_vi": "Xem lại Book Map & cấu trúc bài.",
+          "explanation_vi": "listening to music.",
+          "audio_text": "What's she doing? – She's ___ to music.",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "listening to music."
+        },
+        {
+          "id": "ta_bgd_u4_world_q7",
+          "game_type": "quiz",
+          "skill": "vocabulary",
+          "prompt_en": "He's ___ a kite in the park.",
+          "prompt_vi": "Đang thả diều:",
+          "options": [
+            "skating",
+            "skipping",
+            "flying",
+            "cycling"
+          ],
+          "answer_index": 2,
+          "hint_vi": "Xem lại Book Map & cấu trúc bài.",
+          "explanation_vi": "flying a kite.",
+          "audio_text": "He's ___ a kite in the park.",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "flying a kite."
+        },
+        {
+          "id": "ta_bgd_u4_world_q8",
+          "game_type": "quiz",
+          "skill": "grammar",
+          "prompt_en": "What can you see at the zoo? – I can see a ___.",
+          "prompt_vi": "Con công tiếng Anh là:",
+          "options": [
+            "goldfish",
+            "ship",
+            "truck",
+            "peacock"
+          ],
+          "answer_index": 3,
+          "hint_vi": "Xem lại Book Map & cấu trúc bài.",
+          "explanation_vi": "peacock.",
+          "audio_text": "What can you see at the zoo? – I can see a ___.",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "peacock."
+        },
+        {
+          "id": "ta_bgd_u4_world_q9",
+          "game_type": "quiz",
+          "skill": "vocabulary",
+          "prompt_en": "What's the monkey doing? – It's ___.",
+          "prompt_vi": "Khỉ đang đu dây/trèo:",
+          "options": [
+            "swinging",
+            "cooking",
+            "cycling",
+            "skating"
+          ],
+          "answer_index": 0,
+          "hint_vi": "Xem lại Book Map & cấu trúc bài.",
+          "explanation_vi": "swinging.",
+          "audio_text": "What's the monkey doing? – It's ___.",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "swinging."
+        },
+        {
+          "id": "ta_bgd_u4_world_q10",
+          "game_type": "quiz",
+          "skill": "grammar",
+          "prompt_en": "What's the elephant doing? – It's ___.",
+          "prompt_vi": "Voi đang đếm/nhảy:",
+          "options": [
+            "writing",
+            "counting",
+            "flying",
+            "swimming"
+          ],
+          "answer_index": 1,
+          "hint_vi": "Xem lại Book Map & cấu trúc bài.",
+          "explanation_vi": "counting / dancing.",
+          "audio_text": "What's the elephant doing? – It's ___.",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "counting / dancing."
+        },
+        {
+          "id": "ta_bgd_u4_world_q11",
+          "game_type": "quiz",
+          "skill": "vocabulary",
+          "prompt_en": "Which animal lives in water and is gold?",
+          "prompt_vi": "Loài vật sống dưới nước:",
+          "options": [
+            "monkey",
+            "parrot",
+            "goldfish",
+            "tiger"
+          ],
+          "answer_index": 2,
+          "hint_vi": "Xem lại Book Map & cấu trúc bài.",
+          "explanation_vi": "goldfish.",
+          "audio_text": "Which animal lives in water and is gold?",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "goldfish."
+        },
+        {
+          "id": "ta_bgd_u4_world_q12",
+          "game_type": "quiz",
+          "skill": "grammar",
+          "prompt_en": "I'm ___ a bike (đạp xe).",
+          "prompt_vi": "Từ nào nghĩa là đạp xe?",
+          "options": [
+            "running",
+            "skating",
+            "skipping",
+            "cycling"
+          ],
+          "answer_index": 3,
+          "hint_vi": "Xem lại Book Map & cấu trúc bài.",
+          "explanation_vi": "cycling.",
+          "audio_text": "I'm ___ a bike (đạp xe).",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "cycling."
+        },
+        {
+          "id": "ta_bgd_u4_world_q13",
+          "game_type": "quiz",
+          "skill": "vocabulary",
+          "prompt_en": "We're ___ badminton at the park.",
+          "prompt_vi": "Chơi cầu lông:",
+          "options": [
+            "playing",
+            "doing",
+            "making",
+            "having"
+          ],
+          "answer_index": 0,
+          "hint_vi": "Xem lại Book Map & cấu trúc bài.",
+          "explanation_vi": "playing badminton.",
+          "audio_text": "We're ___ badminton at the park.",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "playing badminton."
+        },
+        {
+          "id": "ta_bgd_u4_world_q14",
+          "game_type": "quiz",
+          "skill": "grammar",
+          "prompt_en": "What's the tiger doing? – It's ___ a tree.",
+          "prompt_vi": "Hổ đang trèo:",
+          "options": [
+            "cooking",
+            "climbing",
+            "listening",
+            "reading"
+          ],
+          "answer_index": 1,
+          "hint_vi": "Xem lại Book Map & cấu trúc bài.",
+          "explanation_vi": "climbing.",
+          "audio_text": "What's the tiger doing? – It's ___ a tree.",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "climbing."
+        },
+        {
+          "id": "ta_bgd_u4_world_q15",
+          "game_type": "quiz",
+          "skill": "vocabulary",
+          "prompt_en": "He's ___ rope (nhảy dây).",
+          "prompt_vi": "Nhảy dây tiếng Anh là:",
+          "options": [
+            "walking",
+            "skating",
+            "skipping",
+            "cycling"
+          ],
+          "answer_index": 2,
+          "hint_vi": "Xem lại Book Map & cấu trúc bài.",
+          "explanation_vi": "skipping.",
+          "audio_text": "He's ___ rope (nhảy dây).",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "skipping."
+        }
+      ],
+      "metadata": {
+        "source_pdfs": [
+          "SGK – Tiếng Anh 3 – Tập 2 - Chương trình mới.pdf"
+        ],
+        "curated_at": "2026-12-19"
+      }
+    },
+    {
+      "schema_version": "1.0.0",
+      "lesson_id": "ta_bgd_u5_hk2_review",
+      "subject": "ta_bgd",
+      "grade_level": "3",
+      "cefr": "A1",
+      "unit": "Ôn tập HK2 · 5 Đề thi",
+      "title": "Tổng hợp Ôn thi Học kì 2 Tiếng Anh 3 (Global Success)",
+      "subtitle_vi": "Luyện tập tổng hợp Nghe – Đọc – Viết – Ngữ pháp từ bộ 5 đề thi Học kì 2 Tiếng Anh 3 Kết nối tri thức.",
+      "source_pdf": "5-de-thi-hoc-ki-2-tieng-anh-3-ket-noi-tri-thuc.pdf",
+      "theme": "space_academy",
+      "estimated_minutes": 25,
+      "learning_objectives": [
+        "Thành thạo các mẫu câu trọng tâm Học kì 2 (Units 11–20).",
+        "Luyện đọc điền từ đoạn văn ngắn và nhận diện câu hỏi giao tiếp chuẩn đề thi."
+      ],
+      "vocabulary": [
+        {
+          "id": "ta5_v1",
+          "word": "skipping",
+          "ipa": "/ˈskɪpɪŋ/",
+          "pos": "verb",
+          "meaning_vi": "đang nhảy dây",
+          "example_en": "I am skipping in the park.",
+          "example_vi": "Mình đang nhảy dây trong công viên.",
+          "mnemonic_vi": "Đề 1 - Loigiaihay.",
+          "icon": "📘",
+          "source_page": 4,
+          "source_type": "pdf_text",
+          "source_quote": "skipping"
+        },
+        {
+          "id": "ta5_v2",
+          "word": "skating",
+          "ipa": "/ˈskeɪtɪŋ/",
+          "pos": "verb",
+          "meaning_vi": "đang trượt patin",
+          "example_en": "Tom is skating with his friends.",
+          "example_vi": "Tom đang trượt patin cùng các bạn.",
+          "mnemonic_vi": "Đề 1 - Loigiaihay.",
+          "icon": "📘",
+          "source_page": 4,
+          "source_type": "pdf_text",
+          "source_quote": "skating"
+        },
+        {
+          "id": "ta5_v3",
+          "word": "playing football",
+          "ipa": "/ˈpleɪɪŋ ˈfʊtbɔːl/",
+          "pos": "phrase",
+          "meaning_vi": "đang chơi bóng đá",
+          "example_en": "Phong and Linh are playing football.",
+          "example_vi": "Phong và Linh đang chơi bóng đá.",
+          "mnemonic_vi": "Chủ ngữ số nhiều dùng are.",
+          "icon": "📘",
+          "source_page": 4,
+          "source_type": "pdf_text",
+          "source_quote": "playing football"
+        },
+        {
+          "id": "ta5_v4",
+          "word": "worker",
+          "ipa": "/ˈwɜːkə(r)/",
+          "pos": "noun",
+          "meaning_vi": "công nhân",
+          "example_en": "What's his job? He's a worker.",
+          "example_vi": "Nghề của anh ấy là gì? Là công nhân.",
+          "mnemonic_vi": "Đề 1 - Read & match.",
+          "icon": "📘",
+          "source_page": 4,
+          "source_type": "pdf_text",
+          "source_quote": "worker"
+        },
+        {
+          "id": "ta5_v5",
+          "word": "dining room",
+          "ipa": "/ˈdaɪnɪŋ ruːm/",
+          "pos": "noun",
+          "meaning_vi": "phòng ăn",
+          "example_en": "There are four chairs in the dining room.",
+          "example_vi": "Có 4 cái ghế trong phòng ăn.",
+          "mnemonic_vi": "Từ vựng nhà cửa.",
+          "icon": "📘",
+          "source_page": 4,
+          "source_type": "pdf_text",
+          "source_quote": "dining room"
+        },
+        {
+          "id": "ta5_v6",
+          "word": "some bread",
+          "ipa": "/sʌm bred/",
+          "pos": "phrase",
+          "meaning_vi": "một ít bánh mì",
+          "example_en": "I'd like some bread, please.",
+          "example_vi": "Làm ơn cho mình chút bánh mì.",
+          "mnemonic_vi": "Unit 15 + Đề 1.",
+          "icon": "📘",
+          "source_page": 4,
+          "source_type": "pdf_text",
+          "source_quote": "some bread"
+        },
+        {
+          "id": "ta5_v7",
+          "word": "rice and fish",
+          "ipa": "/raɪs ənd fɪʃ/",
+          "pos": "phrase",
+          "meaning_vi": "cơm và cá",
+          "example_en": "I'd like some rice and fish, please.",
+          "example_vi": "Mình muốn ăn cơm với cá.",
+          "mnemonic_vi": "Đồ ăn quen thuộc.",
+          "icon": "📘",
+          "source_page": 4,
+          "source_type": "pdf_text",
+          "source_quote": "rice and fish"
+        },
+        {
+          "id": "ta5_v8",
+          "word": "twelve",
+          "ipa": "/twelv/",
+          "pos": "number",
+          "meaning_vi": "số 12",
+          "example_en": "How old is he? He's twelve years old.",
+          "example_vi": "Cậu ấy mấy tuổi? 12 tuổi.",
+          "mnemonic_vi": "Số đếm 11–20.",
+          "icon": "📘",
+          "source_page": 4,
+          "source_type": "pdf_text",
+          "source_quote": "twelve"
+        },
+        {
+          "id": "ta5_v9",
+          "word": "two rooms",
+          "ipa": "/tuː ruːmz/",
+          "pos": "phrase",
+          "meaning_vi": "hai căn phòng",
+          "example_en": "There are two rooms in the house.",
+          "example_vi": "Có hai căn phòng trong nhà.",
+          "mnemonic_vi": "Danh từ số nhiều.",
+          "icon": "📘",
+          "source_page": 4,
+          "source_type": "pdf_text",
+          "source_quote": "two rooms"
+        },
+        {
+          "id": "ta5_v10",
+          "word": "three rabbits",
+          "ipa": "/θriː ˈræbɪts/",
+          "pos": "phrase",
+          "meaning_vi": "ba con thỏ",
+          "example_en": "She has three rabbits.",
+          "example_vi": "Cô ấy có ba chú thỏ.",
+          "mnemonic_vi": "Unit 16 + Đề 1.",
+          "icon": "📘",
+          "source_page": 4,
+          "source_type": "pdf_text",
+          "source_quote": "three rabbits"
+        }
+      ],
+      "grammar_patterns": [
+        {
+          "id": "ta_bgd_u5_hk2_review_g1",
+          "pattern": "To be + V-ing: I am / He-She is / We-They are + V-ing",
+          "explanation_vi": "Phân biệt chia 'to be' theo chủ ngữ khi miêu tả hoạt động đang diễn ra: I am skipping; Tom is skating; Phong and Linh are playing football.",
+          "lego_blocks": [
+            "I am skipping.",
+            "Tom is skating.",
+            "Phong and Linh are playing football."
+          ],
+          "source_page": 4,
+          "source_type": "pdf_text",
+          "source_quote": "To be + V-ing: I am / He-She is / We-They are + V-ing"
+        },
+        {
+          "id": "ta_bgd_u5_hk2_review_g2",
+          "pattern": "Hội thoại hỏi đáp HK2: Who's that? / What's his job? / How many...? / What's ... doing?",
+          "explanation_vi": "Tổng hợp 4 cặp hỏi đáp xuất hiện nhiều nhất trong 5 đề thi HK2.",
+          "lego_blocks": [
+            "Who's that? It's my mother.",
+            "What's his job? He's a worker."
+          ],
+          "source_page": 4,
+          "source_type": "pdf_text",
+          "source_quote": "Hội thoại hỏi đáp HK2: Who's that? / What's his job? / How many...? / What's ... doing?"
+        }
+      ],
+      "reading_dialogues": [
+        {
+          "id": "ta_bgd_u5_hk2_review_read",
+          "title": "Tổng hợp Ôn thi Học kì 2 Tiếng Anh 3 (Global Success)",
+          "lines": [
+            {
+              "speaker": "Mai (Đề 1)",
+              "en": "My name is Mai. I have three friends: Tom, Phong and Linh. We like sports and games.",
+              "vi": "Mình tên là Mai. Mình có 3 người bạn: Tom, Phong và Linh. Chúng mình thích thể thao và trò chơi."
+            },
+            {
+              "speaker": "Mai (Đề 1)",
+              "en": "We are in the park now. I am skipping. Tom is skating. Phong and Linh are playing football. We are having a good time.",
+              "vi": "Bây giờ chúng mình đang ở công viên. Mình đang nhảy dây. Tom đang trượt patin. Phong và Linh đang chơi bóng đá."
+            }
+          ],
+          "source_page": 4,
+          "source_type": "pdf_text",
+          "source_quote": "Tổng hợp Ôn thi Học kì 2 Tiếng Anh 3 (Global Success)"
+        }
+      ],
+      "quiz_bank": [
+        {
+          "id": "ta_bgd_u5_hk2_review_q1",
+          "game_type": "quiz",
+          "skill": "vocabulary",
+          "prompt_en": "My name ___ Mai.",
+          "prompt_vi": "Điền động từ to be cho 'My name':",
+          "options": [
+            "is",
+            "am",
+            "are",
+            "be"
+          ],
+          "answer_index": 0,
+          "hint_vi": "Xem lại Book Map & cấu trúc bài.",
+          "explanation_vi": "My name là ngôi 3 số ít.",
+          "audio_text": "My name ___ Mai.",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "My name là ngôi 3 số ít."
+        },
+        {
+          "id": "ta_bgd_u5_hk2_review_q2",
+          "game_type": "quiz",
+          "skill": "grammar",
+          "prompt_en": "Phong and Linh ___ playing football.",
+          "prompt_vi": "Chủ ngữ 2 người dùng:",
+          "options": [
+            "is",
+            "are",
+            "has",
+            "am"
+          ],
+          "answer_index": 1,
+          "hint_vi": "Xem lại Book Map & cấu trúc bài.",
+          "explanation_vi": "Số nhiều dùng are.",
+          "audio_text": "Phong and Linh ___ playing football.",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Số nhiều dùng are."
+        },
+        {
+          "id": "ta_bgd_u5_hk2_review_q3",
+          "game_type": "quiz",
+          "skill": "vocabulary",
+          "prompt_en": "I ___ skipping in the park now.",
+          "prompt_vi": "Chủ ngữ 'I' dùng:",
+          "options": [
+            "are",
+            "is",
+            "am",
+            "do"
+          ],
+          "answer_index": 2,
+          "hint_vi": "Xem lại Book Map & cấu trúc bài.",
+          "explanation_vi": "I am.",
+          "audio_text": "I ___ skipping in the park now.",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "I am."
+        },
+        {
+          "id": "ta_bgd_u5_hk2_review_q4",
+          "game_type": "quiz",
+          "skill": "grammar",
+          "prompt_en": "What's his job? – He's a ___.",
+          "prompt_vi": "Chọn đáp án đúng về nghề nghiệp:",
+          "options": [
+            "bread",
+            "park",
+            "peacock",
+            "worker"
+          ],
+          "answer_index": 3,
+          "hint_vi": "Xem lại Book Map & cấu trúc bài.",
+          "explanation_vi": "worker.",
+          "audio_text": "What's his job? – He's a ___.",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "worker."
+        },
+        {
+          "id": "ta_bgd_u5_hk2_review_q5",
+          "game_type": "quiz",
+          "skill": "vocabulary",
+          "prompt_en": "Who's that? – ___ my mother.",
+          "prompt_vi": "Trả lời câu hỏi Who's that:",
+          "options": [
+            "It's",
+            "He's",
+            "They're",
+            "I'm"
+          ],
+          "answer_index": 0,
+          "hint_vi": "Xem lại Book Map & cấu trúc bài.",
+          "explanation_vi": "It's my mother.",
+          "audio_text": "Who's that? – ___ my mother.",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "It's my mother."
+        },
+        {
+          "id": "ta_bgd_u5_hk2_review_q6",
+          "game_type": "quiz",
+          "skill": "grammar",
+          "prompt_en": "How many pets do you have? – I have two ___.",
+          "prompt_vi": "Điền danh từ số nhiều:",
+          "options": [
+            "parrot",
+            "parrots",
+            "is parrot",
+            "a parrot"
+          ],
+          "answer_index": 1,
+          "hint_vi": "Xem lại Book Map & cấu trúc bài.",
+          "explanation_vi": "two parrots.",
+          "audio_text": "How many pets do you have? – I have two ___.",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "two parrots."
+        },
+        {
+          "id": "ta_bgd_u5_hk2_review_q7",
+          "game_type": "quiz",
+          "skill": "vocabulary",
+          "prompt_en": "What's the elephant doing? – It's ___.",
+          "prompt_vi": "Con voi đang nhảy múa:",
+          "options": [
+            "dance",
+            "to dance",
+            "dancing",
+            "dances"
+          ],
+          "answer_index": 2,
+          "hint_vi": "Xem lại Book Map & cấu trúc bài.",
+          "explanation_vi": "It's dancing.",
+          "audio_text": "What's the elephant doing? – It's ___.",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "It's dancing."
+        },
+        {
+          "id": "ta_bgd_u5_hk2_review_q8",
+          "game_type": "quiz",
+          "skill": "grammar",
+          "prompt_en": "What would you like to eat? – I'd like some ___, please.",
+          "prompt_vi": "Chọn đồ ăn:",
+          "options": [
+            "milk",
+            "juice",
+            "water",
+            "rice and fish"
+          ],
+          "answer_index": 3,
+          "hint_vi": "Xem lại Book Map & cấu trúc bài.",
+          "explanation_vi": "rice and fish.",
+          "audio_text": "What would you like to eat? – I'd like some ___, please.",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "rice and fish."
+        },
+        {
+          "id": "ta_bgd_u5_hk2_review_q9",
+          "game_type": "quiz",
+          "skill": "vocabulary",
+          "prompt_en": "There ___ two rooms in the house.",
+          "prompt_vi": "Số nhiều dùng:",
+          "options": [
+            "are",
+            "is",
+            "am",
+            "has"
+          ],
+          "answer_index": 0,
+          "hint_vi": "Xem lại Book Map & cấu trúc bài.",
+          "explanation_vi": "There are.",
+          "audio_text": "There ___ two rooms in the house.",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "There are."
+        },
+        {
+          "id": "ta_bgd_u5_hk2_review_q10",
+          "game_type": "quiz",
+          "skill": "grammar",
+          "prompt_en": "She ___ three rabbits.",
+          "prompt_vi": "Chủ ngữ 'She' dùng:",
+          "options": [
+            "am",
+            "has",
+            "are",
+            "have"
+          ],
+          "answer_index": 1,
+          "hint_vi": "Xem lại Book Map & cấu trúc bài.",
+          "explanation_vi": "She has.",
+          "audio_text": "She ___ three rabbits.",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "She has."
+        },
+        {
+          "id": "ta_bgd_u5_hk2_review_q11",
+          "game_type": "quiz",
+          "skill": "vocabulary",
+          "prompt_en": "He's ___ a kite.",
+          "prompt_vi": "Thả diều:",
+          "options": [
+            "skating",
+            "skipping",
+            "flying",
+            "cooking"
+          ],
+          "answer_index": 2,
+          "hint_vi": "Xem lại Book Map & cấu trúc bài.",
+          "explanation_vi": "flying a kite.",
+          "audio_text": "He's ___ a kite.",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "flying a kite."
+        },
+        {
+          "id": "ta_bgd_u5_hk2_review_q12",
+          "game_type": "quiz",
+          "skill": "grammar",
+          "prompt_en": "How old is he? – He's ___ years old.",
+          "prompt_vi": "Số 12 tiếng Anh:",
+          "options": [
+            "two",
+            "ten",
+            "twenty",
+            "twelve"
+          ],
+          "answer_index": 3,
+          "hint_vi": "Xem lại Book Map & cấu trúc bài.",
+          "explanation_vi": "twelve.",
+          "audio_text": "How old is he? – He's ___ years old.",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "twelve."
+        },
+        {
+          "id": "ta_bgd_u5_hk2_review_q13",
+          "game_type": "quiz",
+          "skill": "vocabulary",
+          "prompt_en": "What can you see? – I can see a ___.",
+          "prompt_vi": "Con công:",
+          "options": [
+            "peacock",
+            "worker",
+            "kitchen",
+            "bread"
+          ],
+          "answer_index": 0,
+          "hint_vi": "Xem lại Book Map & cấu trúc bài.",
+          "explanation_vi": "peacock.",
+          "audio_text": "What can you see? – I can see a ___.",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "peacock."
+        },
+        {
+          "id": "ta_bgd_u5_hk2_review_q14",
+          "game_type": "quiz",
+          "skill": "grammar",
+          "prompt_en": "I'd like some ___, please.",
+          "prompt_vi": "Bánh mì:",
+          "options": [
+            "friends",
+            "bread",
+            "rabbits",
+            "rooms"
+          ],
+          "answer_index": 1,
+          "hint_vi": "Xem lại Book Map & cấu trúc bài.",
+          "explanation_vi": "some bread.",
+          "audio_text": "I'd like some ___, please.",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "some bread."
+        },
+        {
+          "id": "ta_bgd_u5_hk2_review_q15",
+          "game_type": "quiz",
+          "skill": "vocabulary",
+          "prompt_en": "We are ___ a good time in the park.",
+          "prompt_vi": "Cụm từ 'có khoảng thời gian vui vẻ':",
+          "options": [
+            "playing",
+            "doing",
+            "having",
+            "making"
+          ],
+          "answer_index": 2,
+          "hint_vi": "Xem lại Book Map & cấu trúc bài.",
+          "explanation_vi": "having a good time.",
+          "audio_text": "We are ___ a good time in the park.",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "having a good time."
+        }
+      ],
+      "metadata": {
+        "source_pdfs": [
+          "5-de-thi-hoc-ki-2-tieng-anh-3-ket-noi-tri-thuc.pdf"
+        ],
+        "curated_at": "2026-12-19"
+      }
+    }
+  ]
+}

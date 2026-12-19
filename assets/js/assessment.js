@@ -50,9 +50,16 @@
     return { id: "weak", label_vi: "Cần củng cố" };
   }
 
+  function subjectKind(subject) {
+    if (subject === "science" || subject === "tn_cn_bgd") return "science";
+    if (subject === "math" || subject === "toan_bgd") return "math";
+    return "english";
+  }
+
   function mapRecordSkill(subject, rawSkill, lessonId) {
     var sk = String(rawSkill || "").toLowerCase();
-    if (subject === "english") {
+    var kind = subjectKind(subject);
+    if (kind === "english") {
       if (sk === "vocab" || sk === "vocabulary") return "vocabulary";
       if (sk === "grammar") return "grammar";
       if (sk === "reading" || sk === "comprehension") return "reading";
@@ -61,16 +68,16 @@
       if (sk === "speaking" || sk === "voice") return "speaking";
       return "grammar";
     }
-    if (subject === "science") {
+    if (kind === "science") {
       if (sk === "concept" || sk === "science-concepts") return "concept";
       if (sk === "classification" || sk === "science-sort") return "classification";
       if (sk === "sequencing" || sk === "science-seq") return "sequencing";
       if (sk === "reasoning" || sk === "reading" || sk === "comprehension") return "reasoning";
       return "concept";
     }
-    if (subject === "math") {
+    if (kind === "math") {
       if (sk === "theory" || sk === "math-theory") return "theory";
-      if (sk === "geometry" || /symmetry|angles/.test(String(lessonId || ""))) return "geometry";
+      if (sk === "geometry" || /symmetry|angles|geometry/.test(String(lessonId || ""))) return "geometry";
       if (sk === "word_problem" || sk === "math-word") return "word_problem";
       if (sk === "computation" || sk === "math-practice") return "computation";
       return "computation";
@@ -113,8 +120,8 @@
       touchedSectionsCount += 1;
       if (rec.completed) completedSectionsCount += 1;
 
-      var mappedSkill = (SECTION_TO_SKILL[subject] || {})[secName];
-      if (subject === "math" && secName === "math-practice" && /symmetry|angles/.test(lid)) {
+      var mappedSkill = (SECTION_TO_SKILL[subjectKind(subject)] || {})[secName];
+      if (subjectKind(subject) === "math" && secName === "math-practice" && /symmetry|angles|geometry/.test(lid)) {
         mappedSkill = "geometry";
       }
       if (!mappedSkill) return;
@@ -192,7 +199,7 @@
     });
 
     // 4. Per-skill unified mastery
-    var skillConfigs = SUBJECT_SKILLS[subject] || [];
+    var skillConfigs = SUBJECT_SKILLS[subjectKind(subject)] || [];
     var skills = skillConfigs.map(function (cfg) {
       var ex = examSkillStats[cfg.id];
       var secArr = sectionSkillBuckets[cfg.id] || [];
@@ -401,15 +408,15 @@
   }
 
   function skTargetLesson(subject, skillId, lessonIds, lessonMap) {
-    if (subject === "math" && skillId === "geometry") {
-      return lessonIds.find(function (id) { return /symmetry|angles/.test(id); }) || lessonIds[0];
+    if (subjectKind(subject) === "math" && skillId === "geometry") {
+      return lessonIds.find(function (id) { return /symmetry|angles|geometry/.test(id); }) || lessonIds[0];
     }
     return lessonIds[0];
   }
 
   function computeAssessment(lessons, exams, progress, now) {
     now = now || Date.now();
-    var subjects = ["english", "science", "math"];
+    var subjects = ["english", "science", "math", "ta_bgd", "toan_bgd", "tn_cn_bgd"];
     var bySubject = {};
     var totalExams = 0;
     var totalStrong = 0;
@@ -480,7 +487,7 @@
     var lines = ["BÁO CÁO ĐÁNH GIÁ NĂNG LỰC — SPACE ACADEMY"];
     lines.push("Mức độ sẵn sàng chung: " + (report.readinessPct === null ? "Chưa có dữ liệu" : report.readinessPct + "% (" + report.readinessTier.label_vi + ")"));
     lines.push("Tổng bài kiểm tra đã làm: " + report.totalExams + " | Lỗi SRS cần ôn: " + report.totalDueMistakes);
-    ["english", "science", "math"].forEach(function (subj) {
+    ["english", "science", "math", "ta_bgd", "toan_bgd", "tn_cn_bgd"].forEach(function (subj) {
       var s = report.bySubject[subj];
       var lbl = (subjectMeta && subjectMeta[subj] && (subjectMeta[subj].label || subjectMeta[subj].title)) || subj;
       lines.push("\n--- " + lbl + " ---");
@@ -496,13 +503,13 @@
   function renderAssessment(lessons, exams, progress, api) {
     var esc = api.esc;
     var icon = api.icon;
-    var queryMatch = (typeof window !== "undefined" && window.location.hash || "").match(/subject=(english|science|math)/);
+    var queryMatch = (typeof window !== "undefined" && window.location.hash || "").match(/subject=(english|science|math|ta_bgd|toan_bgd|tn_cn_bgd)/);
     var activeTab = queryMatch ? queryMatch[1] : "all";
     var report = computeAssessment(lessons, exams, progress, Date.now());
 
     function draw() {
-      var tabsHtml = ["all", "english", "science", "math"].map(function (key) {
-        var label = key === "all" ? "Tổng quan 3 môn" : ((api.subjectMeta && api.subjectMeta[key] && (api.subjectMeta[key].label || api.subjectMeta[key].title)) || key);
+      var tabsHtml = ["all", "english", "science", "math", "ta_bgd", "toan_bgd", "tn_cn_bgd"].map(function (key) {
+        var label = key === "all" ? "Tổng quan các môn" : ((api.subjectMeta && api.subjectMeta[key] && (api.subjectMeta[key].label || api.subjectMeta[key].title)) || key);
         return '<button class="btn btn--sm ' + (activeTab === key ? "btn--primary" : "btn--outline") + '" type="button" data-as-tab="' + key + '">' + esc(label) + "</button>";
       }).join("");
 
@@ -514,7 +521,7 @@
         '<div class="card as-kpi"><span>Câu sai chờ ôn lại (SRS)</span><strong>' + report.totalDueMistakes + '</strong><small>Từ bài luyện tập & kiểm tra</small></div>' +
         "</div>";
 
-      var subjectsToShow = activeTab === "all" ? ["english", "science", "math"] : [activeTab];
+      var subjectsToShow = activeTab === "all" ? ["english", "science", "math", "ta_bgd", "toan_bgd", "tn_cn_bgd"] : [activeTab];
       var subjectCardsHtml = subjectsToShow.map(function (subj) {
         var s = report.bySubject[subj];
         var rawMeta = (api.subjectMeta && api.subjectMeta[subj]) || {};

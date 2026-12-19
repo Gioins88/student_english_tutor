@@ -256,13 +256,24 @@
   var SUBJECT_FILES = {
     english: "assets/data/lessons.json",
     science: "assets/data/science.json",
-    math: "assets/data/math.json"
+    math: "assets/data/math.json",
+    ta_bgd: "assets/data/ta_bgd.json",
+    toan_bgd: "assets/data/toan_bgd.json",
+    tn_cn_bgd: "assets/data/tn_cn_bgd.json"
   };
+
+  var SUBJECT_ORDER = ["english", "science", "math", "ta_bgd", "toan_bgd", "tn_cn_bgd"];
+
+  function subjectKind(subject) {
+    if (subject === "science" || subject === "tn_cn_bgd") return "science";
+    if (subject === "math" || subject === "toan_bgd") return "math";
+    return "english";
+  }
 
   var MODEL = {
     lessons: [],
-    bySubject: { english: [], science: [], math: [] },
-    loaded: { english: false, science: false, math: false },
+    bySubject: { english: [], science: [], math: [], ta_bgd: [], toan_bgd: [], tn_cn_bgd: [] },
+    loaded: { english: false, science: false, math: false, ta_bgd: false, toan_bgd: false, tn_cn_bgd: false },
     exams: [],
     examsLoaded: false,
     idbLessons: [],
@@ -279,12 +290,13 @@
       if (typeof item === "string") return item;
       return item.text_vi || item.text_en || "";
     }).filter(Boolean);
-    var subject = raw.subject === "science" || raw.subject === "math" ? raw.subject : "english";
+    var subject = SUBJECT_FILES[raw.subject] ? raw.subject : "english";
+    var kind = subjectKind(subject);
 
     return {
       id: raw.lesson_id || raw.id || "lesson",
       subject: subject,
-      contentLang: raw.content_lang || (subject === "english" ? "en" : "bilingual"),
+      contentLang: raw.content_lang || (kind === "english" ? "en" : "bilingual"),
       grade: raw.grade_level || (subject === "english" ? 4 : 3),
       cefr: raw.cefr || "A1",
       unit: raw.unit || "",
@@ -319,7 +331,7 @@
       if (!byId[item.id]) order.push(item.id);
       byId[item.id] = item;
     }
-    ["english", "science", "math"].forEach(function (subj) {
+    SUBJECT_ORDER.forEach(function (subj) {
       (MODEL.bySubject[subj] || []).forEach(put);
     });
     readCustomLessons().concat(MODEL.idbLessons || []).forEach(function (raw) {
@@ -469,8 +481,9 @@
   }
 
   function subjectGamesOrder(subject) {
-    if (subject === "science") return ["boss", "balloon", "memory", "detective"];
-    if (subject === "math") return ["boss", "balloon", "detective"];
+    var kind = subjectKind(subject);
+    if (kind === "science") return ["boss", "balloon", "memory", "detective"];
+    if (kind === "math") return ["boss", "balloon", "detective"];
     return ["balloon", "boss", "memory", "detective", "listen", "typing", "speak"];
   }
 
@@ -481,7 +494,8 @@
       ? window.SET_GAMES.getRoundCount("boss", lesson, lesson.quiz)
       : Math.min(10, (lesson.quiz || []).length);
 
-    if (lesson.subject === "science") {
+    var kind = subjectKind(lesson.subject);
+    if (kind === "science") {
       var sb = lesson.scienceBlocks || {};
       var cards = Array.isArray(sb.concept_cards) ? sb.concept_cards : [];
       var sorts = Array.isArray(sb.sort_challenges) ? sb.sort_challenges : [];
@@ -492,11 +506,11 @@
         { key: "comprehension", shortLabel: "Đọc hiểu", icon: "book", title: "Đọc hiểu Khoa học", desc: "Đọc giải thích hiện tượng và trả lời câu hỏi trắc nghiệm.", total: compQs.length, meta: compQs.length + " câu hỏi" },
         { key: "science-sort", shortLabel: "Phân loại", icon: "target", title: "Phân loại (Category Sorter)", desc: "Chạm xếp các vật/hiện tượng vào đúng giỏ thuộc tính.", total: sorts.length, meta: sorts.length + " thử thách" },
         { key: "science-seq", shortLabel: "Quy trình", icon: "refresh", title: "Xếp Quy trình (Sequencer)", desc: "Sắp xếp đúng thứ tự chu trình tự nhiên và thí nghiệm.", total: seqs.length, meta: seqs.length + " quy trình" },
-        { key: "games", shortLabel: "Games", icon: "spark", title: "Mini-games Khoa học", desc: "Đấu Boss, Bóng bay, Lật thẻ khái niệm và Thám tử Khoa học.", total: subjectGamesOrder("science").length, meta: roundCap + " câu/lượt · 4 game" },
+        { key: "games", shortLabel: "Games", icon: "spark", title: "Mini-games Khoa học", desc: "Đấu Boss, Bóng bay, Lật thẻ khái niệm và Thám tử Khoa học.", total: subjectGamesOrder(lesson.subject).length, meta: roundCap + " câu/lượt · 4 game" },
         { key: "review", shortLabel: "Ôn tập", icon: "refresh", title: "Kho báu cần chinh phục", desc: "Ôn lại các câu hay nhầm theo lịch Spaced Repetition.", total: dueCount, meta: dueCount + " mục cần ôn" }
       ];
     }
-    if (lesson.subject === "math") {
+    if (kind === "math") {
       var mb = lesson.mathBlocks || {};
       var puzzles = Array.isArray(mb.theory_puzzles) ? mb.theory_puzzles : [];
       var examples = Array.isArray(mb.worked_examples) ? mb.worked_examples : [];
@@ -508,7 +522,7 @@
         { key: "math-examples", shortLabel: "Ví dụ mẫu", icon: "book", title: "Ví dụ mẫu từng bước", desc: "Mở từng bước giải để hiểu bản chất bài toán (có chế độ Song ngữ).", total: examples.length, meta: examples.length + " ví dụ" },
         { key: "math-practice", shortLabel: "Luyện tập", icon: "calc", title: "Luyện tập & Bảng nháp", desc: "Giải bài trên Math NumPad, phân số, so sánh kèm bảng vẽ nháp iPad.", total: pracProbs.length, meta: pracProbs.length + " bài toán" },
         { key: "math-word", shortLabel: "Toán đố", icon: "pen", title: "Toán có lời văn chia chặng", desc: "Giải từng bước nhỏ giúp trẻ không bị ngợp trước đề dài.", total: wordProbs.length, meta: wordProbs.length + " bài toán đố" },
-        { key: "games", shortLabel: "Games", icon: "spark", title: "Speed Math & Boss Battle", desc: "Tính nhanh tiếp nhiên liệu tên lửa và hạ Boss Số học.", total: subjectGamesOrder("math").length, meta: roundCap + " câu/lượt · 3 game" },
+        { key: "games", shortLabel: "Games", icon: "spark", title: "Speed Math & Boss Battle", desc: "Tính nhanh tiếp nhiên liệu tên lửa và hạ Boss Số học.", total: subjectGamesOrder(lesson.subject).length, meta: roundCap + " câu/lượt · 3 game" },
         { key: "review", shortLabel: "Ôn tập", icon: "refresh", title: "Kho báu cần chinh phục", desc: "Ôn lại bài toán từng làm sai đúng thời điểm.", total: dueCount, meta: dueCount + " mục cần ôn" }
       ];
     }
@@ -1150,9 +1164,12 @@
   /* ---------------- home ---------------- */
 
   var SUBJECT_META = {
-    english: { key: "english", kicker: "Hành tinh Ngôn ngữ", title: "Tiếng Anh", icon: "globe", cls: "planet-card--english" },
-    science: { key: "science", kicker: "Hành tinh Khám phá", title: "Khoa học", icon: "flask", cls: "planet-card--science" },
-    math: { key: "math", kicker: "Hành tinh Số học", title: "Toán học", icon: "calc", cls: "planet-card--math" }
+    english: { key: "english", kind: "english", kicker: "Hành tinh Ngôn ngữ", title: "Tiếng Anh", icon: "globe", cls: "planet-card--english" },
+    science: { key: "science", kind: "science", kicker: "Hành tinh Khám phá", title: "Khoa học", icon: "flask", cls: "planet-card--science" },
+    math: { key: "math", kind: "math", kicker: "Hành tinh Số học", title: "Toán học", icon: "calc", cls: "planet-card--math" },
+    ta_bgd: { key: "ta_bgd", kind: "english", kicker: "Global Success 3", title: "TA_BGD", icon: "globe", cls: "planet-card--ta_bgd" },
+    toan_bgd: { key: "toan_bgd", kind: "math", kicker: "Toán 3 · KNTT", title: "Toan_BGD", icon: "calc", cls: "planet-card--toan_bgd" },
+    tn_cn_bgd: { key: "tn_cn_bgd", kind: "science", kicker: "TNXH 3 & Công nghệ", title: "TN_CN_BGD", icon: "flask", cls: "planet-card--tn_cn_bgd" }
   };
 
   function subjectLessons(subject) {
@@ -1168,7 +1185,7 @@
     var bilingual = Boolean(progress.bilingual);
 
     var planetBar = '<div class="planet-bar" role="tablist" aria-label="Chọn môn học">' +
-      ["english", "science", "math"].map(function (key) {
+      SUBJECT_ORDER.map(function (key) {
         var m = SUBJECT_META[key];
         var active = key === activeSubject;
         var cnt = subjectLessons(key).length;
@@ -1189,17 +1206,18 @@
     }, 0);
 
     var cards = list.map(function (lesson) {
-      var isEng = lesson.subject === "english";
+      var kind = subjectKind(lesson.subject);
+      var isEng = kind === "english";
       var remembered = countRemembered(lesson);
       var lStatus = getLessonStatus(lesson);
       var totalItems = isEng
         ? lesson.vocabulary.length
-        : lesson.subject === "science"
+        : kind === "science"
           ? ((lesson.scienceBlocks && lesson.scienceBlocks.concept_cards ? lesson.scienceBlocks.concept_cards.length : 0) || lesson.quiz.length)
           : ((lesson.mathBlocks && lesson.mathBlocks.math_problems ? lesson.mathBlocks.math_problems.length : 0) || lesson.quiz.length);
       var percent = isEng ? pct(remembered, Math.max(1, totalItems)) : pct(lStatus.done, Math.max(1, lStatus.total));
-      var itemLabel = isEng ? lesson.vocabulary.length + " từ" : lesson.subject === "science" ? totalItems + " khái niệm" : totalItems + " bài tập";
-      var emblem = lesson.subject === "science" ? "flask" : lesson.subject === "math" ? "calc" : "book";
+      var itemLabel = isEng ? lesson.vocabulary.length + " từ" : kind === "science" ? totalItems + " khái niệm" : totalItems + " bài tập";
+      var emblem = kind === "science" ? "flask" : kind === "math" ? "calc" : "book";
       return (
         '<a class="card lesson-card" href="#/lesson/' + encodeURIComponent(lesson.id) + '">' +
         '<div class="lesson-card__topmeta">' + statusPillHtml(lStatus) +
@@ -1233,18 +1251,19 @@
         '<a class="btn btn--primary" href="#/parent">Mở Góc Phụ huynh</a></div>';
     }
 
-    var heroCopy = activeSubject === "science"
-      ? { title: "Khám phá Tri thức cùng Vũ trụ", sub: "Hành tinh Khoa học · Thẻ khái niệm, đọc hiểu hiện tượng, phân loại và xếp chu trình." }
-      : activeSubject === "math"
-        ? { title: "Khám phá Tri thức cùng Vũ trụ", sub: "Hành tinh Toán học · Giải đố lý thuyết, ví dụ từng bước, bảng nháp cảm ứng & toán có lời văn." }
-        : { title: "Khám phá Tri thức cùng Vũ trụ", sub: "Hành tinh Tiếng Anh · Chạm để lật thẻ, nghe phát âm, đọc hiểu và chơi mini-game." };
+    var activeKind = subjectKind(activeSubject);
+    var heroCopy = activeKind === "science"
+      ? { title: "Khám phá Tri thức cùng Vũ trụ", sub: SUBJECT_META[activeSubject].title + " · Thẻ khái niệm, đọc hiểu hiện tượng, phân loại và xếp chu trình." }
+      : activeKind === "math"
+        ? { title: "Khám phá Tri thức cùng Vũ trụ", sub: SUBJECT_META[activeSubject].title + " · Giải đố lý thuyết, ví dụ từng bước, bảng nháp cảm ứng & toán có lời văn." }
+        : { title: "Khám phá Tri thức cùng Vũ trụ", sub: SUBJECT_META[activeSubject].title + " · Chạm để lật thẻ, nghe phát âm, đọc hiểu và chơi mini-game." };
 
     setView(
       '<section class="hero">' +
       '<div class="hero__copy">' +
       '<div class="hero__badges"><span class="proto-badge">' + icon("rocket") + "SPACE ACADEMY · PRJ-09</span>" +
-      '<span class="chip chip--cyan">3 Môn học</span><span class="chip chip--star">Touch-first</span>' +
-      (activeSubject !== "english" ? '<button class="bilingual-toggle" type="button" id="toggle-bilingual" aria-pressed="' + bilingual + '">' + icon("globe") + (bilingual ? "Song ngữ: BẬT (VI + EN)" : "Song ngữ: TẮT (Tiếng Việt)") + "</button>" : "") +
+      '<span class="chip chip--cyan">6 Môn học</span><span class="chip chip--star">Touch-first</span>' +
+      (activeKind !== "english" ? '<button class="bilingual-toggle" type="button" id="toggle-bilingual" aria-pressed="' + bilingual + '">' + icon("globe") + (bilingual ? "Song ngữ: BẬT (VI + EN)" : "Song ngữ: TẮT (Tiếng Việt)") + "</button>" : "") +
       "</div>" +
       '<h1 class="hero__title">' + esc(heroCopy.title) + "</h1>" +
       '<p class="hero__sub">' + esc(heroCopy.sub) + "</p>" +
@@ -1266,7 +1285,7 @@
           "Mở Kho báu để xem Sao, Sticker và thú cưng.</div></a>";
       })() +
       '<section class="section"><div class="section__head"><div><div class="eyebrow">' + esc(SUBJECT_META[activeSubject].kicker) + '</div><h2 class="section__title">Bài học ' + esc(SUBJECT_META[activeSubject].title) + "</h2></div>" +
-      '<span class="section__hint">' + (activeSubject === "english" ? learned + "/" + totalVocab + " từ đã nhớ" : list.length + " bài học sẵn sàng") + "</span></div>" +
+      '<span class="section__hint">' + (activeKind === "english" ? learned + "/" + totalVocab + " từ đã nhớ" : list.length + " bài học sẵn sàng") + "</span></div>" +
       '<div class="lesson-grid">' + cards + "</div></section>"
     );
 
@@ -1335,10 +1354,11 @@
     setTitle(lesson.title);
     var remembered = countRemembered(lesson);
     var lStatus = getLessonStatus(lesson);
-    var isEng = lesson.subject === "english";
+    var kind = subjectKind(lesson.subject);
+    var isEng = kind === "english";
     var percent = isEng ? pct(remembered, Math.max(1, lesson.vocabulary.length)) : pct(lStatus.done, Math.max(1, lStatus.total));
     var modules = getLessonSections(lesson);
-    var startHref = "#/lesson/" + encodeURIComponent(lesson.id) + "/" + (lesson.subject === "science" ? "science-concepts" : lesson.subject === "math" ? "math-theory" : "vocab");
+    var startHref = "#/lesson/" + encodeURIComponent(lesson.id) + "/" + (kind === "science" ? "science-concepts" : kind === "math" ? "math-theory" : "vocab");
     var objectiveHtml = lesson.objectives.map(function (text) {
       return '<li class="objective">' + icon("check") + "<span>" + esc(text) + "</span></li>";
     }).join("");
@@ -1611,9 +1631,10 @@
         "</button>";
     }).join("");
 
-    var hubDesc = lesson.subject === "science"
+    var kind = subjectKind(lesson.subject);
+    var hubDesc = kind === "science"
       ? "Bốn trò chơi ôn tập khái niệm, ghép thẻ và kiến thức Khoa học."
-      : lesson.subject === "math"
+      : kind === "math"
         ? "Ba trò chơi phản xạ, chiến đấu Boss và giải nhanh Toán học."
         : "Bảy trò chơi kiểm tra từ vựng, ngữ pháp, tự nhập từ, đọc to, đọc hiểu và nghe.";
     setView(
@@ -2743,9 +2764,10 @@
     if (path === "assessment") {
       updateNav("assessment");
       setTitle("Đánh giá năng lực");
-      if (!MODEL.loaded.science || !MODEL.loaded.math || !MODEL.examsLoaded) {
-        setView('<div class="loading"><span class="loading__dot"></span>Đang tổng hợp dữ liệu đánh giá 3 môn…</div>');
-        Promise.all([loadSubjectData("science"), loadSubjectData("math"), loadExamsData()]).then(function () {
+      var missingSubjects = SUBJECT_ORDER.filter(function (s) { return !MODEL.loaded[s]; });
+      if (missingSubjects.length || !MODEL.examsLoaded) {
+        setView('<div class="loading"><span class="loading__dot"></span>Đang tổng hợp dữ liệu đánh giá 6 môn…</div>');
+        Promise.all(missingSubjects.map(loadSubjectData).concat([loadExamsData()])).then(function () {
           currentRoute = null;
           route();
         });
@@ -2896,7 +2918,7 @@
     }
 
     var list = subjectLessons(qnavSubject);
-    var subjBtns = ["english", "science", "math"].map(function (key) {
+    var subjBtns = SUBJECT_ORDER.map(function (key) {
       var m = SUBJECT_META[key];
       var active = key === qnavSubject;
       return '<button class="qnav__subject-btn' + (active ? " is-active" : "") + '" type="button" data-qnav-subj="' + key + '">' +

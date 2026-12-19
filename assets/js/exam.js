@@ -360,7 +360,7 @@
         return subjectFilter === "all" || ex.subject === subjectFilter;
       });
 
-      var filterBar = ["all", "english", "science", "math"].map(function (key) {
+      var filterBar = ["all", "english", "science", "math", "ta_bgd", "toan_bgd", "tn_cn_bgd"].map(function (key) {
         var label = key === "all" ? "Tất cả môn" : ((api.subjectMeta && api.subjectMeta[key] && (api.subjectMeta[key].label || api.subjectMeta[key].title)) || key);
         var active = key === subjectFilter;
         return '<button class="btn btn--sm ' + (active ? "btn--primary" : "btn--outline") + '" type="button" data-exam-filter="' + key + '">' + esc(label) + "</button>";
@@ -740,7 +740,7 @@
         var pBody = q.passage.text_en
           ? '<p class="exam-passage__en">' + esc(q.passage.text_en) + "</p>"
           : "";
-        if (q.passage.text_vi && (!q.passage.text_en || rawExam.subject === "math")) {
+        if (q.passage.text_vi && (!q.passage.text_en || rawExam.subject === "math" || rawExam.subject === "toan_bgd")) {
           pBody += '<p class="exam-passage__vi">' + esc(q.passage.text_vi) + "</p>";
         }
         passageHtml = '<div class="exam-passage"><h4>' + esc(q.passage.title || "Ngữ cảnh chung") + "</h4>" + pBody + "</div>";

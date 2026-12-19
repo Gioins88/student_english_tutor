@@ -1,0 +1,4791 @@
+{
+  "schema_version": "1.0.0",
+  "subject": "tn_cn_bgd",
+  "lessons": [
+    {
+      "schema_version": "1.0.0",
+      "lesson_id": "tn_cn_bgd_c1_family_school",
+      "subject": "tn_cn_bgd",
+      "content_lang": "vi",
+      "grade_level": "3",
+      "cefr": "A1",
+      "unit": "TNXH 3 · Chủ đề Gia đình & Trường học",
+      "title": "Gia đình (Họ nội – ngoại, An toàn cháy) & Trường học",
+      "subtitle_vi": "Họ nội – họ ngoại, phòng tránh hỏa hoạn ở nhà, giữ vệ sinh nhà và hoạt động xã hội ở trường.",
+      "source_pdf": "SGK Tự nhiên và xã hội 3 CTST.pdf",
+      "theme": "science",
+      "estimated_minutes": 25,
+      "learning_objectives": [
+        "Phân biệt họ nội (bên bố) và họ ngoại (bên mẹ); giữ gìn kỉ niệm gia đình.",
+        "Biết cách phòng tránh hỏa hoạn khi ở nhà và giữ an toàn, vệ sinh trường học."
+      ],
+      "vocabulary": [],
+      "grammar_patterns": [],
+      "reading_dialogues": [
+        {
+          "id": "tn_cn_bgd_c1_family_school_read",
+          "title": "Gia đình (Họ nội – ngoại, An toàn cháy) & Trường học",
+          "lines": [
+            {
+              "speaker": "Rô-bốt",
+              "en": "Gia đình (Họ nội – ngoại, An toàn cháy) & Trường học",
+              "vi": "Cùng khám phá Gia đình (Họ nội – ngoại, An toàn cháy) & Trường học!"
+            },
+            {
+              "speaker": "Học sinh",
+              "en": "Họ nội – họ ngoại, phòng tránh hỏa hoạn ở nhà, giữ vệ sinh nhà và hoạt động xã hội ở trường.",
+              "vi": "Họ nội – họ ngoại, phòng tránh hỏa hoạn ở nhà, giữ vệ sinh nhà và hoạt động xã hội ở trường."
+            },
+            {
+              "speaker": "Cô giáo",
+              "en": "Phân biệt họ nội (bên bố) và họ ngoại (bên mẹ); giữ gìn kỉ niệm gia đình.",
+              "vi": "Ghi nhớ: Phân biệt họ nội (bên bố) và họ ngoại (bên mẹ); giữ gìn kỉ niệm gia đình."
+            }
+          ],
+          "source_page": 4,
+          "source_type": "pdf_text",
+          "source_quote": "Gia đình (Họ nội – ngoại, An toàn cháy) & Trường học"
+        }
+      ],
+      "science_blocks": {
+        "concept_cards": [
+          {
+            "id": "c1_1",
+            "term_vi": "Họ nội",
+            "term_en": "Paternal family",
+            "definition_vi": "Ông bà nội, bác/chú/cô (anh chị em của bố) và các con của họ.",
+            "definition_en": "Ông bà nội, bác/chú/cô (anh chị em của bố) và các con của họ.",
+            "example_vi": "Bố, ông bà nội và chú em.",
+            "example_en": "Bố, ông bà nội và chú em.",
+            "icon": "👨‍👩‍👦",
+            "source_page": 4
+          },
+          {
+            "id": "c1_2",
+            "term_vi": "Họ ngoại",
+            "term_en": "Maternal family",
+            "definition_vi": "Ông bà ngoại, bác/cậu/dì (anh chị em của mẹ) và các con của họ.",
+            "definition_en": "Ông bà ngoại, bác/cậu/dì (anh chị em của mẹ) và các con của họ.",
+            "example_vi": "Mẹ, ông bà ngoại và dì em.",
+            "example_en": "Mẹ, ông bà ngoại và dì em.",
+            "icon": "👵",
+            "source_page": 4
+          },
+          {
+            "id": "c1_3",
+            "term_vi": "Phòng tránh hỏa hoạn",
+            "term_en": "Fire prevention",
+            "definition_vi": "Không nghịch bật lửa, diêm; ngắt bếp/thiết bị điện khi dùng xong; để vật dễ cháy xa nguồn lửa.",
+            "definition_en": "Không nghịch bật lửa, diêm; ngắt bếp/thiết bị điện khi dùng xong; để vật dễ cháy xa nguồn lửa.",
+            "example_vi": "Không để giấy, rèm cửa gần bếp ga.",
+            "example_en": "Không để giấy, rèm cửa gần bếp ga.",
+            "icon": "🔥",
+            "source_page": 4
+          },
+          {
+            "id": "c1_4",
+            "term_vi": "Số điện thoại cứu hỏa",
+            "term_en": "Fire emergency 114",
+            "definition_vi": "Khi có cháy lớn cần hô hoán, thoát ra nơi an toàn và gọi ngay số 114.",
+            "definition_en": "Khi có cháy lớn cần hô hoán, thoát ra nơi an toàn và gọi ngay số 114.",
+            "example_vi": "Gọi 114 báo cháy và nêu rõ địa chỉ.",
+            "example_en": "Gọi 114 báo cháy và nêu rõ địa chỉ.",
+            "icon": "🚒",
+            "source_page": 4
+          },
+          {
+            "id": "c1_5",
+            "term_vi": "Giữ vệ sinh xung quanh nhà",
+            "term_en": "Home hygiene",
+            "definition_vi": "Quét dọn sân vườn, khơi thông cống rãnh, bỏ rác đúng nơi để phòng muỗi và bệnh tật.",
+            "definition_en": "Quét dọn sân vườn, khơi thông cống rãnh, bỏ rác đúng nơi để phòng muỗi và bệnh tật.",
+            "example_vi": "Đậy kín lu nước, dọn sạch lá rụng.",
+            "example_en": "Đậy kín lu nước, dọn sạch lá rụng.",
+            "icon": "🧹",
+            "source_page": 4
+          },
+          {
+            "id": "c1_6",
+            "term_vi": "Hoạt động xã hội ở trường",
+            "term_en": "School social activities",
+            "definition_vi": "Tham gia trồng cây, quyên góp sách vở/áo ấm ủng hộ bạn vùng khó khăn.",
+            "definition_en": "Tham gia trồng cây, quyên góp sách vở/áo ấm ủng hộ bạn vùng khó khăn.",
+            "example_vi": "Quyên góp vở tặng bạn vùng lũ.",
+            "example_en": "Quyên góp vở tặng bạn vùng lũ.",
+            "icon": "🤝",
+            "source_page": 4
+          },
+          {
+            "id": "c1_7",
+            "term_vi": "Truyền thống nhà trường",
+            "term_en": "School traditions",
+            "definition_vi": "Những nét đẹp lâu đời của trường như hiếu học, tôn sư trọng đạo, văn nghệ – thể thao.",
+            "definition_en": "Những nét đẹp lâu đời của trường như hiếu học, tôn sư trọng đạo, văn nghệ – thể thao.",
+            "example_vi": "Ngày Nhà giáo Việt Nam 20/11.",
+            "example_en": "Ngày Nhà giáo Việt Nam 20/11.",
+            "icon": "🏫",
+            "source_page": 4
+          },
+          {
+            "id": "c1_8",
+            "term_vi": "An toàn trường học",
+            "term_en": "School safety",
+            "definition_vi": "Không chạy nhảy xô đẩy trên cầu thang, không leo trèo lan can cao hay chơi gần ổ điện.",
+            "definition_en": "Không chạy nhảy xô đẩy trên cầu thang, không leo trèo lan can cao hay chơi gần ổ điện.",
+            "example_vi": "Đi nhẹ nhàng bên phải cầu thang.",
+            "example_en": "Đi nhẹ nhàng bên phải cầu thang.",
+            "icon": "🛡️",
+            "source_page": 4
+          },
+          {
+            "id": "c1_9",
+            "term_vi": "Vệ sinh trường học",
+            "term_en": "School cleanliness",
+            "definition_vi": "Bỏ rác đúng ngăn phân loại, giữ sạch bàn ghế, nhà vệ sinh và bồn cây.",
+            "definition_en": "Bỏ rác đúng ngăn phân loại, giữ sạch bàn ghế, nhà vệ sinh và bồn cây.",
+            "example_vi": "Trực nhật lớp sạch sẽ mỗi ngày.",
+            "example_en": "Trực nhật lớp sạch sẽ mỗi ngày.",
+            "icon": "🌿",
+            "source_page": 4
+          },
+          {
+            "id": "c1_10",
+            "term_vi": "Kỉ niệm gia đình",
+            "term_en": "Family memories",
+            "definition_vi": "Những sự kiện đáng nhớ như sinh nhật, Tết sum vầy, chuyến đi chơi được lưu giữ qua ảnh.",
+            "definition_en": "Những sự kiện đáng nhớ như sinh nhật, Tết sum vầy, chuyến đi chơi được lưu giữ qua ảnh.",
+            "example_vi": "Album ảnh gia đình ngày Tết.",
+            "example_en": "Album ảnh gia đình ngày Tết.",
+            "icon": "📸",
+            "source_page": 4
+          }
+        ],
+        "sort_challenges": [
+          {
+            "id": "c1_s1",
+            "title_vi": "Họ nội hay Họ ngoại?",
+            "title_en": "Họ nội hay Họ ngoại?",
+            "prompt_vi": "Phân loại người thân theo họ nội hoặc họ ngoại.",
+            "prompt_en": "Phân loại người thân theo họ nội hoặc họ ngoại.",
+            "buckets": [
+              "Họ nội (bên bố)",
+              "Họ ngoại (bên mẹ)"
+            ],
+            "items": [
+              {
+                "text": "Ông bà nội",
+                "bucket": 0
+              },
+              {
+                "text": "Cô, chú (em của bố)",
+                "bucket": 0
+              },
+              {
+                "text": "Ông bà ngoại",
+                "bucket": 1
+              },
+              {
+                "text": "Cậu, dì (em của mẹ)",
+                "bucket": 1
+              }
+            ],
+            "hint_vi": "Bên bố là họ nội; bên mẹ là họ ngoại."
+          },
+          {
+            "id": "c1_s2",
+            "title_vi": "An toàn phòng cháy ở nhà",
+            "title_en": "An toàn phòng cháy ở nhà",
+            "prompt_vi": "Phân loại việc nên làm và không nên làm.",
+            "prompt_en": "Phân loại việc nên làm và không nên làm.",
+            "buckets": [
+              "Nên làm (An toàn)",
+              "Không nên làm (Nguy hiểm)"
+            ],
+            "items": [
+              {
+                "text": "Tắt bếp ga sau khi nấu",
+                "bucket": 0
+              },
+              {
+                "text": "Để vật dễ cháy xa ổ điện",
+                "bucket": 0
+              },
+              {
+                "text": "Nghịch bật lửa trong phòng",
+                "bucket": 1
+              },
+              {
+                "text": "Cắm nhiều thiết bị công suất lớn 1 ổ",
+                "bucket": 1
+              }
+            ],
+            "hint_vi": "Tránh xa nguồn lửa và quá tải điện."
+          },
+          {
+            "id": "c1_s3",
+            "title_vi": "Giữ vệ sinh quanh nhà",
+            "title_en": "Giữ vệ sinh quanh nhà",
+            "prompt_vi": "Việc giữ vệ sinh vs gây mất vệ sinh.",
+            "prompt_en": "Việc giữ vệ sinh vs gây mất vệ sinh.",
+            "buckets": [
+              "Giữ vệ sinh",
+              "Gây ô nhiễm"
+            ],
+            "items": [
+              {
+                "text": "Khơi thông cống rãnh",
+                "bucket": 0
+              },
+              {
+                "text": "Đậy nắp thùng rác",
+                "bucket": 0
+              },
+              {
+                "text": "Đổ nước thải ra ngõ",
+                "bucket": 1
+              },
+              {
+                "text": "Để nước đọng trong lốp xe cũ",
+                "bucket": 1
+              }
+            ],
+            "hint_vi": "Nước đọng sinh muỗi truyền bệnh."
+          },
+          {
+            "id": "c1_s4",
+            "title_vi": "An toàn ở trường",
+            "title_en": "An toàn ở trường",
+            "prompt_vi": "Hành vi an toàn vs nguy hiểm.",
+            "prompt_en": "Hành vi an toàn vs nguy hiểm.",
+            "buckets": [
+              "An toàn",
+              "Nguy hiểm"
+            ],
+            "items": [
+              {
+                "text": "Đi bộ trên hành lang",
+                "bucket": 0
+              },
+              {
+                "text": "Báo cô giáo khi thấy dây điện hở",
+                "bucket": 0
+              },
+              {
+                "text": "Trượt trên tay vịn cầu thang",
+                "bucket": 1
+              },
+              {
+                "text": "Xô đẩy bạn khi xếp hàng",
+                "bucket": 1
+              }
+            ],
+            "hint_vi": "Không chạy nhảy nơi trơn trượt/cao."
+          },
+          {
+            "id": "c1_s5",
+            "title_vi": "Hoạt động xã hội của trường",
+            "title_en": "Hoạt động xã hội của trường",
+            "prompt_vi": "Phân loại hoạt động cộng đồng và việc riêng.",
+            "prompt_en": "Phân loại hoạt động cộng đồng và việc riêng.",
+            "buckets": [
+              "Hoạt động xã hội",
+              "Việc cá nhân"
+            ],
+            "items": [
+              {
+                "text": "Quyên góp sách cho bạn nghèo",
+                "bucket": 0
+              },
+              {
+                "text": "Trồng cây xanh sân trường",
+                "bucket": 0
+              },
+              {
+                "text": "Xem phim hoạt hình một mình",
+                "bucket": 1
+              },
+              {
+                "text": "Chơi game buổi tối",
+                "bucket": 1
+              }
+            ],
+            "hint_vi": "Hoạt động vì cộng đồng và môi trường."
+          },
+          {
+            "id": "c1_s1",
+            "title_vi": "Họ nội hay Họ ngoại?",
+            "title_en": "Họ nội hay Họ ngoại?",
+            "prompt_vi": "Phân loại người thân theo họ nội hoặc họ ngoại.",
+            "prompt_en": "Phân loại người thân theo họ nội hoặc họ ngoại.",
+            "buckets": [
+              "Họ nội (bên bố)",
+              "Họ ngoại (bên mẹ)"
+            ],
+            "items": [
+              {
+                "text": "Ông bà nội",
+                "bucket": 0
+              },
+              {
+                "text": "Cô, chú (em của bố)",
+                "bucket": 0
+              },
+              {
+                "text": "Ông bà ngoại",
+                "bucket": 1
+              },
+              {
+                "text": "Cậu, dì (em của mẹ)",
+                "bucket": 1
+              }
+            ],
+            "hint_vi": "Bên bố là họ nội; bên mẹ là họ ngoại."
+          },
+          {
+            "id": "c1_s2",
+            "title_vi": "An toàn phòng cháy ở nhà",
+            "title_en": "An toàn phòng cháy ở nhà",
+            "prompt_vi": "Phân loại việc nên làm và không nên làm.",
+            "prompt_en": "Phân loại việc nên làm và không nên làm.",
+            "buckets": [
+              "Nên làm (An toàn)",
+              "Không nên làm (Nguy hiểm)"
+            ],
+            "items": [
+              {
+                "text": "Tắt bếp ga sau khi nấu",
+                "bucket": 0
+              },
+              {
+                "text": "Để vật dễ cháy xa ổ điện",
+                "bucket": 0
+              },
+              {
+                "text": "Nghịch bật lửa trong phòng",
+                "bucket": 1
+              },
+              {
+                "text": "Cắm nhiều thiết bị công suất lớn 1 ổ",
+                "bucket": 1
+              }
+            ],
+            "hint_vi": "Tránh xa nguồn lửa và quá tải điện."
+          },
+          {
+            "id": "c1_s3",
+            "title_vi": "Giữ vệ sinh quanh nhà",
+            "title_en": "Giữ vệ sinh quanh nhà",
+            "prompt_vi": "Việc giữ vệ sinh vs gây mất vệ sinh.",
+            "prompt_en": "Việc giữ vệ sinh vs gây mất vệ sinh.",
+            "buckets": [
+              "Giữ vệ sinh",
+              "Gây ô nhiễm"
+            ],
+            "items": [
+              {
+                "text": "Khơi thông cống rãnh",
+                "bucket": 0
+              },
+              {
+                "text": "Đậy nắp thùng rác",
+                "bucket": 0
+              },
+              {
+                "text": "Đổ nước thải ra ngõ",
+                "bucket": 1
+              },
+              {
+                "text": "Để nước đọng trong lốp xe cũ",
+                "bucket": 1
+              }
+            ],
+            "hint_vi": "Nước đọng sinh muỗi truyền bệnh."
+          },
+          {
+            "id": "c1_s4",
+            "title_vi": "An toàn ở trường",
+            "title_en": "An toàn ở trường",
+            "prompt_vi": "Hành vi an toàn vs nguy hiểm.",
+            "prompt_en": "Hành vi an toàn vs nguy hiểm.",
+            "buckets": [
+              "An toàn",
+              "Nguy hiểm"
+            ],
+            "items": [
+              {
+                "text": "Đi bộ trên hành lang",
+                "bucket": 0
+              },
+              {
+                "text": "Báo cô giáo khi thấy dây điện hở",
+                "bucket": 0
+              },
+              {
+                "text": "Trượt trên tay vịn cầu thang",
+                "bucket": 1
+              },
+              {
+                "text": "Xô đẩy bạn khi xếp hàng",
+                "bucket": 1
+              }
+            ],
+            "hint_vi": "Không chạy nhảy nơi trơn trượt/cao."
+          },
+          {
+            "id": "c1_s5",
+            "title_vi": "Hoạt động xã hội của trường",
+            "title_en": "Hoạt động xã hội của trường",
+            "prompt_vi": "Phân loại hoạt động cộng đồng và việc riêng.",
+            "prompt_en": "Phân loại hoạt động cộng đồng và việc riêng.",
+            "buckets": [
+              "Hoạt động xã hội",
+              "Việc cá nhân"
+            ],
+            "items": [
+              {
+                "text": "Quyên góp sách cho bạn nghèo",
+                "bucket": 0
+              },
+              {
+                "text": "Trồng cây xanh sân trường",
+                "bucket": 0
+              },
+              {
+                "text": "Xem phim hoạt hình một mình",
+                "bucket": 1
+              },
+              {
+                "text": "Chơi game buổi tối",
+                "bucket": 1
+              }
+            ],
+            "hint_vi": "Hoạt động vì cộng đồng và môi trường."
+          }
+        ],
+        "sequence_challenges": [
+          {
+            "id": "c1_q1",
+            "title_vi": "Xử lý khi phát hiện cháy nhỏ trong nhà",
+            "title_en": "Xử lý khi phát hiện cháy nhỏ trong nhà",
+            "prompt_vi": "Sắp xếp thứ tự xử lý an toàn khi thấy cháy.",
+            "prompt_en": "Sắp xếp thứ tự xử lý an toàn khi thấy cháy.",
+            "steps": [
+              "Hô hoán báo cho người lớn biết ngay",
+              "Nhanh chóng di chuyển ra lối thoát hiểm an toàn",
+              "Dùng khăn ướt che mũi miệng nếu có khói",
+              "Gọi số cứu hỏa 114 khi đã ở nơi an toàn"
+            ],
+            "explanation_vi": "Ưu tiên tính mạng và gọi 114."
+          },
+          {
+            "id": "c1_q2",
+            "title_vi": "Dọn vệ sinh khu vực quanh nhà",
+            "title_en": "Dọn vệ sinh khu vực quanh nhà",
+            "prompt_vi": "Sắp xếp quy trình tổng vệ sinh.",
+            "prompt_en": "Sắp xếp quy trình tổng vệ sinh.",
+            "steps": [
+              "Thu gom rác và lá rụng bỏ vào túi",
+              "Quét sạch sân và khơi thông rãnh nước",
+              "Đậy kín các vật dụng chứa nước",
+              "Rửa tay sạch bằng xà phòng sau khi dọn"
+            ],
+            "explanation_vi": "Làm sạch từ thu gom đến rửa tay."
+          },
+          {
+            "id": "c1_q3",
+            "title_vi": "Tổ chức hoạt động quyên góp ở lớp",
+            "title_en": "Tổ chức hoạt động quyên góp ở lớp",
+            "prompt_vi": "Sắp xếp các bước tham gia.",
+            "prompt_en": "Sắp xếp các bước tham gia.",
+            "steps": [
+              "Lắng nghe cô giáo phát động phong trào",
+              "Chọn sách vở hoặc quần áo còn tốt ở nhà",
+              "Gói gọn gàng và mang đến lớp đúng hẹn",
+              "Cùng các bạn đóng thùng gửi tặng"
+            ],
+            "explanation_vi": "Từ phát động đến trao tặng."
+          },
+          {
+            "id": "c1_q4",
+            "title_vi": "Phòng tránh cháy trước khi ra khỏi nhà",
+            "title_en": "Phòng tránh cháy trước khi ra khỏi nhà",
+            "prompt_vi": "Sắp xếp thứ tự kiểm tra.",
+            "prompt_en": "Sắp xếp thứ tự kiểm tra.",
+            "steps": [
+              "Kiểm tra và tắt bếp đun nấu",
+              "Tắt các thiết bị điện không cần thiết",
+              "Khóa van bình ga an toàn",
+              "Khóa cửa và rời khỏi nhà"
+            ],
+            "explanation_vi": "Kiểm tra bếp – điện – ga."
+          },
+          {
+            "id": "c1_q5",
+            "title_vi": "Tìm hiểu truyền thống trường em",
+            "title_en": "Tìm hiểu truyền thống trường em",
+            "prompt_vi": "Sắp xếp các bước tìm hiểu.",
+            "prompt_en": "Sắp xếp các bước tìm hiểu.",
+            "steps": [
+              "Tham quan phòng truyền thống của trường",
+              "Nghe thầy cô kể về lịch sử thành lập",
+              "Ghi chép lại thành tích nổi bật",
+              "Chia sẻ cảm nghĩ tự hào về trường"
+            ],
+            "explanation_vi": "Quan sát → Ghi chép → Chia sẻ."
+          },
+          {
+            "id": "c1_q1",
+            "title_vi": "Xử lý khi phát hiện cháy nhỏ trong nhà",
+            "title_en": "Xử lý khi phát hiện cháy nhỏ trong nhà",
+            "prompt_vi": "Sắp xếp thứ tự xử lý an toàn khi thấy cháy.",
+            "prompt_en": "Sắp xếp thứ tự xử lý an toàn khi thấy cháy.",
+            "steps": [
+              "Hô hoán báo cho người lớn biết ngay",
+              "Nhanh chóng di chuyển ra lối thoát hiểm an toàn",
+              "Dùng khăn ướt che mũi miệng nếu có khói",
+              "Gọi số cứu hỏa 114 khi đã ở nơi an toàn"
+            ],
+            "explanation_vi": "Ưu tiên tính mạng và gọi 114."
+          },
+          {
+            "id": "c1_q2",
+            "title_vi": "Dọn vệ sinh khu vực quanh nhà",
+            "title_en": "Dọn vệ sinh khu vực quanh nhà",
+            "prompt_vi": "Sắp xếp quy trình tổng vệ sinh.",
+            "prompt_en": "Sắp xếp quy trình tổng vệ sinh.",
+            "steps": [
+              "Thu gom rác và lá rụng bỏ vào túi",
+              "Quét sạch sân và khơi thông rãnh nước",
+              "Đậy kín các vật dụng chứa nước",
+              "Rửa tay sạch bằng xà phòng sau khi dọn"
+            ],
+            "explanation_vi": "Làm sạch từ thu gom đến rửa tay."
+          },
+          {
+            "id": "c1_q3",
+            "title_vi": "Tổ chức hoạt động quyên góp ở lớp",
+            "title_en": "Tổ chức hoạt động quyên góp ở lớp",
+            "prompt_vi": "Sắp xếp các bước tham gia.",
+            "prompt_en": "Sắp xếp các bước tham gia.",
+            "steps": [
+              "Lắng nghe cô giáo phát động phong trào",
+              "Chọn sách vở hoặc quần áo còn tốt ở nhà",
+              "Gói gọn gàng và mang đến lớp đúng hẹn",
+              "Cùng các bạn đóng thùng gửi tặng"
+            ],
+            "explanation_vi": "Từ phát động đến trao tặng."
+          },
+          {
+            "id": "c1_q4",
+            "title_vi": "Phòng tránh cháy trước khi ra khỏi nhà",
+            "title_en": "Phòng tránh cháy trước khi ra khỏi nhà",
+            "prompt_vi": "Sắp xếp thứ tự kiểm tra.",
+            "prompt_en": "Sắp xếp thứ tự kiểm tra.",
+            "steps": [
+              "Kiểm tra và tắt bếp đun nấu",
+              "Tắt các thiết bị điện không cần thiết",
+              "Khóa van bình ga an toàn",
+              "Khóa cửa và rời khỏi nhà"
+            ],
+            "explanation_vi": "Kiểm tra bếp – điện – ga."
+          },
+          {
+            "id": "c1_q5",
+            "title_vi": "Tìm hiểu truyền thống trường em",
+            "title_en": "Tìm hiểu truyền thống trường em",
+            "prompt_vi": "Sắp xếp các bước tìm hiểu.",
+            "prompt_en": "Sắp xếp các bước tìm hiểu.",
+            "steps": [
+              "Tham quan phòng truyền thống của trường",
+              "Nghe thầy cô kể về lịch sử thành lập",
+              "Ghi chép lại thành tích nổi bật",
+              "Chia sẻ cảm nghĩ tự hào về trường"
+            ],
+            "explanation_vi": "Quan sát → Ghi chép → Chia sẻ."
+          }
+        ]
+      },
+      "quiz_bank": [
+        {
+          "id": "tn_cn_bgd_c1_family_school_q1",
+          "game_type": "quiz",
+          "skill": "science",
+          "prompt_en": "Paternal family",
+          "prompt_vi": "'Ông bà nội, bác/chú/cô (anh chị em của bố) và các con của họ.' là khái niệm nào?",
+          "options": [
+            "Họ nội",
+            "Họ ngoại",
+            "Phòng tránh hỏa hoạn",
+            "Số điện thoại cứu hỏa"
+          ],
+          "answer_index": 0,
+          "hint_vi": "Bố, ông bà nội và chú em.",
+          "explanation_vi": "Họ nội: Ông bà nội, bác/chú/cô (anh chị em của bố) và các con của họ.",
+          "audio_text": "Paternal family",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Họ nội: Ông bà nội, bác/chú/cô (anh chị em của bố) và các con của họ."
+        },
+        {
+          "id": "tn_cn_bgd_c1_family_school_q2",
+          "game_type": "quiz",
+          "skill": "science",
+          "prompt_en": "Maternal family",
+          "prompt_vi": "'Ông bà ngoại, bác/cậu/dì (anh chị em của mẹ) và các con của họ.' là khái niệm nào?",
+          "options": [
+            "Họ nội",
+            "Họ ngoại",
+            "Phòng tránh hỏa hoạn",
+            "Số điện thoại cứu hỏa"
+          ],
+          "answer_index": 1,
+          "hint_vi": "Mẹ, ông bà ngoại và dì em.",
+          "explanation_vi": "Họ ngoại: Ông bà ngoại, bác/cậu/dì (anh chị em của mẹ) và các con của họ.",
+          "audio_text": "Maternal family",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Họ ngoại: Ông bà ngoại, bác/cậu/dì (anh chị em của mẹ) và các con của họ."
+        },
+        {
+          "id": "tn_cn_bgd_c1_family_school_q3",
+          "game_type": "quiz",
+          "skill": "science",
+          "prompt_en": "Fire prevention",
+          "prompt_vi": "'Không nghịch bật lửa, diêm; ngắt bếp/thiết bị điện khi dùng xong; để vật dễ cháy xa nguồn lửa.' là khái niệm nào?",
+          "options": [
+            "Số điện thoại cứu hỏa",
+            "Họ ngoại",
+            "Phòng tránh hỏa hoạn",
+            "Họ nội"
+          ],
+          "answer_index": 2,
+          "hint_vi": "Không để giấy, rèm cửa gần bếp ga.",
+          "explanation_vi": "Phòng tránh hỏa hoạn: Không nghịch bật lửa, diêm; ngắt bếp/thiết bị điện khi dùng xong; để vật dễ cháy xa nguồn lửa.",
+          "audio_text": "Fire prevention",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Phòng tránh hỏa hoạn: Không nghịch bật lửa, diêm; ngắt bếp/thiết bị điện khi dùng xong; để"
+        },
+        {
+          "id": "tn_cn_bgd_c1_family_school_q4",
+          "game_type": "quiz",
+          "skill": "science",
+          "prompt_en": "Fire emergency 114",
+          "prompt_vi": "'Khi có cháy lớn cần hô hoán, thoát ra nơi an toàn và gọi ngay số 114.' là khái niệm nào?",
+          "options": [
+            "Phòng tránh hỏa hoạn",
+            "Họ nội",
+            "Họ ngoại",
+            "Số điện thoại cứu hỏa"
+          ],
+          "answer_index": 3,
+          "hint_vi": "Gọi 114 báo cháy và nêu rõ địa chỉ.",
+          "explanation_vi": "Số điện thoại cứu hỏa: Khi có cháy lớn cần hô hoán, thoát ra nơi an toàn và gọi ngay số 114.",
+          "audio_text": "Fire emergency 114",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Số điện thoại cứu hỏa: Khi có cháy lớn cần hô hoán, thoát ra nơi an toàn và gọi ngay số 11"
+        },
+        {
+          "id": "tn_cn_bgd_c1_family_school_q5",
+          "game_type": "quiz",
+          "skill": "science",
+          "prompt_en": "Home hygiene",
+          "prompt_vi": "'Quét dọn sân vườn, khơi thông cống rãnh, bỏ rác đúng nơi để phòng muỗi và bệnh tật.' là khái niệm nào?",
+          "options": [
+            "Giữ vệ sinh xung quanh nhà",
+            "Họ nội",
+            "Họ ngoại",
+            "Phòng tránh hỏa hoạn"
+          ],
+          "answer_index": 0,
+          "hint_vi": "Đậy kín lu nước, dọn sạch lá rụng.",
+          "explanation_vi": "Giữ vệ sinh xung quanh nhà: Quét dọn sân vườn, khơi thông cống rãnh, bỏ rác đúng nơi để phòng muỗi và bệnh tật.",
+          "audio_text": "Home hygiene",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Giữ vệ sinh xung quanh nhà: Quét dọn sân vườn, khơi thông cống rãnh, bỏ rác đúng nơi để ph"
+        },
+        {
+          "id": "tn_cn_bgd_c1_family_school_q6",
+          "game_type": "quiz",
+          "skill": "science",
+          "prompt_en": "School social activities",
+          "prompt_vi": "'Tham gia trồng cây, quyên góp sách vở/áo ấm ủng hộ bạn vùng khó khăn.' là khái niệm nào?",
+          "options": [
+            "Họ nội",
+            "Hoạt động xã hội ở trường",
+            "Họ ngoại",
+            "Phòng tránh hỏa hoạn"
+          ],
+          "answer_index": 1,
+          "hint_vi": "Quyên góp vở tặng bạn vùng lũ.",
+          "explanation_vi": "Hoạt động xã hội ở trường: Tham gia trồng cây, quyên góp sách vở/áo ấm ủng hộ bạn vùng khó khăn.",
+          "audio_text": "School social activities",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Hoạt động xã hội ở trường: Tham gia trồng cây, quyên góp sách vở/áo ấm ủng hộ bạn vùng khó"
+        },
+        {
+          "id": "tn_cn_bgd_c1_family_school_q7",
+          "game_type": "quiz",
+          "skill": "science",
+          "prompt_en": "School traditions",
+          "prompt_vi": "'Những nét đẹp lâu đời của trường như hiếu học, tôn sư trọng đạo, văn nghệ – thể thao.' là khái niệm nào?",
+          "options": [
+            "Họ ngoại",
+            "Phòng tránh hỏa hoạn",
+            "Truyền thống nhà trường",
+            "Họ nội"
+          ],
+          "answer_index": 2,
+          "hint_vi": "Ngày Nhà giáo Việt Nam 20/11.",
+          "explanation_vi": "Truyền thống nhà trường: Những nét đẹp lâu đời của trường như hiếu học, tôn sư trọng đạo, văn nghệ – thể thao.",
+          "audio_text": "School traditions",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Truyền thống nhà trường: Những nét đẹp lâu đời của trường như hiếu học, tôn sư trọng đạo, "
+        },
+        {
+          "id": "tn_cn_bgd_c1_family_school_q8",
+          "game_type": "quiz",
+          "skill": "science",
+          "prompt_en": "School safety",
+          "prompt_vi": "'Không chạy nhảy xô đẩy trên cầu thang, không leo trèo lan can cao hay chơi gần ổ điện.' là khái niệm nào?",
+          "options": [
+            "Họ ngoại",
+            "Phòng tránh hỏa hoạn",
+            "Họ nội",
+            "An toàn trường học"
+          ],
+          "answer_index": 3,
+          "hint_vi": "Đi nhẹ nhàng bên phải cầu thang.",
+          "explanation_vi": "An toàn trường học: Không chạy nhảy xô đẩy trên cầu thang, không leo trèo lan can cao hay chơi gần ổ điện.",
+          "audio_text": "School safety",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "An toàn trường học: Không chạy nhảy xô đẩy trên cầu thang, không leo trèo lan can cao hay "
+        },
+        {
+          "id": "tn_cn_bgd_c1_family_school_q9",
+          "game_type": "quiz",
+          "skill": "science",
+          "prompt_en": "School cleanliness",
+          "prompt_vi": "'Bỏ rác đúng ngăn phân loại, giữ sạch bàn ghế, nhà vệ sinh và bồn cây.' là khái niệm nào?",
+          "options": [
+            "Vệ sinh trường học",
+            "Họ nội",
+            "Họ ngoại",
+            "Phòng tránh hỏa hoạn"
+          ],
+          "answer_index": 0,
+          "hint_vi": "Trực nhật lớp sạch sẽ mỗi ngày.",
+          "explanation_vi": "Vệ sinh trường học: Bỏ rác đúng ngăn phân loại, giữ sạch bàn ghế, nhà vệ sinh và bồn cây.",
+          "audio_text": "School cleanliness",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Vệ sinh trường học: Bỏ rác đúng ngăn phân loại, giữ sạch bàn ghế, nhà vệ sinh và bồn cây."
+        },
+        {
+          "id": "tn_cn_bgd_c1_family_school_q10",
+          "game_type": "quiz",
+          "skill": "science",
+          "prompt_en": "Family memories",
+          "prompt_vi": "'Những sự kiện đáng nhớ như sinh nhật, Tết sum vầy, chuyến đi chơi được lưu giữ qua ảnh.' là khái niệm nào?",
+          "options": [
+            "Họ ngoại",
+            "Kỉ niệm gia đình",
+            "Họ nội",
+            "Phòng tránh hỏa hoạn"
+          ],
+          "answer_index": 1,
+          "hint_vi": "Album ảnh gia đình ngày Tết.",
+          "explanation_vi": "Kỉ niệm gia đình: Những sự kiện đáng nhớ như sinh nhật, Tết sum vầy, chuyến đi chơi được lưu giữ qua ảnh.",
+          "audio_text": "Family memories",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Kỉ niệm gia đình: Những sự kiện đáng nhớ như sinh nhật, Tết sum vầy, chuyến đi chơi được l"
+        },
+        {
+          "id": "tn_cn_bgd_c1_family_school_q11",
+          "game_type": "quiz",
+          "skill": "science",
+          "prompt_en": "Họ nội hay Họ ngoại?",
+          "prompt_vi": "'Ông bà nội' thuộc nhóm nào?",
+          "options": [
+            "Họ ngoại (bên mẹ)",
+            "Cả hai nhóm đều sai",
+            "Họ nội (bên bố)",
+            "Không thuộc nhóm nào"
+          ],
+          "answer_index": 2,
+          "hint_vi": "Bên bố là họ nội; bên mẹ là họ ngoại.",
+          "explanation_vi": "Bên bố là họ nội; bên mẹ là họ ngoại.",
+          "audio_text": "Họ nội hay Họ ngoại?",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Bên bố là họ nội; bên mẹ là họ ngoại."
+        },
+        {
+          "id": "tn_cn_bgd_c1_family_school_q12",
+          "game_type": "quiz",
+          "skill": "science",
+          "prompt_en": "An toàn phòng cháy ở nhà",
+          "prompt_vi": "'Tắt bếp ga sau khi nấu' thuộc nhóm nào?",
+          "options": [
+            "Không thuộc nhóm nào",
+            "Cả hai nhóm đều sai",
+            "Không nên làm (Nguy hiểm)",
+            "Nên làm (An toàn)"
+          ],
+          "answer_index": 3,
+          "hint_vi": "Tránh xa nguồn lửa và quá tải điện.",
+          "explanation_vi": "Tránh xa nguồn lửa và quá tải điện.",
+          "audio_text": "An toàn phòng cháy ở nhà",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Tránh xa nguồn lửa và quá tải điện."
+        },
+        {
+          "id": "tn_cn_bgd_c1_family_school_q13",
+          "game_type": "quiz",
+          "skill": "science",
+          "prompt_en": "Giữ vệ sinh quanh nhà",
+          "prompt_vi": "'Khơi thông cống rãnh' thuộc nhóm nào?",
+          "options": [
+            "Giữ vệ sinh",
+            "Gây ô nhiễm",
+            "Không thuộc nhóm nào",
+            "Cả hai nhóm đều sai"
+          ],
+          "answer_index": 0,
+          "hint_vi": "Nước đọng sinh muỗi truyền bệnh.",
+          "explanation_vi": "Nước đọng sinh muỗi truyền bệnh.",
+          "audio_text": "Giữ vệ sinh quanh nhà",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Nước đọng sinh muỗi truyền bệnh."
+        },
+        {
+          "id": "tn_cn_bgd_c1_family_school_q14",
+          "game_type": "quiz",
+          "skill": "science",
+          "prompt_en": "An toàn ở trường",
+          "prompt_vi": "'Đi bộ trên hành lang' thuộc nhóm nào?",
+          "options": [
+            "Không thuộc nhóm nào",
+            "An toàn",
+            "Nguy hiểm",
+            "Cả hai nhóm đều sai"
+          ],
+          "answer_index": 1,
+          "hint_vi": "Không chạy nhảy nơi trơn trượt/cao.",
+          "explanation_vi": "Không chạy nhảy nơi trơn trượt/cao.",
+          "audio_text": "An toàn ở trường",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Không chạy nhảy nơi trơn trượt/cao."
+        },
+        {
+          "id": "tn_cn_bgd_c1_family_school_q15",
+          "game_type": "quiz",
+          "skill": "science",
+          "prompt_en": "Hoạt động xã hội của trường",
+          "prompt_vi": "'Quyên góp sách cho bạn nghèo' thuộc nhóm nào?",
+          "options": [
+            "Việc cá nhân",
+            "Không thuộc nhóm nào",
+            "Hoạt động xã hội",
+            "Cả hai nhóm đều sai"
+          ],
+          "answer_index": 2,
+          "hint_vi": "Hoạt động vì cộng đồng và môi trường.",
+          "explanation_vi": "Hoạt động vì cộng đồng và môi trường.",
+          "audio_text": "Hoạt động xã hội của trường",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Hoạt động vì cộng đồng và môi trường."
+        }
+      ],
+      "metadata": {
+        "source_pdfs": [
+          "SGK Tự nhiên và xã hội 3 CTST.pdf"
+        ],
+        "curated_at": "2026-12-19"
+      }
+    },
+    {
+      "schema_version": "1.0.0",
+      "lesson_id": "tn_cn_bgd_c2_community",
+      "subject": "tn_cn_bgd",
+      "content_lang": "vi",
+      "grade_level": "3",
+      "cefr": "A1",
+      "unit": "TNXH 3 · Cộng đồng & Thực vật – Động vật",
+      "title": "Di tích – Sản xuất – Tiết kiệm & Lá, Thân, Rễ, Hoa, Quả",
+      "subtitle_vi": "Di tích văn hóa, hoạt động sản xuất, tiêu dùng tiết kiệm và cấu tạo thực vật – động vật.",
+      "source_pdf": "SGK Tự nhiên và xã hội 3 CTST.pdf",
+      "theme": "science",
+      "estimated_minutes": 25,
+      "learning_objectives": [
+        "Nêu được tên di tích địa phương, hoạt động sản xuất và cách tiêu dùng tiết kiệm.",
+        "Trình bày được chức năng của rễ, thân, lá, hoa, quả và sử dụng hợp lí thực vật, động vật."
+      ],
+      "vocabulary": [],
+      "grammar_patterns": [],
+      "reading_dialogues": [
+        {
+          "id": "tn_cn_bgd_c2_community_read",
+          "title": "Di tích – Sản xuất – Tiết kiệm & Lá, Thân, Rễ, Hoa, Quả",
+          "lines": [
+            {
+              "speaker": "Rô-bốt",
+              "en": "Di tích – Sản xuất – Tiết kiệm & Lá, Thân, Rễ, Hoa, Quả",
+              "vi": "Cùng khám phá Di tích – Sản xuất – Tiết kiệm & Lá, Thân, Rễ, Hoa, Quả!"
+            },
+            {
+              "speaker": "Học sinh",
+              "en": "Di tích văn hóa, hoạt động sản xuất, tiêu dùng tiết kiệm và cấu tạo thực vật – động vật.",
+              "vi": "Di tích văn hóa, hoạt động sản xuất, tiêu dùng tiết kiệm và cấu tạo thực vật – động vật."
+            },
+            {
+              "speaker": "Cô giáo",
+              "en": "Nêu được tên di tích địa phương, hoạt động sản xuất và cách tiêu dùng tiết kiệm.",
+              "vi": "Ghi nhớ: Nêu được tên di tích địa phương, hoạt động sản xuất và cách tiêu dùng tiết kiệm."
+            }
+          ],
+          "source_page": 4,
+          "source_type": "pdf_text",
+          "source_quote": "Di tích – Sản xuất – Tiết kiệm & Lá, Thân, Rễ, Hoa, Quả"
+        }
+      ],
+      "science_blocks": {
+        "concept_cards": [
+          {
+            "id": "c2_1",
+            "term_vi": "Di tích lịch sử – văn hóa",
+            "term_en": "Heritage site",
+            "definition_vi": "Công trình lưu giữ giá trị lịch sử, văn hóa cần được giữ gìn, không viết bậy lên tường.",
+            "definition_en": "Công trình lưu giữ giá trị lịch sử, văn hóa cần được giữ gìn, không viết bậy lên tường.",
+            "example_vi": "Văn Miếu – Quốc Tử Giám, Hoàng thành Thăng Long.",
+            "example_en": "Văn Miếu – Quốc Tử Giám, Hoàng thành Thăng Long.",
+            "icon": "🏛️",
+            "source_page": 4
+          },
+          {
+            "id": "c2_2",
+            "term_vi": "Hoạt động sản xuất",
+            "term_en": "Production activities",
+            "definition_vi": "Nông nghiệp (trồng trọt, chăn nuôi), công nghiệp (nhà máy), thủ công nghiệp tạo ra sản phẩm.",
+            "definition_en": "Nông nghiệp (trồng trọt, chăn nuôi), công nghiệp (nhà máy), thủ công nghiệp tạo ra sản phẩm.",
+            "example_vi": "Trồng lúa, dệt vải, làm gốm.",
+            "example_en": "Trồng lúa, dệt vải, làm gốm.",
+            "icon": "🏭",
+            "source_page": 4
+          },
+          {
+            "id": "c2_3",
+            "term_vi": "Tiêu dùng tiết kiệm",
+            "term_en": "Frugal consumption",
+            "definition_vi": "Chỉ mua thứ cần thiết, tắt điện nước khi không dùng để bảo vệ môi trường và tiết kiệm tiền.",
+            "definition_en": "Chỉ mua thứ cần thiết, tắt điện nước khi không dùng để bảo vệ môi trường và tiết kiệm tiền.",
+            "example_vi": "Mang bình nước cá nhân, tắt đèn khi ra khỏi phòng.",
+            "example_en": "Mang bình nước cá nhân, tắt đèn khi ra khỏi phòng.",
+            "icon": "💡",
+            "source_page": 4
+          },
+          {
+            "id": "c2_4",
+            "term_vi": "Rễ cây",
+            "term_en": "Roots",
+            "definition_vi": "Hút nước và muối khoáng từ đất nuôi cây, đồng thời giúp cây bám chắc vào đất.",
+            "definition_en": "Hút nước và muối khoáng từ đất nuôi cây, đồng thời giúp cây bám chắc vào đất.",
+            "example_vi": "Rễ cọc (cây bưởi), rễ chùm (cây lúa).",
+            "example_en": "Rễ cọc (cây bưởi), rễ chùm (cây lúa).",
+            "icon": "🌱",
+            "source_page": 4
+          },
+          {
+            "id": "c2_5",
+            "term_vi": "Thân cây",
+            "term_en": "Stem",
+            "definition_vi": "Vận chuyển nước, muối khoáng từ rễ lên lá và nâng đỡ cành, lá, hoa, quả.",
+            "definition_en": "Vận chuyển nước, muối khoáng từ rễ lên lá và nâng đỡ cành, lá, hoa, quả.",
+            "example_vi": "Thân gỗ (cây phượng), thân thảo (cây ngô).",
+            "example_en": "Thân gỗ (cây phượng), thân thảo (cây ngô).",
+            "icon": "🪵",
+            "source_page": 4
+          },
+          {
+            "id": "c2_6",
+            "term_vi": "Lá cây",
+            "term_en": "Leaves",
+            "definition_vi": "Quang hợp tạo chất dinh dưỡng cho cây, hô hấp và thoát hơi nước.",
+            "definition_en": "Quang hợp tạo chất dinh dưỡng cho cây, hô hấp và thoát hơi nước.",
+            "example_vi": "Lá xanh chứa chất diệp lục.",
+            "example_en": "Lá xanh chứa chất diệp lục.",
+            "icon": "🍃",
+            "source_page": 4
+          },
+          {
+            "id": "c2_7",
+            "term_vi": "Hoa và Quả",
+            "term_en": "Flowers & Fruits",
+            "definition_vi": "Hoa là cơ quan sinh sản của cây; quả chứa hạt giúp cây duy trì nòi giống.",
+            "definition_en": "Hoa là cơ quan sinh sản của cây; quả chứa hạt giúp cây duy trì nòi giống.",
+            "example_vi": "Hoa bưởi kết thành quả bưởi có hạt.",
+            "example_en": "Hoa bưởi kết thành quả bưởi có hạt.",
+            "icon": "🌸",
+            "source_page": 4
+          },
+          {
+            "id": "c2_8",
+            "term_vi": "Thế giới động vật",
+            "term_en": "Animal world",
+            "definition_vi": "Động vật đa dạng về kích thước, nơi sống (trên cạn, dưới nước) và cách di chuyển.",
+            "definition_en": "Động vật đa dạng về kích thước, nơi sống (trên cạn, dưới nước) và cách di chuyển.",
+            "example_vi": "Cá bơi bằng vây, chim bay bằng cánh.",
+            "example_en": "Cá bơi bằng vây, chim bay bằng cánh.",
+            "icon": "🦋",
+            "source_page": 4
+          },
+          {
+            "id": "c2_9",
+            "term_vi": "Sử dụng hợp lí thực vật",
+            "term_en": "Sustainable plant use",
+            "definition_vi": "Không bẻ cành, hái hoa bừa bãi; trồng thêm cây xanh và chăm sóc vườn cây.",
+            "definition_en": "Không bẻ cành, hái hoa bừa bãi; trồng thêm cây xanh và chăm sóc vườn cây.",
+            "example_vi": "Tưới nước, không giẫm lên thảm cỏ.",
+            "example_en": "Tưới nước, không giẫm lên thảm cỏ.",
+            "icon": "🌳",
+            "source_page": 4
+          },
+          {
+            "id": "c2_10",
+            "term_vi": "Bảo vệ động vật",
+            "term_en": "Animal protection",
+            "definition_vi": "Không săn bắt động vật hoang dã quý hiếm, không xả rác xuống sông biển.",
+            "definition_en": "Không săn bắt động vật hoang dã quý hiếm, không xả rác xuống sông biển.",
+            "example_vi": "Bảo vệ chim tự nhiên, không chọc phá tổ chim.",
+            "example_en": "Bảo vệ chim tự nhiên, không chọc phá tổ chim.",
+            "icon": "🕊️",
+            "source_page": 4
+          }
+        ],
+        "sort_challenges": [
+          {
+            "id": "c2_s1",
+            "title_vi": "Tiết kiệm hay Lãng phí?",
+            "title_en": "Tiết kiệm hay Lãng phí?",
+            "prompt_vi": "Phân loại thói quen tiêu dùng.",
+            "prompt_en": "Phân loại thói quen tiêu dùng.",
+            "buckets": [
+              "Tiết kiệm & Bảo vệ môi trường",
+              "Lãng phí"
+            ],
+            "items": [
+              {
+                "text": "Tắt vòi nước khi đánh răng",
+                "bucket": 0
+              },
+              {
+                "text": "Dùng lại giấy một mặt làm nháp",
+                "bucket": 0
+              },
+              {
+                "text": "Bật điều hòa khi mở toang cửa",
+                "bucket": 1
+              },
+              {
+                "text": "Mua đồ chơi mới dù đồ cũ vẫn tốt",
+                "bucket": 1
+              }
+            ],
+            "hint_vi": "Tiết kiệm điện nước và dùng hợp lí."
+          },
+          {
+            "id": "c2_s2",
+            "title_vi": "Bộ phận cây & Chức năng",
+            "title_en": "Bộ phận cây & Chức năng",
+            "prompt_vi": "Phân loại chức năng Rễ/Thân và Lá/Hoa.",
+            "prompt_en": "Phân loại chức năng Rễ/Thân và Lá/Hoa.",
+            "buckets": [
+              "Rễ & Thân",
+              "Lá & Hoa"
+            ],
+            "items": [
+              {
+                "text": "Hút nước và muối khoáng",
+                "bucket": 0
+              },
+              {
+                "text": "Nâng đỡ tán cây",
+                "bucket": 0
+              },
+              {
+                "text": "Quang hợp tạo chất dinh dưỡng",
+                "bucket": 1
+              },
+              {
+                "text": "Cơ quan sinh sản tạo quả và hạt",
+                "bucket": 1
+              }
+            ],
+            "hint_vi": "Rễ hút, thân dẫn, lá quang hợp, hoa sinh sản."
+          },
+          {
+            "id": "c2_s3",
+            "title_vi": "Hoạt động sản xuất",
+            "title_en": "Hoạt động sản xuất",
+            "prompt_vi": "Nông nghiệp vs Công nghiệp/Thủ công.",
+            "prompt_en": "Nông nghiệp vs Công nghiệp/Thủ công.",
+            "buckets": [
+              "Nông nghiệp",
+              "Công nghiệp / Thủ công"
+            ],
+            "items": [
+              {
+                "text": "Trồng lúa và nuôi cá",
+                "bucket": 0
+              },
+              {
+                "text": "Chăm sóc vườn cây ăn quả",
+                "bucket": 0
+              },
+              {
+                "text": "Sản xuất ô tô trong nhà máy",
+                "bucket": 1
+              },
+              {
+                "text": "Làm gốm Bát Tràng",
+                "bucket": 1
+              }
+            ],
+            "hint_vi": "Trồng trọt chăn nuôi là nông nghiệp."
+          },
+          {
+            "id": "c2_s4",
+            "title_vi": "Ứng xử tại di tích lịch sử",
+            "title_en": "Ứng xử tại di tích lịch sử",
+            "prompt_vi": "Việc nên làm vs cần tránh.",
+            "prompt_en": "Việc nên làm vs cần tránh.",
+            "buckets": [
+              "Nên làm",
+              "Không nên làm"
+            ],
+            "items": [
+              {
+                "text": "Giữ trật tự, bỏ rác đúng nơi",
+                "bucket": 0
+              },
+              {
+                "text": "Nghe hướng dẫn viên giới thiệu",
+                "bucket": 0
+              },
+              {
+                "text": "Viết tên lên tường cổ",
+                "bucket": 1
+              },
+              {
+                "text": "Sờ vào hiện vật cấm chạm",
+                "bucket": 1
+              }
+            ],
+            "hint_vi": "Giữ gìn di sản văn hóa."
+          },
+          {
+            "id": "c2_s5",
+            "title_vi": "Bảo vệ thực vật & động vật",
+            "title_en": "Bảo vệ thực vật & động vật",
+            "prompt_vi": "Hành vi bảo vệ vs phá hoại.",
+            "prompt_en": "Hành vi bảo vệ vs phá hoại.",
+            "buckets": [
+              "Bảo vệ",
+              "Phá hoại"
+            ],
+            "items": [
+              {
+                "text": "Trồng cây ngày Tết",
+                "bucket": 0
+              },
+              {
+                "text": "Chăm sóc thú nuôi đúng cách",
+                "bucket": 0
+              },
+              {
+                "text": "Bẻ cành cây công viên",
+                "bucket": 1
+              },
+              {
+                "text": "Bắt chim non trong tổ",
+                "bucket": 1
+              }
+            ],
+            "hint_vi": "Yêu quý thiên nhiên."
+          },
+          {
+            "id": "c2_s1",
+            "title_vi": "Tiết kiệm hay Lãng phí?",
+            "title_en": "Tiết kiệm hay Lãng phí?",
+            "prompt_vi": "Phân loại thói quen tiêu dùng.",
+            "prompt_en": "Phân loại thói quen tiêu dùng.",
+            "buckets": [
+              "Tiết kiệm & Bảo vệ môi trường",
+              "Lãng phí"
+            ],
+            "items": [
+              {
+                "text": "Tắt vòi nước khi đánh răng",
+                "bucket": 0
+              },
+              {
+                "text": "Dùng lại giấy một mặt làm nháp",
+                "bucket": 0
+              },
+              {
+                "text": "Bật điều hòa khi mở toang cửa",
+                "bucket": 1
+              },
+              {
+                "text": "Mua đồ chơi mới dù đồ cũ vẫn tốt",
+                "bucket": 1
+              }
+            ],
+            "hint_vi": "Tiết kiệm điện nước và dùng hợp lí."
+          },
+          {
+            "id": "c2_s2",
+            "title_vi": "Bộ phận cây & Chức năng",
+            "title_en": "Bộ phận cây & Chức năng",
+            "prompt_vi": "Phân loại chức năng Rễ/Thân và Lá/Hoa.",
+            "prompt_en": "Phân loại chức năng Rễ/Thân và Lá/Hoa.",
+            "buckets": [
+              "Rễ & Thân",
+              "Lá & Hoa"
+            ],
+            "items": [
+              {
+                "text": "Hút nước và muối khoáng",
+                "bucket": 0
+              },
+              {
+                "text": "Nâng đỡ tán cây",
+                "bucket": 0
+              },
+              {
+                "text": "Quang hợp tạo chất dinh dưỡng",
+                "bucket": 1
+              },
+              {
+                "text": "Cơ quan sinh sản tạo quả và hạt",
+                "bucket": 1
+              }
+            ],
+            "hint_vi": "Rễ hút, thân dẫn, lá quang hợp, hoa sinh sản."
+          },
+          {
+            "id": "c2_s3",
+            "title_vi": "Hoạt động sản xuất",
+            "title_en": "Hoạt động sản xuất",
+            "prompt_vi": "Nông nghiệp vs Công nghiệp/Thủ công.",
+            "prompt_en": "Nông nghiệp vs Công nghiệp/Thủ công.",
+            "buckets": [
+              "Nông nghiệp",
+              "Công nghiệp / Thủ công"
+            ],
+            "items": [
+              {
+                "text": "Trồng lúa và nuôi cá",
+                "bucket": 0
+              },
+              {
+                "text": "Chăm sóc vườn cây ăn quả",
+                "bucket": 0
+              },
+              {
+                "text": "Sản xuất ô tô trong nhà máy",
+                "bucket": 1
+              },
+              {
+                "text": "Làm gốm Bát Tràng",
+                "bucket": 1
+              }
+            ],
+            "hint_vi": "Trồng trọt chăn nuôi là nông nghiệp."
+          },
+          {
+            "id": "c2_s4",
+            "title_vi": "Ứng xử tại di tích lịch sử",
+            "title_en": "Ứng xử tại di tích lịch sử",
+            "prompt_vi": "Việc nên làm vs cần tránh.",
+            "prompt_en": "Việc nên làm vs cần tránh.",
+            "buckets": [
+              "Nên làm",
+              "Không nên làm"
+            ],
+            "items": [
+              {
+                "text": "Giữ trật tự, bỏ rác đúng nơi",
+                "bucket": 0
+              },
+              {
+                "text": "Nghe hướng dẫn viên giới thiệu",
+                "bucket": 0
+              },
+              {
+                "text": "Viết tên lên tường cổ",
+                "bucket": 1
+              },
+              {
+                "text": "Sờ vào hiện vật cấm chạm",
+                "bucket": 1
+              }
+            ],
+            "hint_vi": "Giữ gìn di sản văn hóa."
+          },
+          {
+            "id": "c2_s5",
+            "title_vi": "Bảo vệ thực vật & động vật",
+            "title_en": "Bảo vệ thực vật & động vật",
+            "prompt_vi": "Hành vi bảo vệ vs phá hoại.",
+            "prompt_en": "Hành vi bảo vệ vs phá hoại.",
+            "buckets": [
+              "Bảo vệ",
+              "Phá hoại"
+            ],
+            "items": [
+              {
+                "text": "Trồng cây ngày Tết",
+                "bucket": 0
+              },
+              {
+                "text": "Chăm sóc thú nuôi đúng cách",
+                "bucket": 0
+              },
+              {
+                "text": "Bẻ cành cây công viên",
+                "bucket": 1
+              },
+              {
+                "text": "Bắt chim non trong tổ",
+                "bucket": 1
+              }
+            ],
+            "hint_vi": "Yêu quý thiên nhiên."
+          }
+        ],
+        "sequence_challenges": [
+          {
+            "id": "c2_q1",
+            "title_vi": "Con đường nước đi trong cây",
+            "title_en": "Con đường nước đi trong cây",
+            "prompt_vi": "Sắp xếp đường đi của nước từ đất lên ngọn cây.",
+            "prompt_en": "Sắp xếp đường đi của nước từ đất lên ngọn cây.",
+            "steps": [
+              "Rễ hút nước và muối khoáng từ đất",
+              "Nước đi qua thân cây lên trên",
+              "Nước tới các cành và lá cây",
+              "Lá dùng nước quang hợp và thoát hơi nước"
+            ],
+            "explanation_vi": "Rễ → Thân → Cành → Lá."
+          },
+          {
+            "id": "c2_q2",
+            "title_vi": "Vòng đời phát triển cây có hoa",
+            "title_en": "Vòng đời phát triển cây có hoa",
+            "prompt_vi": "Sắp xếp từ hạt đến quả mới.",
+            "prompt_en": "Sắp xếp từ hạt đến quả mới.",
+            "steps": [
+              "Gieo hạt xuống đất ẩm",
+              "Hạt nảy mầm thành cây con",
+              "Cây lớn lên, ra lá và nở hoa",
+              "Hoa kết thành quả chứa hạt"
+            ],
+            "explanation_vi": "Hạt → Mầm → Hoa → Quả."
+          },
+          {
+            "id": "c2_q3",
+            "title_vi": "Đi tham quan di tích lịch sử",
+            "title_en": "Đi tham quan di tích lịch sử",
+            "prompt_vi": "Sắp xếp hành vi đúng.",
+            "prompt_en": "Sắp xếp hành vi đúng.",
+            "steps": [
+              "Đọc bảng nội quy trước khi vào",
+              "Đi nhẹ, nói khẽ theo đoàn",
+              "Quan sát và ghi chép thông tin hay",
+              "Bỏ rác vào thùng trước khi ra về"
+            ],
+            "explanation_vi": "Tuân thủ nội quy di tích."
+          },
+          {
+            "id": "c2_q4",
+            "title_vi": "Mua sắm đồ dùng học tập tiết kiệm",
+            "title_en": "Mua sắm đồ dùng học tập tiết kiệm",
+            "prompt_vi": "Sắp xếp các bước thông minh.",
+            "prompt_en": "Sắp xếp các bước thông minh.",
+            "steps": [
+              "Kiểm tra lại đồ dùng còn ở nhà",
+              "Lập danh sách món thực sự cần mua",
+              "Chọn sản phẩm bền, giá hợp lí",
+              "Giữ gìn đồ dùng cẩn thận để dùng lâu"
+            ],
+            "explanation_vi": "Kiểm tra → Lập danh sách → Chọn mua."
+          },
+          {
+            "id": "c2_q5",
+            "title_vi": "Chăm sóc chậu cây của lớp",
+            "title_en": "Chăm sóc chậu cây của lớp",
+            "prompt_vi": "Sắp xếp quy trình chăm sóc.",
+            "prompt_en": "Sắp xếp quy trình chăm sóc.",
+            "steps": [
+              "Đặt chậu cây nơi có đủ ánh sáng",
+              "Kiểm tra độ ẩm đất mỗi ngày",
+              "Tưới lượng nước vừa đủ vào gốc",
+              "Nhặt lá vàng và lau bụi trên lá"
+            ],
+            "explanation_vi": "Ánh sáng + Nước vừa đủ + Vệ sinh lá."
+          },
+          {
+            "id": "c2_q1",
+            "title_vi": "Con đường nước đi trong cây",
+            "title_en": "Con đường nước đi trong cây",
+            "prompt_vi": "Sắp xếp đường đi của nước từ đất lên ngọn cây.",
+            "prompt_en": "Sắp xếp đường đi của nước từ đất lên ngọn cây.",
+            "steps": [
+              "Rễ hút nước và muối khoáng từ đất",
+              "Nước đi qua thân cây lên trên",
+              "Nước tới các cành và lá cây",
+              "Lá dùng nước quang hợp và thoát hơi nước"
+            ],
+            "explanation_vi": "Rễ → Thân → Cành → Lá."
+          },
+          {
+            "id": "c2_q2",
+            "title_vi": "Vòng đời phát triển cây có hoa",
+            "title_en": "Vòng đời phát triển cây có hoa",
+            "prompt_vi": "Sắp xếp từ hạt đến quả mới.",
+            "prompt_en": "Sắp xếp từ hạt đến quả mới.",
+            "steps": [
+              "Gieo hạt xuống đất ẩm",
+              "Hạt nảy mầm thành cây con",
+              "Cây lớn lên, ra lá và nở hoa",
+              "Hoa kết thành quả chứa hạt"
+            ],
+            "explanation_vi": "Hạt → Mầm → Hoa → Quả."
+          },
+          {
+            "id": "c2_q3",
+            "title_vi": "Đi tham quan di tích lịch sử",
+            "title_en": "Đi tham quan di tích lịch sử",
+            "prompt_vi": "Sắp xếp hành vi đúng.",
+            "prompt_en": "Sắp xếp hành vi đúng.",
+            "steps": [
+              "Đọc bảng nội quy trước khi vào",
+              "Đi nhẹ, nói khẽ theo đoàn",
+              "Quan sát và ghi chép thông tin hay",
+              "Bỏ rác vào thùng trước khi ra về"
+            ],
+            "explanation_vi": "Tuân thủ nội quy di tích."
+          },
+          {
+            "id": "c2_q4",
+            "title_vi": "Mua sắm đồ dùng học tập tiết kiệm",
+            "title_en": "Mua sắm đồ dùng học tập tiết kiệm",
+            "prompt_vi": "Sắp xếp các bước thông minh.",
+            "prompt_en": "Sắp xếp các bước thông minh.",
+            "steps": [
+              "Kiểm tra lại đồ dùng còn ở nhà",
+              "Lập danh sách món thực sự cần mua",
+              "Chọn sản phẩm bền, giá hợp lí",
+              "Giữ gìn đồ dùng cẩn thận để dùng lâu"
+            ],
+            "explanation_vi": "Kiểm tra → Lập danh sách → Chọn mua."
+          },
+          {
+            "id": "c2_q5",
+            "title_vi": "Chăm sóc chậu cây của lớp",
+            "title_en": "Chăm sóc chậu cây của lớp",
+            "prompt_vi": "Sắp xếp quy trình chăm sóc.",
+            "prompt_en": "Sắp xếp quy trình chăm sóc.",
+            "steps": [
+              "Đặt chậu cây nơi có đủ ánh sáng",
+              "Kiểm tra độ ẩm đất mỗi ngày",
+              "Tưới lượng nước vừa đủ vào gốc",
+              "Nhặt lá vàng và lau bụi trên lá"
+            ],
+            "explanation_vi": "Ánh sáng + Nước vừa đủ + Vệ sinh lá."
+          }
+        ]
+      },
+      "quiz_bank": [
+        {
+          "id": "tn_cn_bgd_c2_community_q1",
+          "game_type": "quiz",
+          "skill": "science",
+          "prompt_en": "Heritage site",
+          "prompt_vi": "'Công trình lưu giữ giá trị lịch sử, văn hóa cần được giữ gìn, không viết bậy lên tường.' là khái niệm nào?",
+          "options": [
+            "Di tích lịch sử – văn hóa",
+            "Hoạt động sản xuất",
+            "Tiêu dùng tiết kiệm",
+            "Rễ cây"
+          ],
+          "answer_index": 0,
+          "hint_vi": "Văn Miếu – Quốc Tử Giám, Hoàng thành Thăng Long.",
+          "explanation_vi": "Di tích lịch sử – văn hóa: Công trình lưu giữ giá trị lịch sử, văn hóa cần được giữ gìn, không viết bậy lên tường.",
+          "audio_text": "Heritage site",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Di tích lịch sử – văn hóa: Công trình lưu giữ giá trị lịch sử, văn hóa cần được giữ gìn, k"
+        },
+        {
+          "id": "tn_cn_bgd_c2_community_q2",
+          "game_type": "quiz",
+          "skill": "science",
+          "prompt_en": "Production activities",
+          "prompt_vi": "'Nông nghiệp (trồng trọt, chăn nuôi), công nghiệp (nhà máy), thủ công nghiệp tạo ra sản phẩm.' là khái niệm nào?",
+          "options": [
+            "Tiêu dùng tiết kiệm",
+            "Hoạt động sản xuất",
+            "Di tích lịch sử – văn hóa",
+            "Rễ cây"
+          ],
+          "answer_index": 1,
+          "hint_vi": "Trồng lúa, dệt vải, làm gốm.",
+          "explanation_vi": "Hoạt động sản xuất: Nông nghiệp (trồng trọt, chăn nuôi), công nghiệp (nhà máy), thủ công nghiệp tạo ra sản phẩm.",
+          "audio_text": "Production activities",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Hoạt động sản xuất: Nông nghiệp (trồng trọt, chăn nuôi), công nghiệp (nhà máy), thủ công n"
+        },
+        {
+          "id": "tn_cn_bgd_c2_community_q3",
+          "game_type": "quiz",
+          "skill": "science",
+          "prompt_en": "Frugal consumption",
+          "prompt_vi": "'Chỉ mua thứ cần thiết, tắt điện nước khi không dùng để bảo vệ môi trường và tiết kiệm tiền.' là khái niệm nào?",
+          "options": [
+            "Di tích lịch sử – văn hóa",
+            "Rễ cây",
+            "Tiêu dùng tiết kiệm",
+            "Hoạt động sản xuất"
+          ],
+          "answer_index": 2,
+          "hint_vi": "Mang bình nước cá nhân, tắt đèn khi ra khỏi phòng.",
+          "explanation_vi": "Tiêu dùng tiết kiệm: Chỉ mua thứ cần thiết, tắt điện nước khi không dùng để bảo vệ môi trường và tiết kiệm tiền.",
+          "audio_text": "Frugal consumption",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Tiêu dùng tiết kiệm: Chỉ mua thứ cần thiết, tắt điện nước khi không dùng để bảo vệ môi trư"
+        },
+        {
+          "id": "tn_cn_bgd_c2_community_q4",
+          "game_type": "quiz",
+          "skill": "science",
+          "prompt_en": "Roots",
+          "prompt_vi": "'Hút nước và muối khoáng từ đất nuôi cây, đồng thời giúp cây bám chắc vào đất.' là khái niệm nào?",
+          "options": [
+            "Hoạt động sản xuất",
+            "Di tích lịch sử – văn hóa",
+            "Tiêu dùng tiết kiệm",
+            "Rễ cây"
+          ],
+          "answer_index": 3,
+          "hint_vi": "Rễ cọc (cây bưởi), rễ chùm (cây lúa).",
+          "explanation_vi": "Rễ cây: Hút nước và muối khoáng từ đất nuôi cây, đồng thời giúp cây bám chắc vào đất.",
+          "audio_text": "Roots",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Rễ cây: Hút nước và muối khoáng từ đất nuôi cây, đồng thời giúp cây bám chắc vào đất."
+        },
+        {
+          "id": "tn_cn_bgd_c2_community_q5",
+          "game_type": "quiz",
+          "skill": "science",
+          "prompt_en": "Stem",
+          "prompt_vi": "'Vận chuyển nước, muối khoáng từ rễ lên lá và nâng đỡ cành, lá, hoa, quả.' là khái niệm nào?",
+          "options": [
+            "Thân cây",
+            "Di tích lịch sử – văn hóa",
+            "Hoạt động sản xuất",
+            "Tiêu dùng tiết kiệm"
+          ],
+          "answer_index": 0,
+          "hint_vi": "Thân gỗ (cây phượng), thân thảo (cây ngô).",
+          "explanation_vi": "Thân cây: Vận chuyển nước, muối khoáng từ rễ lên lá và nâng đỡ cành, lá, hoa, quả.",
+          "audio_text": "Stem",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Thân cây: Vận chuyển nước, muối khoáng từ rễ lên lá và nâng đỡ cành, lá, hoa, quả."
+        },
+        {
+          "id": "tn_cn_bgd_c2_community_q6",
+          "game_type": "quiz",
+          "skill": "science",
+          "prompt_en": "Leaves",
+          "prompt_vi": "'Quang hợp tạo chất dinh dưỡng cho cây, hô hấp và thoát hơi nước.' là khái niệm nào?",
+          "options": [
+            "Tiêu dùng tiết kiệm",
+            "Lá cây",
+            "Hoạt động sản xuất",
+            "Di tích lịch sử – văn hóa"
+          ],
+          "answer_index": 1,
+          "hint_vi": "Lá xanh chứa chất diệp lục.",
+          "explanation_vi": "Lá cây: Quang hợp tạo chất dinh dưỡng cho cây, hô hấp và thoát hơi nước.",
+          "audio_text": "Leaves",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Lá cây: Quang hợp tạo chất dinh dưỡng cho cây, hô hấp và thoát hơi nước."
+        },
+        {
+          "id": "tn_cn_bgd_c2_community_q7",
+          "game_type": "quiz",
+          "skill": "science",
+          "prompt_en": "Flowers & Fruits",
+          "prompt_vi": "'Hoa là cơ quan sinh sản của cây; quả chứa hạt giúp cây duy trì nòi giống.' là khái niệm nào?",
+          "options": [
+            "Di tích lịch sử – văn hóa",
+            "Hoạt động sản xuất",
+            "Hoa và Quả",
+            "Tiêu dùng tiết kiệm"
+          ],
+          "answer_index": 2,
+          "hint_vi": "Hoa bưởi kết thành quả bưởi có hạt.",
+          "explanation_vi": "Hoa và Quả: Hoa là cơ quan sinh sản của cây; quả chứa hạt giúp cây duy trì nòi giống.",
+          "audio_text": "Flowers & Fruits",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Hoa và Quả: Hoa là cơ quan sinh sản của cây; quả chứa hạt giúp cây duy trì nòi giống."
+        },
+        {
+          "id": "tn_cn_bgd_c2_community_q8",
+          "game_type": "quiz",
+          "skill": "science",
+          "prompt_en": "Animal world",
+          "prompt_vi": "'Động vật đa dạng về kích thước, nơi sống (trên cạn, dưới nước) và cách di chuyển.' là khái niệm nào?",
+          "options": [
+            "Di tích lịch sử – văn hóa",
+            "Hoạt động sản xuất",
+            "Tiêu dùng tiết kiệm",
+            "Thế giới động vật"
+          ],
+          "answer_index": 3,
+          "hint_vi": "Cá bơi bằng vây, chim bay bằng cánh.",
+          "explanation_vi": "Thế giới động vật: Động vật đa dạng về kích thước, nơi sống (trên cạn, dưới nước) và cách di chuyển.",
+          "audio_text": "Animal world",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Thế giới động vật: Động vật đa dạng về kích thước, nơi sống (trên cạn, dưới nước) và cách "
+        },
+        {
+          "id": "tn_cn_bgd_c2_community_q9",
+          "game_type": "quiz",
+          "skill": "science",
+          "prompt_en": "Sustainable plant use",
+          "prompt_vi": "'Không bẻ cành, hái hoa bừa bãi; trồng thêm cây xanh và chăm sóc vườn cây.' là khái niệm nào?",
+          "options": [
+            "Sử dụng hợp lí thực vật",
+            "Di tích lịch sử – văn hóa",
+            "Hoạt động sản xuất",
+            "Tiêu dùng tiết kiệm"
+          ],
+          "answer_index": 0,
+          "hint_vi": "Tưới nước, không giẫm lên thảm cỏ.",
+          "explanation_vi": "Sử dụng hợp lí thực vật: Không bẻ cành, hái hoa bừa bãi; trồng thêm cây xanh và chăm sóc vườn cây.",
+          "audio_text": "Sustainable plant use",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Sử dụng hợp lí thực vật: Không bẻ cành, hái hoa bừa bãi; trồng thêm cây xanh và chăm sóc v"
+        },
+        {
+          "id": "tn_cn_bgd_c2_community_q10",
+          "game_type": "quiz",
+          "skill": "science",
+          "prompt_en": "Animal protection",
+          "prompt_vi": "'Không săn bắt động vật hoang dã quý hiếm, không xả rác xuống sông biển.' là khái niệm nào?",
+          "options": [
+            "Hoạt động sản xuất",
+            "Bảo vệ động vật",
+            "Tiêu dùng tiết kiệm",
+            "Di tích lịch sử – văn hóa"
+          ],
+          "answer_index": 1,
+          "hint_vi": "Bảo vệ chim tự nhiên, không chọc phá tổ chim.",
+          "explanation_vi": "Bảo vệ động vật: Không săn bắt động vật hoang dã quý hiếm, không xả rác xuống sông biển.",
+          "audio_text": "Animal protection",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Bảo vệ động vật: Không săn bắt động vật hoang dã quý hiếm, không xả rác xuống sông biển."
+        },
+        {
+          "id": "tn_cn_bgd_c2_community_q11",
+          "game_type": "quiz",
+          "skill": "science",
+          "prompt_en": "Tiết kiệm hay Lãng phí?",
+          "prompt_vi": "'Tắt vòi nước khi đánh răng' thuộc nhóm nào?",
+          "options": [
+            "Lãng phí",
+            "Cả hai nhóm đều sai",
+            "Tiết kiệm & Bảo vệ môi trường",
+            "Không thuộc nhóm nào"
+          ],
+          "answer_index": 2,
+          "hint_vi": "Tiết kiệm điện nước và dùng hợp lí.",
+          "explanation_vi": "Tiết kiệm điện nước và dùng hợp lí.",
+          "audio_text": "Tiết kiệm hay Lãng phí?",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Tiết kiệm điện nước và dùng hợp lí."
+        },
+        {
+          "id": "tn_cn_bgd_c2_community_q12",
+          "game_type": "quiz",
+          "skill": "science",
+          "prompt_en": "Bộ phận cây & Chức năng",
+          "prompt_vi": "'Hút nước và muối khoáng' thuộc nhóm nào?",
+          "options": [
+            "Không thuộc nhóm nào",
+            "Cả hai nhóm đều sai",
+            "Lá & Hoa",
+            "Rễ & Thân"
+          ],
+          "answer_index": 3,
+          "hint_vi": "Rễ hút, thân dẫn, lá quang hợp, hoa sinh sản.",
+          "explanation_vi": "Rễ hút, thân dẫn, lá quang hợp, hoa sinh sản.",
+          "audio_text": "Bộ phận cây & Chức năng",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Rễ hút, thân dẫn, lá quang hợp, hoa sinh sản."
+        },
+        {
+          "id": "tn_cn_bgd_c2_community_q13",
+          "game_type": "quiz",
+          "skill": "science",
+          "prompt_en": "Hoạt động sản xuất",
+          "prompt_vi": "'Trồng lúa và nuôi cá' thuộc nhóm nào?",
+          "options": [
+            "Nông nghiệp",
+            "Công nghiệp / Thủ công",
+            "Không thuộc nhóm nào",
+            "Cả hai nhóm đều sai"
+          ],
+          "answer_index": 0,
+          "hint_vi": "Trồng trọt chăn nuôi là nông nghiệp.",
+          "explanation_vi": "Trồng trọt chăn nuôi là nông nghiệp.",
+          "audio_text": "Hoạt động sản xuất",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Trồng trọt chăn nuôi là nông nghiệp."
+        },
+        {
+          "id": "tn_cn_bgd_c2_community_q14",
+          "game_type": "quiz",
+          "skill": "science",
+          "prompt_en": "Ứng xử tại di tích lịch sử",
+          "prompt_vi": "'Giữ trật tự, bỏ rác đúng nơi' thuộc nhóm nào?",
+          "options": [
+            "Không thuộc nhóm nào",
+            "Nên làm",
+            "Không nên làm",
+            "Cả hai nhóm đều sai"
+          ],
+          "answer_index": 1,
+          "hint_vi": "Giữ gìn di sản văn hóa.",
+          "explanation_vi": "Giữ gìn di sản văn hóa.",
+          "audio_text": "Ứng xử tại di tích lịch sử",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Giữ gìn di sản văn hóa."
+        },
+        {
+          "id": "tn_cn_bgd_c2_community_q15",
+          "game_type": "quiz",
+          "skill": "science",
+          "prompt_en": "Bảo vệ thực vật & động vật",
+          "prompt_vi": "'Trồng cây ngày Tết' thuộc nhóm nào?",
+          "options": [
+            "Không thuộc nhóm nào",
+            "Phá hoại",
+            "Bảo vệ",
+            "Cả hai nhóm đều sai"
+          ],
+          "answer_index": 2,
+          "hint_vi": "Yêu quý thiên nhiên.",
+          "explanation_vi": "Yêu quý thiên nhiên.",
+          "audio_text": "Bảo vệ thực vật & động vật",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Yêu quý thiên nhiên."
+        }
+      ],
+      "metadata": {
+        "source_pdfs": [
+          "SGK Tự nhiên và xã hội 3 CTST.pdf"
+        ],
+        "curated_at": "2026-12-19"
+      }
+    },
+    {
+      "schema_version": "1.0.0",
+      "lesson_id": "tn_cn_bgd_c3_body_earth",
+      "subject": "tn_cn_bgd",
+      "content_lang": "vi",
+      "grade_level": "3",
+      "cefr": "A1",
+      "unit": "TNXH 3 · Con người & Trái Đất – Bầu trời",
+      "title": "Cơ quan Tiêu hóa – Tuần hoàn – Thần kinh & Quả địa cầu",
+      "subtitle_vi": "Chăm sóc cơ quan tiêu hóa, tuần hoàn, thần kinh; bốn phương, quả địa cầu và Trái Đất trong Hệ Mặt Trời.",
+      "source_pdf": "SGK Tự nhiên và xã hội 3 CTST.pdf",
+      "theme": "science",
+      "estimated_minutes": 25,
+      "learning_objectives": [
+        "Nêu được bộ phận và cách bảo vệ cơ quan tiêu hóa, tuần hoàn, thần kinh.",
+        "Xác định 4 phương Đông–Tây–Nam–Bắc, đọc quả địa cầu và vị trí Trái Đất trong Hệ Mặt Trời."
+      ],
+      "vocabulary": [],
+      "grammar_patterns": [],
+      "reading_dialogues": [
+        {
+          "id": "tn_cn_bgd_c3_body_earth_read",
+          "title": "Cơ quan Tiêu hóa – Tuần hoàn – Thần kinh & Quả địa cầu",
+          "lines": [
+            {
+              "speaker": "Rô-bốt",
+              "en": "Cơ quan Tiêu hóa – Tuần hoàn – Thần kinh & Quả địa cầu",
+              "vi": "Cùng khám phá Cơ quan Tiêu hóa – Tuần hoàn – Thần kinh & Quả địa cầu!"
+            },
+            {
+              "speaker": "Học sinh",
+              "en": "Chăm sóc cơ quan tiêu hóa, tuần hoàn, thần kinh; bốn phương, quả địa cầu và Trái Đất trong Hệ Mặt Trời.",
+              "vi": "Chăm sóc cơ quan tiêu hóa, tuần hoàn, thần kinh; bốn phương, quả địa cầu và Trái Đất trong Hệ Mặt Trời."
+            },
+            {
+              "speaker": "Cô giáo",
+              "en": "Nêu được bộ phận và cách bảo vệ cơ quan tiêu hóa, tuần hoàn, thần kinh.",
+              "vi": "Ghi nhớ: Nêu được bộ phận và cách bảo vệ cơ quan tiêu hóa, tuần hoàn, thần kinh."
+            }
+          ],
+          "source_page": 4,
+          "source_type": "pdf_text",
+          "source_quote": "Cơ quan Tiêu hóa – Tuần hoàn – Thần kinh & Quả địa cầu"
+        }
+      ],
+      "science_blocks": {
+        "concept_cards": [
+          {
+            "id": "c3_1",
+            "term_vi": "Cơ quan tiêu hóa",
+            "term_en": "Digestive system",
+            "definition_vi": "Gồm miệng, thực quản, dạ dày, ruột non, ruột già, hậu môn — biến đổi thức ăn thành chất dinh dưỡng.",
+            "definition_en": "Gồm miệng, thực quản, dạ dày, ruột non, ruột già, hậu môn — biến đổi thức ăn thành chất dinh dưỡng.",
+            "example_vi": "Ăn chậm nhai kỹ giúp dạ dày tiêu hóa tốt.",
+            "example_en": "Ăn chậm nhai kỹ giúp dạ dày tiêu hóa tốt.",
+            "icon": "🍎",
+            "source_page": 4
+          },
+          {
+            "id": "c3_2",
+            "term_vi": "Cơ quan tuần hoàn",
+            "term_en": "Circulatory system",
+            "definition_vi": "Gồm tim và các mạch máu — bơm và dẫn máu đi nuôi khắp cơ thể.",
+            "definition_en": "Gồm tim và các mạch máu — bơm và dẫn máu đi nuôi khắp cơ thể.",
+            "example_vi": "Tập thể dục đều đặn giúp tim khỏe mạnh.",
+            "example_en": "Tập thể dục đều đặn giúp tim khỏe mạnh.",
+            "icon": "❤️",
+            "source_page": 4
+          },
+          {
+            "id": "c3_3",
+            "term_vi": "Cơ quan thần kinh",
+            "term_en": "Nervous system",
+            "definition_vi": "Gồm não, tủy sống và các dây thần kinh — điều khiển mọi hoạt động và suy nghĩ.",
+            "definition_en": "Gồm não, tủy sống và các dây thần kinh — điều khiển mọi hoạt động và suy nghĩ.",
+            "example_vi": "Ngủ đủ giấc và đội mũ bảo hiểm bảo vệ não.",
+            "example_en": "Ngủ đủ giấc và đội mũ bảo hiểm bảo vệ não.",
+            "icon": "🧠",
+            "source_page": 4
+          },
+          {
+            "id": "c3_4",
+            "term_vi": "Chất có hại cho cơ thể",
+            "term_en": "Harmful substances",
+            "definition_vi": "Thuốc lá, rượu bia, nước ngọt có ga quá nhiều gây hại cho tim, gan và thần kinh.",
+            "definition_en": "Thuốc lá, rượu bia, nước ngọt có ga quá nhiều gây hại cho tim, gan và thần kinh.",
+            "example_vi": "Tránh xa khói thuốc lá.",
+            "example_en": "Tránh xa khói thuốc lá.",
+            "icon": "🚭",
+            "source_page": 4
+          },
+          {
+            "id": "c3_5",
+            "term_vi": "Bốn phương trong không gian",
+            "term_en": "Four cardinal directions",
+            "definition_vi": "Đông (Mặt Trời mọc), Tây (Mặt Trời lặn), Nam và Bắc.",
+            "definition_en": "Đông (Mặt Trời mọc), Tây (Mặt Trời lặn), Nam và Bắc.",
+            "example_vi": "Đứng mặt quay về hướng Đông thì sau lưng là Tây.",
+            "example_en": "Đứng mặt quay về hướng Đông thì sau lưng là Tây.",
+            "icon": "🧭",
+            "source_page": 4
+          },
+          {
+            "id": "c3_6",
+            "term_vi": "Quả địa cầu",
+            "term_en": "Globe",
+            "definition_vi": "Mô hình thu nhỏ của Trái Đất, thể hiện cực Bắc, cực Nam, đường xích đạo, lục địa và đại dương.",
+            "definition_en": "Mô hình thu nhỏ của Trái Đất, thể hiện cực Bắc, cực Nam, đường xích đạo, lục địa và đại dương.",
+            "example_vi": "Xem vị trí Việt Nam trên quả địa cầu.",
+            "example_en": "Xem vị trí Việt Nam trên quả địa cầu.",
+            "icon": "🌍",
+            "source_page": 4
+          },
+          {
+            "id": "c3_7",
+            "term_vi": "Trái Đất trong Hệ Mặt Trời",
+            "term_en": "Earth in Solar System",
+            "definition_vi": "Trái Đất tự quay quanh trục (ngày và đêm) và quay quanh Mặt Trời (các mùa/năm).",
+            "definition_en": "Trái Đất tự quay quanh trục (ngày và đêm) và quay quanh Mặt Trời (các mùa/năm).",
+            "example_vi": "Một vòng tự quay hết 24 giờ.",
+            "example_en": "Một vòng tự quay hết 24 giờ.",
+            "icon": "☀️",
+            "source_page": 4
+          },
+          {
+            "id": "c3_8",
+            "term_vi": "Bề mặt Trái Đất",
+            "term_en": "Earth's surface",
+            "definition_vi": "Gồm các dạng địa hình lục địa (đồng bằng, đồi, núi, cao nguyên, sông, hồ) và đại dương.",
+            "definition_en": "Gồm các dạng địa hình lục địa (đồng bằng, đồi, núi, cao nguyên, sông, hồ) và đại dương.",
+            "example_vi": "Phần lớn bề mặt Trái Đất là nước.",
+            "example_en": "Phần lớn bề mặt Trái Đất là nước.",
+            "icon": "🏔️",
+            "source_page": 4
+          },
+          {
+            "id": "c3_9",
+            "term_vi": "Thức ăn có lợi",
+            "term_en": "Healthy food",
+            "definition_vi": "Rau xanh, trái cây, cá, thịt, sữa và uống đủ nước sạch mỗi ngày.",
+            "definition_en": "Rau xanh, trái cây, cá, thịt, sữa và uống đủ nước sạch mỗi ngày.",
+            "example_vi": "Ăn chín, uống sôi, đủ 4 nhóm chất.",
+            "example_en": "Ăn chín, uống sôi, đủ 4 nhóm chất.",
+            "icon": "🥗",
+            "source_page": 4
+          },
+          {
+            "id": "c3_10",
+            "term_vi": "Ngủ đủ giấc",
+            "term_en": "Enough sleep",
+            "definition_vi": "Trẻ em cần ngủ 9–10 giờ mỗi đêm để não bộ và cơ thể phục hồi năng lượng.",
+            "definition_en": "Trẻ em cần ngủ 9–10 giờ mỗi đêm để não bộ và cơ thể phục hồi năng lượng.",
+            "example_vi": "Đi ngủ sớm trước 21h30.",
+            "example_en": "Đi ngủ sớm trước 21h30.",
+            "icon": "😴",
+            "source_page": 4
+          }
+        ],
+        "sort_challenges": [
+          {
+            "id": "c3_s1",
+            "title_vi": "Phân loại bộ phận theo Cơ quan",
+            "title_en": "Phân loại bộ phận theo Cơ quan",
+            "prompt_vi": "Nhóm bộ phận thuộc Tiêu hóa hay Tuần hoàn/Thần kinh.",
+            "prompt_en": "Nhóm bộ phận thuộc Tiêu hóa hay Tuần hoàn/Thần kinh.",
+            "buckets": [
+              "Cơ quan tiêu hóa",
+              "Tuần hoàn & Thần kinh"
+            ],
+            "items": [
+              {
+                "text": "Dạ dày và ruột non",
+                "bucket": 0
+              },
+              {
+                "text": "Miệng và thực quản",
+                "bucket": 0
+              },
+              {
+                "text": "Tim và mạch máu",
+                "bucket": 1
+              },
+              {
+                "text": "Não và tủy sống",
+                "bucket": 1
+              }
+            ],
+            "hint_vi": "Tiêu hóa xử lý thức ăn; tuần hoàn bơm máu; thần kinh điều khiển."
+          },
+          {
+            "id": "c3_s2",
+            "title_vi": "Có lợi hay Có hại cho sức khỏe?",
+            "title_en": "Có lợi hay Có hại cho sức khỏe?",
+            "prompt_vi": "Phân loại đồ uống/thói quen.",
+            "prompt_en": "Phân loại đồ uống/thói quen.",
+            "buckets": [
+              "Có lợi",
+              "Có hại"
+            ],
+            "items": [
+              {
+                "text": "Uống đủ nước đun sôi để nguội",
+                "bucket": 0
+              },
+              {
+                "text": "Ngủ sớm và tập thể dục",
+                "bucket": 0
+              },
+              {
+                "text": "Thức khuya xem điện thoại",
+                "bucket": 1
+              },
+              {
+                "text": "Hít khói thuốc lá",
+                "bucket": 1
+              }
+            ],
+            "hint_vi": "Giữ nhịp sinh hoạt lành mạnh."
+          },
+          {
+            "id": "c3_s3",
+            "title_vi": "Trên Quả địa cầu",
+            "title_en": "Trên Quả địa cầu",
+            "prompt_vi": "Lục địa/Độ cao vs Đại dương/Nước.",
+            "prompt_en": "Lục địa/Độ cao vs Đại dương/Nước.",
+            "buckets": [
+              "Dạng địa hình đất liền",
+              "Vùng nước / Đại dương"
+            ],
+            "items": [
+              {
+                "text": "Núi và cao nguyên",
+                "bucket": 0
+              },
+              {
+                "text": "Đồng bằng",
+                "bucket": 0
+              },
+              {
+                "text": "Đại dương và biển",
+                "bucket": 1
+              },
+              {
+                "text": "Sông và hồ",
+                "bucket": 1
+              }
+            ],
+            "hint_vi": "Bề mặt Trái Đất có đất liền và nước."
+          },
+          {
+            "id": "c3_s4",
+            "title_vi": "Xác định phương hướng",
+            "title_en": "Xác định phương hướng",
+            "prompt_vi": "Khi mặt hướng về phía Mặt Trời mọc (Đông).",
+            "prompt_en": "Khi mặt hướng về phía Mặt Trời mọc (Đông).",
+            "buckets": [
+              "Phía trước / Sau lưng",
+              "Bên trái / Bên phải"
+            ],
+            "items": [
+              {
+                "text": "Phía trước là hướng Đông",
+                "bucket": 0
+              },
+              {
+                "text": "Sau lưng là hướng Tây",
+                "bucket": 0
+              },
+              {
+                "text": "Bên trái là hướng Bắc",
+                "bucket": 1
+              },
+              {
+                "text": "Bên phải là hướng Nam",
+                "bucket": 1
+              }
+            ],
+            "hint_vi": "Mặt hướng Đông: Trái=Bắc, Phải=Nam."
+          },
+          {
+            "id": "c3_s5",
+            "title_vi": "Bảo vệ Cơ quan Thần kinh",
+            "title_en": "Bảo vệ Cơ quan Thần kinh",
+            "prompt_vi": "Việc nên làm vs tránh làm.",
+            "prompt_en": "Việc nên làm vs tránh làm.",
+            "buckets": [
+              "Bảo vệ não & thần kinh",
+              "Gây hại thần kinh"
+            ],
+            "items": [
+              {
+                "text": "Đội mũ bảo hiểm khi đi xe máy",
+                "bucket": 0
+              },
+              {
+                "text": "Nghỉ giải lao mắt sau khi học",
+                "bucket": 0
+              },
+              {
+                "text": "Chơi game liên tục nhiều giờ",
+                "bucket": 1
+              },
+              {
+                "text": "Không đội mũ bảo hiểm",
+                "bucket": 1
+              }
+            ],
+            "hint_vi": "Não rất quan trọng, cần được bảo vệ."
+          },
+          {
+            "id": "c3_s1",
+            "title_vi": "Phân loại bộ phận theo Cơ quan",
+            "title_en": "Phân loại bộ phận theo Cơ quan",
+            "prompt_vi": "Nhóm bộ phận thuộc Tiêu hóa hay Tuần hoàn/Thần kinh.",
+            "prompt_en": "Nhóm bộ phận thuộc Tiêu hóa hay Tuần hoàn/Thần kinh.",
+            "buckets": [
+              "Cơ quan tiêu hóa",
+              "Tuần hoàn & Thần kinh"
+            ],
+            "items": [
+              {
+                "text": "Dạ dày và ruột non",
+                "bucket": 0
+              },
+              {
+                "text": "Miệng và thực quản",
+                "bucket": 0
+              },
+              {
+                "text": "Tim và mạch máu",
+                "bucket": 1
+              },
+              {
+                "text": "Não và tủy sống",
+                "bucket": 1
+              }
+            ],
+            "hint_vi": "Tiêu hóa xử lý thức ăn; tuần hoàn bơm máu; thần kinh điều khiển."
+          },
+          {
+            "id": "c3_s2",
+            "title_vi": "Có lợi hay Có hại cho sức khỏe?",
+            "title_en": "Có lợi hay Có hại cho sức khỏe?",
+            "prompt_vi": "Phân loại đồ uống/thói quen.",
+            "prompt_en": "Phân loại đồ uống/thói quen.",
+            "buckets": [
+              "Có lợi",
+              "Có hại"
+            ],
+            "items": [
+              {
+                "text": "Uống đủ nước đun sôi để nguội",
+                "bucket": 0
+              },
+              {
+                "text": "Ngủ sớm và tập thể dục",
+                "bucket": 0
+              },
+              {
+                "text": "Thức khuya xem điện thoại",
+                "bucket": 1
+              },
+              {
+                "text": "Hít khói thuốc lá",
+                "bucket": 1
+              }
+            ],
+            "hint_vi": "Giữ nhịp sinh hoạt lành mạnh."
+          },
+          {
+            "id": "c3_s3",
+            "title_vi": "Trên Quả địa cầu",
+            "title_en": "Trên Quả địa cầu",
+            "prompt_vi": "Lục địa/Độ cao vs Đại dương/Nước.",
+            "prompt_en": "Lục địa/Độ cao vs Đại dương/Nước.",
+            "buckets": [
+              "Dạng địa hình đất liền",
+              "Vùng nước / Đại dương"
+            ],
+            "items": [
+              {
+                "text": "Núi và cao nguyên",
+                "bucket": 0
+              },
+              {
+                "text": "Đồng bằng",
+                "bucket": 0
+              },
+              {
+                "text": "Đại dương và biển",
+                "bucket": 1
+              },
+              {
+                "text": "Sông và hồ",
+                "bucket": 1
+              }
+            ],
+            "hint_vi": "Bề mặt Trái Đất có đất liền và nước."
+          },
+          {
+            "id": "c3_s4",
+            "title_vi": "Xác định phương hướng",
+            "title_en": "Xác định phương hướng",
+            "prompt_vi": "Khi mặt hướng về phía Mặt Trời mọc (Đông).",
+            "prompt_en": "Khi mặt hướng về phía Mặt Trời mọc (Đông).",
+            "buckets": [
+              "Phía trước / Sau lưng",
+              "Bên trái / Bên phải"
+            ],
+            "items": [
+              {
+                "text": "Phía trước là hướng Đông",
+                "bucket": 0
+              },
+              {
+                "text": "Sau lưng là hướng Tây",
+                "bucket": 0
+              },
+              {
+                "text": "Bên trái là hướng Bắc",
+                "bucket": 1
+              },
+              {
+                "text": "Bên phải là hướng Nam",
+                "bucket": 1
+              }
+            ],
+            "hint_vi": "Mặt hướng Đông: Trái=Bắc, Phải=Nam."
+          },
+          {
+            "id": "c3_s5",
+            "title_vi": "Bảo vệ Cơ quan Thần kinh",
+            "title_en": "Bảo vệ Cơ quan Thần kinh",
+            "prompt_vi": "Việc nên làm vs tránh làm.",
+            "prompt_en": "Việc nên làm vs tránh làm.",
+            "buckets": [
+              "Bảo vệ não & thần kinh",
+              "Gây hại thần kinh"
+            ],
+            "items": [
+              {
+                "text": "Đội mũ bảo hiểm khi đi xe máy",
+                "bucket": 0
+              },
+              {
+                "text": "Nghỉ giải lao mắt sau khi học",
+                "bucket": 0
+              },
+              {
+                "text": "Chơi game liên tục nhiều giờ",
+                "bucket": 1
+              },
+              {
+                "text": "Không đội mũ bảo hiểm",
+                "bucket": 1
+              }
+            ],
+            "hint_vi": "Não rất quan trọng, cần được bảo vệ."
+          }
+        ],
+        "sequence_challenges": [
+          {
+            "id": "c3_q1",
+            "title_vi": "Đường đi của thức ăn trong cơ quan tiêu hóa",
+            "title_en": "Đường đi của thức ăn trong cơ quan tiêu hóa",
+            "prompt_vi": "Sắp xếp các bộ phận theo thứ tự thức ăn đi qua.",
+            "prompt_en": "Sắp xếp các bộ phận theo thứ tự thức ăn đi qua.",
+            "steps": [
+              "Miệng nhai và nghiền nhỏ thức ăn",
+              "Thực quản đưa thức ăn xuống dưới",
+              "Dạ dày co bóp và tiêu hóa",
+              "Ruột non hấp thụ chất dinh dưỡng vào máu"
+            ],
+            "explanation_vi": "Miệng → Thực quản → Dạ dày → Ruột non."
+          },
+          {
+            "id": "c3_q2",
+            "title_vi": "Xác định 4 phương theo Mặt Trời mọc",
+            "title_en": "Xác định 4 phương theo Mặt Trời mọc",
+            "prompt_vi": "Sắp xếp các bước xác định phương hướng buổi sáng.",
+            "prompt_en": "Sắp xếp các bước xác định phương hướng buổi sáng.",
+            "steps": [
+              "Quan sát hướng Mặt Trời mọc là hướng Đông",
+              "Đứng mặt quay thẳng về hướng Đông",
+              "Xác định sau lưng là hướng Tây",
+              "Xác định tay trái là Bắc, tay phải là Nam"
+            ],
+            "explanation_vi": "Nhớ quy tắc Mặt Đông – Trái Bắc."
+          },
+          {
+            "id": "c3_q3",
+            "title_vi": "Vòng tuần hoàn máu cơ bản",
+            "title_en": "Vòng tuần hoàn máu cơ bản",
+            "prompt_vi": "Sắp xếp quá trình máu đi nuôi cơ thể.",
+            "prompt_en": "Sắp xếp quá trình máu đi nuôi cơ thể.",
+            "steps": [
+              "Tim co bóp đẩy máu vào động mạch",
+              "Máu mang ô-xi và dinh dưỡng tới cơ quan",
+              "Máu theo tĩnh mạch trở về tim",
+              "Tim tiếp tục bơm máu lên phổi trao đổi khí"
+            ],
+            "explanation_vi": "Tim bơm máu đi khắp cơ thể rồi quay về."
+          },
+          {
+            "id": "c3_q4",
+            "title_vi": "Tìm Việt Nam trên Quả địa cầu",
+            "title_en": "Tìm Việt Nam trên Quả địa cầu",
+            "prompt_vi": "Sắp xếp trình tự quan sát.",
+            "prompt_en": "Sắp xếp trình tự quan sát.",
+            "steps": [
+              "Tìm đường Xích đạo chia 2 nửa cầu",
+              "Xác định bán cầu Bắc (phía trên Xích đạo)",
+              "Tìm châu lục Á – Âu trên bản đồ",
+              "Tìm dải đất hình chữ S ở Đông Nam Á là Việt Nam"
+            ],
+            "explanation_vi": "Từ tổng thể đến vị trí Việt Nam."
+          },
+          {
+            "id": "c3_q5",
+            "title_vi": "Chăm sóc sức khỏe mỗi ngày",
+            "title_en": "Chăm sóc sức khỏe mỗi ngày",
+            "prompt_vi": "Sắp xếp thói quen tốt từ sáng đến tối.",
+            "prompt_en": "Sắp xếp thói quen tốt từ sáng đến tối.",
+            "steps": [
+              "Ăn sáng đầy đủ trước khi đi học",
+              "Vận động vui chơi hợp lí giữa giờ",
+              "Rửa tay trước khi ăn và sau khi đi vệ sinh",
+              "Đi ngủ đúng giờ để não bộ nghỉ ngơi"
+            ],
+            "explanation_vi": "Ăn – Chơi – Vệ sinh – Ngủ đủ."
+          },
+          {
+            "id": "c3_q1",
+            "title_vi": "Đường đi của thức ăn trong cơ quan tiêu hóa",
+            "title_en": "Đường đi của thức ăn trong cơ quan tiêu hóa",
+            "prompt_vi": "Sắp xếp các bộ phận theo thứ tự thức ăn đi qua.",
+            "prompt_en": "Sắp xếp các bộ phận theo thứ tự thức ăn đi qua.",
+            "steps": [
+              "Miệng nhai và nghiền nhỏ thức ăn",
+              "Thực quản đưa thức ăn xuống dưới",
+              "Dạ dày co bóp và tiêu hóa",
+              "Ruột non hấp thụ chất dinh dưỡng vào máu"
+            ],
+            "explanation_vi": "Miệng → Thực quản → Dạ dày → Ruột non."
+          },
+          {
+            "id": "c3_q2",
+            "title_vi": "Xác định 4 phương theo Mặt Trời mọc",
+            "title_en": "Xác định 4 phương theo Mặt Trời mọc",
+            "prompt_vi": "Sắp xếp các bước xác định phương hướng buổi sáng.",
+            "prompt_en": "Sắp xếp các bước xác định phương hướng buổi sáng.",
+            "steps": [
+              "Quan sát hướng Mặt Trời mọc là hướng Đông",
+              "Đứng mặt quay thẳng về hướng Đông",
+              "Xác định sau lưng là hướng Tây",
+              "Xác định tay trái là Bắc, tay phải là Nam"
+            ],
+            "explanation_vi": "Nhớ quy tắc Mặt Đông – Trái Bắc."
+          },
+          {
+            "id": "c3_q3",
+            "title_vi": "Vòng tuần hoàn máu cơ bản",
+            "title_en": "Vòng tuần hoàn máu cơ bản",
+            "prompt_vi": "Sắp xếp quá trình máu đi nuôi cơ thể.",
+            "prompt_en": "Sắp xếp quá trình máu đi nuôi cơ thể.",
+            "steps": [
+              "Tim co bóp đẩy máu vào động mạch",
+              "Máu mang ô-xi và dinh dưỡng tới cơ quan",
+              "Máu theo tĩnh mạch trở về tim",
+              "Tim tiếp tục bơm máu lên phổi trao đổi khí"
+            ],
+            "explanation_vi": "Tim bơm máu đi khắp cơ thể rồi quay về."
+          },
+          {
+            "id": "c3_q4",
+            "title_vi": "Tìm Việt Nam trên Quả địa cầu",
+            "title_en": "Tìm Việt Nam trên Quả địa cầu",
+            "prompt_vi": "Sắp xếp trình tự quan sát.",
+            "prompt_en": "Sắp xếp trình tự quan sát.",
+            "steps": [
+              "Tìm đường Xích đạo chia 2 nửa cầu",
+              "Xác định bán cầu Bắc (phía trên Xích đạo)",
+              "Tìm châu lục Á – Âu trên bản đồ",
+              "Tìm dải đất hình chữ S ở Đông Nam Á là Việt Nam"
+            ],
+            "explanation_vi": "Từ tổng thể đến vị trí Việt Nam."
+          },
+          {
+            "id": "c3_q5",
+            "title_vi": "Chăm sóc sức khỏe mỗi ngày",
+            "title_en": "Chăm sóc sức khỏe mỗi ngày",
+            "prompt_vi": "Sắp xếp thói quen tốt từ sáng đến tối.",
+            "prompt_en": "Sắp xếp thói quen tốt từ sáng đến tối.",
+            "steps": [
+              "Ăn sáng đầy đủ trước khi đi học",
+              "Vận động vui chơi hợp lí giữa giờ",
+              "Rửa tay trước khi ăn và sau khi đi vệ sinh",
+              "Đi ngủ đúng giờ để não bộ nghỉ ngơi"
+            ],
+            "explanation_vi": "Ăn – Chơi – Vệ sinh – Ngủ đủ."
+          }
+        ]
+      },
+      "quiz_bank": [
+        {
+          "id": "tn_cn_bgd_c3_body_earth_q1",
+          "game_type": "quiz",
+          "skill": "science",
+          "prompt_en": "Digestive system",
+          "prompt_vi": "'Gồm miệng, thực quản, dạ dày, ruột non, ruột già, hậu môn — biến đổi thức ăn thành chất dinh dưỡng.' là khái niệm nào?",
+          "options": [
+            "Cơ quan tiêu hóa",
+            "Cơ quan tuần hoàn",
+            "Cơ quan thần kinh",
+            "Chất có hại cho cơ thể"
+          ],
+          "answer_index": 0,
+          "hint_vi": "Ăn chậm nhai kỹ giúp dạ dày tiêu hóa tốt.",
+          "explanation_vi": "Cơ quan tiêu hóa: Gồm miệng, thực quản, dạ dày, ruột non, ruột già, hậu môn — biến đổi thức ăn thành chất dinh dưỡng.",
+          "audio_text": "Digestive system",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Cơ quan tiêu hóa: Gồm miệng, thực quản, dạ dày, ruột non, ruột già, hậu môn — biến đổi thứ"
+        },
+        {
+          "id": "tn_cn_bgd_c3_body_earth_q2",
+          "game_type": "quiz",
+          "skill": "science",
+          "prompt_en": "Circulatory system",
+          "prompt_vi": "'Gồm tim và các mạch máu — bơm và dẫn máu đi nuôi khắp cơ thể.' là khái niệm nào?",
+          "options": [
+            "Chất có hại cho cơ thể",
+            "Cơ quan tuần hoàn",
+            "Cơ quan thần kinh",
+            "Cơ quan tiêu hóa"
+          ],
+          "answer_index": 1,
+          "hint_vi": "Tập thể dục đều đặn giúp tim khỏe mạnh.",
+          "explanation_vi": "Cơ quan tuần hoàn: Gồm tim và các mạch máu — bơm và dẫn máu đi nuôi khắp cơ thể.",
+          "audio_text": "Circulatory system",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Cơ quan tuần hoàn: Gồm tim và các mạch máu — bơm và dẫn máu đi nuôi khắp cơ thể."
+        },
+        {
+          "id": "tn_cn_bgd_c3_body_earth_q3",
+          "game_type": "quiz",
+          "skill": "science",
+          "prompt_en": "Nervous system",
+          "prompt_vi": "'Gồm não, tủy sống và các dây thần kinh — điều khiển mọi hoạt động và suy nghĩ.' là khái niệm nào?",
+          "options": [
+            "Cơ quan tiêu hóa",
+            "Chất có hại cho cơ thể",
+            "Cơ quan thần kinh",
+            "Cơ quan tuần hoàn"
+          ],
+          "answer_index": 2,
+          "hint_vi": "Ngủ đủ giấc và đội mũ bảo hiểm bảo vệ não.",
+          "explanation_vi": "Cơ quan thần kinh: Gồm não, tủy sống và các dây thần kinh — điều khiển mọi hoạt động và suy nghĩ.",
+          "audio_text": "Nervous system",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Cơ quan thần kinh: Gồm não, tủy sống và các dây thần kinh — điều khiển mọi hoạt động và su"
+        },
+        {
+          "id": "tn_cn_bgd_c3_body_earth_q4",
+          "game_type": "quiz",
+          "skill": "science",
+          "prompt_en": "Harmful substances",
+          "prompt_vi": "'Thuốc lá, rượu bia, nước ngọt có ga quá nhiều gây hại cho tim, gan và thần kinh.' là khái niệm nào?",
+          "options": [
+            "Cơ quan thần kinh",
+            "Cơ quan tuần hoàn",
+            "Cơ quan tiêu hóa",
+            "Chất có hại cho cơ thể"
+          ],
+          "answer_index": 3,
+          "hint_vi": "Tránh xa khói thuốc lá.",
+          "explanation_vi": "Chất có hại cho cơ thể: Thuốc lá, rượu bia, nước ngọt có ga quá nhiều gây hại cho tim, gan và thần kinh.",
+          "audio_text": "Harmful substances",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Chất có hại cho cơ thể: Thuốc lá, rượu bia, nước ngọt có ga quá nhiều gây hại cho tim, gan"
+        },
+        {
+          "id": "tn_cn_bgd_c3_body_earth_q5",
+          "game_type": "quiz",
+          "skill": "science",
+          "prompt_en": "Four cardinal directions",
+          "prompt_vi": "'Đông (Mặt Trời mọc), Tây (Mặt Trời lặn), Nam và Bắc.' là khái niệm nào?",
+          "options": [
+            "Bốn phương trong không gian",
+            "Cơ quan tiêu hóa",
+            "Cơ quan tuần hoàn",
+            "Cơ quan thần kinh"
+          ],
+          "answer_index": 0,
+          "hint_vi": "Đứng mặt quay về hướng Đông thì sau lưng là Tây.",
+          "explanation_vi": "Bốn phương trong không gian: Đông (Mặt Trời mọc), Tây (Mặt Trời lặn), Nam và Bắc.",
+          "audio_text": "Four cardinal directions",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Bốn phương trong không gian: Đông (Mặt Trời mọc), Tây (Mặt Trời lặn), Nam và Bắc."
+        },
+        {
+          "id": "tn_cn_bgd_c3_body_earth_q6",
+          "game_type": "quiz",
+          "skill": "science",
+          "prompt_en": "Globe",
+          "prompt_vi": "'Mô hình thu nhỏ của Trái Đất, thể hiện cực Bắc, cực Nam, đường xích đạo, lục địa và đại dương.' là khái niệm nào?",
+          "options": [
+            "Cơ quan thần kinh",
+            "Quả địa cầu",
+            "Cơ quan tiêu hóa",
+            "Cơ quan tuần hoàn"
+          ],
+          "answer_index": 1,
+          "hint_vi": "Xem vị trí Việt Nam trên quả địa cầu.",
+          "explanation_vi": "Quả địa cầu: Mô hình thu nhỏ của Trái Đất, thể hiện cực Bắc, cực Nam, đường xích đạo, lục địa và đại dương.",
+          "audio_text": "Globe",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Quả địa cầu: Mô hình thu nhỏ của Trái Đất, thể hiện cực Bắc, cực Nam, đường xích đạo, lục "
+        },
+        {
+          "id": "tn_cn_bgd_c3_body_earth_q7",
+          "game_type": "quiz",
+          "skill": "science",
+          "prompt_en": "Earth in Solar System",
+          "prompt_vi": "'Trái Đất tự quay quanh trục (ngày và đêm) và quay quanh Mặt Trời (các mùa/năm).' là khái niệm nào?",
+          "options": [
+            "Cơ quan thần kinh",
+            "Cơ quan tuần hoàn",
+            "Trái Đất trong Hệ Mặt Trời",
+            "Cơ quan tiêu hóa"
+          ],
+          "answer_index": 2,
+          "hint_vi": "Một vòng tự quay hết 24 giờ.",
+          "explanation_vi": "Trái Đất trong Hệ Mặt Trời: Trái Đất tự quay quanh trục (ngày và đêm) và quay quanh Mặt Trời (các mùa/năm).",
+          "audio_text": "Earth in Solar System",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Trái Đất trong Hệ Mặt Trời: Trái Đất tự quay quanh trục (ngày và đêm) và quay quanh Mặt Tr"
+        },
+        {
+          "id": "tn_cn_bgd_c3_body_earth_q8",
+          "game_type": "quiz",
+          "skill": "science",
+          "prompt_en": "Earth's surface",
+          "prompt_vi": "'Gồm các dạng địa hình lục địa (đồng bằng, đồi, núi, cao nguyên, sông, hồ) và đại dương.' là khái niệm nào?",
+          "options": [
+            "Cơ quan thần kinh",
+            "Cơ quan tuần hoàn",
+            "Cơ quan tiêu hóa",
+            "Bề mặt Trái Đất"
+          ],
+          "answer_index": 3,
+          "hint_vi": "Phần lớn bề mặt Trái Đất là nước.",
+          "explanation_vi": "Bề mặt Trái Đất: Gồm các dạng địa hình lục địa (đồng bằng, đồi, núi, cao nguyên, sông, hồ) và đại dương.",
+          "audio_text": "Earth's surface",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Bề mặt Trái Đất: Gồm các dạng địa hình lục địa (đồng bằng, đồi, núi, cao nguyên, sông, hồ)"
+        },
+        {
+          "id": "tn_cn_bgd_c3_body_earth_q9",
+          "game_type": "quiz",
+          "skill": "science",
+          "prompt_en": "Healthy food",
+          "prompt_vi": "'Rau xanh, trái cây, cá, thịt, sữa và uống đủ nước sạch mỗi ngày.' là khái niệm nào?",
+          "options": [
+            "Thức ăn có lợi",
+            "Cơ quan tiêu hóa",
+            "Cơ quan tuần hoàn",
+            "Cơ quan thần kinh"
+          ],
+          "answer_index": 0,
+          "hint_vi": "Ăn chín, uống sôi, đủ 4 nhóm chất.",
+          "explanation_vi": "Thức ăn có lợi: Rau xanh, trái cây, cá, thịt, sữa và uống đủ nước sạch mỗi ngày.",
+          "audio_text": "Healthy food",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Thức ăn có lợi: Rau xanh, trái cây, cá, thịt, sữa và uống đủ nước sạch mỗi ngày."
+        },
+        {
+          "id": "tn_cn_bgd_c3_body_earth_q10",
+          "game_type": "quiz",
+          "skill": "science",
+          "prompt_en": "Enough sleep",
+          "prompt_vi": "'Trẻ em cần ngủ 9–10 giờ mỗi đêm để não bộ và cơ thể phục hồi năng lượng.' là khái niệm nào?",
+          "options": [
+            "Cơ quan tiêu hóa",
+            "Ngủ đủ giấc",
+            "Cơ quan tuần hoàn",
+            "Cơ quan thần kinh"
+          ],
+          "answer_index": 1,
+          "hint_vi": "Đi ngủ sớm trước 21h30.",
+          "explanation_vi": "Ngủ đủ giấc: Trẻ em cần ngủ 9–10 giờ mỗi đêm để não bộ và cơ thể phục hồi năng lượng.",
+          "audio_text": "Enough sleep",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Ngủ đủ giấc: Trẻ em cần ngủ 9–10 giờ mỗi đêm để não bộ và cơ thể phục hồi năng lượng."
+        },
+        {
+          "id": "tn_cn_bgd_c3_body_earth_q11",
+          "game_type": "quiz",
+          "skill": "science",
+          "prompt_en": "Phân loại bộ phận theo Cơ quan",
+          "prompt_vi": "'Dạ dày và ruột non' thuộc nhóm nào?",
+          "options": [
+            "Cả hai nhóm đều sai",
+            "Không thuộc nhóm nào",
+            "Cơ quan tiêu hóa",
+            "Tuần hoàn & Thần kinh"
+          ],
+          "answer_index": 2,
+          "hint_vi": "Tiêu hóa xử lý thức ăn; tuần hoàn bơm máu; thần kinh điều khiển.",
+          "explanation_vi": "Tiêu hóa xử lý thức ăn; tuần hoàn bơm máu; thần kinh điều khiển.",
+          "audio_text": "Phân loại bộ phận theo Cơ quan",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Tiêu hóa xử lý thức ăn; tuần hoàn bơm máu; thần kinh điều khiển."
+        },
+        {
+          "id": "tn_cn_bgd_c3_body_earth_q12",
+          "game_type": "quiz",
+          "skill": "science",
+          "prompt_en": "Có lợi hay Có hại cho sức khỏe?",
+          "prompt_vi": "'Uống đủ nước đun sôi để nguội' thuộc nhóm nào?",
+          "options": [
+            "Cả hai nhóm đều sai",
+            "Có hại",
+            "Không thuộc nhóm nào",
+            "Có lợi"
+          ],
+          "answer_index": 3,
+          "hint_vi": "Giữ nhịp sinh hoạt lành mạnh.",
+          "explanation_vi": "Giữ nhịp sinh hoạt lành mạnh.",
+          "audio_text": "Có lợi hay Có hại cho sức khỏe?",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Giữ nhịp sinh hoạt lành mạnh."
+        },
+        {
+          "id": "tn_cn_bgd_c3_body_earth_q13",
+          "game_type": "quiz",
+          "skill": "science",
+          "prompt_en": "Trên Quả địa cầu",
+          "prompt_vi": "'Núi và cao nguyên' thuộc nhóm nào?",
+          "options": [
+            "Dạng địa hình đất liền",
+            "Vùng nước / Đại dương",
+            "Không thuộc nhóm nào",
+            "Cả hai nhóm đều sai"
+          ],
+          "answer_index": 0,
+          "hint_vi": "Bề mặt Trái Đất có đất liền và nước.",
+          "explanation_vi": "Bề mặt Trái Đất có đất liền và nước.",
+          "audio_text": "Trên Quả địa cầu",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Bề mặt Trái Đất có đất liền và nước."
+        },
+        {
+          "id": "tn_cn_bgd_c3_body_earth_q14",
+          "game_type": "quiz",
+          "skill": "science",
+          "prompt_en": "Xác định phương hướng",
+          "prompt_vi": "'Phía trước là hướng Đông' thuộc nhóm nào?",
+          "options": [
+            "Bên trái / Bên phải",
+            "Phía trước / Sau lưng",
+            "Cả hai nhóm đều sai",
+            "Không thuộc nhóm nào"
+          ],
+          "answer_index": 1,
+          "hint_vi": "Mặt hướng Đông: Trái=Bắc, Phải=Nam.",
+          "explanation_vi": "Mặt hướng Đông: Trái=Bắc, Phải=Nam.",
+          "audio_text": "Xác định phương hướng",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Mặt hướng Đông: Trái=Bắc, Phải=Nam."
+        },
+        {
+          "id": "tn_cn_bgd_c3_body_earth_q15",
+          "game_type": "quiz",
+          "skill": "science",
+          "prompt_en": "Bảo vệ Cơ quan Thần kinh",
+          "prompt_vi": "'Đội mũ bảo hiểm khi đi xe máy' thuộc nhóm nào?",
+          "options": [
+            "Gây hại thần kinh",
+            "Cả hai nhóm đều sai",
+            "Bảo vệ não & thần kinh",
+            "Không thuộc nhóm nào"
+          ],
+          "answer_index": 2,
+          "hint_vi": "Não rất quan trọng, cần được bảo vệ.",
+          "explanation_vi": "Não rất quan trọng, cần được bảo vệ.",
+          "audio_text": "Bảo vệ Cơ quan Thần kinh",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Não rất quan trọng, cần được bảo vệ."
+        }
+      ],
+      "metadata": {
+        "source_pdfs": [
+          "SGK Tự nhiên và xã hội 3 CTST.pdf"
+        ],
+        "curated_at": "2026-12-19"
+      }
+    },
+    {
+      "schema_version": "1.0.0",
+      "lesson_id": "tn_cn_bgd_c4_tech_life",
+      "subject": "tn_cn_bgd",
+      "content_lang": "vi",
+      "grade_level": "3",
+      "cefr": "A1",
+      "unit": "Công nghệ 3 · Phần 1",
+      "title": "Công nghệ và Đời sống (Đèn học, Quạt điện, Ti vi, An toàn)",
+      "subtitle_vi": "Phân biệt tự nhiên và công nghệ; sử dụng đèn học, quạt điện, máy thu thanh, ti vi và an toàn điện.",
+      "source_pdf": "SGK Công nghệ 3 KNTT.pdf",
+      "theme": "science",
+      "estimated_minutes": 25,
+      "learning_objectives": [
+        "Phân biệt đối tượng tự nhiên và sản phẩm công nghệ.",
+        "Sử dụng đúng cách, tiết kiệm và an toàn đèn học, quạt điện, máy thu thanh, ti vi."
+      ],
+      "vocabulary": [],
+      "grammar_patterns": [],
+      "reading_dialogues": [
+        {
+          "id": "tn_cn_bgd_c4_tech_life_read",
+          "title": "Công nghệ và Đời sống (Đèn học, Quạt điện, Ti vi, An toàn)",
+          "lines": [
+            {
+              "speaker": "Rô-bốt",
+              "en": "Công nghệ và Đời sống (Đèn học, Quạt điện, Ti vi, An toàn)",
+              "vi": "Cùng khám phá Công nghệ và Đời sống (Đèn học, Quạt điện, Ti vi, An toàn)!"
+            },
+            {
+              "speaker": "Học sinh",
+              "en": "Phân biệt tự nhiên và công nghệ; sử dụng đèn học, quạt điện, máy thu thanh, ti vi và an toàn điện.",
+              "vi": "Phân biệt tự nhiên và công nghệ; sử dụng đèn học, quạt điện, máy thu thanh, ti vi và an toàn điện."
+            },
+            {
+              "speaker": "Cô giáo",
+              "en": "Phân biệt đối tượng tự nhiên và sản phẩm công nghệ.",
+              "vi": "Ghi nhớ: Phân biệt đối tượng tự nhiên và sản phẩm công nghệ."
+            }
+          ],
+          "source_page": 4,
+          "source_type": "pdf_text",
+          "source_quote": "Công nghệ và Đời sống (Đèn học, Quạt điện, Ti vi, An toàn)"
+        }
+      ],
+      "science_blocks": {
+        "concept_cards": [
+          {
+            "id": "c4_1",
+            "term_vi": "Đối tượng tự nhiên",
+            "term_en": "Natural object",
+            "definition_vi": "Những vật có sẵn trong tự nhiên, không do con người tạo ra (cây cối, sông, đá, Mặt Trời).",
+            "definition_en": "Những vật có sẵn trong tự nhiên, không do con người tạo ra (cây cối, sông, đá, Mặt Trời).",
+            "example_vi": "Cây xanh, hòn đá, con suối.",
+            "example_en": "Cây xanh, hòn đá, con suối.",
+            "icon": "🌲",
+            "source_page": 4
+          },
+          {
+            "id": "c4_2",
+            "term_vi": "Sản phẩm công nghệ",
+            "term_en": "Technology product",
+            "definition_vi": "Đồ vật do con người sáng tạo và làm ra để phục vụ đời sống (đèn học, quạt điện, ti vi).",
+            "definition_en": "Đồ vật do con người sáng tạo và làm ra để phục vụ đời sống (đèn học, quạt điện, ti vi).",
+            "example_vi": "Đèn học, máy thu thanh, ô tô.",
+            "example_en": "Đèn học, máy thu thanh, ô tô.",
+            "icon": "💡",
+            "source_page": 4
+          },
+          {
+            "id": "c4_3",
+            "term_vi": "Sử dụng đèn học",
+            "term_en": "Desk lamp",
+            "definition_vi": "Đặt đèn bên tay trái (nếu viết tay phải), bật đèn vừa đủ sáng, tắt khi không dùng.",
+            "definition_en": "Đặt đèn bên tay trái (nếu viết tay phải), bật đèn vừa đủ sáng, tắt khi không dùng.",
+            "example_vi": "Tránh để ánh sáng chiếu thẳng vào mắt.",
+            "example_en": "Tránh để ánh sáng chiếu thẳng vào mắt.",
+            "icon": "🛋️",
+            "source_page": 4
+          },
+          {
+            "id": "c4_4",
+            "term_vi": "Sử dụng quạt điện",
+            "term_en": "Electric fan",
+            "definition_vi": "Chọn tốc độ gió phù hợp, không cho ngón tay vào lồng quạt, tắt quạt khi rời phòng.",
+            "definition_en": "Chọn tốc độ gió phù hợp, không cho ngón tay vào lồng quạt, tắt quạt khi rời phòng.",
+            "example_vi": "Đứng cách quạt khoảng cách an toàn.",
+            "example_en": "Đứng cách quạt khoảng cách an toàn.",
+            "icon": "🌀",
+            "source_page": 4
+          },
+          {
+            "id": "c4_5",
+            "term_vi": "Máy thu thanh (Ra-đi-ô)",
+            "term_en": "Radio",
+            "definition_vi": "Thu sóng phát thanh để phát ra âm thanh (tin tức, âm nhạc, dự báo thời tiết).",
+            "definition_en": "Thu sóng phát thanh để phát ra âm thanh (tin tức, âm nhạc, dự báo thời tiết).",
+            "example_vi": "Điều chỉnh âm lượng vừa nghe.",
+            "example_en": "Điều chỉnh âm lượng vừa nghe.",
+            "icon": "📻",
+            "source_page": 4
+          },
+          {
+            "id": "c4_6",
+            "term_vi": "Máy thu hình (Ti vi)",
+            "term_en": "Television",
+            "definition_vi": "Thu nhận tín hiệu để phát cả hình ảnh và âm thanh; ngồi xem cách màn hình đủ xa.",
+            "definition_en": "Thu nhận tín hiệu để phát cả hình ảnh và âm thanh; ngồi xem cách màn hình đủ xa.",
+            "example_vi": "Khoảng cách an toàn tối thiểu 2–3 mét.",
+            "example_en": "Khoảng cách an toàn tối thiểu 2–3 mét.",
+            "icon": "📺",
+            "source_page": 4
+          },
+          {
+            "id": "c4_7",
+            "term_vi": "An toàn với điện trong nhà",
+            "term_en": "Electrical safety",
+            "definition_vi": "Không chạm tay ướt vào ổ điện, công tắc; không chọc vật kim loại vào ổ cắm.",
+            "definition_en": "Không chạm tay ướt vào ổ điện, công tắc; không chọc vật kim loại vào ổ cắm.",
+            "example_vi": "Lau khô tay trước khi bật công tắc.",
+            "example_en": "Lau khô tay trước khi bật công tắc.",
+            "icon": "⚡",
+            "source_page": 4
+          },
+          {
+            "id": "c4_8",
+            "term_vi": "Tiết kiệm điện năng",
+            "term_en": "Saving electricity",
+            "definition_vi": "Tắt đèn, quạt, ti vi khi không có người dùng; tận dụng ánh sáng tự nhiên ban ngày.",
+            "definition_en": "Tắt đèn, quạt, ti vi khi không có người dùng; tận dụng ánh sáng tự nhiên ban ngày.",
+            "example_vi": "Mở cửa sổ đón nắng sáng thay vì bật đèn.",
+            "example_en": "Mở cửa sổ đón nắng sáng thay vì bật đèn.",
+            "icon": "🔋",
+            "source_page": 4
+          },
+          {
+            "id": "c4_9",
+            "term_vi": "Bộ phận chính của đèn học",
+            "term_en": "Desk lamp parts",
+            "definition_vi": "Gồm: bóng đèn, chụp đèn, thân đèn, đế đèn, công tắc và dây nguồn.",
+            "definition_en": "Gồm: bóng đèn, chụp đèn, thân đèn, đế đèn, công tắc và dây nguồn.",
+            "example_vi": "Chụp đèn giúp tập trung ánh sáng xuống bàn.",
+            "example_en": "Chụp đèn giúp tập trung ánh sáng xuống bàn.",
+            "icon": "🔦",
+            "source_page": 4
+          },
+          {
+            "id": "c4_10",
+            "term_vi": "Tình huống mất an toàn",
+            "term_en": "Unsafe situations",
+            "definition_vi": "Dây điện bị hở vỏ nhựa, phích cắm lỏng lẻo, để vật dễ cháy gần bàn là/đèn nóng.",
+            "definition_en": "Dây điện bị hở vỏ nhựa, phích cắm lỏng lẻo, để vật dễ cháy gần bàn là/đèn nóng.",
+            "example_vi": "Báo người lớn ngay khi thấy dây điện hở.",
+            "example_en": "Báo người lớn ngay khi thấy dây điện hở.",
+            "icon": "⚠️",
+            "source_page": 4
+          }
+        ],
+        "sort_challenges": [
+          {
+            "id": "c4_s1",
+            "title_vi": "Tự nhiên hay Công nghệ?",
+            "title_en": "Tự nhiên hay Công nghệ?",
+            "prompt_vi": "Phân loại đối tượng tự nhiên và sản phẩm công nghệ.",
+            "prompt_en": "Phân loại đối tượng tự nhiên và sản phẩm công nghệ.",
+            "buckets": [
+              "Đối tượng tự nhiên",
+              "Sản phẩm công nghệ"
+            ],
+            "items": [
+              {
+                "text": "Cây bàng và dòng sông",
+                "bucket": 0
+              },
+              {
+                "text": "Mặt Trăng và đám mây",
+                "bucket": 0
+              },
+              {
+                "text": "Đèn học và quạt điện",
+                "bucket": 1
+              },
+              {
+                "text": "Ti vi và xe đạp",
+                "bucket": 1
+              }
+            ],
+            "hint_vi": "Con người làm ra là sản phẩm công nghệ."
+          },
+          {
+            "id": "c4_s2",
+            "title_vi": "Sử dụng Đèn học & Ti vi đúng cách",
+            "title_en": "Sử dụng Đèn học & Ti vi đúng cách",
+            "prompt_vi": "Việc nên làm vs nên tránh.",
+            "prompt_en": "Việc nên làm vs nên tránh.",
+            "buckets": [
+              "Đúng cách & An toàn",
+              "Không đúng cách"
+            ],
+            "items": [
+              {
+                "text": "Ngồi xem ti vi cách xa 2–3 m",
+                "bucket": 0
+              },
+              {
+                "text": "Đặt đèn học phía đối diện tay viết",
+                "bucket": 0
+              },
+              {
+                "text": "Ngồi sát màn hình ti vi 30 cm",
+                "bucket": 1
+              },
+              {
+                "text": "Bật đèn học sáng cả ngày khi không học",
+                "bucket": 1
+              }
+            ],
+            "hint_vi": "Bảo vệ mắt và tiết kiệm điện."
+          },
+          {
+            "id": "c4_s3",
+            "title_vi": "An toàn điện trong gia đình",
+            "title_en": "An toàn điện trong gia đình",
+            "prompt_vi": "An toàn vs Nguy hiểm.",
+            "prompt_en": "An toàn vs Nguy hiểm.",
+            "buckets": [
+              "An toàn",
+              "Nguy hiểm điện giật"
+            ],
+            "items": [
+              {
+                "text": "Lau khô tay trước khi cắm phích",
+                "bucket": 0
+              },
+              {
+                "text": "Rút phích bằng cách cầm phần nhựa",
+                "bucket": 0
+              },
+              {
+                "text": "Tay ướt chạm vào công tắc",
+                "bucket": 1
+              },
+              {
+                "text": "Giật mạnh dây điện để rút phích",
+                "bucket": 1
+              }
+            ],
+            "hint_vi": "Nước dẫn điện rất nguy hiểm."
+          },
+          {
+            "id": "c4_s4",
+            "title_vi": "Chức năng Máy thu thanh vs Ti vi",
+            "title_en": "Chức năng Máy thu thanh vs Ti vi",
+            "prompt_vi": "Phân loại đặc điểm.",
+            "prompt_en": "Phân loại đặc điểm.",
+            "buckets": [
+              "Máy thu thanh (Radio)",
+              "Máy thu hình (Ti vi)"
+            ],
+            "items": [
+              {
+                "text": "Chỉ phát ra âm thanh",
+                "bucket": 0
+              },
+              {
+                "text": "Nghe đài tiếng nói, dự báo thời tiết",
+                "bucket": 0
+              },
+              {
+                "text": "Phát cả hình ảnh và âm thanh",
+                "bucket": 1
+              },
+              {
+                "text": "Có màn hình hiển thị chương trình",
+                "bucket": 1
+              }
+            ],
+            "hint_vi": "Thu thanh = nghe; Thu hình = nghe + nhìn."
+          },
+          {
+            "id": "c4_s5",
+            "title_vi": "Tiết kiệm công nghệ trong nhà",
+            "title_en": "Tiết kiệm công nghệ trong nhà",
+            "prompt_vi": "Thói quen tốt vs Lãng phí.",
+            "prompt_en": "Thói quen tốt vs Lãng phí.",
+            "buckets": [
+              "Tiết kiệm",
+              "Lãng phí"
+            ],
+            "items": [
+              {
+                "text": "Tắt quạt khi ra khỏi phòng",
+                "bucket": 0
+              },
+              {
+                "text": "Mở rèm lấy sáng tự nhiên",
+                "bucket": 0
+              },
+              {
+                "text": "Bật ti vi cho vui dù không ai xem",
+                "bucket": 1
+              },
+              {
+                "text": "Bật quạt số to nhất khi trời mát",
+                "bucket": 1
+              }
+            ],
+            "hint_vi": "Sử dụng hợp lí và tiết kiệm."
+          },
+          {
+            "id": "c4_s1",
+            "title_vi": "Tự nhiên hay Công nghệ?",
+            "title_en": "Tự nhiên hay Công nghệ?",
+            "prompt_vi": "Phân loại đối tượng tự nhiên và sản phẩm công nghệ.",
+            "prompt_en": "Phân loại đối tượng tự nhiên và sản phẩm công nghệ.",
+            "buckets": [
+              "Đối tượng tự nhiên",
+              "Sản phẩm công nghệ"
+            ],
+            "items": [
+              {
+                "text": "Cây bàng và dòng sông",
+                "bucket": 0
+              },
+              {
+                "text": "Mặt Trăng và đám mây",
+                "bucket": 0
+              },
+              {
+                "text": "Đèn học và quạt điện",
+                "bucket": 1
+              },
+              {
+                "text": "Ti vi và xe đạp",
+                "bucket": 1
+              }
+            ],
+            "hint_vi": "Con người làm ra là sản phẩm công nghệ."
+          },
+          {
+            "id": "c4_s2",
+            "title_vi": "Sử dụng Đèn học & Ti vi đúng cách",
+            "title_en": "Sử dụng Đèn học & Ti vi đúng cách",
+            "prompt_vi": "Việc nên làm vs nên tránh.",
+            "prompt_en": "Việc nên làm vs nên tránh.",
+            "buckets": [
+              "Đúng cách & An toàn",
+              "Không đúng cách"
+            ],
+            "items": [
+              {
+                "text": "Ngồi xem ti vi cách xa 2–3 m",
+                "bucket": 0
+              },
+              {
+                "text": "Đặt đèn học phía đối diện tay viết",
+                "bucket": 0
+              },
+              {
+                "text": "Ngồi sát màn hình ti vi 30 cm",
+                "bucket": 1
+              },
+              {
+                "text": "Bật đèn học sáng cả ngày khi không học",
+                "bucket": 1
+              }
+            ],
+            "hint_vi": "Bảo vệ mắt và tiết kiệm điện."
+          },
+          {
+            "id": "c4_s3",
+            "title_vi": "An toàn điện trong gia đình",
+            "title_en": "An toàn điện trong gia đình",
+            "prompt_vi": "An toàn vs Nguy hiểm.",
+            "prompt_en": "An toàn vs Nguy hiểm.",
+            "buckets": [
+              "An toàn",
+              "Nguy hiểm điện giật"
+            ],
+            "items": [
+              {
+                "text": "Lau khô tay trước khi cắm phích",
+                "bucket": 0
+              },
+              {
+                "text": "Rút phích bằng cách cầm phần nhựa",
+                "bucket": 0
+              },
+              {
+                "text": "Tay ướt chạm vào công tắc",
+                "bucket": 1
+              },
+              {
+                "text": "Giật mạnh dây điện để rút phích",
+                "bucket": 1
+              }
+            ],
+            "hint_vi": "Nước dẫn điện rất nguy hiểm."
+          },
+          {
+            "id": "c4_s4",
+            "title_vi": "Chức năng Máy thu thanh vs Ti vi",
+            "title_en": "Chức năng Máy thu thanh vs Ti vi",
+            "prompt_vi": "Phân loại đặc điểm.",
+            "prompt_en": "Phân loại đặc điểm.",
+            "buckets": [
+              "Máy thu thanh (Radio)",
+              "Máy thu hình (Ti vi)"
+            ],
+            "items": [
+              {
+                "text": "Chỉ phát ra âm thanh",
+                "bucket": 0
+              },
+              {
+                "text": "Nghe đài tiếng nói, dự báo thời tiết",
+                "bucket": 0
+              },
+              {
+                "text": "Phát cả hình ảnh và âm thanh",
+                "bucket": 1
+              },
+              {
+                "text": "Có màn hình hiển thị chương trình",
+                "bucket": 1
+              }
+            ],
+            "hint_vi": "Thu thanh = nghe; Thu hình = nghe + nhìn."
+          },
+          {
+            "id": "c4_s5",
+            "title_vi": "Tiết kiệm công nghệ trong nhà",
+            "title_en": "Tiết kiệm công nghệ trong nhà",
+            "prompt_vi": "Thói quen tốt vs Lãng phí.",
+            "prompt_en": "Thói quen tốt vs Lãng phí.",
+            "buckets": [
+              "Tiết kiệm",
+              "Lãng phí"
+            ],
+            "items": [
+              {
+                "text": "Tắt quạt khi ra khỏi phòng",
+                "bucket": 0
+              },
+              {
+                "text": "Mở rèm lấy sáng tự nhiên",
+                "bucket": 0
+              },
+              {
+                "text": "Bật ti vi cho vui dù không ai xem",
+                "bucket": 1
+              },
+              {
+                "text": "Bật quạt số to nhất khi trời mát",
+                "bucket": 1
+              }
+            ],
+            "hint_vi": "Sử dụng hợp lí và tiết kiệm."
+          }
+        ],
+        "sequence_challenges": [
+          {
+            "id": "c4_q1",
+            "title_vi": "Các bước bật và sử dụng đèn học an toàn",
+            "title_en": "Các bước bật và sử dụng đèn học an toàn",
+            "prompt_vi": "Sắp xếp trình tự đúng.",
+            "prompt_en": "Sắp xếp trình tự đúng.",
+            "steps": [
+              "Đặt đèn vững chắc bên trái bàn học",
+              "Kiểm tra dây cắm và lau khô tay",
+              "Bật công tắc và điều chỉnh góc chiếu xuống vở",
+              "Tắt đèn khi học xong và rời bàn"
+            ],
+            "explanation_vi": "Đặt đúng vị trí → Kiểm tra → Bật → Tắt."
+          },
+          {
+            "id": "c4_q2",
+            "title_vi": "Sử dụng quạt điện đúng cách",
+            "title_en": "Sử dụng quạt điện đúng cách",
+            "prompt_vi": "Sắp xếp trình tự bật dùng quạt.",
+            "prompt_en": "Sắp xếp trình tự bật dùng quạt.",
+            "steps": [
+              "Đặt quạt nơi bằng phẳng, tránh rèm cửa",
+              "Cắm phích điện chắc chắn khi tay khô",
+              "Chọn tốc độ gió vừa phải, hướng gió hợp lí",
+              "Nhấn nút tắt (0) khi không sử dụng nữa"
+            ],
+            "explanation_vi": "An toàn và tiết kiệm."
+          },
+          {
+            "id": "c4_q3",
+            "title_vi": "Xử lý khi thấy dây điện bị hở",
+            "title_en": "Xử lý khi thấy dây điện bị hở",
+            "prompt_vi": "Sắp xếp bước xử lý an toàn.",
+            "prompt_en": "Sắp xếp bước xử lý an toàn.",
+            "steps": [
+              "Giữ khoảng cách, tuyệt đối không chạm vào",
+              "Cảnh báo mọi người xung quanh tránh xa",
+              "Báo ngay cho bố mẹ hoặc người lớn",
+              "Nhờ người lớn ngắt cầu dao và sửa chữa"
+            ],
+            "explanation_vi": "Không tự ý chạm vào dây điện hở."
+          },
+          {
+            "id": "c4_q4",
+            "title_vi": "Xem ti vi bảo vệ mắt",
+            "title_en": "Xem ti vi bảo vệ mắt",
+            "prompt_vi": "Sắp xếp thói quen xem ti vi tốt.",
+            "prompt_en": "Sắp xếp thói quen xem ti vi tốt.",
+            "steps": [
+              "Ngồi cách màn hình ti vi tối thiểu 2–3 mét",
+              "Chọn chương trình phù hợp lứa tuổi, âm lượng vừa",
+              "Chỉ xem trong khoảng thời gian quy định (30–45p)",
+              "Tắt ti vi bằng điều khiển và nguồn khi xem xong"
+            ],
+            "explanation_vi": "Giữ khoảng cách và thời gian hợp lí."
+          },
+          {
+            "id": "c4_q5",
+            "title_vi": "Nghe đài qua máy thu thanh",
+            "title_en": "Nghe đài qua máy thu thanh",
+            "prompt_vi": "Sắp xếp các bước sử dụng máy thu thanh.",
+            "prompt_en": "Sắp xếp các bước sử dụng máy thu thanh.",
+            "steps": [
+              "Bật công tắc nguồn của máy thu thanh",
+              "Dò đúng tần số kênh phát thanh muốn nghe",
+              "Chỉnh âm lượng vừa đủ nghe rõ",
+              "Tắt máy sau khi nghe xong bản tin"
+            ],
+            "explanation_vi": "Bật → Dò kênh → Chỉnh âm → Tắt."
+          },
+          {
+            "id": "c4_q1",
+            "title_vi": "Các bước bật và sử dụng đèn học an toàn",
+            "title_en": "Các bước bật và sử dụng đèn học an toàn",
+            "prompt_vi": "Sắp xếp trình tự đúng.",
+            "prompt_en": "Sắp xếp trình tự đúng.",
+            "steps": [
+              "Đặt đèn vững chắc bên trái bàn học",
+              "Kiểm tra dây cắm và lau khô tay",
+              "Bật công tắc và điều chỉnh góc chiếu xuống vở",
+              "Tắt đèn khi học xong và rời bàn"
+            ],
+            "explanation_vi": "Đặt đúng vị trí → Kiểm tra → Bật → Tắt."
+          },
+          {
+            "id": "c4_q2",
+            "title_vi": "Sử dụng quạt điện đúng cách",
+            "title_en": "Sử dụng quạt điện đúng cách",
+            "prompt_vi": "Sắp xếp trình tự bật dùng quạt.",
+            "prompt_en": "Sắp xếp trình tự bật dùng quạt.",
+            "steps": [
+              "Đặt quạt nơi bằng phẳng, tránh rèm cửa",
+              "Cắm phích điện chắc chắn khi tay khô",
+              "Chọn tốc độ gió vừa phải, hướng gió hợp lí",
+              "Nhấn nút tắt (0) khi không sử dụng nữa"
+            ],
+            "explanation_vi": "An toàn và tiết kiệm."
+          },
+          {
+            "id": "c4_q3",
+            "title_vi": "Xử lý khi thấy dây điện bị hở",
+            "title_en": "Xử lý khi thấy dây điện bị hở",
+            "prompt_vi": "Sắp xếp bước xử lý an toàn.",
+            "prompt_en": "Sắp xếp bước xử lý an toàn.",
+            "steps": [
+              "Giữ khoảng cách, tuyệt đối không chạm vào",
+              "Cảnh báo mọi người xung quanh tránh xa",
+              "Báo ngay cho bố mẹ hoặc người lớn",
+              "Nhờ người lớn ngắt cầu dao và sửa chữa"
+            ],
+            "explanation_vi": "Không tự ý chạm vào dây điện hở."
+          },
+          {
+            "id": "c4_q4",
+            "title_vi": "Xem ti vi bảo vệ mắt",
+            "title_en": "Xem ti vi bảo vệ mắt",
+            "prompt_vi": "Sắp xếp thói quen xem ti vi tốt.",
+            "prompt_en": "Sắp xếp thói quen xem ti vi tốt.",
+            "steps": [
+              "Ngồi cách màn hình ti vi tối thiểu 2–3 mét",
+              "Chọn chương trình phù hợp lứa tuổi, âm lượng vừa",
+              "Chỉ xem trong khoảng thời gian quy định (30–45p)",
+              "Tắt ti vi bằng điều khiển và nguồn khi xem xong"
+            ],
+            "explanation_vi": "Giữ khoảng cách và thời gian hợp lí."
+          },
+          {
+            "id": "c4_q5",
+            "title_vi": "Nghe đài qua máy thu thanh",
+            "title_en": "Nghe đài qua máy thu thanh",
+            "prompt_vi": "Sắp xếp các bước sử dụng máy thu thanh.",
+            "prompt_en": "Sắp xếp các bước sử dụng máy thu thanh.",
+            "steps": [
+              "Bật công tắc nguồn của máy thu thanh",
+              "Dò đúng tần số kênh phát thanh muốn nghe",
+              "Chỉnh âm lượng vừa đủ nghe rõ",
+              "Tắt máy sau khi nghe xong bản tin"
+            ],
+            "explanation_vi": "Bật → Dò kênh → Chỉnh âm → Tắt."
+          }
+        ]
+      },
+      "quiz_bank": [
+        {
+          "id": "tn_cn_bgd_c4_tech_life_q1",
+          "game_type": "quiz",
+          "skill": "science",
+          "prompt_en": "Natural object",
+          "prompt_vi": "'Những vật có sẵn trong tự nhiên, không do con người tạo ra (cây cối, sông, đá, Mặt Trời).' là khái niệm nào?",
+          "options": [
+            "Đối tượng tự nhiên",
+            "Sản phẩm công nghệ",
+            "Sử dụng đèn học",
+            "Sử dụng quạt điện"
+          ],
+          "answer_index": 0,
+          "hint_vi": "Cây xanh, hòn đá, con suối.",
+          "explanation_vi": "Đối tượng tự nhiên: Những vật có sẵn trong tự nhiên, không do con người tạo ra (cây cối, sông, đá, Mặt Trời).",
+          "audio_text": "Natural object",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Đối tượng tự nhiên: Những vật có sẵn trong tự nhiên, không do con người tạo ra (cây cối, s"
+        },
+        {
+          "id": "tn_cn_bgd_c4_tech_life_q2",
+          "game_type": "quiz",
+          "skill": "science",
+          "prompt_en": "Technology product",
+          "prompt_vi": "'Đồ vật do con người sáng tạo và làm ra để phục vụ đời sống (đèn học, quạt điện, ti vi).' là khái niệm nào?",
+          "options": [
+            "Sử dụng quạt điện",
+            "Sản phẩm công nghệ",
+            "Đối tượng tự nhiên",
+            "Sử dụng đèn học"
+          ],
+          "answer_index": 1,
+          "hint_vi": "Đèn học, máy thu thanh, ô tô.",
+          "explanation_vi": "Sản phẩm công nghệ: Đồ vật do con người sáng tạo và làm ra để phục vụ đời sống (đèn học, quạt điện, ti vi).",
+          "audio_text": "Technology product",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Sản phẩm công nghệ: Đồ vật do con người sáng tạo và làm ra để phục vụ đời sống (đèn học, q"
+        },
+        {
+          "id": "tn_cn_bgd_c4_tech_life_q3",
+          "game_type": "quiz",
+          "skill": "science",
+          "prompt_en": "Desk lamp",
+          "prompt_vi": "'Đặt đèn bên tay trái (nếu viết tay phải), bật đèn vừa đủ sáng, tắt khi không dùng.' là khái niệm nào?",
+          "options": [
+            "Sản phẩm công nghệ",
+            "Sử dụng quạt điện",
+            "Sử dụng đèn học",
+            "Đối tượng tự nhiên"
+          ],
+          "answer_index": 2,
+          "hint_vi": "Tránh để ánh sáng chiếu thẳng vào mắt.",
+          "explanation_vi": "Sử dụng đèn học: Đặt đèn bên tay trái (nếu viết tay phải), bật đèn vừa đủ sáng, tắt khi không dùng.",
+          "audio_text": "Desk lamp",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Sử dụng đèn học: Đặt đèn bên tay trái (nếu viết tay phải), bật đèn vừa đủ sáng, tắt khi kh"
+        },
+        {
+          "id": "tn_cn_bgd_c4_tech_life_q4",
+          "game_type": "quiz",
+          "skill": "science",
+          "prompt_en": "Electric fan",
+          "prompt_vi": "'Chọn tốc độ gió phù hợp, không cho ngón tay vào lồng quạt, tắt quạt khi rời phòng.' là khái niệm nào?",
+          "options": [
+            "Sử dụng đèn học",
+            "Đối tượng tự nhiên",
+            "Sản phẩm công nghệ",
+            "Sử dụng quạt điện"
+          ],
+          "answer_index": 3,
+          "hint_vi": "Đứng cách quạt khoảng cách an toàn.",
+          "explanation_vi": "Sử dụng quạt điện: Chọn tốc độ gió phù hợp, không cho ngón tay vào lồng quạt, tắt quạt khi rời phòng.",
+          "audio_text": "Electric fan",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Sử dụng quạt điện: Chọn tốc độ gió phù hợp, không cho ngón tay vào lồng quạt, tắt quạt khi"
+        },
+        {
+          "id": "tn_cn_bgd_c4_tech_life_q5",
+          "game_type": "quiz",
+          "skill": "science",
+          "prompt_en": "Radio",
+          "prompt_vi": "'Thu sóng phát thanh để phát ra âm thanh (tin tức, âm nhạc, dự báo thời tiết).' là khái niệm nào?",
+          "options": [
+            "Máy thu thanh (Ra-đi-ô)",
+            "Đối tượng tự nhiên",
+            "Sản phẩm công nghệ",
+            "Sử dụng đèn học"
+          ],
+          "answer_index": 0,
+          "hint_vi": "Điều chỉnh âm lượng vừa nghe.",
+          "explanation_vi": "Máy thu thanh (Ra-đi-ô): Thu sóng phát thanh để phát ra âm thanh (tin tức, âm nhạc, dự báo thời tiết).",
+          "audio_text": "Radio",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Máy thu thanh (Ra-đi-ô): Thu sóng phát thanh để phát ra âm thanh (tin tức, âm nhạc, dự báo"
+        },
+        {
+          "id": "tn_cn_bgd_c4_tech_life_q6",
+          "game_type": "quiz",
+          "skill": "science",
+          "prompt_en": "Television",
+          "prompt_vi": "'Thu nhận tín hiệu để phát cả hình ảnh và âm thanh; ngồi xem cách màn hình đủ xa.' là khái niệm nào?",
+          "options": [
+            "Đối tượng tự nhiên",
+            "Máy thu hình (Ti vi)",
+            "Sản phẩm công nghệ",
+            "Sử dụng đèn học"
+          ],
+          "answer_index": 1,
+          "hint_vi": "Khoảng cách an toàn tối thiểu 2–3 mét.",
+          "explanation_vi": "Máy thu hình (Ti vi): Thu nhận tín hiệu để phát cả hình ảnh và âm thanh; ngồi xem cách màn hình đủ xa.",
+          "audio_text": "Television",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Máy thu hình (Ti vi): Thu nhận tín hiệu để phát cả hình ảnh và âm thanh; ngồi xem cách màn"
+        },
+        {
+          "id": "tn_cn_bgd_c4_tech_life_q7",
+          "game_type": "quiz",
+          "skill": "science",
+          "prompt_en": "Electrical safety",
+          "prompt_vi": "'Không chạm tay ướt vào ổ điện, công tắc; không chọc vật kim loại vào ổ cắm.' là khái niệm nào?",
+          "options": [
+            "Sản phẩm công nghệ",
+            "Đối tượng tự nhiên",
+            "An toàn với điện trong nhà",
+            "Sử dụng đèn học"
+          ],
+          "answer_index": 2,
+          "hint_vi": "Lau khô tay trước khi bật công tắc.",
+          "explanation_vi": "An toàn với điện trong nhà: Không chạm tay ướt vào ổ điện, công tắc; không chọc vật kim loại vào ổ cắm.",
+          "audio_text": "Electrical safety",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "An toàn với điện trong nhà: Không chạm tay ướt vào ổ điện, công tắc; không chọc vật kim lo"
+        },
+        {
+          "id": "tn_cn_bgd_c4_tech_life_q8",
+          "game_type": "quiz",
+          "skill": "science",
+          "prompt_en": "Saving electricity",
+          "prompt_vi": "'Tắt đèn, quạt, ti vi khi không có người dùng; tận dụng ánh sáng tự nhiên ban ngày.' là khái niệm nào?",
+          "options": [
+            "Sản phẩm công nghệ",
+            "Đối tượng tự nhiên",
+            "Sử dụng đèn học",
+            "Tiết kiệm điện năng"
+          ],
+          "answer_index": 3,
+          "hint_vi": "Mở cửa sổ đón nắng sáng thay vì bật đèn.",
+          "explanation_vi": "Tiết kiệm điện năng: Tắt đèn, quạt, ti vi khi không có người dùng; tận dụng ánh sáng tự nhiên ban ngày.",
+          "audio_text": "Saving electricity",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Tiết kiệm điện năng: Tắt đèn, quạt, ti vi khi không có người dùng; tận dụng ánh sáng tự nh"
+        },
+        {
+          "id": "tn_cn_bgd_c4_tech_life_q9",
+          "game_type": "quiz",
+          "skill": "science",
+          "prompt_en": "Desk lamp parts",
+          "prompt_vi": "'Gồm: bóng đèn, chụp đèn, thân đèn, đế đèn, công tắc và dây nguồn.' là khái niệm nào?",
+          "options": [
+            "Bộ phận chính của đèn học",
+            "Đối tượng tự nhiên",
+            "Sản phẩm công nghệ",
+            "Sử dụng đèn học"
+          ],
+          "answer_index": 0,
+          "hint_vi": "Chụp đèn giúp tập trung ánh sáng xuống bàn.",
+          "explanation_vi": "Bộ phận chính của đèn học: Gồm: bóng đèn, chụp đèn, thân đèn, đế đèn, công tắc và dây nguồn.",
+          "audio_text": "Desk lamp parts",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Bộ phận chính của đèn học: Gồm: bóng đèn, chụp đèn, thân đèn, đế đèn, công tắc và dây nguồ"
+        },
+        {
+          "id": "tn_cn_bgd_c4_tech_life_q10",
+          "game_type": "quiz",
+          "skill": "science",
+          "prompt_en": "Unsafe situations",
+          "prompt_vi": "'Dây điện bị hở vỏ nhựa, phích cắm lỏng lẻo, để vật dễ cháy gần bàn là/đèn nóng.' là khái niệm nào?",
+          "options": [
+            "Sản phẩm công nghệ",
+            "Tình huống mất an toàn",
+            "Đối tượng tự nhiên",
+            "Sử dụng đèn học"
+          ],
+          "answer_index": 1,
+          "hint_vi": "Báo người lớn ngay khi thấy dây điện hở.",
+          "explanation_vi": "Tình huống mất an toàn: Dây điện bị hở vỏ nhựa, phích cắm lỏng lẻo, để vật dễ cháy gần bàn là/đèn nóng.",
+          "audio_text": "Unsafe situations",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Tình huống mất an toàn: Dây điện bị hở vỏ nhựa, phích cắm lỏng lẻo, để vật dễ cháy gần bàn"
+        },
+        {
+          "id": "tn_cn_bgd_c4_tech_life_q11",
+          "game_type": "quiz",
+          "skill": "science",
+          "prompt_en": "Tự nhiên hay Công nghệ?",
+          "prompt_vi": "'Cây bàng và dòng sông' thuộc nhóm nào?",
+          "options": [
+            "Sản phẩm công nghệ",
+            "Cả hai nhóm đều sai",
+            "Đối tượng tự nhiên",
+            "Không thuộc nhóm nào"
+          ],
+          "answer_index": 2,
+          "hint_vi": "Con người làm ra là sản phẩm công nghệ.",
+          "explanation_vi": "Con người làm ra là sản phẩm công nghệ.",
+          "audio_text": "Tự nhiên hay Công nghệ?",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Con người làm ra là sản phẩm công nghệ."
+        },
+        {
+          "id": "tn_cn_bgd_c4_tech_life_q12",
+          "game_type": "quiz",
+          "skill": "science",
+          "prompt_en": "Sử dụng Đèn học & Ti vi đúng cách",
+          "prompt_vi": "'Ngồi xem ti vi cách xa 2–3 m' thuộc nhóm nào?",
+          "options": [
+            "Cả hai nhóm đều sai",
+            "Không thuộc nhóm nào",
+            "Không đúng cách",
+            "Đúng cách & An toàn"
+          ],
+          "answer_index": 3,
+          "hint_vi": "Bảo vệ mắt và tiết kiệm điện.",
+          "explanation_vi": "Bảo vệ mắt và tiết kiệm điện.",
+          "audio_text": "Sử dụng Đèn học & Ti vi đúng cách",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Bảo vệ mắt và tiết kiệm điện."
+        },
+        {
+          "id": "tn_cn_bgd_c4_tech_life_q13",
+          "game_type": "quiz",
+          "skill": "science",
+          "prompt_en": "An toàn điện trong gia đình",
+          "prompt_vi": "'Lau khô tay trước khi cắm phích' thuộc nhóm nào?",
+          "options": [
+            "An toàn",
+            "Nguy hiểm điện giật",
+            "Không thuộc nhóm nào",
+            "Cả hai nhóm đều sai"
+          ],
+          "answer_index": 0,
+          "hint_vi": "Nước dẫn điện rất nguy hiểm.",
+          "explanation_vi": "Nước dẫn điện rất nguy hiểm.",
+          "audio_text": "An toàn điện trong gia đình",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Nước dẫn điện rất nguy hiểm."
+        },
+        {
+          "id": "tn_cn_bgd_c4_tech_life_q14",
+          "game_type": "quiz",
+          "skill": "science",
+          "prompt_en": "Chức năng Máy thu thanh vs Ti vi",
+          "prompt_vi": "'Chỉ phát ra âm thanh' thuộc nhóm nào?",
+          "options": [
+            "Không thuộc nhóm nào",
+            "Máy thu thanh (Radio)",
+            "Cả hai nhóm đều sai",
+            "Máy thu hình (Ti vi)"
+          ],
+          "answer_index": 1,
+          "hint_vi": "Thu thanh = nghe; Thu hình = nghe + nhìn.",
+          "explanation_vi": "Thu thanh = nghe; Thu hình = nghe + nhìn.",
+          "audio_text": "Chức năng Máy thu thanh vs Ti vi",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Thu thanh = nghe; Thu hình = nghe + nhìn."
+        },
+        {
+          "id": "tn_cn_bgd_c4_tech_life_q15",
+          "game_type": "quiz",
+          "skill": "science",
+          "prompt_en": "Tiết kiệm công nghệ trong nhà",
+          "prompt_vi": "'Tắt quạt khi ra khỏi phòng' thuộc nhóm nào?",
+          "options": [
+            "Cả hai nhóm đều sai",
+            "Lãng phí",
+            "Tiết kiệm",
+            "Không thuộc nhóm nào"
+          ],
+          "answer_index": 2,
+          "hint_vi": "Sử dụng hợp lí và tiết kiệm.",
+          "explanation_vi": "Sử dụng hợp lí và tiết kiệm.",
+          "audio_text": "Tiết kiệm công nghệ trong nhà",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Sử dụng hợp lí và tiết kiệm."
+        }
+      ],
+      "metadata": {
+        "source_pdfs": [
+          "SGK Công nghệ 3 KNTT.pdf"
+        ],
+        "curated_at": "2026-12-19"
+      }
+    },
+    {
+      "schema_version": "1.0.0",
+      "lesson_id": "tn_cn_bgd_c5_craft",
+      "subject": "tn_cn_bgd",
+      "content_lang": "vi",
+      "grade_level": "3",
+      "cefr": "A1",
+      "unit": "Công nghệ 3 · Phần 2",
+      "title": "Thủ công Kĩ thuật (Dụng cụ, Đồ dùng học tập, Biển báo, Đồ chơi)",
+      "subtitle_vi": "Dụng cụ & vật liệu thủ công, làm đồ dùng học tập, mô hình biển báo giao thông và làm đồ chơi.",
+      "source_pdf": "SGK Công nghệ 3 KNTT.pdf",
+      "theme": "science",
+      "estimated_minutes": 25,
+      "learning_objectives": [
+        "Biết cách sử dụng an toàn kéo, thước, bút chì, hồ dán, giấy bìa.",
+        "Thực hành quy trình làm đồ dùng học tập, biển báo giao thông và đồ chơi đơn giản."
+      ],
+      "vocabulary": [],
+      "grammar_patterns": [],
+      "reading_dialogues": [
+        {
+          "id": "tn_cn_bgd_c5_craft_read",
+          "title": "Thủ công Kĩ thuật (Dụng cụ, Đồ dùng học tập, Biển báo, Đồ chơi)",
+          "lines": [
+            {
+              "speaker": "Rô-bốt",
+              "en": "Thủ công Kĩ thuật (Dụng cụ, Đồ dùng học tập, Biển báo, Đồ chơi)",
+              "vi": "Cùng khám phá Thủ công Kĩ thuật (Dụng cụ, Đồ dùng học tập, Biển báo, Đồ chơi)!"
+            },
+            {
+              "speaker": "Học sinh",
+              "en": "Dụng cụ & vật liệu thủ công, làm đồ dùng học tập, mô hình biển báo giao thông và làm đồ chơi.",
+              "vi": "Dụng cụ & vật liệu thủ công, làm đồ dùng học tập, mô hình biển báo giao thông và làm đồ chơi."
+            },
+            {
+              "speaker": "Cô giáo",
+              "en": "Biết cách sử dụng an toàn kéo, thước, bút chì, hồ dán, giấy bìa.",
+              "vi": "Ghi nhớ: Biết cách sử dụng an toàn kéo, thước, bút chì, hồ dán, giấy bìa."
+            }
+          ],
+          "source_page": 4,
+          "source_type": "pdf_text",
+          "source_quote": "Thủ công Kĩ thuật (Dụng cụ, Đồ dùng học tập, Biển báo, Đồ chơi)"
+        }
+      ],
+      "science_blocks": {
+        "concept_cards": [
+          {
+            "id": "c5_1",
+            "term_vi": "Vật liệu thủ công",
+            "term_en": "Craft materials",
+            "definition_vi": "Giấy màu, bìa cứng, ống hút, que kem, vỏ hộp tái chế, hồ dán, băng dính.",
+            "definition_en": "Giấy màu, bìa cứng, ống hút, que kem, vỏ hộp tái chế, hồ dán, băng dính.",
+            "example_vi": "Làm hộp đựng bút từ lõi giấy và bìa.",
+            "example_en": "Làm hộp đựng bút từ lõi giấy và bìa.",
+            "icon": "📦",
+            "source_page": 4
+          },
+          {
+            "id": "c5_2",
+            "term_vi": "Dụng cụ cắt, kẻ, dán",
+            "term_en": "Craft tools",
+            "definition_vi": "Thước kẻ, bút chì, kéo thủ công đầu tù, compa, keo dán.",
+            "definition_en": "Thước kẻ, bút chì, kéo thủ công đầu tù, compa, keo dán.",
+            "example_vi": "Dùng thước kẻ đo kích thước chính xác.",
+            "example_en": "Dùng thước kẻ đo kích thước chính xác.",
+            "icon": "✂️",
+            "source_page": 4
+          },
+          {
+            "id": "c5_3",
+            "term_vi": "An toàn khi dùng kéo",
+            "term_en": "Scissor safety",
+            "definition_vi": "Dùng kéo đầu tròn phù hợp lứa tuổi, cắt chậm, không đùa nghịch hay chĩa mũi kéo vào người khác.",
+            "definition_en": "Dùng kéo đầu tròn phù hợp lứa tuổi, cắt chậm, không đùa nghịch hay chĩa mũi kéo vào người khác.",
+            "example_vi": "Đưa kéo cho bạn bằng cách cầm phần lưỡi khép lại.",
+            "example_en": "Đưa kéo cho bạn bằng cách cầm phần lưỡi khép lại.",
+            "icon": "🛡️",
+            "source_page": 4
+          },
+          {
+            "id": "c5_4",
+            "term_vi": "Làm đồ dùng học tập",
+            "term_en": "Making school supplies",
+            "definition_vi": "Thiết kế hộp đựng bút, thước kẻ giấy, thẻ đánh dấu trang (bookmark) từ bìa màu.",
+            "definition_en": "Thiết kế hộp đựng bút, thước kẻ giấy, thẻ đánh dấu trang (bookmark) từ bìa màu.",
+            "example_vi": "Bookmark hình tên lửa.",
+            "example_en": "Bookmark hình tên lửa.",
+            "icon": "📏",
+            "source_page": 4
+          },
+          {
+            "id": "c5_5",
+            "term_vi": "Biển báo Cấm",
+            "term_en": "Prohibition signs",
+            "definition_vi": "Thường có hình tròn, viền đỏ, nền trắng, hình vẽ đen biểu thị điều không được làm.",
+            "definition_en": "Thường có hình tròn, viền đỏ, nền trắng, hình vẽ đen biểu thị điều không được làm.",
+            "example_vi": "Biển cấm đi ngược chiều, cấm rẽ trái.",
+            "example_en": "Biển cấm đi ngược chiều, cấm rẽ trái.",
+            "icon": "⛔",
+            "source_page": 4
+          },
+          {
+            "id": "c5_6",
+            "term_vi": "Biển báo Nguy hiểm",
+            "term_en": "Warning signs",
+            "definition_vi": "Thường có hình tam giác đều, viền đỏ, nền vàng, hình vẽ đen báo trước nguy hiểm.",
+            "definition_en": "Thường có hình tam giác đều, viền đỏ, nền vàng, hình vẽ đen báo trước nguy hiểm.",
+            "example_vi": "Biển giao nhau với đường sắt, trẻ em qua đường.",
+            "example_en": "Biển giao nhau với đường sắt, trẻ em qua đường.",
+            "icon": "⚠️",
+            "source_page": 4
+          },
+          {
+            "id": "c5_7",
+            "term_vi": "Biển hiệu lệnh",
+            "term_en": "Mandatory signs",
+            "definition_vi": "Hình tròn, nền xanh lam, hình vẽ trắng chỉ dẫn điều bắt buộc phải thi hành.",
+            "definition_en": "Hình tròn, nền xanh lam, hình vẽ trắng chỉ dẫn điều bắt buộc phải thi hành.",
+            "example_vi": "Biển hướng đi thẳng phải theo.",
+            "example_en": "Biển hướng đi thẳng phải theo.",
+            "icon": "🔵",
+            "source_page": 4
+          },
+          {
+            "id": "c5_8",
+            "term_vi": "Làm mô hình biển báo",
+            "term_en": "Traffic sign model",
+            "definition_vi": "Cắt mặt biển (tròn/tam giác), làm trụ đỡ và đế đứng vững chắc.",
+            "definition_en": "Cắt mặt biển (tròn/tam giác), làm trụ đỡ và đế đứng vững chắc.",
+            "example_vi": "Dùng ống hút làm trụ và bìa tròn làm đế.",
+            "example_en": "Dùng ống hút làm trụ và bìa tròn làm đế.",
+            "icon": "🚦",
+            "source_page": 4
+          },
+          {
+            "id": "c5_9",
+            "term_vi": "Làm đồ chơi sáng tạo",
+            "term_en": "Making toys",
+            "definition_vi": "Chong chóng giấy, xe ô tô tái chế, máy bay giấy kết hợp nguyên lí gió hoặc bánh xe.",
+            "definition_en": "Chong chóng giấy, xe ô tô tái chế, máy bay giấy kết hợp nguyên lí gió hoặc bánh xe.",
+            "example_vi": "Chong chóng quay nhờ gió.",
+            "example_en": "Chong chóng quay nhờ gió.",
+            "icon": "🪁",
+            "source_page": 4
+          },
+          {
+            "id": "c5_10",
+            "term_vi": "Đánh giá sản phẩm thủ công",
+            "term_en": "Evaluating craft",
+            "definition_vi": "Kiểm tra kích thước đúng, đường cắt gọn, dán chắc chắn, trang trí đẹp và sử dụng được.",
+            "definition_en": "Kiểm tra kích thước đúng, đường cắt gọn, dán chắc chắn, trang trí đẹp và sử dụng được.",
+            "example_vi": "Sản phẩm sạch sẽ, không lem hồ dán.",
+            "example_en": "Sản phẩm sạch sẽ, không lem hồ dán.",
+            "icon": "⭐",
+            "source_page": 4
+          }
+        ],
+        "sort_challenges": [
+          {
+            "id": "c5_s1",
+            "title_vi": "Vật liệu vs Dụng cụ thủ công",
+            "title_en": "Vật liệu vs Dụng cụ thủ công",
+            "prompt_vi": "Phân loại vật liệu và dụng cụ.",
+            "prompt_en": "Phân loại vật liệu và dụng cụ.",
+            "buckets": [
+              "Vật liệu",
+              "Dụng cụ"
+            ],
+            "items": [
+              {
+                "text": "Giấy màu và bìa cứng",
+                "bucket": 0
+              },
+              {
+                "text": "Ống hút và que gỗ",
+                "bucket": 0
+              },
+              {
+                "text": "Kéo và thước kẻ",
+                "bucket": 1
+              },
+              {
+                "text": "Bút chì và tẩy",
+                "bucket": 1
+              }
+            ],
+            "hint_vi": "Vật liệu tạo nên sản phẩm; dụng cụ dùng để gia công."
+          },
+          {
+            "id": "c5_s2",
+            "title_vi": "Nhận biết loại Biển báo giao thông",
+            "title_en": "Nhận biết loại Biển báo giao thông",
+            "prompt_vi": "Phân biệt Biển báo Cấm và Biển báo Nguy hiểm.",
+            "prompt_en": "Phân biệt Biển báo Cấm và Biển báo Nguy hiểm.",
+            "buckets": [
+              "Biển báo Cấm (Tròn, viền đỏ)",
+              "Biển Nguy hiểm (Tam giác, nền vàng)"
+            ],
+            "items": [
+              {
+                "text": "Cấm đi ngược chiều",
+                "bucket": 0
+              },
+              {
+                "text": "Cấm rẽ phải",
+                "bucket": 0
+              },
+              {
+                "text": "Báo hiệu trẻ em qua đường",
+                "bucket": 1
+              },
+              {
+                "text": "Đường trơn trượt phía trước",
+                "bucket": 1
+              }
+            ],
+            "hint_vi": "Cấm = Tròn đỏ; Nguy hiểm = Tam giác vàng."
+          },
+          {
+            "id": "c5_s3",
+            "title_vi": "An toàn khi làm thủ công",
+            "title_en": "An toàn khi làm thủ công",
+            "prompt_vi": "Hành vi an toàn vs mất an toàn.",
+            "prompt_en": "Hành vi an toàn vs mất an toàn.",
+            "buckets": [
+              "An toàn",
+              "Nguy hiểm"
+            ],
+            "items": [
+              {
+                "text": "Thu dọn giấy vụn sau khi làm",
+                "bucket": 0
+              },
+              {
+                "text": "Cắt giấy từ từ theo nét kẻ",
+                "bucket": 0
+              },
+              {
+                "text": "Chạy nhảy khi đang cầm kéo mở",
+                "bucket": 1
+              },
+              {
+                "text": "Chĩa mũi kéo về phía bạn",
+                "bucket": 1
+              }
+            ],
+            "hint_vi": "Luôn cẩn thận với vật sắc nhọn."
+          },
+          {
+            "id": "c5_s4",
+            "title_vi": "Nhận biết Biển hiệu lệnh",
+            "title_en": "Nhận biết Biển hiệu lệnh",
+            "prompt_vi": "Biển hiệu lệnh (Xanh lam) vs Biển cấm (Đỏ).",
+            "prompt_en": "Biển hiệu lệnh (Xanh lam) vs Biển cấm (Đỏ).",
+            "buckets": [
+              "Biển hiệu lệnh (Xanh lam)",
+              "Biển báo Cấm (Đỏ)"
+            ],
+            "items": [
+              {
+                "text": "Hình tròn nền xanh, hình trắng",
+                "bucket": 0
+              },
+              {
+                "text": "Hướng đi thẳng phải theo",
+                "bucket": 0
+              },
+              {
+                "text": "Hình tròn viền đỏ nền trắng",
+                "bucket": 1
+              },
+              {
+                "text": "Cấm đỗ xe",
+                "bucket": 1
+              }
+            ],
+            "hint_vi": "Xanh lam = bắt buộc làm theo."
+          },
+          {
+            "id": "c5_s5",
+            "title_vi": "Tiêu chí sản phẩm thủ công đạt chuẩn",
+            "title_en": "Tiêu chí sản phẩm thủ công đạt chuẩn",
+            "prompt_vi": "Đạt yêu cầu vs Cần sửa.",
+            "prompt_en": "Đạt yêu cầu vs Cần sửa.",
+            "buckets": [
+              "Đạt yêu cầu",
+              "Cần khắc phục"
+            ],
+            "items": [
+              {
+                "text": "Đường cắt thẳng, không rách",
+                "bucket": 0
+              },
+              {
+                "text": "Mối dán chắc chắn, sạch sẽ",
+                "bucket": 0
+              },
+              {
+                "text": "Biển báo bị đổ, không đứng được",
+                "bucket": 1
+              },
+              {
+                "text": "Hồ dán lem nhem khắp bề mặt",
+                "bucket": 1
+              }
+            ],
+            "hint_vi": "Đẹp, chắc chắn và đúng kích thước."
+          },
+          {
+            "id": "c5_s1",
+            "title_vi": "Vật liệu vs Dụng cụ thủ công",
+            "title_en": "Vật liệu vs Dụng cụ thủ công",
+            "prompt_vi": "Phân loại vật liệu và dụng cụ.",
+            "prompt_en": "Phân loại vật liệu và dụng cụ.",
+            "buckets": [
+              "Vật liệu",
+              "Dụng cụ"
+            ],
+            "items": [
+              {
+                "text": "Giấy màu và bìa cứng",
+                "bucket": 0
+              },
+              {
+                "text": "Ống hút và que gỗ",
+                "bucket": 0
+              },
+              {
+                "text": "Kéo và thước kẻ",
+                "bucket": 1
+              },
+              {
+                "text": "Bút chì và tẩy",
+                "bucket": 1
+              }
+            ],
+            "hint_vi": "Vật liệu tạo nên sản phẩm; dụng cụ dùng để gia công."
+          },
+          {
+            "id": "c5_s2",
+            "title_vi": "Nhận biết loại Biển báo giao thông",
+            "title_en": "Nhận biết loại Biển báo giao thông",
+            "prompt_vi": "Phân biệt Biển báo Cấm và Biển báo Nguy hiểm.",
+            "prompt_en": "Phân biệt Biển báo Cấm và Biển báo Nguy hiểm.",
+            "buckets": [
+              "Biển báo Cấm (Tròn, viền đỏ)",
+              "Biển Nguy hiểm (Tam giác, nền vàng)"
+            ],
+            "items": [
+              {
+                "text": "Cấm đi ngược chiều",
+                "bucket": 0
+              },
+              {
+                "text": "Cấm rẽ phải",
+                "bucket": 0
+              },
+              {
+                "text": "Báo hiệu trẻ em qua đường",
+                "bucket": 1
+              },
+              {
+                "text": "Đường trơn trượt phía trước",
+                "bucket": 1
+              }
+            ],
+            "hint_vi": "Cấm = Tròn đỏ; Nguy hiểm = Tam giác vàng."
+          },
+          {
+            "id": "c5_s3",
+            "title_vi": "An toàn khi làm thủ công",
+            "title_en": "An toàn khi làm thủ công",
+            "prompt_vi": "Hành vi an toàn vs mất an toàn.",
+            "prompt_en": "Hành vi an toàn vs mất an toàn.",
+            "buckets": [
+              "An toàn",
+              "Nguy hiểm"
+            ],
+            "items": [
+              {
+                "text": "Thu dọn giấy vụn sau khi làm",
+                "bucket": 0
+              },
+              {
+                "text": "Cắt giấy từ từ theo nét kẻ",
+                "bucket": 0
+              },
+              {
+                "text": "Chạy nhảy khi đang cầm kéo mở",
+                "bucket": 1
+              },
+              {
+                "text": "Chĩa mũi kéo về phía bạn",
+                "bucket": 1
+              }
+            ],
+            "hint_vi": "Luôn cẩn thận với vật sắc nhọn."
+          },
+          {
+            "id": "c5_s4",
+            "title_vi": "Nhận biết Biển hiệu lệnh",
+            "title_en": "Nhận biết Biển hiệu lệnh",
+            "prompt_vi": "Biển hiệu lệnh (Xanh lam) vs Biển cấm (Đỏ).",
+            "prompt_en": "Biển hiệu lệnh (Xanh lam) vs Biển cấm (Đỏ).",
+            "buckets": [
+              "Biển hiệu lệnh (Xanh lam)",
+              "Biển báo Cấm (Đỏ)"
+            ],
+            "items": [
+              {
+                "text": "Hình tròn nền xanh, hình trắng",
+                "bucket": 0
+              },
+              {
+                "text": "Hướng đi thẳng phải theo",
+                "bucket": 0
+              },
+              {
+                "text": "Hình tròn viền đỏ nền trắng",
+                "bucket": 1
+              },
+              {
+                "text": "Cấm đỗ xe",
+                "bucket": 1
+              }
+            ],
+            "hint_vi": "Xanh lam = bắt buộc làm theo."
+          },
+          {
+            "id": "c5_s5",
+            "title_vi": "Tiêu chí sản phẩm thủ công đạt chuẩn",
+            "title_en": "Tiêu chí sản phẩm thủ công đạt chuẩn",
+            "prompt_vi": "Đạt yêu cầu vs Cần sửa.",
+            "prompt_en": "Đạt yêu cầu vs Cần sửa.",
+            "buckets": [
+              "Đạt yêu cầu",
+              "Cần khắc phục"
+            ],
+            "items": [
+              {
+                "text": "Đường cắt thẳng, không rách",
+                "bucket": 0
+              },
+              {
+                "text": "Mối dán chắc chắn, sạch sẽ",
+                "bucket": 0
+              },
+              {
+                "text": "Biển báo bị đổ, không đứng được",
+                "bucket": 1
+              },
+              {
+                "text": "Hồ dán lem nhem khắp bề mặt",
+                "bucket": 1
+              }
+            ],
+            "hint_vi": "Đẹp, chắc chắn và đúng kích thước."
+          }
+        ],
+        "sequence_challenges": [
+          {
+            "id": "c5_q1",
+            "title_vi": "Quy trình chung làm một sản phẩm thủ công",
+            "title_en": "Quy trình chung làm một sản phẩm thủ công",
+            "prompt_vi": "Sắp xếp 4 bước làm thủ công chuẩn.",
+            "prompt_en": "Sắp xếp 4 bước làm thủ công chuẩn.",
+            "steps": [
+              "Chuẩn bị đầy đủ vật liệu và dụng cụ",
+              "Đo kích thước và vẽ hình lên giấy/bìa",
+              "Cắt rời các bộ phận theo đường vẽ",
+              "Lắp ghép, dán chắc chắn và trang trí"
+            ],
+            "explanation_vi": "Chuẩn bị → Đo vẽ → Cắt → Lắp dán."
+          },
+          {
+            "id": "c5_q2",
+            "title_vi": "Làm mô hình biển báo giao thông",
+            "title_en": "Làm mô hình biển báo giao thông",
+            "prompt_vi": "Sắp xếp các bước làm biển báo đứng.",
+            "prompt_en": "Sắp xếp các bước làm biển báo đứng.",
+            "steps": [
+              "Cắt hình tròn hoặc tam giác làm mặt biển",
+              "Vẽ/dán kí hiệu đúng màu quy định lên mặt biển",
+              "Gắn mặt biển vào thân trụ đỡ",
+              "Gắn trụ vào phần đế để biển đứng vững"
+            ],
+            "explanation_vi": "Mặt biển → Kí hiệu → Trụ → Đế."
+          },
+          {
+            "id": "c5_q3",
+            "title_vi": "Làm thẻ đánh dấu trang (Bookmark)",
+            "title_en": "Làm thẻ đánh dấu trang (Bookmark)",
+            "prompt_vi": "Sắp xếp các bước làm bookmark.",
+            "prompt_en": "Sắp xếp các bước làm bookmark.",
+            "steps": [
+              "Đo và cắt hình chữ nhật từ bìa cứng",
+              "Vẽ khung và trang trí họa tiết yêu thích",
+              "Đục lỗ nhỏ ở đầu thẻ và luồn dây ruy-băng",
+              "Kẹp thử vào trang sách đang đọc"
+            ],
+            "explanation_vi": "Cắt bìa → Trang trí → Buộc dây → Dùng thử."
+          },
+          {
+            "id": "c5_q4",
+            "title_vi": "Làm chong chóng giấy quay được",
+            "title_en": "Làm chong chóng giấy quay được",
+            "prompt_vi": "Sắp xếp các bước làm chong chóng.",
+            "prompt_en": "Sắp xếp các bước làm chong chóng.",
+            "steps": [
+              "Cắt một tờ giấy màu hình vuông",
+              "Kẻ 2 đường chéo và cắt từ 4 góc vào gần tâm",
+              "Gấp xen kẽ 4 đỉnh vào tâm và cố định trục quay",
+              "Cầm cán chong chóng chạy nhẹ đón gió"
+            ],
+            "explanation_vi": "Hình vuông → Cắt 4 đường → Gấp tâm → Quay thử."
+          },
+          {
+            "id": "c5_q5",
+            "title_vi": "Thu dọn góc học tập sau giờ thủ công",
+            "title_en": "Thu dọn góc học tập sau giờ thủ công",
+            "prompt_vi": "Sắp xếp trình tự dọn dẹp.",
+            "prompt_en": "Sắp xếp trình tự dọn dẹp.",
+            "steps": [
+              "Đậy nắp hồ dán, khép lưỡi kéo cất vào hộp",
+              "Thu gom giấy vụn bỏ vào thùng rác",
+              "Lau sạch mặt bàn nếu có vết keo",
+              "Rửa tay sạch sẽ bằng xà phòng"
+            ],
+            "explanation_vi": "Cất dụng cụ → Dọn rác → Lau bàn → Rửa tay."
+          },
+          {
+            "id": "c5_q1",
+            "title_vi": "Quy trình chung làm một sản phẩm thủ công",
+            "title_en": "Quy trình chung làm một sản phẩm thủ công",
+            "prompt_vi": "Sắp xếp 4 bước làm thủ công chuẩn.",
+            "prompt_en": "Sắp xếp 4 bước làm thủ công chuẩn.",
+            "steps": [
+              "Chuẩn bị đầy đủ vật liệu và dụng cụ",
+              "Đo kích thước và vẽ hình lên giấy/bìa",
+              "Cắt rời các bộ phận theo đường vẽ",
+              "Lắp ghép, dán chắc chắn và trang trí"
+            ],
+            "explanation_vi": "Chuẩn bị → Đo vẽ → Cắt → Lắp dán."
+          },
+          {
+            "id": "c5_q2",
+            "title_vi": "Làm mô hình biển báo giao thông",
+            "title_en": "Làm mô hình biển báo giao thông",
+            "prompt_vi": "Sắp xếp các bước làm biển báo đứng.",
+            "prompt_en": "Sắp xếp các bước làm biển báo đứng.",
+            "steps": [
+              "Cắt hình tròn hoặc tam giác làm mặt biển",
+              "Vẽ/dán kí hiệu đúng màu quy định lên mặt biển",
+              "Gắn mặt biển vào thân trụ đỡ",
+              "Gắn trụ vào phần đế để biển đứng vững"
+            ],
+            "explanation_vi": "Mặt biển → Kí hiệu → Trụ → Đế."
+          },
+          {
+            "id": "c5_q3",
+            "title_vi": "Làm thẻ đánh dấu trang (Bookmark)",
+            "title_en": "Làm thẻ đánh dấu trang (Bookmark)",
+            "prompt_vi": "Sắp xếp các bước làm bookmark.",
+            "prompt_en": "Sắp xếp các bước làm bookmark.",
+            "steps": [
+              "Đo và cắt hình chữ nhật từ bìa cứng",
+              "Vẽ khung và trang trí họa tiết yêu thích",
+              "Đục lỗ nhỏ ở đầu thẻ và luồn dây ruy-băng",
+              "Kẹp thử vào trang sách đang đọc"
+            ],
+            "explanation_vi": "Cắt bìa → Trang trí → Buộc dây → Dùng thử."
+          },
+          {
+            "id": "c5_q4",
+            "title_vi": "Làm chong chóng giấy quay được",
+            "title_en": "Làm chong chóng giấy quay được",
+            "prompt_vi": "Sắp xếp các bước làm chong chóng.",
+            "prompt_en": "Sắp xếp các bước làm chong chóng.",
+            "steps": [
+              "Cắt một tờ giấy màu hình vuông",
+              "Kẻ 2 đường chéo và cắt từ 4 góc vào gần tâm",
+              "Gấp xen kẽ 4 đỉnh vào tâm và cố định trục quay",
+              "Cầm cán chong chóng chạy nhẹ đón gió"
+            ],
+            "explanation_vi": "Hình vuông → Cắt 4 đường → Gấp tâm → Quay thử."
+          },
+          {
+            "id": "c5_q5",
+            "title_vi": "Thu dọn góc học tập sau giờ thủ công",
+            "title_en": "Thu dọn góc học tập sau giờ thủ công",
+            "prompt_vi": "Sắp xếp trình tự dọn dẹp.",
+            "prompt_en": "Sắp xếp trình tự dọn dẹp.",
+            "steps": [
+              "Đậy nắp hồ dán, khép lưỡi kéo cất vào hộp",
+              "Thu gom giấy vụn bỏ vào thùng rác",
+              "Lau sạch mặt bàn nếu có vết keo",
+              "Rửa tay sạch sẽ bằng xà phòng"
+            ],
+            "explanation_vi": "Cất dụng cụ → Dọn rác → Lau bàn → Rửa tay."
+          }
+        ]
+      },
+      "quiz_bank": [
+        {
+          "id": "tn_cn_bgd_c5_craft_q1",
+          "game_type": "quiz",
+          "skill": "science",
+          "prompt_en": "Craft materials",
+          "prompt_vi": "'Giấy màu, bìa cứng, ống hút, que kem, vỏ hộp tái chế, hồ dán, băng dính.' là khái niệm nào?",
+          "options": [
+            "Vật liệu thủ công",
+            "Dụng cụ cắt, kẻ, dán",
+            "An toàn khi dùng kéo",
+            "Làm đồ dùng học tập"
+          ],
+          "answer_index": 0,
+          "hint_vi": "Làm hộp đựng bút từ lõi giấy và bìa.",
+          "explanation_vi": "Vật liệu thủ công: Giấy màu, bìa cứng, ống hút, que kem, vỏ hộp tái chế, hồ dán, băng dính.",
+          "audio_text": "Craft materials",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Vật liệu thủ công: Giấy màu, bìa cứng, ống hút, que kem, vỏ hộp tái chế, hồ dán, băng dính"
+        },
+        {
+          "id": "tn_cn_bgd_c5_craft_q2",
+          "game_type": "quiz",
+          "skill": "science",
+          "prompt_en": "Craft tools",
+          "prompt_vi": "'Thước kẻ, bút chì, kéo thủ công đầu tù, compa, keo dán.' là khái niệm nào?",
+          "options": [
+            "Làm đồ dùng học tập",
+            "Dụng cụ cắt, kẻ, dán",
+            "An toàn khi dùng kéo",
+            "Vật liệu thủ công"
+          ],
+          "answer_index": 1,
+          "hint_vi": "Dùng thước kẻ đo kích thước chính xác.",
+          "explanation_vi": "Dụng cụ cắt, kẻ, dán: Thước kẻ, bút chì, kéo thủ công đầu tù, compa, keo dán.",
+          "audio_text": "Craft tools",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Dụng cụ cắt, kẻ, dán: Thước kẻ, bút chì, kéo thủ công đầu tù, compa, keo dán."
+        },
+        {
+          "id": "tn_cn_bgd_c5_craft_q3",
+          "game_type": "quiz",
+          "skill": "science",
+          "prompt_en": "Scissor safety",
+          "prompt_vi": "'Dùng kéo đầu tròn phù hợp lứa tuổi, cắt chậm, không đùa nghịch hay chĩa mũi kéo vào người khác.' là khái niệm nào?",
+          "options": [
+            "Vật liệu thủ công",
+            "Dụng cụ cắt, kẻ, dán",
+            "An toàn khi dùng kéo",
+            "Làm đồ dùng học tập"
+          ],
+          "answer_index": 2,
+          "hint_vi": "Đưa kéo cho bạn bằng cách cầm phần lưỡi khép lại.",
+          "explanation_vi": "An toàn khi dùng kéo: Dùng kéo đầu tròn phù hợp lứa tuổi, cắt chậm, không đùa nghịch hay chĩa mũi kéo vào người khác.",
+          "audio_text": "Scissor safety",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "An toàn khi dùng kéo: Dùng kéo đầu tròn phù hợp lứa tuổi, cắt chậm, không đùa nghịch hay c"
+        },
+        {
+          "id": "tn_cn_bgd_c5_craft_q4",
+          "game_type": "quiz",
+          "skill": "science",
+          "prompt_en": "Making school supplies",
+          "prompt_vi": "'Thiết kế hộp đựng bút, thước kẻ giấy, thẻ đánh dấu trang (bookmark) từ bìa màu.' là khái niệm nào?",
+          "options": [
+            "An toàn khi dùng kéo",
+            "Dụng cụ cắt, kẻ, dán",
+            "Vật liệu thủ công",
+            "Làm đồ dùng học tập"
+          ],
+          "answer_index": 3,
+          "hint_vi": "Bookmark hình tên lửa.",
+          "explanation_vi": "Làm đồ dùng học tập: Thiết kế hộp đựng bút, thước kẻ giấy, thẻ đánh dấu trang (bookmark) từ bìa màu.",
+          "audio_text": "Making school supplies",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Làm đồ dùng học tập: Thiết kế hộp đựng bút, thước kẻ giấy, thẻ đánh dấu trang (bookmark) t"
+        },
+        {
+          "id": "tn_cn_bgd_c5_craft_q5",
+          "game_type": "quiz",
+          "skill": "science",
+          "prompt_en": "Prohibition signs",
+          "prompt_vi": "'Thường có hình tròn, viền đỏ, nền trắng, hình vẽ đen biểu thị điều không được làm.' là khái niệm nào?",
+          "options": [
+            "Biển báo Cấm",
+            "Vật liệu thủ công",
+            "Dụng cụ cắt, kẻ, dán",
+            "An toàn khi dùng kéo"
+          ],
+          "answer_index": 0,
+          "hint_vi": "Biển cấm đi ngược chiều, cấm rẽ trái.",
+          "explanation_vi": "Biển báo Cấm: Thường có hình tròn, viền đỏ, nền trắng, hình vẽ đen biểu thị điều không được làm.",
+          "audio_text": "Prohibition signs",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Biển báo Cấm: Thường có hình tròn, viền đỏ, nền trắng, hình vẽ đen biểu thị điều không đượ"
+        },
+        {
+          "id": "tn_cn_bgd_c5_craft_q6",
+          "game_type": "quiz",
+          "skill": "science",
+          "prompt_en": "Warning signs",
+          "prompt_vi": "'Thường có hình tam giác đều, viền đỏ, nền vàng, hình vẽ đen báo trước nguy hiểm.' là khái niệm nào?",
+          "options": [
+            "An toàn khi dùng kéo",
+            "Biển báo Nguy hiểm",
+            "Vật liệu thủ công",
+            "Dụng cụ cắt, kẻ, dán"
+          ],
+          "answer_index": 1,
+          "hint_vi": "Biển giao nhau với đường sắt, trẻ em qua đường.",
+          "explanation_vi": "Biển báo Nguy hiểm: Thường có hình tam giác đều, viền đỏ, nền vàng, hình vẽ đen báo trước nguy hiểm.",
+          "audio_text": "Warning signs",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Biển báo Nguy hiểm: Thường có hình tam giác đều, viền đỏ, nền vàng, hình vẽ đen báo trước "
+        },
+        {
+          "id": "tn_cn_bgd_c5_craft_q7",
+          "game_type": "quiz",
+          "skill": "science",
+          "prompt_en": "Mandatory signs",
+          "prompt_vi": "'Hình tròn, nền xanh lam, hình vẽ trắng chỉ dẫn điều bắt buộc phải thi hành.' là khái niệm nào?",
+          "options": [
+            "Dụng cụ cắt, kẻ, dán",
+            "Vật liệu thủ công",
+            "Biển hiệu lệnh",
+            "An toàn khi dùng kéo"
+          ],
+          "answer_index": 2,
+          "hint_vi": "Biển hướng đi thẳng phải theo.",
+          "explanation_vi": "Biển hiệu lệnh: Hình tròn, nền xanh lam, hình vẽ trắng chỉ dẫn điều bắt buộc phải thi hành.",
+          "audio_text": "Mandatory signs",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Biển hiệu lệnh: Hình tròn, nền xanh lam, hình vẽ trắng chỉ dẫn điều bắt buộc phải thi hành"
+        },
+        {
+          "id": "tn_cn_bgd_c5_craft_q8",
+          "game_type": "quiz",
+          "skill": "science",
+          "prompt_en": "Traffic sign model",
+          "prompt_vi": "'Cắt mặt biển (tròn/tam giác), làm trụ đỡ và đế đứng vững chắc.' là khái niệm nào?",
+          "options": [
+            "An toàn khi dùng kéo",
+            "Dụng cụ cắt, kẻ, dán",
+            "Vật liệu thủ công",
+            "Làm mô hình biển báo"
+          ],
+          "answer_index": 3,
+          "hint_vi": "Dùng ống hút làm trụ và bìa tròn làm đế.",
+          "explanation_vi": "Làm mô hình biển báo: Cắt mặt biển (tròn/tam giác), làm trụ đỡ và đế đứng vững chắc.",
+          "audio_text": "Traffic sign model",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Làm mô hình biển báo: Cắt mặt biển (tròn/tam giác), làm trụ đỡ và đế đứng vững chắc."
+        },
+        {
+          "id": "tn_cn_bgd_c5_craft_q9",
+          "game_type": "quiz",
+          "skill": "science",
+          "prompt_en": "Making toys",
+          "prompt_vi": "'Chong chóng giấy, xe ô tô tái chế, máy bay giấy kết hợp nguyên lí gió hoặc bánh xe.' là khái niệm nào?",
+          "options": [
+            "Làm đồ chơi sáng tạo",
+            "Vật liệu thủ công",
+            "Dụng cụ cắt, kẻ, dán",
+            "An toàn khi dùng kéo"
+          ],
+          "answer_index": 0,
+          "hint_vi": "Chong chóng quay nhờ gió.",
+          "explanation_vi": "Làm đồ chơi sáng tạo: Chong chóng giấy, xe ô tô tái chế, máy bay giấy kết hợp nguyên lí gió hoặc bánh xe.",
+          "audio_text": "Making toys",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Làm đồ chơi sáng tạo: Chong chóng giấy, xe ô tô tái chế, máy bay giấy kết hợp nguyên lí gi"
+        },
+        {
+          "id": "tn_cn_bgd_c5_craft_q10",
+          "game_type": "quiz",
+          "skill": "science",
+          "prompt_en": "Evaluating craft",
+          "prompt_vi": "'Kiểm tra kích thước đúng, đường cắt gọn, dán chắc chắn, trang trí đẹp và sử dụng được.' là khái niệm nào?",
+          "options": [
+            "An toàn khi dùng kéo",
+            "Đánh giá sản phẩm thủ công",
+            "Dụng cụ cắt, kẻ, dán",
+            "Vật liệu thủ công"
+          ],
+          "answer_index": 1,
+          "hint_vi": "Sản phẩm sạch sẽ, không lem hồ dán.",
+          "explanation_vi": "Đánh giá sản phẩm thủ công: Kiểm tra kích thước đúng, đường cắt gọn, dán chắc chắn, trang trí đẹp và sử dụng được.",
+          "audio_text": "Evaluating craft",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Đánh giá sản phẩm thủ công: Kiểm tra kích thước đúng, đường cắt gọn, dán chắc chắn, trang "
+        },
+        {
+          "id": "tn_cn_bgd_c5_craft_q11",
+          "game_type": "quiz",
+          "skill": "science",
+          "prompt_en": "Vật liệu vs Dụng cụ thủ công",
+          "prompt_vi": "'Giấy màu và bìa cứng' thuộc nhóm nào?",
+          "options": [
+            "Không thuộc nhóm nào",
+            "Dụng cụ",
+            "Vật liệu",
+            "Cả hai nhóm đều sai"
+          ],
+          "answer_index": 2,
+          "hint_vi": "Vật liệu tạo nên sản phẩm; dụng cụ dùng để gia công.",
+          "explanation_vi": "Vật liệu tạo nên sản phẩm; dụng cụ dùng để gia công.",
+          "audio_text": "Vật liệu vs Dụng cụ thủ công",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Vật liệu tạo nên sản phẩm; dụng cụ dùng để gia công."
+        },
+        {
+          "id": "tn_cn_bgd_c5_craft_q12",
+          "game_type": "quiz",
+          "skill": "science",
+          "prompt_en": "Nhận biết loại Biển báo giao thông",
+          "prompt_vi": "'Cấm đi ngược chiều' thuộc nhóm nào?",
+          "options": [
+            "Cả hai nhóm đều sai",
+            "Biển Nguy hiểm (Tam giác, nền vàng)",
+            "Không thuộc nhóm nào",
+            "Biển báo Cấm (Tròn, viền đỏ)"
+          ],
+          "answer_index": 3,
+          "hint_vi": "Cấm = Tròn đỏ; Nguy hiểm = Tam giác vàng.",
+          "explanation_vi": "Cấm = Tròn đỏ; Nguy hiểm = Tam giác vàng.",
+          "audio_text": "Nhận biết loại Biển báo giao thông",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Cấm = Tròn đỏ; Nguy hiểm = Tam giác vàng."
+        },
+        {
+          "id": "tn_cn_bgd_c5_craft_q13",
+          "game_type": "quiz",
+          "skill": "science",
+          "prompt_en": "An toàn khi làm thủ công",
+          "prompt_vi": "'Thu dọn giấy vụn sau khi làm' thuộc nhóm nào?",
+          "options": [
+            "An toàn",
+            "Nguy hiểm",
+            "Không thuộc nhóm nào",
+            "Cả hai nhóm đều sai"
+          ],
+          "answer_index": 0,
+          "hint_vi": "Luôn cẩn thận với vật sắc nhọn.",
+          "explanation_vi": "Luôn cẩn thận với vật sắc nhọn.",
+          "audio_text": "An toàn khi làm thủ công",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Luôn cẩn thận với vật sắc nhọn."
+        },
+        {
+          "id": "tn_cn_bgd_c5_craft_q14",
+          "game_type": "quiz",
+          "skill": "science",
+          "prompt_en": "Nhận biết Biển hiệu lệnh",
+          "prompt_vi": "'Hình tròn nền xanh, hình trắng' thuộc nhóm nào?",
+          "options": [
+            "Biển báo Cấm (Đỏ)",
+            "Biển hiệu lệnh (Xanh lam)",
+            "Cả hai nhóm đều sai",
+            "Không thuộc nhóm nào"
+          ],
+          "answer_index": 1,
+          "hint_vi": "Xanh lam = bắt buộc làm theo.",
+          "explanation_vi": "Xanh lam = bắt buộc làm theo.",
+          "audio_text": "Nhận biết Biển hiệu lệnh",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Xanh lam = bắt buộc làm theo."
+        },
+        {
+          "id": "tn_cn_bgd_c5_craft_q15",
+          "game_type": "quiz",
+          "skill": "science",
+          "prompt_en": "Tiêu chí sản phẩm thủ công đạt chuẩn",
+          "prompt_vi": "'Đường cắt thẳng, không rách' thuộc nhóm nào?",
+          "options": [
+            "Cần khắc phục",
+            "Cả hai nhóm đều sai",
+            "Đạt yêu cầu",
+            "Không thuộc nhóm nào"
+          ],
+          "answer_index": 2,
+          "hint_vi": "Đẹp, chắc chắn và đúng kích thước.",
+          "explanation_vi": "Đẹp, chắc chắn và đúng kích thước.",
+          "audio_text": "Tiêu chí sản phẩm thủ công đạt chuẩn",
+          "difficulty": "easy",
+          "vocab_id": null,
+          "grammar_id": null,
+          "source_page": 1,
+          "source_type": "pdf_text",
+          "source_quote": "Đẹp, chắc chắn và đúng kích thước."
+        }
+      ],
+      "metadata": {
+        "source_pdfs": [
+          "SGK Công nghệ 3 KNTT.pdf"
+        ],
+        "curated_at": "2026-12-19"
+      }
+    }
+  ]
+}
