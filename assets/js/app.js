@@ -1550,10 +1550,15 @@
       return;
     }
     var cards = patterns.map(function (pattern, index) {
-      var sentence = (pattern.lego_blocks || []).map(function (block) {
+      var palette = ["#FFD700", "#ADFF2F", "#87CEEB", "#FFA07A", "#DDA0DD"];
+      var normBlocks = (pattern.lego_blocks || []).map(function (block, bIdx) {
+        if (typeof block === "string") return { text: block, role: "other", color: palette[bIdx % palette.length] };
+        return block && block.text ? block : { text: String(block || ""), role: "other", color: palette[bIdx % palette.length] };
+      });
+      var sentence = normBlocks.map(function (block) {
         return block.text;
       }).join(" ");
-      var blocks = (pattern.lego_blocks || []).map(function (block) {
+      var blocks = normBlocks.map(function (block) {
         return '<button class="lego-block" type="button" data-speak="' + esc(block.text) + '" style="background:' + esc(block.color) + ";color:" + textColorFor(block.color) + '" aria-label="Nghe từ ' + esc(block.text) + '">' + esc(block.text) + "</button>";
       }).join("");
       return (
@@ -2009,7 +2014,7 @@
     });
     if (!lines.length) {
       (lesson.grammar || []).slice(0, 5).forEach(function (g) {
-        var sent = (g.lego_blocks || []).map(function (b) { return b.text; }).join(" ").trim();
+        var sent = (g.lego_blocks || []).map(function (b) { return typeof b === "string" ? b : (b && b.text) || ""; }).join(" ").trim();
         if (sent) lines.push({ speaker: "Narrator", en: sent, vi: g.explanation_vi || "" });
       });
     }

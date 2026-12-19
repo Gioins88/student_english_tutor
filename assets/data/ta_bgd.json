@@ -167,9 +167,21 @@
           "pattern": "How old are you? – I'm ___ years old.",
           "explanation_vi": "Hỏi đáp tên và tuổi: What's your name? -> My name's...; How old are you? -> I'm ... years old.",
           "lego_blocks": [
-            "What's your name?",
-            "How old are you?",
-            "I'm eight years old."
+            {
+              "text": "How old",
+              "role": "subject",
+              "color": "#FFD700"
+            },
+            {
+              "text": "are you?",
+              "role": "verb",
+              "color": "#ADFF2F"
+            },
+            {
+              "text": "I'm eight years old.",
+              "role": "object",
+              "color": "#87CEEB"
+            }
           ],
           "source_page": 4,
           "source_type": "pdf_text",
@@ -180,9 +192,21 @@
           "pattern": "What's your hobby? – I like + V-ing.",
           "explanation_vi": "Hỏi đáp sở thích: What's your hobby? -> It's ... / I like swimming, cooking, painting.",
           "lego_blocks": [
-            "What's your hobby?",
-            "It's painting.",
-            "I like swimming."
+            {
+              "text": "What's your hobby?",
+              "role": "subject",
+              "color": "#FFD700"
+            },
+            {
+              "text": "I like",
+              "role": "verb",
+              "color": "#ADFF2F"
+            },
+            {
+              "text": "painting and swimming.",
+              "role": "object",
+              "color": "#87CEEB"
+            }
           ],
           "source_page": 4,
           "source_type": "pdf_text",
@@ -738,9 +762,21 @@
           "pattern": "May I + V ...? – Yes, you can. / No, you can't.",
           "explanation_vi": "Xin phép thầy cô: May I come in / go out / sit down / speak? -> Yes, you can. / No, you can't.",
           "lego_blocks": [
-            "May I come in?",
-            "Yes, you can.",
-            "No, you can't."
+            {
+              "text": "May I",
+              "role": "subject",
+              "color": "#FFD700"
+            },
+            {
+              "text": "come in?",
+              "role": "verb",
+              "color": "#ADFF2F"
+            },
+            {
+              "text": "Yes, you can.",
+              "role": "object",
+              "color": "#87CEEB"
+            }
           ],
           "source_page": 4,
           "source_type": "pdf_text",
@@ -751,8 +787,21 @@
           "pattern": "What colour is it? (số ít) vs What colour are they? (số nhiều)",
           "explanation_vi": "Hỏi màu sắc: It's + colour (1 vật); They're + colour (nhiều vật).",
           "lego_blocks": [
-            "What colour is it? It's red.",
-            "What colour are they? They're blue."
+            {
+              "text": "What colour",
+              "role": "subject",
+              "color": "#FFD700"
+            },
+            {
+              "text": "are they?",
+              "role": "verb",
+              "color": "#ADFF2F"
+            },
+            {
+              "text": "They're blue and yellow.",
+              "role": "object",
+              "color": "#87CEEB"
+            }
           ],
           "source_page": 4,
           "source_type": "pdf_text",
@@ -1308,8 +1357,21 @@
           "pattern": "There's a + N (số ít) / There are + N-s (số nhiều).",
           "explanation_vi": "Miêu tả có gì trong phòng: There's a desk in the room. There are two chairs.",
           "lego_blocks": [
-            "There's a bed.",
-            "There are two windows."
+            {
+              "text": "There are",
+              "role": "subject",
+              "color": "#FFD700"
+            },
+            {
+              "text": "two windows",
+              "role": "verb",
+              "color": "#ADFF2F"
+            },
+            {
+              "text": "in my bedroom.",
+              "role": "object",
+              "color": "#87CEEB"
+            }
           ],
           "source_page": 4,
           "source_type": "pdf_text",
@@ -1320,9 +1382,21 @@
           "pattern": "Would you like some ...? – Yes, please. / No, thanks.",
           "explanation_vi": "Mời đồ ăn thức uống lịch sự: Would you like some milk? -> Yes, please. / I'd like some..., please.",
           "lego_blocks": [
-            "Would you like some bread?",
-            "Yes, please.",
-            "I'd like some juice, please."
+            {
+              "text": "Would you like",
+              "role": "subject",
+              "color": "#FFD700"
+            },
+            {
+              "text": "some milk?",
+              "role": "verb",
+              "color": "#ADFF2F"
+            },
+            {
+              "text": "Yes, please.",
+              "role": "object",
+              "color": "#87CEEB"
+            }
           ],
           "source_page": 4,
           "source_type": "pdf_text",
@@ -1878,8 +1952,21 @@
           "pattern": "How many + N(s) + do you have? – I have + số.",
           "explanation_vi": "Hỏi số lượng: How many pets do you have? -> I have two parrots. (Lưu ý: goldfish số nhiều vẫn là goldfish).",
           "lego_blocks": [
-            "How many dogs do you have?",
-            "I have two dogs."
+            {
+              "text": "How many dogs",
+              "role": "subject",
+              "color": "#FFD700"
+            },
+            {
+              "text": "do you have?",
+              "role": "verb",
+              "color": "#ADFF2F"
+            },
+            {
+              "text": "I have two dogs.",
+              "role": "object",
+              "color": "#87CEEB"
+            }
           ],
           "source_page": 4,
           "source_type": "pdf_text",
@@ -1890,8 +1977,21 @@
           "pattern": "Present Continuous: What's he/she doing? – He's / She's + V-ing.",
           "explanation_vi": "Hỏi đáp việc đang làm: I'm + V-ing; He's / She's + V-ing; The monkey is swinging.",
           "lego_blocks": [
-            "What are you doing? I'm reading.",
-            "What's she doing? She's skating."
+            {
+              "text": "What's she doing?",
+              "role": "subject",
+              "color": "#FFD700"
+            },
+            {
+              "text": "She's",
+              "role": "verb",
+              "color": "#ADFF2F"
+            },
+            {
+              "text": "flying a kite.",
+              "role": "object",
+              "color": "#87CEEB"
+            }
           ],
           "source_page": 4,
           "source_type": "pdf_text",
@@ -2447,9 +2547,21 @@
           "pattern": "To be + V-ing: I am / He-She is / We-They are + V-ing",
           "explanation_vi": "Phân biệt chia 'to be' theo chủ ngữ khi miêu tả hoạt động đang diễn ra: I am skipping; Tom is skating; Phong and Linh are playing football.",
           "lego_blocks": [
-            "I am skipping.",
-            "Tom is skating.",
-            "Phong and Linh are playing football."
+            {
+              "text": "Phong and Linh",
+              "role": "subject",
+              "color": "#FFD700"
+            },
+            {
+              "text": "are playing",
+              "role": "verb",
+              "color": "#ADFF2F"
+            },
+            {
+              "text": "football in the park.",
+              "role": "object",
+              "color": "#87CEEB"
+            }
           ],
           "source_page": 4,
           "source_type": "pdf_text",
@@ -2460,8 +2572,21 @@
           "pattern": "Hội thoại hỏi đáp HK2: Who's that? / What's his job? / How many...? / What's ... doing?",
           "explanation_vi": "Tổng hợp 4 cặp hỏi đáp xuất hiện nhiều nhất trong 5 đề thi HK2.",
           "lego_blocks": [
-            "Who's that? It's my mother.",
-            "What's his job? He's a worker."
+            {
+              "text": "What's his job?",
+              "role": "subject",
+              "color": "#FFD700"
+            },
+            {
+              "text": "He's",
+              "role": "verb",
+              "color": "#ADFF2F"
+            },
+            {
+              "text": "a worker.",
+              "role": "object",
+              "color": "#87CEEB"
+            }
           ],
           "source_page": 4,
           "source_type": "pdf_text",

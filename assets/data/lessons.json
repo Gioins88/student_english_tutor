@@ -14567,11 +14567,21 @@
           "pattern": "EOT1 Review: V-ing / to-V, Comparatives & Question Tags",
           "explanation_vi": "Ôn tập học kì 1: enjoy + V-ing, promise + to-V, so sánh hơn (-er / more + adj), câu hỏi đuôi (isn't it?), và hiện tại tiếp diễn (am/is/are + V-ing).",
           "lego_blocks": [
-            "enjoy + V-ing",
-            "promise + to-V",
-            "adj-er + than",
-            "..., isn't it?",
-            "be + V-ing (now)"
+            {
+              "text": "My brother",
+              "role": "subject",
+              "color": "#FFD700"
+            },
+            {
+              "text": "enjoys playing",
+              "role": "verb",
+              "color": "#ADFF2F"
+            },
+            {
+              "text": "basketball after school.",
+              "role": "object",
+              "color": "#87CEEB"
+            }
           ],
           "source_page": 1,
           "source_type": "pdf_text",
@@ -15102,11 +15112,21 @@
           "pattern": "Story Elements & Book Review Structure",
           "explanation_vi": "Cấu trúc phân tích truyện & Book Review: Title (Tên truyện) → Author/Illustrator → Setting (Bối cảnh) → Character (Nhân vật) → Problem & Events → Ending & Star Rating.",
           "lego_blocks": [
-            "Title & Author",
-            "Setting (where/when)",
-            "Character",
-            "Problem -> Events",
-            "Ending & Rating"
+            {
+              "text": "The Gingerbread Man",
+              "role": "subject",
+              "color": "#FFD700"
+            },
+            {
+              "text": "jumped out",
+              "role": "verb",
+              "color": "#ADFF2F"
+            },
+            {
+              "text": "and escaped.",
+              "role": "object",
+              "color": "#87CEEB"
+            }
           ],
           "source_page": 1,
           "source_type": "pdf_text",
@@ -15635,8 +15655,21 @@
           "pattern": "Imperatives: V (base) ... / Don't + V (base) ...",
           "explanation_vi": "Câu mệnh lệnh dùng để hướng dẫn từng bước: Khẳng định dùng động từ nguyên mẫu (Draw a circle. Add details.); Phủ định dùng Don't + V nguyên mẫu (Don't press too hard!).",
           "lego_blocks": [
-            "V (base) + object",
-            "Don't + V (base) + ..."
+            {
+              "text": "Draw light guidelines",
+              "role": "subject",
+              "color": "#FFD700"
+            },
+            {
+              "text": "and don't press",
+              "role": "verb",
+              "color": "#ADFF2F"
+            },
+            {
+              "text": "too hard.",
+              "role": "object",
+              "color": "#87CEEB"
+            }
           ],
           "source_page": 1,
           "source_type": "pdf_text",
@@ -16164,9 +16197,21 @@
           "pattern": "Past Continuous (was/were + V-ing) + when + Past Simple",
           "explanation_vi": "Dùng thì Quá khứ tiếp diễn (I/He/She + was + V-ing; You/We/They + were + V-ing) diễn tả hành động đang làm nền, thì một hành động Quá khứ đơn xen vào (when + V2/ed).",
           "lego_blocks": [
-            "One evening, we were walking...",
-            "When + S + V2/ed,",
-            "S + was/were + V-ing"
+            {
+              "text": "We were walking",
+              "role": "subject",
+              "color": "#FFD700"
+            },
+            {
+              "text": "back to the campsite",
+              "role": "verb",
+              "color": "#ADFF2F"
+            },
+            {
+              "text": "when we saw a bear.",
+              "role": "object",
+              "color": "#87CEEB"
+            }
           ],
           "source_page": 1,
           "source_type": "pdf_text",
@@ -16727,10 +16772,21 @@
           "pattern": "Irregular Verb Patterns (V1 → V2 Past Simple → V3 Past Participle)",
           "explanation_vi": "Động từ bất quy tắc không thêm -ed ở quá khứ. Chia 4 nhóm dễ nhớ: (1) Giữ nguyên 3 cột (put-put-put, let-let-let); (2) Đổi i-a-u (begin-began-begun, sing-sang-sung, swim-swam-swum); (3) Đuôi -ought (bring-brought, buy-bought); (4) Khác biệt hoàn toàn (go-went-gone, eat-ate-eaten, see-saw-seen).",
           "lego_blocks": [
-            "put-put-put",
-            "begin-began-begun",
-            "buy-bought-bought",
-            "go-went-gone"
+            {
+              "text": "Yesterday",
+              "role": "subject",
+              "color": "#FFD700"
+            },
+            {
+              "text": "I bought a book",
+              "role": "verb",
+              "color": "#ADFF2F"
+            },
+            {
+              "text": "and wrote a review.",
+              "role": "object",
+              "color": "#87CEEB"
+            }
           ],
           "source_page": 1,
           "source_type": "pdf_text",
@@ -17257,9 +17313,21 @@
           "pattern": "Cause & Effect Connectors: because, so, therefore",
           "explanation_vi": "Liên từ chỉ nguyên nhân – kết quả trong bài đọc hiểu: 'because' nêu lý do (Snakes are active because they are cold-blooded); 'so' và 'therefore' nêu kết quả (Sugar gliders are nocturnal, so they are active at night).",
           "lego_blocks": [
-            "Clause + because + Reason",
-            "Reason + , so + Result",
-            "It is therefore important to..."
+            {
+              "text": "Sugar gliders",
+              "role": "subject",
+              "color": "#FFD700"
+            },
+            {
+              "text": "are nocturnal,",
+              "role": "verb",
+              "color": "#ADFF2F"
+            },
+            {
+              "text": "so they are active at night.",
+              "role": "object",
+              "color": "#87CEEB"
+            }
           ],
           "source_page": 1,
           "source_type": "pdf_text",
@@ -17788,8 +17856,21 @@
           "pattern": "Passive Voice in Facts: is/are + V3 (made from, banned, used for)",
           "explanation_vi": "Câu bị động diễn tả sự thật khoa học và vật liệu: 'Fidget spinners are made from steel or plastic' (được làm từ...); 'Silk is used for clothing' (được dùng để...).",
           "lego_blocks": [
-            "S + is/are + made from + material",
-            "S + is/are + used for + noun"
+            {
+              "text": "Fidget spinners",
+              "role": "subject",
+              "color": "#FFD700"
+            },
+            {
+              "text": "are made from",
+              "role": "verb",
+              "color": "#ADFF2F"
+            },
+            {
+              "text": "steel or plastic.",
+              "role": "object",
+              "color": "#87CEEB"
+            }
           ],
           "source_page": 1,
           "source_type": "pdf_text",
@@ -18312,10 +18393,21 @@
           "pattern": "Sequence Words in Instructions: First, Next, Then, Finally",
           "explanation_vi": "Dùng từ nối trình tự (First/Starting with → Next → Repeat/Finally) kết hợp câu mệnh lệnh (Cut out..., Color..., Fold..., Stick...) để hướng dẫn làm thủ công (Craft).",
           "lego_blocks": [
-            "First, cut out...",
-            "Next, color...",
-            "Then, fold on the line...",
-            "Finally, stick together"
+            {
+              "text": "First, cut out",
+              "role": "subject",
+              "color": "#FFD700"
+            },
+            {
+              "text": "the pieces,",
+              "role": "verb",
+              "color": "#ADFF2F"
+            },
+            {
+              "text": "then glue them together.",
+              "role": "object",
+              "color": "#87CEEB"
+            }
           ],
           "source_page": 1,
           "source_type": "pdf_text",
