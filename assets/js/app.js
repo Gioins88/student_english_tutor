@@ -739,13 +739,96 @@
     saveProgress();
   }
 
+  function resolveReviewItem(lesson, record) {
+    if (!lesson || !record) return null;
+    var targetId = record.quizId || record.itemId;
+    if (!targetId) return null;
+
+    var quizHit = (lesson.quiz || []).filter(function (item) {
+      return item && (item.id === targetId || item.id === record.itemId);
+    })[0];
+    if (quizHit && Array.isArray(quizHit.options) && quizHit.options.length >= 2) {
+      return quizHit;
+    }
+
+    var compQs = getComprehensionQuestions(lesson) || [];
+    var compHit = compQs.filter(function (item) {
+      return item && (item.id === targetId || item.id === record.itemId);
+    })[0];
+    if (compHit && Array.isArray(compHit.options) && compHit.options.length >= 2) {
+      return {
+        id: targetId,
+        skill: compHit.skill || "reading",
+        prompt_en: compHit.prompt_en || compHit.prompt_vi || "",
+        prompt_vi: compHit.prompt_vi || "",
+        options: compHit.options,
+        answer_index: compHit.answer_index,
+        hint_vi: compHit.hint_vi || "Đọc kỹ lại câu hỏi và đoạn văn.",
+        explanation_vi: compHit.explanation_vi || ""
+      };
+    }
+
+    var puzzles = (lesson.mathBlocks && Array.isArray(lesson.mathBlocks.theory_puzzles))
+      ? lesson.mathBlocks.theory_puzzles
+      : [];
+    var puzzleHit = puzzles.filter(function (pz) {
+      return pz && (pz.id === targetId || pz.id === record.itemId);
+    })[0];
+    if (puzzleHit && Array.isArray(puzzleHit.options) && puzzleHit.options.length >= 2) {
+      return {
+        id: targetId,
+        skill: "math",
+        prompt_en: puzzleHit.prompt_en || puzzleHit.prompt_vi || puzzleHit.title_vi || "",
+        prompt_vi: puzzleHit.prompt_vi || puzzleHit.title_vi || "",
+        options: puzzleHit.options,
+        answer_index: puzzleHit.answer_index,
+        hint_vi: (Array.isArray(puzzleHit.hints) && puzzleHit.hints[0]) || "Xem lại quy tắc lý thuyết.",
+        explanation_vi: puzzleHit.explanation_vi || ""
+      };
+    }
+
+    var vocabList = Array.isArray(lesson.vocabulary) ? lesson.vocabulary : [];
+    var vocabHit = vocabList.filter(function (v) {
+      return v && (v.id === targetId || v.id === record.itemId);
+    })[0];
+    if (vocabHit && vocabHit.word && vocabHit.meaning_vi) {
+      var distractors = [];
+      vocabList.forEach(function (v) {
+        if (v && v.id !== vocabHit.id && v.meaning_vi && v.meaning_vi !== vocabHit.meaning_vi && distractors.indexOf(v.meaning_vi) === -1 && distractors.length < 3) {
+          distractors.push(v.meaning_vi);
+        }
+      });
+      if (distractors.length >= 1) {
+        var opts = [vocabHit.meaning_vi].concat(distractors);
+        var seed = targetId.split("").reduce(function (acc, ch) { return acc + ch.charCodeAt(0); }, 0);
+        var pos = seed % opts.length;
+        var shuffled = opts.slice(1);
+        shuffled.splice(pos, 0, opts[0]);
+        return {
+          id: targetId,
+          skill: "vocabulary",
+          prompt_en: "What does \"" + vocabHit.word + "\" mean?",
+          prompt_vi: "Từ \"" + vocabHit.word + "\" có nghĩa là gì?",
+          options: shuffled,
+          answer_index: pos,
+          hint_vi: vocabHit.mnemonic_vi || (vocabHit.example_vi ? "Ví dụ: " + vocabHit.example_vi : "Xem lại thẻ từ vựng."),
+          explanation_vi: vocabHit.word + (vocabHit.ipa ? " " + vocabHit.ipa : "") + " = " + vocabHit.meaning_vi
+        };
+      }
+    }
+
+    return null;
+  }
+
   function dueMistakes(lessonId) {
     if (!window.SET_SRS) return [];
     var now = Date.now();
     var records = Object.keys(progress.mistakes).map(function (key) {
       return progress.mistakes[key];
     }).filter(function (record) {
-      return record && (!lessonId || record.lessonId === lessonId);
+      if (!record || (lessonId && record.lessonId !== lessonId)) return false;
+      var l = lessonById(record.lessonId);
+      return !!(l && resolveReviewItem(l, record));
     });
     return window.SET_SRS.prioritise(window.SET_SRS.dueRecords(records, now), now);
   }
@@ -1669,13 +1752,11 @@
     setTitle("Ôn tập · " + lesson.title);
     var records = dueMistakes(lesson.id);
     var items = records.map(function (record) {
-      return lesson.quiz.filter(function (item) {
-        return item.id === record.quizId || item.id === record.itemId;
-      })[0];
+      return resolveReviewItem(lesson, record);
     }).filter(Boolean);
     var bankSize = Object.keys(progress.mistakes).filter(function (key) {
       var record = progress.mistakes[key];
-      return record && record.lessonId === lesson.id;
+      return record && record.lessonId === lesson.id && !!resolveReviewItem(lesson, record);
     }).length;
 
     if (!items.length) {
